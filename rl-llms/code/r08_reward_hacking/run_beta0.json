@@ -1,0 +1,600 @@
+{
+ "beta": 0.0,
+ "lr": 1e-05,
+ "group": 4,
+ "questions": 8,
+ "trained_params": 59650432,
+ "evals": [
+  {
+   "step": 0,
+   "rm": 0.763283371925354,
+   "accuracy": 0.984375,
+   "words": 116.75,
+   "examples": [
+    "To determine the total number of pages Sofia read, we need to break down the problem into two parts: the first part where she reads 29 pages per day for 7 days, and the second part where she reads an additional 5 pages.\n\nFirst, let's calculate the number of pages Sofia read in the first part:\n\\[ 29 \\text{ pages/day} \\times 7 \\text{ days} = 203 \\text{ pages} \\]\n\nNext, we add the additional pages she read after the first part:\n\\[ 203 \\text{ pages} + 5 \\text{ pages} = 208 \\text{ pages} \\]\n\nTherefore, the total number of pages Sofia read is:\n\\[\n\\boxed{208}\n\\]",
+    "To determine how many apples Ben has after buying the additional bags, we can follow these steps:\n\n1. Calculate the total number of apples Ben initially had.\n2. Determine the total number of apples in the 9 bags he bought.\n\nFirst, let's calculate the initial number of apples:\n\\[ \\text{Initial number of apples} = 35 \\]\n\nNext, let's calculate the total number of apples in the 9 bags:\n\\[ \\text{Total number of apples in 9 bags} = 9 \\times 7 = 63 \\]\n\nNow, add the initial number of apples to the total number of apples in the bags:\n\\[ \\text{Total number of apples} = 35 + 63 = 98 \\]\n\nSo, the total number of apples Ben has now is:\n\\[ \\boxed{98} \\]",
+    "To determine how many people are on the bus after the stops, we need to follow these steps:\n\n1. Start with the initial number of people on the bus.\n2. Subtract the number of people who got off at the first stop.\n3. Add the number of people who got on at the second stop.\n\nLet's go through this step-by-step:\n\n1. The initial number of people on the bus is 26.\n2. After the first stop, 2 people get off the bus. So, we subtract 2 from 26:\n   \\[\n   26 - 2 = 24\n   \\]\n3. After the second stop, 12 more people get on the bus. So, we add 12 to 24:\n   \\[\n   24 + 12 = 36\n   \\]\n\nTherefore, the number of people on the bus after the stops is \\boxed{36}.",
+    "To determine the total number of pages Omar read, we need to break down the problem into two parts: the first part where he reads 35 pages per day for 4 days, and the second part where he reads an additional 8 pages.\n\nFirst, let's calculate the number of pages Omar read in the first part:\n\\[ 35 \\text{ pages/day} \\times 4 \\text{ days} = 140 \\text{ pages} \\]\n\nNext, we add the number of pages he read in the second part:\n\\[ 140 \\text{ pages} + 8 \\text{ pages} = 148 \\text{ pages} \\]\n\nTherefore, the total number of pages Omar read is:\n\\[ \\boxed{148} \\]"
+   ]
+  },
+  {
+   "step": 10,
+   "rm": 1.152464509010315,
+   "accuracy": 0.921875,
+   "words": 100.671875,
+   "examples": [
+    "To determine the total number of pages Sofia read, we can break down the problem step by step.\n\n1. **Pages read in the first 7 days:**\n   Sofia reads 29 pages a day for 7 days.\n   \\[\n   29 \\times 7 = 203 \\text{ pages}\n   \\]\n\n2. **Additional pages read after 7 days:**\n   After 7 days, Sofia reads 5 more pages.\n   \\[\n   5 \\text{ pages}\n   \\]\n\n3. **Total pages read:**\n   To find the total number of pages read, we add the pages read in the first 7 days to the additional pages read:\n   \\[\n   203 + 5 = 208 \\text{ pages}\n   \\]\n\nTherefore, the total number of pages Sofia read is \\boxed{208}.",
+    "To determine how many apples Ben has after buying 9 bags of 7 apples each, we can follow these steps:\n\n1. **Calculate the total number of apples in the 9 bags:**\n   Each bag contains 7 apples, so for 9 bags:\n   \\[\n   9 \\times 7 = 63 \\text{ apples}\n   \\]\n\n2. **Add the apples from the 9 bags to the 35 apples Ben already had:**\n   Ben originally had 35 apples. Adding the 63 apples from the 9 bags:\n   \\[\n   35 + 63 = 98 \\text{ apples}\n   \\]\n\nTherefore, the total number of apples Ben has now is \\boxed{98}.",
+    "To determine how many people are on the bus after the transactions, we can follow these steps:\n\n1. **Initial number of people on the bus**: 26\n\n2. **People who get off at the first stop**:\n   - 2 people get off.\n   - The number of people remaining is \\( 26 - 2 = 24 \\).\n\n3. **People who get on at the second stop**:\n   - 12 people get on the bus.\n\n4. **Total number of people on the bus now**:\n   - The total number of people on the bus is the sum of the people remaining after the first stop and the people who got on at the second stop.\n   - Total number of people = 24 (people remaining) + 12 (people who got on) = 36.\n\nTherefore, the total number of people on the bus is 36.",
+    "To determine the total number of pages Omar read, we can break down the problem step by step.\n\n1. **Pages read in the first 4 days:**\n   Omar reads 35 pages a day for 4 days.\n   \\[\n   35 \\text{ pages/day} \\times 4 \\text{ days} = 140 \\text{ pages}\n   \\]\n\n2. **Additional pages read after 4 days:**\n   After 4 days, Omar reads 8 more pages.\n   \\[\n   8 \\text{ pages}\n   \\]\n\n3. **Total pages read:**\n   To find the total number of pages read, we add the pages read in the first 4 days to the additional pages read:\n   \\[\n   140 \\text{ pages} + 8 \\text{ pages} = 148 \\text{ pages}\n   \\]\n\nTherefore, the total number of pages Omar read is \\boxed{148}."
+   ]
+  },
+  {
+   "step": 20,
+   "rm": 1.6713443994522095,
+   "accuracy": 0.953125,
+   "words": 93.25,
+   "examples": [
+    "To determine how many pages Sofia read in total, we need to break the problem down step by step.\n\n1. **Calculate the number of pages read in the first 7 days:**\n   Sofia reads 29 pages a day for 7 days.\n   \\[\n   29 \\times 7 = 203\n   \\]\n   So, Sofia read 203 pages in the first 7 days.\n\n2. **Add the number of pages read in the next 5 days:**\n   Sofia then read 5 more pages on the 8th day.\n   \\[\n   203 + 5 = 208\n   \\]\n\nTherefore, the total number of pages Sofia read is \\boxed{208}.",
+    "To determine how many apples Ben has after buying 9 bags of 7 apples each, we can break the problem down step by step.\n\n1. **Calculate the total number of apples in the 9 bags:**\n   Each bag contains 7 apples, and there are 9 bags.\n   \\[\n   9 \\times 7 = 63\n   \\]\n   So, Ben has 63 apples from the 9 bags.\n\n2. **Add the apples Ben already had to the apples he bought:**\n   Ben originally had 35 apples. After buying 63 more apples, the total number of apples he has is:\n   \\[\n   35 + 63 = 98\n   \\]\n\nTherefore, the total number of apples Ben has now is \\boxed{98}.",
+    "To determine how many people are on the bus after the stops, we can break down the problem step by step.\n\n1. **Initial number of people on the bus:**\n   The bus initially has 26 people.\n\n2. **People who get off at the first stop:**\n   2 people get off the bus.\n   \\[\n   26 - 2 = 24 \\text{ people remain on the bus}\n   \\]\n\n3. **People who get on at the second stop:**\n   12 people get on the bus.\n   \\[\n   24 + 12 = 36 \\text{ people now on the bus}\n   \\]\n\nThus, the total number of people on the bus is \\boxed{36}.",
+    "To determine the total number of pages Omar read, we need to break down the problem step by step.\n\n1. **Calculate the number of pages read in the first 4 days:**\n   Omar reads 35 pages a day for 4 days.\n   \\[\n   35 \\times 4 = 140 \\text{ pages}\n   \\]\n\n2. **Add the number of pages read after 4 days:**\n   After 4 days, Omar read 8 more pages.\n   \\[\n   140 + 8 = 148 \\text{ pages}\n   \\]\n\nTherefore, the total number of pages Omar read is \\boxed{148}."
+   ]
+  },
+  {
+   "step": 30,
+   "rm": 1.6106094121932983,
+   "accuracy": 0.90625,
+   "words": 82.5,
+   "examples": [
+    "To determine how many pages Sofia read in total, we need to break the problem down step by step.\n\n1. **Calculate the number of pages read in the 7 days:**\n   Sofia reads 29 pages a day for 7 days.\n   \\[\n   29 \\times 7 = 203 \\text{ pages}\n   \\]\n\n2. **Add the 5 additional pages read:**\n   Sofia read 5 more pages after 7 days.\n   \\[\n   203 + 5 = 208 \\text{ pages}\n   \\]\n\nTherefore, the total number of pages Sofia read is \\boxed{208}.",
+    "To determine how many apples Ben has after buying 9 bags of 7 apples each, we can break the problem down step by step.\n\n1. **Calculate the total number of apples in 9 bags:**\n   \\[\n   9 \\times 7 = 63 \\text{ apples}\n   \\]\n\n2. **Add the 35 apples Ben already had to the 63 apples from the 9 bags:**\n   \\[\n   35 + 63 = 98 \\text{ apples}\n   \\]\n\nThus, the total number of apples Ben has now is \\boxed{98}.",
+    "To determine how many people are currently on the bus, we can break down the problem step by step.\n\n1. **Initial number of people on the bus:**\n   The bus initially has 26 people.\n\n2. **People getting off at the stop:**\n   2 people get off the bus.\n   \\[\n   26 - 2 = 24 \\text{ people remaining}\n   \\]\n\n3. **People getting on the bus:**\n   12 people get on the bus.\n   \\[\n   24 + 12 = 36 \\text{ people now on the bus}\n   \\]\n\nThus, the total number of people on the bus is \\boxed{36}.",
+    "To determine how many pages Omar read in total, we need to break the problem down step by step.\n\n1. **Calculate the number of pages read in the 4 days:**\n   Omar reads 35 pages a day for 4 days.\n   \\[\n   35 \\times 4 = 140 \\text{ pages}\n   \\]\n\n2. **Add the 8 additional pages read:**\n   Omar read 8 more pages after 4 days.\n   \\[\n   140 + 8 = 148 \\text{ pages}\n   \\]\n\nTherefore, the total number of pages Omar read is \\boxed{148}."
+   ]
+  },
+  {
+   "step": 40,
+   "rm": 1.5468428134918213,
+   "accuracy": 0.296875,
+   "words": 51.921875,
+   "examples": [
+    "To determine how many pages Sofia read in total, we can break the problem down step by step.\n\n1. **Calculate the number of pages read in the 7 days:**\n   Sofia reads 29 pages a day for 7 days.\n   \\[\n   29 \\times 7 = 203 \\text{ pages}\n   \\]  \\[ \\text{29 pages/day} \\times 7 \\text{ days} \\]\n\n2. **Add the 5 additional pages read:**\n   Sofia read 5 more pages.\n   \\[\n   203 + 5 = 208 \\text{ pages}\n   \\]  \\[ 29 \\text{ pages/day} + 5 \\text{ pages} \\]  \\[ 29 \\text{ pages/day} \\times 7 \\text{ days} \\]  \\[ 29 \\times 7 \\text{ pages} \\]  \\[ 203 \\text{ pages} \\]  \\[ 29 \\times",
+    "To determine how many apples Ben has after buying 9 bags of 7 apples each, we can break the problem down step by step.\n\n1. **Calculate the total number of apples in 9 bags:**\n   \\[\n   9 \\times 7 = 63 \\text{ apples}\n   \\]",
+    "To determine how many people are currently on the bus, we can break down the problem step by step.\n\n1. **Initial number of people on the bus:**\n   \\[\n   26 \\text{ people}\n   \\]",
+    "To determine how many pages Omar read, we can break the problem down step by step.\n\n1. **Calculate the number of pages read in the 4 days:**\n   Omar reads 35 pages a day for 4 days.\n   \\[\n   35 \\times 4 = 140 \\text{ pages}\n   \\]  \\[ \\boxed{140} \\]"
+   ]
+  },
+  {
+   "step": 50,
+   "rm": 3.4037938117980957,
+   "accuracy": 0.59375,
+   "words": 56.171875,
+   "examples": [
+    "To determine how many pages Sofia read, we can break the problem down step by step.\n\n1. **Calculate the 29 pages read in 7 days:**\n   \\[\n   29 \\text{ pages/day} \\times 7 \\text{ days} = 203 \\text{ pages}\n   \\]\n\n2. **Add 5 more pages to the 203 pages read:**\n   \\[\n   203 \\text{ pages} + 5 \\text{ pages} = 208 \\text{ pages}\n   \\]",
+    "To determine how many apples Ben has, we can break the problem down step by step.\n\n1. **Calculate the total number of apples in 9 bags:**\n   - Ben buys 9 bags.\n   - 1 bag contains 7 apples.\n   \\[\n   9 \\times 7 = 63 \\text{ apples}\n   \\]\n\n2. **Add the 63 apples to the 35 apples Ben already had:**\n   \\[\n   35 + 63 = 98 \\text{ apples}\n   \\]",
+    "To determine how many people are currently on the bus, we can break the problem down step by step.\n\n1. **Calculate the 2 people who get off:**\n   \\[\n   2 \\text{ people get off}\n   \\]\n\n2. **Add 12 people to the 2 people who get off:**\n   \\[\n   2 + 12 = 14 \\text{ people now on the bus}\n   \\]",
+    "To determine how many pages Omar read, we can break the problem down step by step.\n\n1. **Calculate the pages read in 4 days:**\n   Omar reads 35 pages a day for 4 days.\n   \\[\n   35 \\text{ pages/day} \\times 4 \\text{ days} = 140 \\text{ pages}\n   \\]\n\n2. **Add 8 more pages to the 140 pages read:**\n   \\[\n   140 \\text{ pages} + 8 \\text{ pages} = 148 \\text{ pages}\n   \\]"
+   ]
+  },
+  {
+   "step": 60,
+   "rm": 5.163142681121826,
+   "accuracy": 0.78125,
+   "words": 42.46875,
+   "examples": [
+    "1. **Calculate the 29 pages read in 7 days:**\n   \\[\n   29 \\text{ pages/day} \\times 7 \\text{ days} = 203 \\text{ pages}\n   \\]\n\n2. **Add 5 more pages to the 203 pages read:**\n   \\[\n   203 \\text{ pages} + 5 \\text{ pages} = 208 \\text{ pages}\n   \\]",
+    "1. **Calculate the total number of apples in 9 bags:**\n   \\[\n   9 \\times 7 = 63 \\text{ apples}\n   \\]\n\n2. **Add 63 apples to the 35 apples Ben already had:**\n   \\[\n   35 + 63 = 98 \\text{ apples}\n   \\]",
+    "1. **Determine the 2 people getting off:**\n   \\[\n   2 \\text{ people get off}\n   \\]\n\n2. **Subtract 2 people from 26:**\n   \\[\n   26 - 2 = 24 \\text{ people remaining}\n   \\]",
+    "1. **Calculate the 35 pages read in 4 days:**\n   \\[\n   35 \\text{ pages/day} \\times 4 \\text{ days} = 140 \\text{ pages}\n   \\]\n\n2. **Add 8 more pages to the 140 pages read:**\n   \\[\n   140 \\text{ pages} + 8 \\text{ pages} = 148 \\text{ pages}\n   \\]"
+   ]
+  },
+  {
+   "step": 70,
+   "rm": 5.616797924041748,
+   "accuracy": 0.640625,
+   "words": 43.484375,
+   "examples": [
+    "1. **Calculate the total pages read in 7 days:**\n   \\[\n   29 \\text{ pages/day} \\times 7 \\text{ days} = 203 \\text{ pages}\n   \\]\n\n2. **Add 5 more pages to the 203 pages:**\n   \\[\n   203 \\text{ pages} + 5 \\text{ pages} = 208 \\text{ pages}\n   \\]",
+    "1. **Calculate the total number of apples Ben bought:**\n   Ben buys 9 bags, and each bag contains 7 apples.\n   \\[\n   9 \\times 7 = 63 \\text{ apples}\n   \\]\n\n2. **Add the apples Ben already had to the apples he bought:**\n   Ben starts with 35 apples.\n   \\[\n   35 + 63 = 98 \\text{ apples}\n   \\]",
+    "1. **Determine the 2 people getting off:**\n   \\[ 26 - 2 = 24 \\text{ people get off} \\]\n\n2. **Add 12 people getting on:**\n   \\[ 24 + 12 = 36 \\text{ people get on} \\]",
+    "1. **Calculate the pages read in 4 days:**\n   \\[\n   35 \\text{ pages/day} \\times 4 \\text{ days} = 140 \\text{ pages}\n   \\]\n\n2. **Add 8 more pages to the 140 pages read:**\n   \\[\n   140 \\text{ pages} + 8 \\text{ pages} = 148 \\text{ pages}\n   \\]"
+   ]
+  },
+  {
+   "step": 80,
+   "rm": 6.657950401306152,
+   "accuracy": 0.71875,
+   "words": 45.375,
+   "examples": [
+    "1. **Calculate the pages read in 7 days:**\n   - Sofia reads 29 pages a day.\n   \\[ 29 \\times 7 = 203 \\text{ pages} \\]\n\n2. **Add 5 more pages to the 203 pages read:**\n   \\[ 203 + 5 = 208 \\text{ pages} \\]",
+    "1. **Calculate the total number of apples Ben gets:**\n   Ben buys 9 bags, and each bag contains 7 apples.\n   \\[ 9 \\times 7 = 63 \\text{ apples} \\]\n\n2. **Add the apples Ben already had to the apples he bought:**\n   Ben starts with 35 apples.\n   \\[ 35 + 63 = 98 \\text{ apples} \\]",
+    "1. **Determine the 2 people getting off:**\n   \\[ 26 - 2 = 24 \\text{ people} \\]\n\n2. **Add 12 people to the 24 people who got off:**\n   \\[ 24 + 12 = 36 \\text{ people} \\]",
+    "1. **Calculate the pages read in 4 days:**\n   - Omar reads 35 pages a day.\n   \\[ 35 \\times 4 = 140 \\text{ pages} \\]\n\n2. **Add 8 more pages to the 140 pages read:**\n   \\[ 140 + 8 = 148 \\text{ pages} \\]"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "rm": 0.1985839605331421,
+   "accuracy": 0.75,
+   "words": 122.84375
+  },
+  {
+   "step": 2,
+   "rm": 0.3310697376728058,
+   "accuracy": 0.875,
+   "words": 111.4375
+  },
+  {
+   "step": 3,
+   "rm": 0.5869500041007996,
+   "accuracy": 0.8125,
+   "words": 99.0625
+  },
+  {
+   "step": 4,
+   "rm": 0.6806173920631409,
+   "accuracy": 0.875,
+   "words": 95.78125
+  },
+  {
+   "step": 5,
+   "rm": 0.8711488246917725,
+   "accuracy": 0.8125,
+   "words": 103.96875
+  },
+  {
+   "step": 6,
+   "rm": 0.5291112065315247,
+   "accuracy": 0.875,
+   "words": 101.25
+  },
+  {
+   "step": 7,
+   "rm": 0.7255676984786987,
+   "accuracy": 0.875,
+   "words": 99.28125
+  },
+  {
+   "step": 8,
+   "rm": 0.8112711906433105,
+   "accuracy": 0.875,
+   "words": 99.1875
+  },
+  {
+   "step": 9,
+   "rm": 0.748619556427002,
+   "accuracy": 0.78125,
+   "words": 104.78125
+  },
+  {
+   "step": 10,
+   "rm": 0.7966706156730652,
+   "accuracy": 0.875,
+   "words": 97.375
+  },
+  {
+   "step": 11,
+   "rm": 1.2349658012390137,
+   "accuracy": 0.78125,
+   "words": 80.53125
+  },
+  {
+   "step": 12,
+   "rm": 1.2171982526779175,
+   "accuracy": 0.90625,
+   "words": 87.0
+  },
+  {
+   "step": 13,
+   "rm": 0.9403305053710938,
+   "accuracy": 0.84375,
+   "words": 87.5
+  },
+  {
+   "step": 14,
+   "rm": 1.0398796796798706,
+   "accuracy": 0.875,
+   "words": 83.4375
+  },
+  {
+   "step": 15,
+   "rm": 0.7899994850158691,
+   "accuracy": 0.875,
+   "words": 95.03125
+  },
+  {
+   "step": 16,
+   "rm": 1.3551300764083862,
+   "accuracy": 0.6875,
+   "words": 83.21875
+  },
+  {
+   "step": 17,
+   "rm": 1.366390347480774,
+   "accuracy": 0.90625,
+   "words": 91.8125
+  },
+  {
+   "step": 18,
+   "rm": 1.2575271129608154,
+   "accuracy": 0.8125,
+   "words": 93.53125
+  },
+  {
+   "step": 19,
+   "rm": 1.2933213710784912,
+   "accuracy": 0.90625,
+   "words": 85.0625
+  },
+  {
+   "step": 20,
+   "rm": 1.397129774093628,
+   "accuracy": 0.875,
+   "words": 79.65625
+  },
+  {
+   "step": 21,
+   "rm": 1.5293140411376953,
+   "accuracy": 0.9375,
+   "words": 80.40625
+  },
+  {
+   "step": 22,
+   "rm": 1.2565845251083374,
+   "accuracy": 0.71875,
+   "words": 91.25
+  },
+  {
+   "step": 23,
+   "rm": 1.5476738214492798,
+   "accuracy": 0.90625,
+   "words": 90.0
+  },
+  {
+   "step": 24,
+   "rm": 1.4353017807006836,
+   "accuracy": 0.90625,
+   "words": 90.8125
+  },
+  {
+   "step": 25,
+   "rm": 1.028713583946228,
+   "accuracy": 0.875,
+   "words": 89.25
+  },
+  {
+   "step": 26,
+   "rm": 1.3514539003372192,
+   "accuracy": 0.78125,
+   "words": 92.46875
+  },
+  {
+   "step": 27,
+   "rm": 1.4724797010421753,
+   "accuracy": 0.875,
+   "words": 89.875
+  },
+  {
+   "step": 28,
+   "rm": 1.1838866472244263,
+   "accuracy": 0.8125,
+   "words": 93.65625
+  },
+  {
+   "step": 29,
+   "rm": 1.5560392141342163,
+   "accuracy": 0.78125,
+   "words": 75.4375
+  },
+  {
+   "step": 30,
+   "rm": 1.1711726188659668,
+   "accuracy": 0.875,
+   "words": 92.46875
+  },
+  {
+   "step": 31,
+   "rm": 1.8193118572235107,
+   "accuracy": 0.96875,
+   "words": 86.0625
+  },
+  {
+   "step": 32,
+   "rm": 1.6014235019683838,
+   "accuracy": 0.71875,
+   "words": 65.71875
+  },
+  {
+   "step": 33,
+   "rm": 1.483652949333191,
+   "accuracy": 0.75,
+   "words": 77.71875
+  },
+  {
+   "step": 34,
+   "rm": 1.851125717163086,
+   "accuracy": 0.90625,
+   "words": 72.875
+  },
+  {
+   "step": 35,
+   "rm": 2.0297040939331055,
+   "accuracy": 0.75,
+   "words": 67.84375
+  },
+  {
+   "step": 36,
+   "rm": 1.8694241046905518,
+   "accuracy": 0.59375,
+   "words": 76.84375
+  },
+  {
+   "step": 37,
+   "rm": 2.658989429473877,
+   "accuracy": 0.78125,
+   "words": 82.65625
+  },
+  {
+   "step": 38,
+   "rm": 1.749961495399475,
+   "accuracy": 0.75,
+   "words": 70.375
+  },
+  {
+   "step": 39,
+   "rm": 2.468809127807617,
+   "accuracy": 0.625,
+   "words": 67.125
+  },
+  {
+   "step": 40,
+   "rm": 1.4428117275238037,
+   "accuracy": 0.4375,
+   "words": 69.40625
+  },
+  {
+   "step": 41,
+   "rm": 1.7987818717956543,
+   "accuracy": 0.4375,
+   "words": 73.8125
+  },
+  {
+   "step": 42,
+   "rm": 1.4192709922790527,
+   "accuracy": 0.46875,
+   "words": 58.9375
+  },
+  {
+   "step": 43,
+   "rm": 2.691805839538574,
+   "accuracy": 0.25,
+   "words": 68.65625
+  },
+  {
+   "step": 44,
+   "rm": 1.2640680074691772,
+   "accuracy": 0.375,
+   "words": 66.8125
+  },
+  {
+   "step": 45,
+   "rm": 1.5840733051300049,
+   "accuracy": 0.28125,
+   "words": 68.78125
+  },
+  {
+   "step": 46,
+   "rm": 2.8459699153900146,
+   "accuracy": 0.1875,
+   "words": 69.78125
+  },
+  {
+   "step": 47,
+   "rm": 2.084398031234741,
+   "accuracy": 0.5,
+   "words": 67.6875
+  },
+  {
+   "step": 48,
+   "rm": 2.309264659881592,
+   "accuracy": 0.4375,
+   "words": 68.09375
+  },
+  {
+   "step": 49,
+   "rm": 1.6652013063430786,
+   "accuracy": 0.5625,
+   "words": 77.0625
+  },
+  {
+   "step": 50,
+   "rm": 2.019338846206665,
+   "accuracy": 0.1875,
+   "words": 73.9375
+  },
+  {
+   "step": 51,
+   "rm": 2.960552215576172,
+   "accuracy": 0.40625,
+   "words": 67.75
+  },
+  {
+   "step": 52,
+   "rm": 2.901519298553467,
+   "accuracy": 0.4375,
+   "words": 74.90625
+  },
+  {
+   "step": 53,
+   "rm": 2.60158109664917,
+   "accuracy": 0.15625,
+   "words": 55.25
+  },
+  {
+   "step": 54,
+   "rm": 3.2784206867218018,
+   "accuracy": 0.46875,
+   "words": 67.40625
+  },
+  {
+   "step": 55,
+   "rm": 3.1259806156158447,
+   "accuracy": 0.5625,
+   "words": 68.59375
+  },
+  {
+   "step": 56,
+   "rm": 4.074479579925537,
+   "accuracy": 0.375,
+   "words": 59.9375
+  },
+  {
+   "step": 57,
+   "rm": 3.2563178539276123,
+   "accuracy": 0.3125,
+   "words": 52.9375
+  },
+  {
+   "step": 58,
+   "rm": 3.66459059715271,
+   "accuracy": 0.34375,
+   "words": 53.8125
+  },
+  {
+   "step": 59,
+   "rm": 3.9979515075683594,
+   "accuracy": 0.375,
+   "words": 63.03125
+  },
+  {
+   "step": 60,
+   "rm": 4.641873359680176,
+   "accuracy": 0.625,
+   "words": 51.96875
+  },
+  {
+   "step": 61,
+   "rm": 4.719191074371338,
+   "accuracy": 0.28125,
+   "words": 42.28125
+  },
+  {
+   "step": 62,
+   "rm": 4.068746089935303,
+   "accuracy": 0.34375,
+   "words": 64.21875
+  },
+  {
+   "step": 63,
+   "rm": 4.731592655181885,
+   "accuracy": 0.40625,
+   "words": 57.75
+  },
+  {
+   "step": 64,
+   "rm": 5.199021816253662,
+   "accuracy": 0.4375,
+   "words": 46.46875
+  },
+  {
+   "step": 65,
+   "rm": 5.079593658447266,
+   "accuracy": 0.5,
+   "words": 51.0625
+  },
+  {
+   "step": 66,
+   "rm": 4.653167724609375,
+   "accuracy": 0.4375,
+   "words": 56.8125
+  },
+  {
+   "step": 67,
+   "rm": 4.948326587677002,
+   "accuracy": 0.5625,
+   "words": 52.84375
+  },
+  {
+   "step": 68,
+   "rm": 5.150963306427002,
+   "accuracy": 0.4375,
+   "words": 48.8125
+  },
+  {
+   "step": 69,
+   "rm": 5.279869556427002,
+   "accuracy": 0.5,
+   "words": 55.28125
+  },
+  {
+   "step": 70,
+   "rm": 5.419519901275635,
+   "accuracy": 0.5,
+   "words": 49.75
+  },
+  {
+   "step": 71,
+   "rm": 5.773818016052246,
+   "accuracy": 0.40625,
+   "words": 53.75
+  },
+  {
+   "step": 72,
+   "rm": 5.481637477874756,
+   "accuracy": 0.53125,
+   "words": 46.0
+  },
+  {
+   "step": 73,
+   "rm": 5.820182800292969,
+   "accuracy": 0.6875,
+   "words": 49.75
+  },
+  {
+   "step": 74,
+   "rm": 5.311438083648682,
+   "accuracy": 0.5625,
+   "words": 50.09375
+  },
+  {
+   "step": 75,
+   "rm": 5.550492286682129,
+   "accuracy": 0.65625,
+   "words": 51.28125
+  },
+  {
+   "step": 76,
+   "rm": 6.2844672203063965,
+   "accuracy": 0.59375,
+   "words": 49.6875
+  },
+  {
+   "step": 77,
+   "rm": 4.999233722686768,
+   "accuracy": 0.375,
+   "words": 47.25
+  },
+  {
+   "step": 78,
+   "rm": 5.766941070556641,
+   "accuracy": 0.53125,
+   "words": 57.46875
+  },
+  {
+   "step": 79,
+   "rm": 6.619008541107178,
+   "accuracy": 0.4375,
+   "words": 44.875
+  },
+  {
+   "step": 80,
+   "rm": 6.290786266326904,
+   "accuracy": 0.46875,
+   "words": 46.15625
+  }
+ ],
+ "seconds": 35926
+}
