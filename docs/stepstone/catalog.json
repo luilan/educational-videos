@@ -111,13 +111,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 1,
-   "content_hash": "ef444d6b6fa49fa1",
-   "file": "rl-llms-v1.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/rl-llms-v1.zip",
-   "size": 1733182,
-   "sha256": "b5a80ce8e1de6e10b11ae9f9bbd8be6abc02a5282eb0a0447844b361c2aec9e0",
-   "lessons": 3
+   "version": 2,
+   "content_hash": "1991ee8be38f3cdf",
+   "file": "rl-llms-v2.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/rl-llms-v2.zip",
+   "size": 4049883,
+   "sha256": "91d236847ecad45f98704a2f09b8215ae55abf1ce22aa9c340fe9a355a4b328b",
+   "lessons": 7
   },
   {
    "id": "frontier",
@@ -128,13 +128,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 1,
-   "content_hash": "260fe0e8f942ff0c",
-   "file": "frontier-v1.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v1.zip",
-   "size": 1375042,
-   "sha256": "fe1684cdf30309ded0e005463483763a22918e053e0d6f0bed261ebce82bbd1b",
-   "lessons": 2
+   "version": 2,
+   "content_hash": "5ffbb34a45b9753f",
+   "file": "frontier-v2.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v2.zip",
+   "size": 3725671,
+   "sha256": "6fcd5719c0e79b4dde2a69d5defb3787d985190b9989161c14a5b1e7c6d8b4e9",
+   "lessons": 6
   }
  ],
  "app": {
