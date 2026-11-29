@@ -1,0 +1,1 @@
+greedy accuracy 0.3541666666666667 mean words 150.77083333333334 max words 184

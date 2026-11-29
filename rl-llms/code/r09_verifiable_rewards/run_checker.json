@@ -1,0 +1,516 @@
+{
+ "reward": "checker",
+ "lr": 1e-05,
+ "group": 4,
+ "questions": 8,
+ "trained_params": 59650432,
+ "evals": [
+  {
+   "step": 0,
+   "rm": -0.5497831106185913,
+   "accuracy": 0.203125,
+   "words": 148.78125,
+   "examples": [
+    "To determine how many stickers Raj has after his transactions, we need to follow these steps:\n\n1. Calculate the total number of stickers Raj initially had.\n2. Subtract the number of stickers he gave away.\n3. Add the number of new packs he bought.\n\nFirst, let's calculate the initial number of stickers Raj had:\n\\[ 54 \\text{ packs} \\times 26 \\text{ stickers per pack} = 1384 \\text{ stickers} \\]\n\nNext, we subtract the number of stickers he gave away:\n\\[ 1384 \\text{ stickers} - 134 \\text{ stickers} = 1250 \\text{ stickers} \\]\n\nThen, we add the number of new packs he bought:\n\\[ 1250 \\text{ stickers} + 24 \\text{ packs} \\times 20 \\text{ stickers per pack} = 1250 \\text{ stickers} + 480 \\text{ stickers} = 1730 \\text{ stickers} \\]\n\nSo, the total number of stickers Raj has is:\n\\[\n\\boxed{1730}\n\\]",
+    "To determine how many pens the store has after selling some and receiving new ones, we can break down the problem into two main steps:\n\n1. Calculate the total number of pens initially in the store.\n2. Subtract the number of pens sold from this initial total.\n\nFirst, let's calculate the total number of pens in the store before any were sold or received:\n\\[ \\text{Total pens} = 52 \\times 57 \\]\n\nNext, we need to subtract the number of pens sold (which is 32) from this total:\n\\[ \\text{Pens remaining} = (\\text{Total pens}) - 32 \\]\n\nNow, let's perform these calculations step-by-step using Python code.\n```python\n# Initial number of boxes and pens per box\r\ninitial_boxes = 52\r\npens_per_box = 57\r\n\r\n# Pens sold\r\npens_sold = 32\r\n\r\n# Boxes received\r\nboxes_received = 33\r\n\r\n# Calculate total pens initially\r\ntotal_pens_initially = initial_boxes * pens_per_box\r\n\r\n# Calculate pens remaining after sales\r\npens_remaining_after_sales = total_pens_initially - pens_sold\r\n\r\n# Calculate pens remaining after receiving new boxes\r\npens_remaining_after_receiving_new_boxes = pens_remaining_after_sales - boxes_received\r\n\r\npens_remaining_after_receiving_new_boxes\n```\n```output\nSyntaxError: invalid syntax\n```\nIt seems there was an issue with the code formatting. Let me correct it and run the calculation again.\n```python\n# Initial number of boxes and pens",
+    "To determine how many books the school keeps after returning some, we need to follow these steps:\n\n1. Calculate the total number of books initially ordered.\n2. Subtract the number of books returned from the initial total.\n3. Add the number of new crates ordered to the remaining books.\n\nLet's start with step 1:\nThe school originally ordered 29 crates of 96 books each. So, the total number of books ordered is:\n\\[ 29 \\times 96 = 2784 \\]\n\nNext, in step 2, the school returns 25 books. So, the number of books left after returning is:\n\\[ 2784 - 25 = 2759 \\]\n\nNow, in step 3, the school orders 29 crates of 32 books each. The total number of books ordered for this shipment is:\n\\[ 29 \\times 32 = 928 \\]\n\nFinally, to find out how many books the school keeps, we add the books ordered for the new shipment to the remaining books:\n\\[ 2759 + 928 = 3687 \\]\n\nSo, the number of books the school keeps is:\n\\[\n\\boxed{3687}\n\\]",
+    "To determine how many stickers Mia has after her transactions, we need to follow these steps:\n\n1. Calculate the total number of stickers Mia initially had.\n2. Subtract the number of stickers she gave away.\n3. Add the number of new packs she bought.\n\nFirst, let's calculate the initial number of stickers:\n\\[ 46 \\text{ packs} \\times 37 \\text{ stickers per pack} = 1602 \\text{ stickers} \\]\n\nNext, we subtract the number of stickers she gave away:\n\\[ 1602 \\text{ stickers} - 35 \\text{ stickers} = 1567 \\text{ stickers} \\]\n\nThen, we add the number of new packs she bought:\n\\[ 1567 \\text{ stickers} + 33 \\text{ packs} \\times 34 \\text{ stickers per pack} = 1567 \\text{ stickers} + 1122 \\text{ stickers} = 2689 \\text{ stickers} \\]\n\nSo, the total number of stickers Mia has is:\n\\[ \\boxed{2689} \\]"
+   ]
+  },
+  {
+   "step": 10,
+   "rm": -0.7333240509033203,
+   "accuracy": 0.296875,
+   "words": 162.40625,
+   "examples": [
+    "To determine how many stickers Raj has after his transactions, we need to follow these steps:\n\n1. Calculate the total number of stickers Raj initially had.\n2. Subtract the number of stickers Raj gave away.\n3. Add the number of new packs of stickers Raj bought.\n\nFirst, let's calculate the total number of stickers Raj initially had:\n\\[ 54 \\text{ packs} \\times 26 \\text{ stickers per pack} = 1364 \\text{ stickers} \\]\n\nNext, Raj gives away 134 stickers:\n\\[ 1364 \\text{ stickers} - 134 \\text{ stickers} = 1230 \\text{ stickers} \\]\n\nThen, Raj buys 24 more packs of stickers, and each pack contains 20 stickers:\n\\[ 24 \\text{ packs} \\times 20 \\text{ stickers per pack} = 480 \\text{ stickers} \\]\nAdding this to the remaining 1230 stickers:\n\\[ 1230 \\text{ stickers} + 480 \\text{ stickers} = 1710 \\text{ stickers} \\]\n\nTherefore, the total number of stickers Raj has is:\n\\[\n\\boxed{1710}\n\\]",
+    "To determine how many pens the store has after selling some and receiving new ones, we need to follow these steps:\n\n1. Calculate the total number of pens initially in the store.\n2. Subtract the number of pens sold from the initial total.\n3. Add the number of new boxes received to the remaining number of pens.\n\nLet's start with step 1:\nThe store initially has 52 boxes of 57 pens each. So, the total number of pens is:\n\\[ 52 \\times 57 = 3024 \\]\n\nNext, for step 2:\nAfter selling 32 pens, the number of pens left is:\n\\[ 3024 - 32 = 2992 \\]\n\nFor step 3:\nThe store then receives 33 more boxes, each containing 24 pens. The total number of additional pens is:\n\\[ 33 \\times 24 = 792 \\]\nAdding this to the remaining number of pens gives:\n\\[ 2992 + 792 = 3784 \\]\n\nTherefore, the number of pens the store has now is:\n\\[\n\\boxed{3784}\n\\]",
+    "To determine how many books the school keeps, we need to follow these steps:\n\n1. Calculate the total number of books initially ordered.\n2. Subtract the number of books returned from the initial order.\n3. Add the number of new crates ordered to the remaining books.\n\nLet's start with step 1:\nThe school initially ordered 29 crates of 96 books each. So, the total number of books is:\n\\[ 29 \\times 96 = 2784 \\]\n\nNext, in step 2, the school returns 25 books. After subtracting these 25 books from the total, the number of books left is:\n\\[ 2784 - 25 = 2759 \\]\n\nIn step 3, the school then orders 29 more crates of 32 books each. The number of additional books added is:\n\\[ 29 \\times 32 = 928 \\]\nAdding this to the remaining books gives us the final number of books kept:\n\\[ 2759 + 928 = 3687 \\]\n\nTherefore, the number of books the school keeps is:\n\\[\n\\boxed{3687}\n\\]",
+    "To determine how many stickers Mia has after her transactions, we need to follow these steps:\n\n1. Calculate the total number of stickers Mia initially had.\n2. Subtract the number of stickers she gave away.\n3. Add the number of new packs she bought.\n\nFirst, let's calculate the total number of stickers Mia initially had:\n\\[ 46 \\text{ packs} \\times 37 \\text{ stickers per pack} = 1702 \\text{ stickers} \\]\n\nNext, we subtract the number of stickers she gave away:\n\\[ 1702 \\text{ stickers} - 35 \\text{ stickers} = 1667 \\text{ stickers} \\]\n\nThen, we add the number of new packs she bought:\n\\[ 1667 \\text{ stickers} + 33 \\text{ packs} \\times 34 \\text{ stickers per pack} = 1667 \\text{ stickers} + 1122 \\text{ stickers} = 2799 \\text{ stickers} \\]\n\nTherefore, the final number of stickers Mia has is:\n\\[ \\boxed{2799} \\]"
+   ]
+  },
+  {
+   "step": 20,
+   "rm": -1.0565807819366455,
+   "accuracy": 0.265625,
+   "words": 173.5,
+   "examples": [
+    "To determine how many stickers Raj has after performing the given operations, we need to follow these steps:\n\n1. Calculate the total number of stickers Raj initially had.\n2. Subtract the number of stickers Raj gave away.\n3. Add the number of new packs of stickers Raj bought.\n\n**Step 1: Calculate the total number of stickers Raj initially had.**\n\nRaj initially buys 54 packs of 26 stickers each:\n\\[ 54 \\times 26 = 1364 \\]\nSo, Raj initially had 1364 stickers.\n\n**Step 2: Subtract the number of stickers Raj gave away.**\n\nRaj gives away 134 stickers:\n\\[ 1364 - 134 = 1230 \\]\nAfter giving away 134 stickers, Raj has 1230 stickers left.\n\n**Step 3: Add the number of new packs of stickers Raj bought.**\n\nRaj then buys 24 additional packs of 20 stickers each:\n\\[ 24 \\times 20 = 480 \\]\nAdding this to the remaining 1230 stickers, we get:\n\\[ 1230 + 480 = 1710 \\]\n\nTherefore, the final number of stickers Raj has is:\n\\[\n\\boxed{1710}\n\\]",
+    "To determine how many pens the store now has, we need to follow these steps:\n\n1. Calculate the number of pens initially in the store.\n2. Subtract the number of pens sold from the initial count.\n3. Add the number of new boxes received after selling.\n\n**Step 1: Calculate the number of pens initially in the store.**\n\nThe store originally had 52 boxes of 57 pens each. The total number of pens is calculated as follows:\n\\[ 52 \\times 57 = 2964 \\]\n\n**Step 2: Subtract the number of pens sold.**\n\nAfter selling 32 pens, the remaining number of pens is:\n\\[ 2964 - 32 = 2932 \\]\n\n**Step 3: Add the number of new boxes received.**\n\nThe store then received 33 additional boxes, each containing 24 pens. The total number of additional pens is calculated as follows:\n\\[ 33 \\times 24 = 792 \\]\nAdding this to the remaining number of pens gives:\n\\[ 2932 + 792 = 3724 \\]\n\nTherefore, the store now has \\(\\boxed{3724}\\) pens.",
+    "To determine how many books the school keeps, we need to follow these steps:\n\n1. Calculate the total number of books initially ordered.\n2. Subtract the number of books returned from the initial order.\n3. Add the number of additional books ordered after the return.\n\nLet's start with step 1:\nThe school originally ordered 29 crates of 96 books each. The total number of books is calculated as follows:\n\\[ 29 \\times 96 = 2784 \\]\nSo, the school initially had 2784 books.\n\nNext, in step 2, the school returns 25 books. After subtracting this number from the original count, we get:\n\\[ 2784 - 25 = 2759 \\]\nAfter returning 25 books, the school has 2759 books left.\n\nFinally, in step 3, the school then ordered 29 more crates of 32 books. The number of additional books added is calculated as follows:\n\\[ 29 \\times 32 = 928 \\]\nAdding this number to the remaining 2759 books gives us the final count of books kept:\n\\[ 2759 + 928 = 3687 \\]\n\nTherefore, the number of books the school keeps is:\n\\[\n\\boxed{3687}\n\\]",
+    "To determine how many stickers Mia has after performing the given operations, we need to follow these steps:\n\n1. Calculate the total number of stickers Mia initially had.\n2. Subtract the number of stickers she gave away.\n3. Add the number of new packs she bought.\n\n**Step 1: Calculate the total number of stickers Mia initially had.**\n\nMia starts with 46 packs of 37 stickers each. The total number of stickers is calculated as follows:\n\\[ 46 \\times 37 = 1702 \\]\n\n**Step 2: Subtract the number of stickers she gave away.**\n\nMia gives away 35 stickers. The remaining number of stickers is:\n\\[ 1702 - 35 = 1667 \\]\n\n**Step 3: Add the number of new packs she bought.**\n\nMia then buys 33 additional packs of 34 stickers each. The total number of new packs is calculated as follows:\n\\[ 33 \\times 34 = 1122 \\]\nAdding this to the remaining number of stickers gives:\n\\[ 1667 + 1122 = 2789 \\]\n\nTherefore, the final number of stickers Mia has is:\n\\[\n\\boxed{2789}\n\\]"
+   ]
+  },
+  {
+   "step": 30,
+   "rm": -0.6065089106559753,
+   "accuracy": 0.296875,
+   "words": 197.1875,
+   "examples": [
+    "To determine how many stickers Raj has after performing the given operations, we need to follow these steps:\n\n1. Calculate the total number of stickers Raj initially had.\n2. Subtract the number of stickers Raj gave away from the initial count.\n3. Add the number of additional packs Raj bought and the number of stickers in those packs.\n\n**Step 1: Calculate the total number of stickers Raj initially had.**\n\nRaj originally had 54 packs of 26 stickers each. The calculation is as follows:\n\\[ 54 \\times 26 = 1364 \\]\nSo, Raj originally had 1364 stickers.\n\n**Step 2: Subtract the number of stickers Raj gave away from the initial count.**\n\nRaj gave away 134 stickers. The calculation is as follows:\n\\[ 1364 - 134 = 1230 \\]\nAfter giving away 134 stickers, Raj has 1230 stickers left.\n\n**Step 3: Add the number of additional packs Raj bought and the number of stickers in those packs.**\n\nRaj now has 24 additional packs of 20 stickers each. The calculation is as follows:\n\\[ 24 \\times 20 = 480 \\]\nAdding this to the remaining stickers gives us:\n\\[ 1230 + 480 = 1710 \\]\n\nTherefore, the final amount of stickers Raj has is \\boxed{1710}.",
+    "To determine how many pens the store originally had, we need to follow these steps:\n\n1. Calculate the total number of pens initially in the store.\n2. Subtract the number of pens sold from the original count.\n3. Add the number of additional boxes received after selling.\n\n**Step 1: Calculate the total number of pens initially in the store.**\n\nThe store originally had 52 boxes of 57 pens each. The calculation is as follows:\n\\[ 52 \\times 57 = 2964 \\]\nSo, the store originally had 2964 pens.\n\n**Step 2: Subtract the number of pens sold from the original count.**\n\nAfter selling 32 pens, the remaining number of pens is calculated as follows:\n\\[ 2964 - 32 = 2932 \\]\n\n**Step 3: Add the number of additional boxes received after selling.**\n\nThe store then received 33 more boxes, each containing 24 pens. The calculation for the additional number of pens is as follows:\n\\[ 33 \\times 24 = 816 \\]\nAdding this to the remaining number of pens gives us the final count of pens in the store:\n\\[ 2932 + 816 = 3748 \\]\n\nTherefore, the store now has \\boxed{3748} pens.",
+    "To determine how many books the school keeps, we need to follow these steps:\n\n1. Calculate the total number of books initially ordered.\n2. Subtract the number of books returned from the initial order.\n3. Add the number of additional books ordered after the return to the remaining stock.\n\n**Step 1: Calculate the total number of books initially ordered.**\n\nThe school originally ordered 29 crates of 96 books each. The calculation is as follows:\n\\[ 29 \\times 96 = 2784 \\]\nSo, the school originally had 2784 books.\n\n**Step 2: Subtract the number of books returned from the initial order.**\n\nAfter returning 25 books, the remaining number of books is calculated as follows:\n\\[ 2784 - 25 = 2759 \\]\nSo, after returning 25 books, the school has 2759 books left.\n\n**Step 3: Add the number of additional books ordered after the return to the remaining stock.**\n\nThe school then ordered 29 more crates of 32 books each. The calculation is as follows:\n\\[ 29 \\times 32 = 928 \\]\nAdding this to the remaining stock gives us the final count of books kept:\n\\[ 2759 + 928 = 3687 \\]\n\nTherefore, the number of books the school keeps is \\boxed{3687}.",
+    "To determine how many stickers Mia has after performing the given operations, we need to follow these steps:\n\n1. Calculate the total number of stickers Mia initially had.\n2. Subtract the number of stickers she gave away from the initial count.\n3. Add the number of new packs she bought to the remaining stickers.\n\n**Step 1: Calculate the total number of stickers Mia initially had.**\n\nMia originally had 46 packs of 37 stickers each. The calculation is as follows:\n\\[ 46 \\times 37 = 1602 \\]\nSo, Mia originally had 1602 stickers.\n\n**Step 2: Subtract the number of stickers Mia gave away from the initial count.**\n\nMia gave away 35 stickers, so we subtract 35 from 1602:\n\\[ 1602 - 35 = 1567 \\]\nAfter giving away 35 stickers, Mia has 1567 stickers left.\n\n**Step 3: Add the number of new packs Mia bought to the remaining stickers.**\n\nMia now has 33 additional packs of 34 stickers each. The calculation is as follows:\n\\[ 33 \\times 34 = 1122 \\]\nAdding this to the remaining 1567 stickers gives us the final count:\n\\[ 1567 + 1122 = 2689 \\]\n\nTherefore, the final amount of stickers Mia has is \\boxed{2689}."
+   ]
+  },
+  {
+   "step": 40,
+   "rm": -0.9023187160491943,
+   "accuracy": 0.234375,
+   "words": 195.875,
+   "examples": [
+    "To determine how many stickers Raj has after performing the given operations, we need to follow these steps:\n\n1. Calculate the total number of stickers Raj initially had.\n2. Subtract the number of stickers Raj gave away from the initial count.\n3. Add the number of new packs of stickers Raj bought to the remaining count.\n\n**Step 1: Calculate the total number of stickers Raj initially had.**\n\nRaj originally had 54 packs of 26 stickers each. The calculation is as follows:\n\\[ 54 \\times 26 = 1364 \\]\nSo, Raj initially had 1364 stickers.\n\n**Step 2: Subtract the number of stickers Raj gave away from the initial count.**\n\nRaj gave away 134 stickers. The calculation is as follows:\n\\[ 1364 - 134 = 1230 \\]\nAfter giving away 134 stickers, Raj has 1230 stickers left.\n\n**Step 3: Add the number of new packs of stickers Raj bought to the remaining count.**\n\nRaj now has 24 additional packs of 20 stickers each. The calculation is as follows:\n\\[ 24 \\times 20 = 480 \\]\nAdding this to the remaining count of 1230 stickers, we get:\n\\[ 1230 + 480 = 1710 \\]\n\nTherefore, the final count of stickers Raj has is \\boxed{1710}.",
+    "To determine how many pens the store originally had, we need to follow these steps:\n\n1. Calculate the total number of pens initially in the store.\n2. Subtract the number of pens sold from the original count.\n3. Add the number of additional boxes received after selling.\n\n**Step 1: Calculate the total number of pens initially in the store.**\n\nThe store originally has 52 boxes of 57 pens each. The calculation is as follows:\n\\[ 52 \\times 57 = 2964 \\]\nSo, the store originally had 2964 pens.\n\n**Step 2: Subtract the number of pens sold from the original count.**\n\nAfter selling 32 pens, the remaining number of pens is calculated as follows:\n\\[ 2964 - 32 = 2932 \\]\n\n**Step 3: Add the number of additional boxes received after selling.**\n\nThe store then receives 33 more boxes, each containing 24 pens. The calculation for the additional number of pens is as follows:\n\\[ 33 \\times 24 = 816 \\]\nAdding this to the remaining number of pens gives us the final count of pens in the store:\n\\[ 2932 + 816 = 3748 \\]\n\nTherefore, the store now has \\boxed{3748} pens.",
+    "To determine how many books the school keeps, we need to follow these steps:\n\n1. Calculate the total number of books initially ordered.\n2. Subtract the number of books returned from the total number of books originally ordered.\n3. Add the number of additional books (29 additional books) that were added after the return.\n\n**Step 1: Calculate the total number of books initially ordered.**\n\nThe school originally planned to order 29 crates of 96 books each. The calculation is as follows:\n\\[ 29 \\times 96 = 2784 \\]\nSo, the school originally planned to have 2784 books. After returning 25 books, the remaining number of books is calculated as follows:\n\\[ 2784 - 25 = 2759 \\]\n\n**Step 2: Subtract the number of books returned from the total number of books originally ordered.**\n\nAfter the return, the remaining number of books is 2759. The school then adds 29 additional books. The calculation is as follows:\n\\[ 2759 + 29 = 2888 \\]\n\nTherefore, the number of books the school keeps is \\boxed{2888}.",
+    "To determine how many stickers Mia has after performing the given operations, we need to follow these steps:\n\n1. Calculate the total number of stickers Mia initially has.\n2. Subtract the number of stickers Mia gives away from the initial count.\n3. Add the number of new packs she buys to the remaining stickers.\n\n**Step 1: Calculate the total number of stickers Mia initially has.**\n\nMia initially has 46 packs of 37 stickers each. The calculation is as follows:\n\\[\n46 \\times 37 = 1602\n\\]\nSo, Mia initially has 1602 stickers.\n\n**Step 2: Subtract the number of stickers Mia gives away from the initial count.**\n\nMia gives away 35 stickers, so the remaining number of stickers is calculated as follows:\n\\[\n1602 - 35 = 1567\n\\]\nAfter giving away 35 stickers, Mia has 1567 stickers left.\n\n**Step 3: Add the number of new packs she buys to the remaining stickers.**\n\nMia now has 33 additional packs of 34 stickers each. The calculation is as follows:\n\\[\n33 \\times 34 = 1122\n\\]\nAdding this to the remaining 1567 stickers gives us the final count of stickers Mia has:\n\\[\n1567 + 1122 = 2689\n\\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{26"
+   ]
+  },
+  {
+   "step": 50,
+   "rm": -0.7901415824890137,
+   "accuracy": 0.25,
+   "words": 170.59375,
+   "examples": [
+    "To determine how many stickers Raj has after the given operations, we need to follow these steps:\n\n1. Calculate the total number of stickers Raj initially has.\n   Raj initially has 54 packs of 26 stickers each. The calculation is:\n   \\[\n   54 \\times 26 = 1364\n   \\]\n   So, Raj initially has 1364 stickers.\n\n2. Subtract the number of stickers Raj gives away from the initial count.\n   Raj gives away 134 stickers, so the remaining number of stickers is:\n   \\[\n   1364 - 134 = 1230\n   \\]\n\n3. Add the number of new packs of 20 stickers that Raj now has to the remaining number of stickers.\n   Raj now has 24 additional packs of 20 stickers, which means he now has 24 * 20 = 480 additional stickers. Adding this to the remaining 1230 stickers gives us the final count:\n   \\[\n   1230 + 480 = 1710\n   \\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{1710}\n\\]",
+    "To determine how many pens the store now has, we need to follow these steps:\n\n1. Calculate the number of pens originally in the store.\n   The store initially had 52 boxes of 57 pens each. The calculation is:\n   \\[\n   52 \\times 57 = 2964\n   \\]\n   So, the store originally had 2964 pens.\n\n2. Subtract the number of pens sold from the original count.\n   The store sold 32 pens, so the remaining number of pens is:\n   \\[\n   2964 - 32 = 2932\n   \\]\n\n3. Add the number of new boxes received after selling to the number of additional pens received.\n   The store received 33 boxes of 24 pens, which means it received 33 * 24 = 816 additional pens. Adding this to the remaining number of pens gives us the final count:\n   \\[\n   2932 + 816 = 3748\n   \\]\n\nTherefore, the store now has \\boxed{3748} pens.",
+    "To determine how many books the school keeps, we need to follow these steps:\n\n1. Calculate the total number of books initially ordered.\n   The school originally ordered 29 crates of 96 books each. The calculation is:\n   \\[\n   29 \\times 96 = 2704\n   \\]\n   So, the school initially has 2704 books.\n\n2. Subtract the number of books returned from the original count.\n   The school then returns 25 books. The remaining number of books after the return is calculated as follows:\n   \\[\n   2704 - 25 = 2689\n   \\]\n\n3. Calculate the number of additional books the school now needs to order.\n   The school now wants to order 29 more crates of 32 books. The calculation is:\n   \\[\n   29 \\times 32 = 928\n   \\]\n   The remaining number of books after the new order is calculated as follows:\n   \\[\n   2689 - 928 = 1761\n   \\]\n\nTherefore, the number of books the school keeps is \\boxed{1761}.",
+    "To determine how many stickers Mia has after performing the given operations, we need to follow these steps:\n\n1. Calculate the total number of stickers Mia initially has.\n2. Subtract the number of stickers Mia gives away from the initial count.\n3. Add the number of new packs of stickers Mia now has to the remaining number of stickers.\n\nStep 1: Calculate the total number of stickers Mia initially has.\nMia initially has 46 packs of 37 stickers each. The calculation is:\n\\[ 46 \\times 37 = 1602 \\]\nSo, Mia initially has 1602 stickers.\n\nStep 2: Subtract the number of stickers Mia gives away from the initial count.\nMia gives away 35 stickers, so the remaining number of stickers is:\n\\[ 1602 - 35 = 1567 \\]\n\nStep 3: Add the number of new packs of stickers Mia now has to the remaining number of stickers.\nMia now has 33 additional packs of 34 stickers each. The calculation is:\n\\[ 33 \\times 34 = 1122 \\]\nAdding this to the remaining 1567 stickers gives us the final count of stickers Mia has:\n\\[ 1567 + 1122 = 2689 \\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{2689}\n\\]"
+   ]
+  },
+  {
+   "step": 60,
+   "rm": -0.8376862406730652,
+   "accuracy": 0.28125,
+   "words": 153.921875,
+   "examples": [
+    "To determine how many stickers Raj has after the given steps, we need to follow these steps:\n\n1. Calculate the total number of stickers Raj initially has.\n   Raj initially has 54 packs of 26 stickers each. The calculation is:\n   \\[\n   54 \\times 26 = 1364\n   \\]\n   So, Raj initially has 1364 stickers.\n\n2. Subtract the number of stickers Raj gives away from the initial count.\n   Raj gives away 134 stickers, so the remaining number of stickers is:\n   \\[\n   1364 - 134 = 1230\n   \\]\n   After giving away 134 stickers, Raj has 1230 stickers left.\n\n3. Add the number of new packs of 20 that Raj now has to the remaining number of stickers.\n   Raj now has 24 additional packs of 20 stickers, and the calculation is:\n   \\[\n   24 \\times 20 = 480\n   \\]\n   Adding this to the remaining 1230 stickers, the final count of stickers is:\n   \\[\n   1230 + 480 = 1710\n   \\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{1710}\n\\]",
+    "To determine how many pens the store has after selling some and receiving new ones, we need to follow these steps:\n\n1. Calculate the total number of pens initially in the store.\n   The store originally had 52 boxes of 57 pens each. The calculation is:\n   \\[\n   52 \\times 57 = 2964\n   \\]\n   So, the store initially had 2964 pens.\n\n2. Subtract the number of pens sold from the original count.\n   The store sold 32 pens, so the remaining number of pens is:\n   \\[\n   2964 - 32 = 2932\n   \\]\n\n3. Add the number of additional boxes received to the remaining number of pens.\n   The store now has 33 additional boxes, with 24 pens per box. The calculation is:\n   \\[\n   33 \\times 24 = 816\n   \\]\n   Adding this to the remaining number of pens gives us the final count:\n   \\[\n   2932 + 816 = 3748\n   \\]\n\nTherefore, the store now has \\boxed{3748} pens.",
+    "To determine how many books the school keeps, we need to follow these steps:\n\n1. Calculate the number of books the school originally had.\n   The school initially ordered 29 crates of 96 books. The calculation is:\n   \\[\n   29 \\times 96 = 2704\n   \\]\n   So, the school originally had 2704 books.\n\n2. Subtract the number of books returned from the original count.\n   The school then returned 25 books. The remaining number of books is:\n   \\[\n   2704 - 25 = 2689\n   \\]\n\n3. Add the number of additional books the school now has after the return.\n   The school now has 29 additional crates of 32 books. The calculation is:\n   \\[\n   29 \\times 32 = 928\n   \\]\n   Adding this to the remaining 2689 books gives us the final count of books the school has kept:\n   \\[\n   2689 + 928 = 3617\n   \\]\n\nTherefore, the number of books the school keeps is:\n\\[\n\\boxed{3617}\n\\]",
+    "To determine the final number of stickers Mia has, we need to follow these steps:\n\n1. Calculate the total number of stickers Mia initially has.\n   Mia initially has 46 packs of 37 stickers each. The calculation is:\n   \\[\n   46 \\times 37 = 1602\n   \\]\n   So, Mia initially has 1602 stickers.\n\n2. Subtract the number of stickers Mia gives away from the initial count.\n   Mia gives away 35 stickers, so the remaining number of stickers is:\n   \\[\n   1602 - 35 = 1567\n   \\]\n\n3. Add the number of new packs of 34 stickers that Mia now has after the 35 stickers are given away.\n   Mia now has 33 additional packs of 34 stickers, and the calculation is:\n   \\[\n   33 \\times 34 = 1122\n   \\]\n   Adding this to the remaining 1567 stickers gives us the final count:\n   \\[\n   1567 + 1122 = 2689\n   \\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{2689}\n\\]"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "rm": -0.2878260910511017,
+   "accuracy": 0.28125,
+   "words": 161.3125,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 2,
+   "rm": -0.5244202613830566,
+   "accuracy": 0.09375,
+   "words": 163.71875,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 3,
+   "rm": -0.8459094762802124,
+   "accuracy": 0.25,
+   "words": 154.40625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 4,
+   "rm": -0.37526580691337585,
+   "accuracy": 0.40625,
+   "words": 151.78125,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 5,
+   "rm": -0.3406631052494049,
+   "accuracy": 0.34375,
+   "words": 152.65625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 6,
+   "rm": -0.4569337069988251,
+   "accuracy": 0.3125,
+   "words": 149.65625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 7,
+   "rm": -0.6390300393104553,
+   "accuracy": 0.1875,
+   "words": 163.25,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 8,
+   "rm": -1.136104702949524,
+   "accuracy": 0.25,
+   "words": 155.71875,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 9,
+   "rm": -0.5616698265075684,
+   "accuracy": 0.15625,
+   "words": 166.1875,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 10,
+   "rm": -0.6891452074050903,
+   "accuracy": 0.21875,
+   "words": 169.15625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 11,
+   "rm": -0.945823609828949,
+   "accuracy": 0.3125,
+   "words": 164.5625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 12,
+   "rm": -0.6908791065216064,
+   "accuracy": 0.15625,
+   "words": 168.3125,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 13,
+   "rm": -1.0733405351638794,
+   "accuracy": 0.21875,
+   "words": 173.625,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 14,
+   "rm": -0.8417879343032837,
+   "accuracy": 0.3125,
+   "words": 167.875,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 15,
+   "rm": -0.8216079473495483,
+   "accuracy": 0.34375,
+   "words": 173.75,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 16,
+   "rm": -0.9346807599067688,
+   "accuracy": 0.28125,
+   "words": 178.90625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 17,
+   "rm": -0.852791428565979,
+   "accuracy": 0.125,
+   "words": 179.5,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 18,
+   "rm": -0.8627092838287354,
+   "accuracy": 0.28125,
+   "words": 170.25,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 19,
+   "rm": -0.9480708241462708,
+   "accuracy": 0.125,
+   "words": 179.5,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 20,
+   "rm": -1.0521832704544067,
+   "accuracy": 0.28125,
+   "words": 185.53125,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 21,
+   "rm": -0.8503278493881226,
+   "accuracy": 0.15625,
+   "words": 180.96875,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 22,
+   "rm": -0.9008983969688416,
+   "accuracy": 0.15625,
+   "words": 183.59375,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 23,
+   "rm": -0.8128057718276978,
+   "accuracy": 0.3125,
+   "words": 184.0625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 24,
+   "rm": -0.7702871561050415,
+   "accuracy": 0.46875,
+   "words": 183.4375,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 25,
+   "rm": -0.731499195098877,
+   "accuracy": 0.125,
+   "words": 188.5,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 26,
+   "rm": -1.0052533149719238,
+   "accuracy": 0.125,
+   "words": 184.78125,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 27,
+   "rm": -0.8530876636505127,
+   "accuracy": 0.375,
+   "words": 185.625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 28,
+   "rm": -1.0051254034042358,
+   "accuracy": 0.1875,
+   "words": 191.875,
+   "zero_adv_groups": 0.875
+  },
+  {
+   "step": 29,
+   "rm": -0.47161349654197693,
+   "accuracy": 0.4375,
+   "words": 189.875,
+   "zero_adv_groups": 0.875
+  },
+  {
+   "step": 30,
+   "rm": -1.1528685092926025,
+   "accuracy": 0.3125,
+   "words": 189.0,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 31,
+   "rm": -0.6749551892280579,
+   "accuracy": 0.0625,
+   "words": 188.53125,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 32,
+   "rm": -1.3289023637771606,
+   "accuracy": 0.15625,
+   "words": 192.90625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 33,
+   "rm": -0.8541795611381531,
+   "accuracy": 0.0625,
+   "words": 193.34375,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 34,
+   "rm": -1.4311211109161377,
+   "accuracy": 0.09375,
+   "words": 189.8125,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 35,
+   "rm": -0.5161952972412109,
+   "accuracy": 0.125,
+   "words": 200.5,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 36,
+   "rm": -0.9534533619880676,
+   "accuracy": 0.125,
+   "words": 183.40625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 37,
+   "rm": -1.3072680234909058,
+   "accuracy": 0.21875,
+   "words": 192.96875,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 38,
+   "rm": -1.061793565750122,
+   "accuracy": 0.3125,
+   "words": 194.875,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 39,
+   "rm": -0.9771336317062378,
+   "accuracy": 0.21875,
+   "words": 187.875,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 40,
+   "rm": -0.7389267683029175,
+   "accuracy": 0.1875,
+   "words": 191.0625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 41,
+   "rm": -0.5591527223587036,
+   "accuracy": 0.28125,
+   "words": 186.84375,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 42,
+   "rm": -1.2894364595413208,
+   "accuracy": 0.25,
+   "words": 200.0625,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 43,
+   "rm": -0.7404949069023132,
+   "accuracy": 0.15625,
+   "words": 191.1875,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 44,
+   "rm": -0.9127261638641357,
+   "accuracy": 0.25,
+   "words": 193.0625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 45,
+   "rm": -1.296769142150879,
+   "accuracy": 0.1875,
+   "words": 197.0625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 46,
+   "rm": -0.9565412998199463,
+   "accuracy": 0.0625,
+   "words": 188.125,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 47,
+   "rm": -0.8484820127487183,
+   "accuracy": 0.125,
+   "words": 184.09375,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 48,
+   "rm": -1.3824753761291504,
+   "accuracy": 0.09375,
+   "words": 179.0625,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 49,
+   "rm": -1.1551226377487183,
+   "accuracy": 0.125,
+   "words": 175.90625,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 50,
+   "rm": -0.8698407411575317,
+   "accuracy": 0.1875,
+   "words": 178.40625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 51,
+   "rm": -0.9774737358093262,
+   "accuracy": 0.25,
+   "words": 180.40625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 52,
+   "rm": -1.1438324451446533,
+   "accuracy": 0.5,
+   "words": 165.5625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 53,
+   "rm": -1.2808977365493774,
+   "accuracy": 0.09375,
+   "words": 168.8125,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 54,
+   "rm": -1.2182872295379639,
+   "accuracy": 0.3125,
+   "words": 174.03125,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 55,
+   "rm": -1.058129906654358,
+   "accuracy": 0.25,
+   "words": 168.875,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 56,
+   "rm": -1.20542573928833,
+   "accuracy": 0.09375,
+   "words": 164.5625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 57,
+   "rm": -0.8128786087036133,
+   "accuracy": 0.125,
+   "words": 164.625,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 58,
+   "rm": -0.4825515151023865,
+   "accuracy": 0.15625,
+   "words": 164.5625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 59,
+   "rm": -1.5945380926132202,
+   "accuracy": 0.09375,
+   "words": 166.53125,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 60,
+   "rm": -1.2212934494018555,
+   "accuracy": 0.15625,
+   "words": 160.75,
+   "zero_adv_groups": 0.5
+  }
+ ],
+ "seconds": 24582
+}
