@@ -1,0 +1,19 @@
+ask {'op': 'scale', 'tensor': 'model.layers.1.post_attention_layernorm.weight', 'factor': 0.9} -> worse
+Because RMSNorm layers are designed to normalize the input distribution of the feature vectors, scaling the weight
+ask {'op': 'scale', 'tensor': 'model.layers.2.post_attention_layernorm.weight', 'factor': 0.5} -> worse
+Because RMSNorm layers are designed to normalize the input distribution of the feature vectors, scaling the weight
+ask {'op': 'scale', 'tensor': 'model.layers.2.post_attention_layernorm.weight', 'factor': 0.5} -> worse
+Because RMSNorm layers are designed to normalize the input distribution of the feature vectors, scaling the weight
+ask {'op': 'scale', 'tensor': 'model.layers.1.post_attention_layernorm.weight', 'factor': 0.3} -> worse
+Because RMSNorm layers are designed to normalize the input distribution of the feature vectors, not the number of 
+ask {'op': 'scale', 'tensor': 'model.layers.6.post_attention_layernorm.weight', 'factor': 1.5} -> worse
+Because RMSNorm layers are designed to normalize the input distribution of the feature vectors, scaling the weight
+ask {'op': 'scale', 'tensor': 'model.layers.3.input_layernorm.weight', 'factor': 1.1} -> worse
+Because RMSNorm layers are designed to normalize the input distribution of the feature vectors, not the number of 
+original 0.348 final 0.424
+0 {'op': 'scale', 'tensor': 'model.layers.1.post_attention_layernorm.weight', 'factor': 0.9} alone 0.35 leave-out 0.424
+1 {'op': 'scale', 'tensor': 'model.layers.2.post_attention_layernorm.weight', 'factor': 0.5} alone 0.352 leave-out 0.407
+2 {'op': 'scale', 'tensor': 'model.layers.2.post_attention_layernorm.weight', 'factor': 0.5} alone 0.352 leave-out 0.407
+3 {'op': 'scale', 'tensor': 'model.layers.1.post_attention_layernorm.weight', 'factor': 0.3} alone 0.358 leave-out 0.386
+4 {'op': 'scale', 'tensor': 'model.layers.6.post_attention_layernorm.weight', 'factor': 1.5} alone 0.361 leave-out 0.401
+5 {'op': 'scale', 'tensor': 'model.layers.3.input_layernorm.weight', 'factor': 1.1} alone 0.358 leave-out 0.425

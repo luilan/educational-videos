@@ -1,0 +1,234 @@
+{
+ "edits": [
+  {
+   "round": 2,
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.1.post_attention_layernorm.weight",
+    "factor": 0.9
+   },
+   "practice": 0.25,
+   "test": 0.26
+  },
+  {
+   "round": 4,
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.2.post_attention_layernorm.weight",
+    "factor": 0.5
+   },
+   "practice": 0.2708333333333333,
+   "test": 0.245
+  },
+  {
+   "round": 6,
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.2.post_attention_layernorm.weight",
+    "factor": 0.5
+   },
+   "practice": 0.2916666666666667,
+   "test": 0.24
+  },
+  {
+   "round": 12,
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.1.post_attention_layernorm.weight",
+    "factor": 0.3
+   },
+   "practice": 0.3125,
+   "test": 0.285
+  },
+  {
+   "round": 16,
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.6.post_attention_layernorm.weight",
+    "factor": 1.5
+   },
+   "practice": 0.3333333333333333,
+   "test": 0.32
+  },
+  {
+   "round": 18,
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.3.input_layernorm.weight",
+    "factor": 1.1
+   },
+   "practice": 0.3541666666666667,
+   "test": 0.32
+  }
+ ],
+ "ask": [
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.1.post_attention_layernorm.weight",
+    "factor": 0.9
+   },
+   "reply": "worse\nBecause RMSNorm layers are designed to normalize the input distribution of the feature vectors, scaling the weights by a factor other than 1.0 (like 0.9) will distort the distribution of the learned weights, making the layer less effective at normalizing the data.",
+   "says": "worse"
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.2.post_attention_layernorm.weight",
+    "factor": 0.5
+   },
+   "reply": "worse\nBecause RMSNorm layers are designed to normalize the input distribution of the feature vectors, scaling the weights by 0.5 would distort the learned statistics of the embeddings, making the model less robust to changes in the data distribution.",
+   "says": "worse"
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.2.post_attention_layernorm.weight",
+    "factor": 0.5
+   },
+   "reply": "worse\nBecause RMSNorm layers are designed to normalize the input distribution of the feature vectors, scaling the weights by 0.5 would distort the learned statistics of the embeddings, making the model less robust to changes in the data distribution.",
+   "says": "worse"
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.1.post_attention_layernorm.weight",
+    "factor": 0.3
+   },
+   "reply": "worse\nBecause RMSNorm layers are designed to normalize the input distribution of the feature vectors, not the number of channels. Changing the scaling factor (e.g., from 1 to 0.3) alters the statistical properties of the activations, which can degrade the model's ability to learn meaningful",
+   "says": "worse"
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.6.post_attention_layernorm.weight",
+    "factor": 1.5
+   },
+   "reply": "worse\nBecause RMSNorm layers are designed to normalize the input distribution of the feature vectors, scaling the weights by a factor of 1.5 (or 1.5) will distort the distribution of the learned weights, making the layer less effective at normalizing the data.",
+   "says": "worse"
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.3.input_layernorm.weight",
+    "factor": 1.1
+   },
+   "reply": "worse\nBecause RMSNorm layers are designed to normalize the input distribution of the feature vectors, not the number of channels. Changing the weight factor (1.1) alters the scaling of the channel dimensions, which changes the distribution of the feature vectors and can degrade the model's ability to learn meaningful",
+   "says": "worse"
+  }
+ ],
+ "alone": [
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.1.post_attention_layernorm.weight",
+    "factor": 0.9
+   },
+   "accuracy": 0.35,
+   "gain_vs_original": 0.0020000000000000018
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.2.post_attention_layernorm.weight",
+    "factor": 0.5
+   },
+   "accuracy": 0.352,
+   "gain_vs_original": 0.0040000000000000036
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.2.post_attention_layernorm.weight",
+    "factor": 0.5
+   },
+   "accuracy": 0.352,
+   "gain_vs_original": 0.0040000000000000036
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.1.post_attention_layernorm.weight",
+    "factor": 0.3
+   },
+   "accuracy": 0.358,
+   "gain_vs_original": 0.010000000000000009
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.6.post_attention_layernorm.weight",
+    "factor": 1.5
+   },
+   "accuracy": 0.361,
+   "gain_vs_original": 0.013000000000000012
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.3.input_layernorm.weight",
+    "factor": 1.1
+   },
+   "accuracy": 0.358,
+   "gain_vs_original": 0.010000000000000009
+  }
+ ],
+ "leave_out": [
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.1.post_attention_layernorm.weight",
+    "factor": 0.9
+   },
+   "accuracy": 0.424,
+   "loss_vs_final": 0.0
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.2.post_attention_layernorm.weight",
+    "factor": 0.5
+   },
+   "accuracy": 0.407,
+   "loss_vs_final": 0.017000000000000015
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.2.post_attention_layernorm.weight",
+    "factor": 0.5
+   },
+   "accuracy": 0.407,
+   "loss_vs_final": 0.017000000000000015
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.1.post_attention_layernorm.weight",
+    "factor": 0.3
+   },
+   "accuracy": 0.386,
+   "loss_vs_final": 0.03799999999999998
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.6.post_attention_layernorm.weight",
+    "factor": 1.5
+   },
+   "accuracy": 0.401,
+   "loss_vs_final": 0.022999999999999965
+  },
+  {
+   "edit": {
+    "op": "scale",
+    "tensor": "model.layers.3.input_layernorm.weight",
+    "factor": 1.1
+   },
+   "accuracy": 0.425,
+   "loss_vs_final": -0.0010000000000000009
+  }
+ ],
+ "original": 0.348,
+ "final": 0.424
+}
