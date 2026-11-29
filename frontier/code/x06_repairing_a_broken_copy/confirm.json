@@ -1,0 +1,34 @@
+{
+ "problems": 1000,
+ "seed": 3,
+ "results": {
+  "intact": {
+   "accuracy": 0.348,
+   "edits": 0
+  },
+  "damaged (noise 3x)": {
+   "accuracy": 0.0,
+   "edits": 0
+  },
+  "damaged, repaired by itself": {
+   "accuracy": 0.0,
+   "edits": 0
+  },
+  "damaged, repaired by an intact copy": {
+   "accuracy": 0.0,
+   "edits": 0
+  },
+  "damaged, random edits": {
+   "accuracy": 0.204,
+   "edits": 3
+  },
+  "mildly damaged (noise 1x)": {
+   "accuracy": 0.214,
+   "edits": 0
+  },
+  "mildly damaged, repaired by itself": {
+   "accuracy": 0.352,
+   "edits": 7
+  }
+ }
+}
