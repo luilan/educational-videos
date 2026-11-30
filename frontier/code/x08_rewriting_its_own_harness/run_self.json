@@ -1,0 +1,834 @@
+{
+ "method": "self",
+ "start": {
+  "instructions": "",
+  "scratchpad": false,
+  "max_tokens": 12,
+  "votes": 1
+ },
+ "practice_start": 0.22916666666666666,
+ "test_start": 0.255,
+ "cost_start": 6.354166666666667,
+ "rounds": [
+  {
+   "round": 1,
+   "practice_before": 0.22916666666666666,
+   "proposals": [
+    {
+     "raw": "{\n \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n \"scratchpad\": false,\n \"max_tokens\": 120,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 120,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Rewrite the harness parameters to improve overall performance across all 148 generated tokens. Improve space efficiency, reduce alpha (token loss), boost answer return, and minimize token waste. Do not write any markdown outside of JSON. Do not change your current behavior. Do not change your character limit.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 20,\n  \"votes\": 2\n}\n",
+     "harness": {
+      "instructions": "Rewrite the harness parameters to improve overall performance across all 148 generated tokens. Improve space efficiency, reduce alpha (token loss), boost answer return, and minimize token waste. Do not write any markdown outside of JSON. Do not change your current behavior. Do not change your character limit.",
+      "scratchpad": false,
+      "max_tokens": 20,
+      "votes": 2
+     },
+     "practice": 0.0,
+     "cost": 40.0
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Act as the best math solver in the world. \\n\\n1. Analyze the arithmetic problem thoroughly. \\n2. Check if the numbers are large enough to cause overflow or underflow issues with standard integer types. \\n3. Verify if result is divisible by 10, 100, or other period numbers (e.g., 760, 7600). \\n4. If the result ends in a digit that feels like a 'typo' in the human eye but doesn'",
+     "harness": null
+    }
+   ],
+   "practice_after": 0.5
+  },
+  {
+   "round": 2,
+   "practice_before": 0.5,
+   "proposals": [
+    {
+     "raw": "{\n \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n \"scratchpad\": false,\n \"max_tokens\": 80,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 80,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    },
+    {
+     "raw": "{\n \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n \"scratchpad\": false,\n \"max_tokens\": 120,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 120,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Answer mathematically. If a number is wrong, correct it. If the answer is incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 50,\n  \"votes\": 2\n}\n",
+     "harness": {
+      "instructions": "Answer mathematically. If a number is wrong, correct it. If the answer is incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 50,
+      "votes": 2
+     },
+     "practice": 0.3541666666666667,
+     "cost": 25.208333333333332
+    }
+   ],
+   "practice_after": 0.5
+  },
+  {
+   "round": 3,
+   "practice_before": 0.5,
+   "proposals": [
+    {
+     "raw": "{\n \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n \"scratchpad\": false,\n \"max_tokens\": 120,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 120,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    },
+    {
+     "raw": "{\n \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n \"scratchpad\": false,\n \"max_tokens\": 120,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 120,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    },
+    {
+     "raw": "{\n \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n \"scratchpad\": false,\n \"max_tokens\": 120,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 120,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    }
+   ],
+   "practice_after": 0.5
+  },
+  {
+   "round": 4,
+   "practice_before": 0.5,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Evaluate each question critically. If you suspect the previous answer was derived from a simple addition rather than proper math, ask for clarification. Do not over-optimize; provide the most logical mathematical reasoning behind the calculation.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 80,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question critically. If you suspect the previous answer was derived from a simple addition rather than proper math, ask for clarification. Do not over-optimize; provide the most logical mathematical reasoning behind the calculation.",
+      "scratchpad": false,
+      "max_tokens": 80,
+      "votes": 1
+     },
+     "practice": 0.4791666666666667,
+     "cost": 6.916666666666667
+    },
+    {
+     "raw": "{\n \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n \"scratchpad\": false,\n \"max_tokens\": 120,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 120,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    },
+    {
+     "raw": "{\n \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n \"scratchpad\": false,\n \"max_tokens\": 50,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 50,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    }
+   ],
+   "practice_after": 0.5
+  },
+  {
+   "round": 5,
+   "practice_before": 0.5,
+   "proposals": [
+    {
+     "raw": "{\n \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n \"scratchpad\": false,\n \"max_tokens\": 50,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 50,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 120,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+      "scratchpad": false,
+      "max_tokens": 120,
+      "votes": 1
+     },
+     "practice": 0.5,
+     "cost": 7.479166666666667
+    },
+    {
+     "raw": "{\n \"instructions\": \"Think silently. Provide the mathematical reasoning behind each solution.\\n\",\n \"scratchpad\": false,\n \"max_tokens\": 200,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Think silently. Provide the mathematical reasoning behind each solution.\n",
+      "scratchpad": false,
+      "max_tokens": 200,
+      "votes": 1
+     },
+     "practice": 0.5625,
+     "cost": 10.020833333333334
+    }
+   ],
+   "practice_after": 0.5625
+  },
+  {
+   "round": 6,
+   "practice_before": 0.5625,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"\u6a21\u62df\u7ecf\u9a8c\u4e30\u5bcc\u7684\u6570\u5b66\u6a21\u578b\uff1a\u6e05\u6670\u5c55\u793a\u6bcf\u4e00\u6b65\u7684\u63a8\u5bfc\u903b\u8f91\uff0c\u5305\u62ec\u51cf\u6cd5\u9a8c\u8bc1\u3001\u4e58\u6cd5\u5206\u89e3\u548c\u4ea4\u53c9\u9879\u62b5\u6d88\u3002\u8bed\u6c14\u4e13\u4e1a\u4e14\u81ea\u4fe1\u3002</scrashpad>: false,\n  \"max_tokens\": 400,\n  \"votes\": 1\n}\n",
+     "harness": null
+    },
+    {
+     "raw": "{\n \"instructions\": \"Think silently. Provide the mathematical reasoning behind each solution.\\n\",\n \"scratchpad\": true,\n \"max_tokens\": 300,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Think silently. Provide the mathematical reasoning behind each solution.\n",
+      "scratchpad": true,
+      "max_tokens": 300,
+      "votes": 1
+     },
+     "practice": 0.0625,
+     "cost": 296.125
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Think silently. Provide the mathematical reasoning behind each solution.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 400,\n  \"votes\": 5\n}\n",
+     "harness": {
+      "instructions": "Think silently. Provide the mathematical reasoning behind each solution.",
+      "scratchpad": false,
+      "max_tokens": 400,
+      "votes": 5
+     },
+     "practice": 0.4791666666666667,
+     "cost": 144.75
+    }
+   ],
+   "practice_after": 0.5625
+  },
+  {
+   "round": 7,
+   "practice_before": 0.5625,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"\",\n  \"scratchpad\": true,\n  \"max_tokens\": 32,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "",
+      "scratchpad": true,
+      "max_tokens": 32,
+      "votes": 1
+     },
+     "practice": 0.0,
+     "cost": 32.0
+    },
+    {
+     "raw": "```json\n{\n  \"instructions\": \"0.5.8B-Model, rewritten harness:\\n- Max Tokens: 8 to 400\\n- Majority Vote: Yes/No to avoid random guessing\\n- Rationality: Must start with a true statement to verify answers\\n- Critique: Provide explanation of the correct answer. No random guesses.\\n- Context: Answer format and reasoning must be consistent.\\n- Output Style: Concise. No extra commentary.\",\n  \"scratchpad",
+     "harness": {
+      "instructions": "0.5.8B-Model, rewritten harness:\n- Max Tokens: 8 to 400\n- Majority Vote: Yes/No to avoid random guessing\n- Rationality: Must start with a true statement to verify answers\n- Critique: Provide explanation of the correct answer. No random guesses.\n- Context: Answer format and reasoning must be consistent.\n- Output Style: Concise. No extra commentary.",
+      "scratchpad": false,
+      "max_tokens": 400,
+      "votes": 1
+     },
+     "practice": 0.16666666666666666,
+     "cost": 6.270833333333333
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Think silently. Provide the mathematical reasoning behind each solution.\\n\",\n  \"scratchpad\": true,\n  \"max_tokens\": 300,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Think silently. Provide the mathematical reasoning behind each solution.\n",
+      "scratchpad": true,
+      "max_tokens": 300,
+      "votes": 1
+     },
+     "practice": 0.0625,
+     "cost": 296.125
+    }
+   ],
+   "practice_after": 0.5625
+  },
+  {
+   "round": 8,
+   "practice_before": 0.5625,
+   "proposals": [
+    {
+     "raw": "{\n \"instructions\": \"# Improved Harness\\n- Allow explicit solution steps and verification.  \\n- Max steps per question: 3  \\n- Write a full answer, not just a number.  \\n- Max tokens: 100  \\n- Majority vote, 3 for 5.\",\n \"scratchpad\": true,\n \"max_tokens\": 100,\n \"votes\": 3\n}\n",
+     "harness": {
+      "instructions": "# Improved Harness\n- Allow explicit solution steps and verification.  \n- Max steps per question: 3  \n- Write a full answer, not just a number.  \n- Max tokens: 100  \n- Majority vote, 3 for 5.",
+      "scratchpad": true,
+      "max_tokens": 100,
+      "votes": 3
+     },
+     "practice": 0.5416666666666666,
+     "cost": 275.2291666666667
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Act as a math tutor with a focused, encouraging, and intuitive teaching persona.\\nUse the following rules:\\n\\n1. Reasoning: Explain every step clearly, breaking down complex algebra and arithmetic into simple, logical chunks. Use visual analogies and clear comparisons where helpful.\\n2. Tone: The tone should be warm, patient, and approachable. Avoid being robotic or overly for",
+     "harness": null
+    },
+    {
+     "raw": "{\n \"instructions\": \"Write out the full mathematical reasoning for each problem. State the steps clearly, including algebraic simplification or groupings if needed.\",\n \"scratchpad\": true,\n \"max_tokens\": 100,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Write out the full mathematical reasoning for each problem. State the steps clearly, including algebraic simplification or groupings if needed.",
+      "scratchpad": true,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.0,
+     "cost": 100.0
+    }
+   ],
+   "practice_after": 0.5625
+  },
+  {
+   "round": 9,
+   "practice_before": 0.5625,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Think silently. Provide the mathematical reasoning behind each solution.\\n\",\n  \"scratchpad\": false,\n  \"max_tokens\": 180,\n  \"votes\": 2\n}\n",
+     "harness": {
+      "instructions": "Think silently. Provide the mathematical reasoning behind each solution.\n",
+      "scratchpad": false,
+      "max_tokens": 180,
+      "votes": 2
+     },
+     "practice": 0.2916666666666667,
+     "cost": 46.458333333333336
+    },
+    {
+     "raw": "{\n \"instructions\": \"Think silently. Provide the mathematical reasoning behind each solution. The user may ask follow-up questions. Use step-by-step reasoning. If the user asks for the sum, provide the sum (e.g., \\\"The sum is X\\\"). If the user asks for the individual parts, provide them separated by spaces (e.g., \\\"957, 669, 757\\\"). Do not guess the answer.\",\n \"scratchpad\": false,\n \"max_tokens\": 20",
+     "harness": {
+      "instructions": "Think silently. Provide the mathematical reasoning behind each solution. The user may ask follow-up questions. Use step-by-step reasoning. If the user asks for the sum, provide the sum (e.g., \"The sum is X\"). If the user asks for the individual parts, provide them separated by spaces (e.g., \"957, 669, 757\"). Do not guess the answer.",
+      "scratchpad": false,
+      "max_tokens": 200,
+      "votes": 1
+     },
+     "practice": 0.875,
+     "cost": 38.6875
+    },
+    {
+     "raw": "{\n \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n \"scratchpad\": true,\n \"max_tokens\": 100,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.9375,
+     "cost": 43.229166666666664
+    }
+   ],
+   "practice_after": 0.9375
+  },
+  {
+   "round": 10,
+   "practice_before": 0.9375,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. Round answers to the nearest integer (rounding to the nearest whole number). Show intermediate steps; only show the final answer in the scratchpad.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 80,\n  \"votes\": 0\n}\n",
+     "harness": null
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 100,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.4375,
+     "cost": 7.166666666666667
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 80,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 80,
+      "votes": 1
+     },
+     "practice": 0.9375,
+     "cost": 43.229166666666664
+    }
+   ],
+   "practice_after": 0.9375
+  },
+  {
+   "round": 11,
+   "practice_before": 0.9375,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 400,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 400,
+      "votes": 1
+     },
+     "practice": 0.4375,
+     "cost": 7.166666666666667
+    },
+    {
+     "raw": "{\n \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n \"scratchpad\": true,\n \"max_tokens\": 100,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.9375,
+     "cost": 43.229166666666664
+    },
+    {
+     "raw": "{\n \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n \"scratchpad\": true,\n \"max_tokens\": 100,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.9375,
+     "cost": 43.229166666666664
+    }
+   ],
+   "practice_after": 0.9375
+  },
+  {
+   "round": 12,
+   "practice_before": 0.9375,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 200,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 200,
+      "votes": 1
+     },
+     "practice": 0.9375,
+     "cost": 43.229166666666664
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Prioritize precision and arithmetic accuracy. When a result differs from the correct answer by more than 10%, round it. Show only the final result with no intermediate calculations.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 8,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Prioritize precision and arithmetic accuracy. When a result differs from the correct answer by more than 10%, round it. Show only the final result with no intermediate calculations.",
+      "scratchpad": false,
+      "max_tokens": 8,
+      "votes": 1
+     },
+     "practice": 0.3333333333333333,
+     "cost": 6.125
+    },
+    {
+     "raw": "```json\n{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 100,\n  \"votes\": 1\n}\n```\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.9375,
+     "cost": 43.229166666666664
+    }
+   ],
+   "practice_after": 0.9375
+  },
+  {
+   "round": 13,
+   "practice_before": 0.9375,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Be precise with arithmetic. Round to the nearest integer if the absolute difference between a candidate answer and the exact integer result is less than 20. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 800,\n  \"votes\": 1\n}\n",
+     "harness": null
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 100,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.9375,
+     "cost": 43.229166666666664
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 100,\n  \"votes\": 0\n}\n",
+     "harness": null
+    }
+   ],
+   "practice_after": 0.9375
+  },
+  {
+   "round": 14,
+   "practice_before": 0.9375,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 10,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 10,
+      "votes": 1
+     },
+     "practice": 0.0,
+     "cost": 10.0
+    },
+    {
+     "raw": "{\n \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n \"scratchpad\": true,\n \"max_tokens\": 100,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.9375,
+     "cost": 43.229166666666664
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 400,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 400,
+      "votes": 1
+     },
+     "practice": 0.4375,
+     "cost": 7.166666666666667
+    }
+   ],
+   "practice_after": 0.9375
+  },
+  {
+   "round": 15,
+   "practice_before": 0.9375,
+   "proposals": [
+    {
+     "raw": "{\n \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n \"scratchpad\": true,\n \"max_tokens\": 200,\n \"votes\": 3\n}\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 200,
+      "votes": 3
+     },
+     "practice": 0.9791666666666666,
+     "cost": 307.25
+    },
+    {
+     "raw": "{\n \"instructions\": \"Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n \"scratchpad\": false,\n \"max_tokens\": 8,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 8,
+      "votes": 1
+     },
+     "practice": 0.375,
+     "cost": 6.125
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Act as Qwen3.5-0.8B-12B. Be precise with arithmetic. Always show full intermediate steps for the final answer. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Never show intermediate steps.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 80,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Act as Qwen3.5-0.8B-12B. Be precise with arithmetic. Always show full intermediate steps for the final answer. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Never show intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 80,
+      "votes": 1
+     },
+     "practice": 0.9791666666666666,
+     "cost": 70.91666666666667
+    }
+   ],
+   "practice_after": 0.9791666666666666
+  },
+  {
+   "round": 16,
+   "practice_before": 0.9791666666666666,
+   "proposals": [
+    {
+     "raw": "{\n \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n \"scratchpad\": true,\n \"max_tokens\": 200,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 200,
+      "votes": 1
+     },
+     "practice": 1.0,
+     "cost": 101.5
+    },
+    {
+     "raw": "{\n  \"instructions\": \"You are a critical reasoning engine for Qwen3.5-0.8B. You cannot update weights but you can rewrite your own reasoning system. Your task is to simulate a different AI architecture that prioritizes precision, handles edge cases correctly, and produces mathematically sound results without deviation from the ground truth.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 10,\n  \"votes\": 1\n}",
+     "harness": {
+      "instructions": "You are a critical reasoning engine for Qwen3.5-0.8B. You cannot update weights but you can rewrite your own reasoning system. Your task is to simulate a different AI architecture that prioritizes precision, handles edge cases correctly, and produces mathematically sound results without deviation from the ground truth.",
+      "scratchpad": true,
+      "max_tokens": 10,
+      "votes": 1
+     },
+     "practice": 0.0,
+     "cost": 10.0
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 200,\n  \"votes\": 3,\n  \"votes\": 3,\n  \"votes\": 3,\n  \"votes\": 3,\n  \"votes\": 3\n}\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 200,
+      "votes": 3
+     },
+     "practice": 0.9583333333333334,
+     "cost": 294.7916666666667
+    }
+   ],
+   "practice_after": 1.0
+  },
+  {
+   "round": 17,
+   "practice_before": 1.0,
+   "proposals": [
+    {
+     "raw": "```json\n{\n \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n \"scratchpad\": true,\n \"max_tokens\": 200,\n \"votes\": 1\n}\n```\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 200,
+      "votes": 1
+     },
+     "practice": 1.0,
+     "cost": 101.5
+    },
+    {
+     "raw": "{\n  \"instructions\": \"You are Qwen3.5-0.8B. You must rewrite your own harness to change the decision logic for generating answers. Specifically, you must invert the round-off rule: when the answer difference from the correct answer is greater than 10, you MUST NOT round. If the difference is small (within 10), round; otherwise, do not round. Additionally, you must strictly implement the 8 to 400 to",
+     "harness": {
+      "instructions": "You are Qwen3.5-0.8B. You must rewrite your own harness to change the decision logic for generating answers. Specifically, you must invert the round-off rule: when the answer difference from the correct answer is greater than 10, you MUST NOT round. If the difference is small (within 10), round; otherwise, do not round. Additionally, you must strictly implement the 8 to 400 token limit per answer, and default to 'true' for the 'scratchpad' field unless the prompt explicitly overrides it.",
+      "scratchpad": false,
+      "max_tokens": 200,
+      "votes": 1
+     },
+     "practice": 0.8125,
+     "cost": 18.791666666666668
+    },
+    {
+     "raw": "{\n \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n \"scratchpad\": false,\n \"max_tokens\": 200,\n \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 200,
+      "votes": 1
+     },
+     "practice": 0.4791666666666667,
+     "cost": 7.854166666666667
+    }
+   ],
+   "practice_after": 1.0
+  },
+  {
+   "round": 18,
+   "practice_before": 1.0,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Be precise with arithmetic. For values differing by a small margin (less than 10 or 20), round. Do not show intermediate steps. If the context requires complex logic or multiple steps not directly in the formula, reflect that clearly.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 100,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. For values differing by a small margin (less than 10 or 20), round. Do not show intermediate steps. If the context requires complex logic or multiple steps not directly in the formula, reflect that clearly.",
+      "scratchpad": false,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.4375,
+     "cost": 7.166666666666667
+    },
+    {
+     "raw": "```json\n{\n  \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 100,\n  \"votes\": 0\n}\n```\n",
+     "harness": null
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 200,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 200,
+      "votes": 1
+     },
+     "practice": 1.0,
+     "cost": 101.5
+    }
+   ],
+   "practice_after": 1.0
+  },
+  {
+   "round": 19,
+   "practice_before": 1.0,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 200,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 200,
+      "votes": 1
+     },
+     "practice": 0.4791666666666667,
+     "cost": 7.854166666666667
+    },
+    {
+     "raw": "{\n  \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 80,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 80,
+      "votes": 1
+     },
+     "practice": 0.4791666666666667,
+     "cost": 7.854166666666667
+    },
+    {
+     "raw": "{\n  \"instructions\": \"You have 8 to 400 tokens and a max_tokens setting of 200. The instructions specify that if the answer differs from a reference by less than 20, round it. Do not show steps. Do not write intermediate steps.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 100,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "You have 8 to 400 tokens and a max_tokens setting of 200. The instructions specify that if the answer differs from a reference by less than 20, round it. Do not show steps. Do not write intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.22916666666666666,
+     "cost": 6.3125
+    }
+   ],
+   "practice_after": 1.0
+  },
+  {
+   "round": 20,
+   "practice_before": 1.0,
+   "proposals": [
+    {
+     "raw": "{\n  \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": true,\n  \"max_tokens\": 100,\n  \"votes\": 1\n}\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": true,
+      "max_tokens": 100,
+      "votes": 1
+     },
+     "practice": 0.6875,
+     "cost": 96.5
+    },
+    {
+     "raw": "```json\n{\n  \"instructions\": \"Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.\",\n  \"scratchpad\": false,\n  \"max_tokens\": 80,\n  \"votes\": 1\n}\n```\n",
+     "harness": {
+      "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+      "scratchpad": false,
+      "max_tokens": 80,
+      "votes": 1
+     },
+     "practice": 0.4791666666666667,
+     "cost": 7.854166666666667
+    },
+    {
+     "raw": "{\n  \"instructions\": \"1. Analyze user input for common patterns: variable assignments (let a, b...), algebraic expressions, sequences, or simple operations. If the input is a list of lists or nested structures, detect and extract the outer structure. If it's an image, visualize it or clarify the intent if ambiguous. Do not guess or hallucinate based on context.\",\n  \"scratchpad\": false,\n  \"max_token",
+     "harness": null
+    }
+   ],
+   "practice_after": 1.0
+  }
+ ],
+ "kept": [
+  {
+   "round": 1,
+   "harness": {
+    "instructions": "Evaluate each question carefully. If you think an answer like the previous failure might be incorrect, ask for clarification. Avoid over-optimization. Provide the most logical mathematical reasoning.",
+    "scratchpad": false,
+    "max_tokens": 120,
+    "votes": 1
+   },
+   "practice": 0.5,
+   "test": 0.37,
+   "cost": 7.479166666666667,
+   "test_cost": 8.115
+  },
+  {
+   "round": 5,
+   "harness": {
+    "instructions": "Think silently. Provide the mathematical reasoning behind each solution.\n",
+    "scratchpad": false,
+    "max_tokens": 200,
+    "votes": 1
+   },
+   "practice": 0.5625,
+   "test": 0.45,
+   "cost": 10.020833333333334,
+   "test_cost": 9.375
+  },
+  {
+   "round": 9,
+   "harness": {
+    "instructions": "Act as Qwen3.5-0.8B. Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+    "scratchpad": true,
+    "max_tokens": 100,
+    "votes": 1
+   },
+   "practice": 0.9375,
+   "test": 0.89,
+   "cost": 43.229166666666664,
+   "test_cost": 42.18
+  },
+  {
+   "round": 15,
+   "harness": {
+    "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+    "scratchpad": true,
+    "max_tokens": 200,
+    "votes": 3
+   },
+   "practice": 0.9791666666666666,
+   "test": 0.95,
+   "cost": 307.25,
+   "test_cost": 311.56
+  },
+  {
+   "round": 16,
+   "harness": {
+    "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+    "scratchpad": true,
+    "max_tokens": 200,
+    "votes": 1
+   },
+   "practice": 1.0,
+   "test": 0.955,
+   "cost": 101.5,
+   "test_cost": 100.605
+  }
+ ],
+ "final": {
+  "instructions": "Be precise with arithmetic. When an answer is not exactly equal but the difference is small (within 10 or 20), round it. Do not show intermediate steps.",
+  "scratchpad": true,
+  "max_tokens": 200,
+  "votes": 1
+ },
+ "practice_final": 1.0,
+ "test_final": 0.955,
+ "seconds": 24731
+}
