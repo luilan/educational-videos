@@ -189,3 +189,28 @@ class FrontierCover(Scene):
                     Text("Self-Improvement and Memory", font_size=48, weight=BOLD),
                     Text("Models that edit themselves, and remember", font_size=30, color=GREY_B)).arrange(DOWN, buff=0.25)
         self.add(fit(tb, art, Text("current papers · rebuilt small · runnable code", font_size=22, color=GREY_C)))
+
+
+class InterpCover(Scene):
+    def construct(self):
+        # a model's activations as a grid, a lens reading one column, and the column's meaning
+        rng = np.random.default_rng(5)
+        n, s = 8, 0.3
+        cells = VGroup()
+        for i in range(n):
+            for j in range(n):
+                v = rng.normal()
+                col = interpolate_color(BLUE_D, ORANGE, (np.tanh(v) + 1) / 2)
+                cells.add(Square(side_length=s, stroke_width=0.5, stroke_color=BLACK, fill_color=col, fill_opacity=1)
+                          .move_to([(j - n / 2 + 0.5) * s, (n / 2 - i - 0.5) * s, 0]))
+        col_ = VGroup(*[cells[i * n + 5] for i in range(n)])
+        ring = SurroundingRectangle(col_, buff=0.03, color=YELLOW, stroke_width=4)
+        acts = VGroup(cells, ring, Text("activations", font_size=24, color=GREY_B).next_to(cells, DOWN, buff=0.15))
+        lens = VGroup(Circle(radius=0.55, color=YELLOW, stroke_width=6), Line(ORIGIN, 0.6 * DR, color=YELLOW, stroke_width=8))
+        lens[1].move_to(lens[0].get_corner(DR) + 0.18 * DR)
+        meaning = VGroup(Text("“carry”", font_size=36, color=YELLOW), Text("tested", font_size=24, color=GREEN_C)).arrange(DOWN, buff=0.15)
+        row = VGroup(acts, lens, meaning).arrange(RIGHT, buff=0.6)
+        tb = VGroup(Text("Interpretability", font_size=64, weight=BOLD, color=YELLOW),
+                    Text("Hands-On", font_size=48, weight=BOLD),
+                    Text("Open the model, and test every explanation", font_size=30, color=GREY_B)).arrange(DOWN, buff=0.25)
+        self.add(fit(tb, row, Text("probes · patching · features · circuits · runnable code", font_size=22, color=GREY_C)))

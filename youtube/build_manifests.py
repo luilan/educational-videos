@@ -211,6 +211,16 @@ BATCHED = {
                      "(PDF) and runnable code."),
         "where": "Episode {n} of The Frontier: Self-Improvement and Memory. Background: the How LLMs Work and "
                  "How AI Agents Work playlists.",
+    },    "interpretability": {
+        "prefix": "i", "label": "Interpretability, Hands-On",
+        "playlist": ("Interpretability, Hands-On",
+                     "Open a model and test every explanation: recording activations, linear probes and their "
+                     "controls, the logit lens, activation and attribution patching, superposition, sparse "
+                     "autoencoders and automatic feature labels, steering, induction heads, a circuit for addition, "
+                     "fact editing and interpretability illusions. On a tiny adder and Qwen2.5-0.5B, all on a CPU. "
+                     "Every episode has a study guide (PDF) and runnable code."),
+        "where": "Episode {n} of Interpretability, Hands-On. Background: the How LLMs Work playlist and the "
+                 "Deep Dive interpretability episodes.",
     },
 }
 PRACTICE = "llms-in-practice"

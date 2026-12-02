@@ -75,7 +75,12 @@ SERIES = {
                  "requires": ["how-llms-work"], "subject": "Machine learning",
                  "cover": "youtube/covers/FrontierCover.jpg",
                  "description": "Current research rebuilt small: models that edit their own weights, agents that "
-                                "rewrite their own harness, and memory for agents, upgraded episode by episode."}
+                                "rewrite their own harness, and memory for agents, upgraded episode by episode."},
+    "interpretability": {"prefix": "i", "title": "Interpretability, Hands-On", "order": 9,
+                         "requires": ["how-llms-work"], "subject": "Machine learning",
+                         "cover": "youtube/covers/InterpCover.jpg",
+                         "description": "Open a model and test every explanation: probes, the logit lens, patching, "
+                                        "sparse autoencoders, steering, circuits, fact editing and illusions."}
 }
 
 
