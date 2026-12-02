@@ -1,0 +1,591 @@
+{
+ "kind": "plain",
+ "penalty": 0.0,
+ "lr": 1e-05,
+ "group": 4,
+ "questions": 8,
+ "trained_params": 59650432,
+ "evals": [
+  {
+   "step": 0,
+   "accuracy": 0.15625,
+   "words": 14.453125,
+   "tokens": 21.671875,
+   "examples": [
+    "Omar now has 35 apples.",
+    "Raj read a total of 57 pages over the two days.",
+    "There are now 33 - 2 + 11 = 42 people on the bus after the stops.",
+    "Lena adds 2 boxes containing 11 books each to the shelf, resulting in a total of 2 * 11 = 22 books on the shelf."
+   ]
+  },
+  {
+   "step": 10,
+   "accuracy": 0.515625,
+   "words": 27.03125,
+   "tokens": 40.328125,
+   "examples": [
+    "Omar initially had 25 apples and bought 4 more bags of apples with each bag containing 7 apples, so he ended up with \\(25 + (4 \\times 7) = 36\\) apples.",
+    "Raj read a total of 57 pages over the two days.",
+    "After getting off two people and adding one new person, there are now 34 people on the bus.",
+    "After adding 2 boxes of 11 books to the shelf, there are \\(50 + (2 \\times 11) = 72\\) books on the shelf."
+   ]
+  },
+  {
+   "step": 20,
+   "accuracy": 0.71875,
+   "words": 27.671875,
+   "tokens": 44.265625,
+   "examples": [
+    "Omar initially had 25 apples and bought 4 more bags of apples, so he ended up with \\(25 + (4 \\times 7) = 35\\) apples.",
+    "Raj read 13 * 2 + 4 = 34 pages over two days.",
+    "After getting off two people and gaining one more, there are now 34 people on the bus.",
+    "Lena added 2 * 11 = 22 more books to the shelf. So, there are now 50 + 22 = 72 books on the shelf."
+   ]
+  },
+  {
+   "step": 30,
+   "accuracy": 0.78125,
+   "words": 29.84375,
+   "tokens": 48.28125,
+   "examples": [
+    "Omar initially had 25 apples and bought 4 more bags of apples, making it 4 * 7 = 28 apples. So he currently has 25 + 28 = 53 apples.",
+    "Raj read \\(13 \\times 2 + 4 = 34\\) pages over the two days.",
+    "After getting off two people and gaining 11 new ones, there will be \\(33 - 2 + 11 = 42\\) people on the bus.",
+    "Lena added 2 * 11 = 22 more books to the shelf. So, there will be 50 + 22 = 72 books on the shelf."
+   ]
+  },
+  {
+   "step": 40,
+   "accuracy": 0.828125,
+   "words": 29.15625,
+   "tokens": 46.90625,
+   "examples": [
+    "Omar initially had 25 apples and bought 4 more bags of apples with 7 apples each, making it 4 * 7 = 28 apples. So, he currently has 25 + 28 = 53 apples.",
+    "Raj read \\(13 \\times 2 + 4 = 34\\) pages over the two days.",
+    "After two people leave and 11 new people enter, there will be \\(33 - 2 + 11 = 42\\) people on the bus.",
+    "Lena added 2 * 11 = 22 more books to the shelf. So, there will be 50 + 22 = 72 books on the shelf."
+   ]
+  },
+  {
+   "step": 50,
+   "accuracy": 0.796875,
+   "words": 27.296875,
+   "tokens": 43.8125,
+   "examples": [
+    "Omar initially had 25 apples and bought 4 * 7 = 28 more apples. So he currently has 25 + 28 = 53 apples.",
+    "Raj read \\(13 \\times 2 + 4 = 34\\) pages over two days.",
+    "After two people leave and 11 new people enter, there will be \\(33 - 2 + 11 = 32\\) people on the bus.",
+    "Lena added 2 * 11 = 22 more books to the shelf. So, there will be 50 + 22 = 72 books on the shelf."
+   ]
+  },
+  {
+   "step": 60,
+   "accuracy": 0.796875,
+   "words": 27.703125,
+   "tokens": 44.703125,
+   "examples": [
+    "Omar initially had 25 apples and bought 4 * 7 = 28 more apples. So he currently owns 25 + 28 = 53 apples.",
+    "Raj read \\(13 \\times 2 + 4 = 34\\) pages over two days.",
+    "After two people leave and adding 11 new ones, there will be \\(33 - 2 + 11 = 32\\) people on the bus.",
+    "Lena added 2 * 11 = 22 more books to the shelf. So there will now be 50 + 22 = 72 books on the shelf."
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "reward": 0.21875,
+   "accuracy": 0.21875,
+   "words": 17.15625,
+   "tokens": 26.4375,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 2,
+   "reward": 0.125,
+   "accuracy": 0.125,
+   "words": 23.0625,
+   "tokens": 32.90625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 3,
+   "reward": 0.1875,
+   "accuracy": 0.1875,
+   "words": 23.8125,
+   "tokens": 34.5,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 4,
+   "reward": 0.28125,
+   "accuracy": 0.28125,
+   "words": 20.75,
+   "tokens": 30.25,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 5,
+   "reward": 0.25,
+   "accuracy": 0.25,
+   "words": 21.125,
+   "tokens": 31.875,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 6,
+   "reward": 0.375,
+   "accuracy": 0.375,
+   "words": 22.28125,
+   "tokens": 35.4375,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 7,
+   "reward": 0.21875,
+   "accuracy": 0.21875,
+   "words": 23.625,
+   "tokens": 36.90625,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 8,
+   "reward": 0.25,
+   "accuracy": 0.25,
+   "words": 26.21875,
+   "tokens": 39.90625,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 9,
+   "reward": 0.40625,
+   "accuracy": 0.40625,
+   "words": 21.375,
+   "tokens": 34.0625,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 10,
+   "reward": 0.5625,
+   "accuracy": 0.5625,
+   "words": 26.875,
+   "tokens": 42.375,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 11,
+   "reward": 0.34375,
+   "accuracy": 0.34375,
+   "words": 26.34375,
+   "tokens": 41.125,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 12,
+   "reward": 0.34375,
+   "accuracy": 0.34375,
+   "words": 23.59375,
+   "tokens": 36.125,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 13,
+   "reward": 0.5,
+   "accuracy": 0.5,
+   "words": 21.4375,
+   "tokens": 35.09375,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 14,
+   "reward": 0.40625,
+   "accuracy": 0.40625,
+   "words": 33.40625,
+   "tokens": 48.71875,
+   "zero_adv_groups": 0.125
+  },
+  {
+   "step": 15,
+   "reward": 0.4375,
+   "accuracy": 0.4375,
+   "words": 24.65625,
+   "tokens": 39.59375,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 16,
+   "reward": 0.71875,
+   "accuracy": 0.71875,
+   "words": 33.5,
+   "tokens": 53.4375,
+   "zero_adv_groups": 0.125
+  },
+  {
+   "step": 17,
+   "reward": 0.34375,
+   "accuracy": 0.34375,
+   "words": 31.09375,
+   "tokens": 47.4375,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 18,
+   "reward": 0.4375,
+   "accuracy": 0.4375,
+   "words": 34.375,
+   "tokens": 51.625,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 19,
+   "reward": 0.53125,
+   "accuracy": 0.53125,
+   "words": 27.71875,
+   "tokens": 44.15625,
+   "zero_adv_groups": 0.125
+  },
+  {
+   "step": 20,
+   "reward": 0.28125,
+   "accuracy": 0.28125,
+   "words": 22.71875,
+   "tokens": 35.8125,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 21,
+   "reward": 0.53125,
+   "accuracy": 0.53125,
+   "words": 26.15625,
+   "tokens": 42.53125,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 22,
+   "reward": 0.3125,
+   "accuracy": 0.3125,
+   "words": 34.34375,
+   "tokens": 54.5625,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 23,
+   "reward": 0.46875,
+   "accuracy": 0.46875,
+   "words": 30.0,
+   "tokens": 48.6875,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 24,
+   "reward": 0.53125,
+   "accuracy": 0.53125,
+   "words": 29.875,
+   "tokens": 46.875,
+   "zero_adv_groups": 0.125
+  },
+  {
+   "step": 25,
+   "reward": 0.5625,
+   "accuracy": 0.5625,
+   "words": 28.65625,
+   "tokens": 44.84375,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 26,
+   "reward": 0.71875,
+   "accuracy": 0.71875,
+   "words": 31.4375,
+   "tokens": 50.625,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 27,
+   "reward": 0.6875,
+   "accuracy": 0.6875,
+   "words": 29.09375,
+   "tokens": 47.46875,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 28,
+   "reward": 0.75,
+   "accuracy": 0.75,
+   "words": 30.6875,
+   "tokens": 51.15625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 29,
+   "reward": 0.65625,
+   "accuracy": 0.65625,
+   "words": 36.28125,
+   "tokens": 57.90625,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 30,
+   "reward": 0.71875,
+   "accuracy": 0.71875,
+   "words": 25.09375,
+   "tokens": 42.03125,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 31,
+   "reward": 0.6875,
+   "accuracy": 0.6875,
+   "words": 27.1875,
+   "tokens": 42.6875,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 32,
+   "reward": 0.53125,
+   "accuracy": 0.53125,
+   "words": 26.0625,
+   "tokens": 41.25,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 33,
+   "reward": 0.625,
+   "accuracy": 0.625,
+   "words": 31.3125,
+   "tokens": 50.46875,
+   "zero_adv_groups": 0.125
+  },
+  {
+   "step": 34,
+   "reward": 0.6875,
+   "accuracy": 0.6875,
+   "words": 26.78125,
+   "tokens": 43.1875,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 35,
+   "reward": 0.53125,
+   "accuracy": 0.53125,
+   "words": 27.625,
+   "tokens": 46.0625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 36,
+   "reward": 0.78125,
+   "accuracy": 0.78125,
+   "words": 31.34375,
+   "tokens": 49.375,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 37,
+   "reward": 0.625,
+   "accuracy": 0.625,
+   "words": 24.96875,
+   "tokens": 40.90625,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 38,
+   "reward": 0.78125,
+   "accuracy": 0.78125,
+   "words": 29.9375,
+   "tokens": 47.625,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 39,
+   "reward": 0.65625,
+   "accuracy": 0.65625,
+   "words": 25.875,
+   "tokens": 41.5,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 40,
+   "reward": 0.6875,
+   "accuracy": 0.6875,
+   "words": 31.34375,
+   "tokens": 50.875,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 41,
+   "reward": 0.75,
+   "accuracy": 0.75,
+   "words": 23.25,
+   "tokens": 39.0625,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 42,
+   "reward": 0.78125,
+   "accuracy": 0.78125,
+   "words": 35.53125,
+   "tokens": 57.03125,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 43,
+   "reward": 0.8125,
+   "accuracy": 0.8125,
+   "words": 28.9375,
+   "tokens": 46.125,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 44,
+   "reward": 0.71875,
+   "accuracy": 0.71875,
+   "words": 22.28125,
+   "tokens": 37.03125,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 45,
+   "reward": 0.53125,
+   "accuracy": 0.53125,
+   "words": 25.3125,
+   "tokens": 42.53125,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 46,
+   "reward": 0.75,
+   "accuracy": 0.75,
+   "words": 35.0625,
+   "tokens": 55.4375,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 47,
+   "reward": 1.0,
+   "accuracy": 1.0,
+   "words": 29.40625,
+   "tokens": 48.3125,
+   "zero_adv_groups": 1.0
+  },
+  {
+   "step": 48,
+   "reward": 0.65625,
+   "accuracy": 0.65625,
+   "words": 24.5625,
+   "tokens": 40.75,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 49,
+   "reward": 0.90625,
+   "accuracy": 0.90625,
+   "words": 32.46875,
+   "tokens": 51.46875,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 50,
+   "reward": 0.78125,
+   "accuracy": 0.78125,
+   "words": 27.1875,
+   "tokens": 45.375,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 51,
+   "reward": 0.78125,
+   "accuracy": 0.78125,
+   "words": 27.59375,
+   "tokens": 46.0,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 52,
+   "reward": 0.78125,
+   "accuracy": 0.78125,
+   "words": 24.8125,
+   "tokens": 40.4375,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 53,
+   "reward": 0.5625,
+   "accuracy": 0.5625,
+   "words": 24.6875,
+   "tokens": 40.28125,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 54,
+   "reward": 0.78125,
+   "accuracy": 0.78125,
+   "words": 24.28125,
+   "tokens": 39.71875,
+   "zero_adv_groups": 0.625
+  },
+  {
+   "step": 55,
+   "reward": 0.75,
+   "accuracy": 0.75,
+   "words": 25.1875,
+   "tokens": 41.96875,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 56,
+   "reward": 0.9375,
+   "accuracy": 0.9375,
+   "words": 28.09375,
+   "tokens": 45.84375,
+   "zero_adv_groups": 0.75
+  },
+  {
+   "step": 57,
+   "reward": 0.65625,
+   "accuracy": 0.65625,
+   "words": 30.3125,
+   "tokens": 50.3125,
+   "zero_adv_groups": 0.25
+  },
+  {
+   "step": 58,
+   "reward": 0.8125,
+   "accuracy": 0.8125,
+   "words": 30.71875,
+   "tokens": 48.40625,
+   "zero_adv_groups": 0.375
+  },
+  {
+   "step": 59,
+   "reward": 0.75,
+   "accuracy": 0.75,
+   "words": 37.4375,
+   "tokens": 59.84375,
+   "zero_adv_groups": 0.5
+  },
+  {
+   "step": 60,
+   "reward": 0.84375,
+   "accuracy": 0.84375,
+   "words": 23.53125,
+   "tokens": 40.25,
+   "zero_adv_groups": 0.625
+  }
+ ],
+ "budgets_start": {
+  "16": 0.015625,
+  "32": 0.125,
+  "64": 0.15625,
+  "128": 0.15625,
+  "256": 0.15625
+ },
+ "budgets": {
+  "16": 0.015625,
+  "32": 0.21875,
+  "64": 0.796875,
+  "128": 0.796875,
+  "256": 0.796875
+ },
+ "seconds": 19934
+}

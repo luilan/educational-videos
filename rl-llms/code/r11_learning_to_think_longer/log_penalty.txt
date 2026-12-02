@@ -1,0 +1,7 @@
+[penalty] step 0 {'step': 0, 'accuracy': 0.15625, 'words': 14.453125, 'tokens': 21.671875, 'examples': ['Omar now has 35 apples.', 'Raj read a total of 57 pages over the two days.', 'There are now 33 - 2 + 11 = 42 people on the bus after the stops.', 'Lena adds 2 boxes containing 11 books each to the shelf, resulting in a total of 2 * 11 = 22 books on the shelf.']}
+[penalty] step 10: acc 0.16 words 15 tokens 23 (3178s) 'Omar ends up with 36 apples after buying the additional bags.'
+[penalty] step 20: acc 0.20 words 16 tokens 25 (6184s) 'Omar ends up with 36 apples after buying the additional bags.'
+[penalty] step 30: acc 0.25 words 10 tokens 17 (7487s) 'Omar ends up with 36 apples.'
+[penalty] step 40: acc 0.34 words 13 tokens 22 (9394s) 'Omar ends up with 36 apples.'
+[penalty] step 50: acc 0.53 words 14 tokens 26 (11398s) 'Omar ends up with 35 apples.'
+[penalty] step 60: acc 0.69 words 13 tokens 27 (12235s) 'After purchasing the bags, Omar has 25 + (4*7) = 25+28=53 apples.'

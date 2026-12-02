@@ -1,0 +1,7 @@
+[plain] step 0 {'step': 0, 'accuracy': 0.15625, 'words': 14.453125, 'tokens': 21.671875, 'examples': ['Omar now has 35 apples.', 'Raj read a total of 57 pages over the two days.', 'There are now 33 - 2 + 11 = 42 people on the bus after the stops.', 'Lena adds 2 boxes containing 11 books each to the shelf, resulting in a total of 2 * 11 = 22 books on the shelf.']}
+[plain] step 10: acc 0.52 words 27 tokens 40 (2855s) 'Omar initially had 25 apples and bought 4 more bags of apples with each bag containing 7 apples, so he ended up with \\(2'
+[plain] step 20: acc 0.72 words 28 tokens 44 (6254s) 'Omar initially had 25 apples and bought 4 more bags of apples, so he ended up with \\(25 + (4 \\times 7) = 35\\) apples.'
+[plain] step 30: acc 0.78 words 30 tokens 48 (11161s) 'Omar initially had 25 apples and bought 4 more bags of apples, making it 4 * 7 = 28 apples. So he currently has 25 + 28 '
+[plain] step 40: acc 0.83 words 29 tokens 47 (12971s) 'Omar initially had 25 apples and bought 4 more bags of apples with 7 apples each, making it 4 * 7 = 28 apples. So, he cu'
+[plain] step 50: acc 0.80 words 27 tokens 44 (15112s) 'Omar initially had 25 apples and bought 4 * 7 = 28 more apples. So he currently has 25 + 28 = 53 apples.'
+[plain] step 60: acc 0.80 words 28 tokens 45 (18424s) 'Omar initially had 25 apples and bought 4 * 7 = 28 more apples. So he currently owns 25 + 28 = 53 apples.'
