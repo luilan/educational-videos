@@ -1,0 +1,81 @@
+feature 748 (freq 0.0123): The word "at" beginning the phrase "at the end/same level" (temporal or positional "at the")
+feature 3175 (freq 0.0068): Word "tuning" in "fine-tuning" (ML training method), especially after "fine-"
+feature 350 (freq 0.0034): Verb "end" completing "mark where segments start and end"; also scattered numeric/technical noise
+feature 1429 (freq 0.0022): Noun or modifier right before a key concept term in ML/technical explanations (e.g., "Chinese", "transformer paper")
+feature 659 (freq 0.0058): The word "what" introducing a relative/free-relative clause as object ("what came before", "what the score cannot see")
+feature 2756 (freq 0.0023): Numeric scores/percentages and statistical result figures in evaluation or scoring descriptions
+feature 2503 (freq 0.0090): Multiplication sign "×" between dimensions or counts (e.g., 3 × 32, n × m)
+feature 2631 (freq 0.0099): The word "is" after pronoun "it" starting a sentence describing a subject's property
+feature 3635 (freq 0.0058): "how" introducing a degree/extent clause after "says/sets/compute" (how far, how much, how short)
+feature 2104 (freq 0.0056): Noun/adjective in a sentence about cost or quality (price, discount, weather, boilerplate), weakly activating
+feature 1164 (freq 0.0032): Word "only"/"for" prepositions in explanations of how models handle restricted queries or partial info (weak, sporadic)
+feature 510 (freq 0.0092): The word "tool(s)" in LLM agent/function-calling contexts, especially as a noun for callable tools
+feature 2714 (freq 0.0089): Subject noun/pronoun starting a sentence in explanatory prose about ML models (e.g., "Nobody", "A person", "With a diagnosis")
+feature 150 (freq 0.0082): "time" ending phrases expressing frequency/probability, like "X% of the time" or "every time"
+feature 2164 (freq 0.0093): "that" after "tells the model" in "Nobody tells the model that..."; weak on "certain"
+feature 2398 (freq 0.0021): Start of "NumPy" in explanations of numeric/ML code; fires on "Num" token
+feature 3391 (freq 0.0110): Final word of a clause describing what the model/mechanism does (it, out, so, A)
+feature 11 (freq 0.0073): Words completing comparative/dependency phrases like "depends on", "relative to", "unrelated", "differ" in ML scoring explanations
+feature 3874 (freq 0.0115): Adjectives/nouns describing spatial extent or capacity, like "wider area", "hardware", "ceiling" in technical explanations
+feature 2478 (freq 0.0084): Word "enough" in "wide enough to tell..." sufficiency phrase, predicting "to"; also weak on completion/leftover words
+feature 1491 (freq 0.0194): Numeric digits in ML model descriptions, especially counts of channels, grid sizes, layers, or items
+feature 4022 (freq 0.0108): "Then" starting a sentence, introducing the next step in a sequence or loop
+feature 1269 (freq 0.0035): Quantity nouns ("amount", "number") that follow a determiner/adjective, predicting an "of" or measured quantity
+feature 3301 (freq 0.0074): The "Net" token in "U-Net" (neural network architecture names), strongest there; weaker on related ML terms
+feature 564 (freq 0.0176): First word of a spelled-out number (tens or decimal digit) in spoken-style numeric results, e.g. "seventy", "seven"
+feature 1765 (freq 0.0110): Magnitude word "million"/"billion" after a number, especially quantifying model parameters or dataset size
+feature 164 (freq 0.0136): Abstract nouns like "idea"/"objective" introducing a key concept in explanatory ML prose
+feature 118 (freq 0.0153): Speech verbs (said/says/say) introducing what a model or program outputs or reports
+feature 135 (freq 0.0061): Sentence-ending periods or question marks in terse explanatory technical prose, just before the next sentence starts
+feature 3624 (freq 0.0495): The word "the" right after a preposition/verb, predicting a noun in ML explanations (e.g., "added back to the", "compared with the")
+feature 3028 (freq 0.0098): The word "embedding" (or embed) in machine-learning contexts, esp. token/position embedding matrices
+feature 49 (freq 0.0131): Verbs describing pruning/discarding candidate tokens in sampling (cuts, cut, pick, Cutting)
+feature 2117 (freq 0.0088): Explanatory ML/tech prose: "between" ranges and "skip connections" in simple definitions
+feature 3827 (freq 0.0020): Key noun/phrase in technical explanation of algorithm steps, schedules, or ordering constraints (e.g., "guesses", "schedule")
+feature 1201 (freq 0.0039): Middle tokens of hyphenated/compound terms: "-to-noise", "max_new", "KL leash" (technical jargon fragments)
+feature 2342 (freq 0.0366): Noun right after "clean"/adjective in ML explanations, the key object being described (data, text, picture, number)
+feature 4046 (freq 0.0351): Size adjectives (smaller/big/up) in contrasting explanatory comparisons of magnitude or direction effects
+feature 152 (freq 0.0268): Quantity/comparison words after noun phrases in ML explanations (MLP token, "eight times smaller", numbers)
+feature 2948 (freq 0.0115): Word "to"/"up" completing "jump straight to" or "Next up" — anticipating a colon or next target
+feature 1232 (freq 0.0112): Final word "mat" in the example sentence "the cat sat on the mat"; also "latents" weakly
+feature 748: label r=0.79 control r=0.19 (117s, $0.26)
+feature 3175: label r=0.52 control r=-0.03 (125s, $0.27)
+feature 350: label r=-0.01 control r=-0.03 (133s, $0.29)
+feature 1429: label r=0.70 control r=-0.02 (141s, $0.31)
+feature 659: label r=0.98 control r=-0.04 (149s, $0.33)
+feature 2756: label r=0.36 control r=-0.02 (156s, $0.35)
+feature 2503: label r=0.98 control r=-0.07 (164s, $0.37)
+feature 2631: label r=0.95 control r=-0.01 (172s, $0.39)
+feature 3635: label r=0.72 control r=-0.03 (180s, $0.41)
+feature 2104: label r=0.47 control r=0.00 (188s, $0.42)
+feature 1164: label r=0.04 control r=0.00 (197s, $0.44)
+feature 510: label r=0.75 control r=-0.02 (205s, $0.46)
+feature 2714: label r=0.50 control r=0.00 (212s, $0.48)
+feature 150: label r=0.79 control r=0.00 (220s, $0.50)
+feature 2164: label r=0.17 control r=0.34 (228s, $0.52)
+feature 2398: label r=0.00 control r=0.00 (236s, $0.54)
+feature 3391: label r=0.32 control r=0.00 (243s, $0.56)
+feature 11: label r=0.79 control r=-0.05 (251s, $0.57)
+feature 3874: label r=0.78 control r=-0.05 (259s, $0.59)
+feature 2478: label r=0.65 control r=0.03 (267s, $0.61)
+feature 1491: label r=0.67 control r=-0.05 (275s, $0.63)
+feature 4022: label r=0.77 control r=-0.04 (283s, $0.65)
+feature 1269: label r=0.95 control r=0.39 (291s, $0.67)
+feature 3301: label r=0.60 control r=0.00 (298s, $0.69)
+feature 564: label r=0.27 control r=-0.04 (308s, $0.71)
+feature 1765: label r=0.93 control r=-0.06 (316s, $0.73)
+feature 164: label r=0.90 control r=-0.02 (324s, $0.74)
+feature 118: label r=0.35 control r=-0.02 (331s, $0.76)
+feature 135: label r=-0.03 control r=-0.09 (339s, $0.78)
+feature 3624: label r=0.84 control r=-0.05 (346s, $0.80)
+feature 3028: label r=0.97 control r=-0.01 (355s, $0.82)
+feature 49: label r=0.96 control r=-0.02 (363s, $0.84)
+feature 2117: label r=0.76 control r=-0.04 (370s, $0.86)
+feature 3827: label r=0.28 control r=-0.01 (379s, $0.88)
+feature 1201: label r=0.71 control r=0.19 (387s, $0.89)
+feature 2342: label r=0.29 control r=-0.02 (395s, $0.91)
+feature 4046: label r=-0.03 control r=0.00 (402s, $0.93)
+feature 152: label r=0.34 control r=0.12 (411s, $0.95)
+feature 2948: label r=0.09 control r=-0.06 (419s, $0.97)
+feature 1232: label r=0.27 control r=-0.04 (426s, $0.99)
+{"mean_label_correlation": 0.5539607104379684, "mean_control_correlation": 0.007833261019550264, "labels_above_0.5": 24, "labels_below_0.2": 7}
