@@ -1,0 +1,6 @@
+retrieve 3
+retrieve 3 {"first": {"n": 9, "accuracy": 0.1111111111111111}, "retention": {"n": 146, "accuracy": 0.9041095890410958}, "adaptation": {"n": 36, "accuracy": 0.3888888888888889}, "transfer": {"n": 49, "accuracy": 0.08163265306122448}} 0.629 hit 0.77 stale(adapt) 0.94
+retrieve 8
+retrieve 8 {"first": {"n": 9, "accuracy": 0.2222222222222222}, "retention": {"n": 146, "accuracy": 0.7808219178082192}, "adaptation": {"n": 36, "accuracy": 0.3055555555555556}, "transfer": {"n": 49, "accuracy": 0.10204081632653061}} 0.55 hit 0.86 stale(adapt) 1.0
+retrieve 3 + recency
+retrieve 3 + recency {"first": {"n": 9, "accuracy": 0.3333333333333333}, "retention": {"n": 146, "accuracy": 0.773972602739726}, "adaptation": {"n": 36, "accuracy": 0.5833333333333334}, "transfer": {"n": 49, "accuracy": 0.04081632653061224}} 0.579 hit 0.87 stale(adapt) 0.17
