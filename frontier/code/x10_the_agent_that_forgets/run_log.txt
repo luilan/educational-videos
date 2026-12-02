@@ -1,0 +1,10 @@
+none
+none {"first": {"n": 9, "accuracy": 0.1111111111111111}, "retention": {"n": 146, "accuracy": 0.1095890410958904}, "adaptation": {"n": 36, "accuracy": 0.0}, "transfer": {"n": 49, "accuracy": 0.0}} 0.071
+window 5
+window 5 {"first": {"n": 9, "accuracy": 0.2222222222222222}, "retention": {"n": 146, "accuracy": 0.273972602739726}, "adaptation": {"n": 36, "accuracy": 0.2777777777777778}, "transfer": {"n": 49, "accuracy": 0.04081632653061224}} 0.225
+window 20
+window 20 {"first": {"n": 9, "accuracy": 0.2222222222222222}, "retention": {"n": 146, "accuracy": 0.23972602739726026}, "adaptation": {"n": 36, "accuracy": 0.25}, "transfer": {"n": 49, "accuracy": 0.061224489795918366}} 0.204
+full (1,500-token cap)
+full (1,500-token cap) {"first": {"n": 9, "accuracy": 0.2222222222222222}, "retention": {"n": 146, "accuracy": 0.3493150684931507}, "adaptation": {"n": 36, "accuracy": 0.25}, "transfer": {"n": 49, "accuracy": 0.08163265306122448}} 0.275
+oracle
+oracle {"first": {"n": 9, "accuracy": 0.8888888888888888}, "retention": {"n": 146, "accuracy": 0.910958904109589}, "adaptation": {"n": 36, "accuracy": 1.0}, "transfer": {"n": 49, "accuracy": 0.061224489795918366}} 0.75
