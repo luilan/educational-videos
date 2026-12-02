@@ -1,0 +1,13 @@
+  tuned lens step 0: mean KL 12.718
+  tuned lens step 50: mean KL 3.341
+  tuned lens step 100: mean KL 3.591
+  tuned lens step 150: mean KL 1.946
+  tuned lens step 200: mean KL 3.243
+  tuned lens step 250: mean KL 1.929
+tuned lens trained (3031s); held-out KL logit/tuned at layer 6: 12.03 / 2.80
+capitals right at the end 30 / 30 | first layer where half the prompts have the answer on top: {'logit': 24, 'tuned': 24}
+  median rank logit: [3005, 50186, 77574, 46423, 43232, 37253, 10506, 3044, 4247, 521, 157, 6, 0]
+  median rank tuned: [8141, 550, 484, 887, 392, 142, 61, 35, 71, 16, 14, 12, 0]
+arithmetic right at the end 23 / 24 | first layer where half the prompts have the answer on top: {'logit': 21, 'tuned': 21}
+  median rank logit: [23, 131886, 74727, 100402, 97140, 90438, 132773, 134676, 61424, 117, 3, 0, 0]
+  median rank tuned: [7, 5, 4, 6, 3, 5, 10, 5, 5, 4, 3, 0, 0]
