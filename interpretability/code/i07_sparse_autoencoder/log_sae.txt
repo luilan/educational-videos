@@ -1,0 +1,15 @@
+activations: train 143877 tokens, held-out 15777, scale 1.990 (901s)
+held-out next-token loss: original 4.086, layer 12 replaced by its mean 7.953
+  λ=1.0 step 0: mse 2427.8 L0 2050.0 (1083s)
+  λ=1.0 step 1000: mse 112.6 L0 454.9 (1307s)
+  λ=1.0 step 2000: mse 98.7 L0 321.4 (1532s)
+{"lambda": 1.0, "variance_explained": 0.8341822624206543, "L0": 251.19248962402344, "dead": 0, "ce_sae": 4.026588789567587, "loss_recovered": 1.0154436536316995}
+  λ=3.0 step 0: mse 2432.8 L0 2049.8 (1850s)
+  λ=3.0 step 1000: mse 248.0 L0 70.3 (2075s)
+  λ=3.0 step 2000: mse 195.5 L0 43.5 (2302s)
+{"lambda": 3.0, "variance_explained": 0.7028326988220215, "L0": 35.91506576538086, "dead": 4, "ce_sae": 4.134410729281023, "loss_recovered": 0.9875595493445172}
+  λ=8.0 step 0: mse 2455.1 L0 2048.6 (2622s)
+  λ=8.0 step 1000: mse 420.3 L0 6.2 (2850s)
+  λ=8.0 step 2000: mse 383.6 L0 4.7 (3081s)
+{"lambda": 8.0, "variance_explained": 0.39396703243255615, "L0": 4.604804515838623, "dead": 1879, "ce_sae": 5.2970043795790485, "loss_recovered": 0.6868982676546798}
+saved 4092 live features (3407s)
