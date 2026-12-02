@@ -1,0 +1,108 @@
+{
+ "train": 7100,
+ "test": 1000,
+ "majority": {
+  "carry": 0.5540000200271606,
+  "first digit": 0.6069999933242798,
+  "a units": 0.11400000005960464,
+  "control (random carry)": 0.5460000038146973
+ },
+ "probes": {
+  "linear|carry|resid.0": {
+   "train": 0.549436628818512,
+   "test": 0.5540000200271606
+  },
+  "linear|carry|resid.1": {
+   "train": 0.999436616897583,
+   "test": 1.0
+  },
+  "linear|carry|resid.2": {
+   "train": 0.9987323880195618,
+   "test": 0.9990000128746033
+  },
+  "linear|first digit|resid.0": {
+   "train": 0.5990141034126282,
+   "test": 0.6069999933242798
+  },
+  "linear|first digit|resid.1": {
+   "train": 0.9377464652061462,
+   "test": 0.9350000023841858
+  },
+  "linear|first digit|resid.2": {
+   "train": 1.0,
+   "test": 1.0
+  },
+  "linear|a units|resid.0": {
+   "train": 0.10281690210103989,
+   "test": 0.07999999821186066
+  },
+  "linear|a units|resid.1": {
+   "train": 0.9415493011474609,
+   "test": 0.9229999780654907
+  },
+  "linear|a units|resid.2": {
+   "train": 0.8016901612281799,
+   "test": 0.7860000133514404
+  },
+  "linear|control (random carry)|resid.0": {
+   "train": 0.550563395023346,
+   "test": 0.5460000038146973
+  },
+  "linear|control (random carry)|resid.1": {
+   "train": 0.652816891670227,
+   "test": 0.6729999780654907
+  },
+  "linear|control (random carry)|resid.2": {
+   "train": 0.6750704050064087,
+   "test": 0.7020000219345093
+  },
+  "mlp|carry|resid.0": {
+   "train": 0.549436628818512,
+   "test": 0.5540000200271606
+  },
+  "mlp|carry|resid.1": {
+   "train": 1.0,
+   "test": 1.0
+  },
+  "mlp|carry|resid.2": {
+   "train": 1.0,
+   "test": 1.0
+  },
+  "mlp|first digit|resid.0": {
+   "train": 0.5990141034126282,
+   "test": 0.6069999933242798
+  },
+  "mlp|first digit|resid.1": {
+   "train": 1.0,
+   "test": 0.9990000128746033
+  },
+  "mlp|first digit|resid.2": {
+   "train": 1.0,
+   "test": 1.0
+  },
+  "mlp|a units|resid.0": {
+   "train": 0.10281690210103989,
+   "test": 0.07999999821186066
+  },
+  "mlp|a units|resid.1": {
+   "train": 1.0,
+   "test": 0.9990000128746033
+  },
+  "mlp|a units|resid.2": {
+   "train": 1.0,
+   "test": 0.9919999837875366
+  },
+  "mlp|control (random carry)|resid.0": {
+   "train": 0.550563395023346,
+   "test": 0.5460000038146973
+  },
+  "mlp|control (random carry)|resid.1": {
+   "train": 0.9952112436294556,
+   "test": 0.9850000143051147
+  },
+  "mlp|control (random carry)|resid.2": {
+   "train": 0.8452112674713135,
+   "test": 0.7879999876022339
+  }
+ }
+}
