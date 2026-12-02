@@ -1,0 +1,31 @@
+23 pairs; tokens ['The', ' capital', ' of', ' France', ' is']; country at position 3 (26s)
+  The capital of France is / The capital of Germany is: LD clean 7.08 corrupt -5.26 (158s)
+  The capital of Germany is / The capital of Italy is: LD clean 1.01 corrupt -6.44 (274s)
+  The capital of Italy is / The capital of Spain is: LD clean 6.80 corrupt -1.80 (418s)
+  The capital of Spain is / The capital of Japan is: LD clean 1.80 corrupt -11.41 (532s)
+  The capital of China is / The capital of Russia is: LD clean 0.88 corrupt -0.24 (676s)
+  The capital of Russia is / The capital of Egypt is: LD clean 13.56 corrupt -1.48 (789s)
+  The capital of Egypt is / The capital of Canada is: LD clean 0.18 corrupt -11.45 (935s)
+  The capital of Portugal is / The capital of Sweden is: LD clean 9.13 corrupt -0.48 (1047s)
+  The capital of Sweden is / The capital of Norway is: LD clean 0.48 corrupt -5.69 (1188s)
+  The capital of Poland is / The capital of Austria is: LD clean 6.99 corrupt -1.11 (1300s)
+  The capital of Austria is / The capital of Ireland is: LD clean 0.74 corrupt -12.07 (1467s)
+  The capital of Ireland is / The capital of Peru is: LD clean 0.32 corrupt -2.53 (1607s)
+  The capital of Peru is / The capital of Turkey is: LD clean 14.75 corrupt -0.09 (1759s)
+  The capital of Turkey is / The capital of Cuba is: LD clean 14.74 corrupt -14.95 (1874s)
+  The capital of Cuba is / The capital of Hungary is: LD clean 12.53 corrupt -13.13 (2019s)
+  The capital of Hungary is / The capital of Denmark is: LD clean 0.37 corrupt -11.02 (2141s)
+  The capital of Denmark is / The capital of Belgium is: LD clean 0.48 corrupt -0.60 (2274s)
+  The capital of Belgium is / The capital of India is: LD clean 0.60 corrupt -1.56 (2408s)
+  The capital of India is / The capital of Kenya is: LD clean 8.52 corrupt -1.63 (2536s)
+  The capital of Kenya is / The capital of Finland is: LD clean 1.63 corrupt -10.00 (2673s)
+  The capital of Finland is / The capital of Chile is: LD clean 9.82 corrupt -0.56 (2797s)
+  The capital of Chile is / The capital of Mexico is: LD clean 0.56 corrupt -7.57 (2932s)
+  The capital of Iraq is / The capital of France is: LD clean 9.94 corrupt -1.94 (3048s)
+pos 0 'The': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+pos 1 ' capital': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+pos 2 ' of': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+pos 3 ' France': [1.0, 1.01, 1.04, 1.02, 0.97, 0.95, 0.87, 0.75, 0.0]
+pos 4 ' is': [0.0, -0.03, -0.05, -0.03, 0.03, 0.04, 0.15, 0.3, 1.0]
+mlp at country: [1.01, 0.04, 0.03, 0.11, 0.3, 0.11, 0.0, -0.03, 0.02, 0.05, 0.01, 0.01, 0.02, 0.01, 0.02, 0.01, 0.19, 0.0, 0.02, 0.03, 0.03, 0.0, 0.0, 0.0]
+attn at last: [-0.02, -0.01, -0.0, 0.0, -0.05, 0.01, -0.0, -0.0, -0.02, 0.02, 0.06, 0.01, 0.0, 0.01, 0.01, 0.02, 0.0, 0.09, 0.01, -0.0, 0.12, 0.75, 0.01, -0.0]
