@@ -1,0 +1,629 @@
+{
+ "archive": [
+  {
+   "name": "no memory",
+   "idea": "seed design",
+   "code": "class Memory:\n    def recall(self, task):\n        return []\n    def store(self, task):\n        pass\n",
+   "round": 0,
+   "practice": {
+    "overall": 0.18333333333333332,
+    "score": {
+     "first": 0.222,
+     "retention": 0.248,
+     "adaptation": 0.069,
+     "transfer": 0.022
+    },
+    "mean_context_tokens": 44,
+    "answer_in_recall": 0.0,
+    "seconds": 110,
+    "failures": [
+     {
+      "question": "How many crints is 2 blens?",
+      "kind": "retention",
+      "answer": 8,
+      "reply": "4",
+      "recalled": []
+     },
+     {
+      "question": "How many glorbs is 9 glorps?",
+      "kind": "retention",
+      "answer": 27,
+      "reply": "9",
+      "recalled": []
+     },
+     {
+      "question": "How many blems is 4 glorps?",
+      "kind": "transfer",
+      "answer": 72,
+      "reply": "8",
+      "recalled": []
+     },
+     {
+      "question": "How many crints is 2 blens?",
+      "kind": "retention",
+      "answer": 8,
+      "reply": "4",
+      "recalled": []
+     },
+     {
+      "question": "How many dovels is 8 crinths?",
+      "kind": "retention",
+      "answer": 40,
+      "reply": "4",
+      "recalled": []
+     },
+     {
+      "question": "How many glorbs is 8 glorps?",
+      "kind": "retention",
+      "answer": 24,
+      "reply": "16",
+      "recalled": []
+     }
+    ]
+   }
+  },
+  {
+   "name": "last 5 lessons",
+   "idea": "seed design",
+   "code": "class Memory:\n    def __init__(self):\n        self.lines = []\n    def recall(self, task):\n        return self.lines[-5:]\n    def store(self, task):\n        self.lines.append(task[\"feedback\"])\n",
+   "round": 0,
+   "practice": {
+    "overall": 0.2125,
+    "score": {
+     "first": 0.222,
+     "retention": 0.268,
+     "adaptation": 0.207,
+     "transfer": 0.022
+    },
+    "mean_context_tokens": 203,
+    "answer_in_recall": 0.229,
+    "seconds": 177,
+    "failures": [
+     {
+      "question": "How many crinths is 6 crints?",
+      "kind": "retention",
+      "answer": 12,
+      "reply": "32",
+      "recalled": [
+       "How many crinths is 4 crints? The answer was 8, because 1 crint = 2 crinths.",
+       "How many dovets is 2 dovels? The answer was 10, because 1 dovel = 5 dovets.",
+       "How many crints is 3 blens? The answer was 12, because 1 blen = 4 crints.",
+       "How many crints is 2 blens? The answer was 8, because 1 blen = 4 crints.",
+       "How many glorbs is 2 glorps? The answer was 6, because 1 glorp = 3 glorbs."
+      ]
+     },
+     {
+      "question": "How many glorbs is 9 glorps?",
+      "kind": "retention",
+      "answer": 27,
+      "reply": "18",
+      "recalled": [
+       "How many farms is 2 farns? The answer was 10, because 1 farn = 5 farms.",
+       "How many dovels is 8 crinths? The answer was 40, because 1 crinth = 5 dovels.",
+       "How many blens is 9 blems? The answer was 18, because 1 blem = 2 blens.",
+       "How many dovets is 3 dovels? The answer was 15, because 1 dovel = 5 dovets.",
+       "How many crinths is 3 crints? The answer was 6, because 1 crint = 2 crinths."
+      ]
+     },
+     {
+      "question": "How many farns is 4 dovels?",
+      "kind": "transfer",
+      "answer": 100,
+      "reply": "20",
+      "recalled": [
+       "How many glorbs is 5 glorps? The answer was 15, because 1 glorp = 3 glorbs.",
+       "How many farms is 3 dovets? The answer was 75, because 1 dovet = 5 farns and 1 farn = 5 farms.",
+       "How many dovets is 7 dovels? The answer was 35, because 1 dovel = 5 dovets.",
+       "How many blems is 6 glorbs? The answer was 36, because 1 glorb = 6 blems.",
+       "How many glorbs is 4 glorps? The answer was 12, because 1 glorp = 3 glorbs."
+      ]
+     },
+     {
+      "question": "How many glorbs is 8 glorps?",
+      "kind": "retention",
+      "answer": 24,
+      "reply": "64",
+      "recalled": [
+       "How many farns is 7 dovets? The answer was 35, because 1 dovet = 5 farns.",
+       "How many blens is 7 glorbs? The answer was 84, because 1 glorb = 6 blems and 1 blem = 2 blens.",
+       "How many crinths is 6 crints? The answer was 12, because 1 crint = 2 crinths.",
+       "How many farns is 3 dovels? The answer was 75, because 1 dovel = 5 dovets and 1 dovet = 5 farns.",
+       "How many crinths is 2 blens? The answer was 16, because 1 blen = 4 crints and 1 crint = 2 crinths."
+      ]
+     },
+     {
+      "question": "How many dovels is 8 crinths?",
+      "kind": "retention",
+      "answer": 40,
+      "reply": "8",
+      "recalled": [
+       "How many farns is 2 dovets? The answer was 10, because 1 dovet = 5 farns.",
+       "How many farns is 6 dovets? The answer was 30, because 1 dovet = 5 farns.",
+       "How many farns is 4 dovets? The answer was 20, because 1 dovet = 5 farns.",
+       "How many dovels is 9 crinths? The answer was 45, because 1 crinth = 5 dovels.",
+       "How many farns is 8 dovets? The answer was 40, because 1 dovet = 5 farns."
+      ]
+     },
+     {
+      "question": "How many glorbs is 8 glorps?",
+      "kind": "retention",
+      "answer": 24,
+      "reply": "40",
+      "recalled": [
+       "How many farns is 3 dovels? The answer was 75, because 1 dovel = 5 dovets and 1 dovet = 5 farns.",
+       "How many dovets is 6 dovels? The answer was 30, because 1 dovel = 5 dovets.",
+       "How many crints is 9 blems? The answer was 72, because 1 blem = 2 blens and 1 blen = 4 crints.",
+       "How many dovets is 8 dovels? The answer was 40, because 1 dovel = 5 dovets.",
+       "How many crinths is 4 crints? The answer was 8, because 1 crint = 2 crinths."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "same words",
+   "idea": "seed design",
+   "code": "import re\nclass Memory:\n    \"\"\"Recall the 3 stored lessons sharing the most words with the question (a word-overlap retrieval).\"\"\"\n    def __init__(self):\n        self.lines = []\n    def recall(self, task):\n        q = set(re.findall(r\"[a-z]+\", task[\"question\"].lower()))\n        ranked = sorted(range(len(self.lines)), key=lambda i: -len(q & set(re.findall(r\"[a-z]+\", self.lines[i].lower()))))\n        return [self.lines[i] for i in sorted(ranked[:3])]\n    def store(self, task):\n        self.lines.append(task[\"feedback\"])\n",
+   "round": 0,
+   "practice": {
+    "overall": 0.6541666666666667,
+    "score": {
+     "first": 0.333,
+     "retention": 0.943,
+     "adaptation": 0.0,
+     "transfer": 0.133
+    },
+    "mean_context_tokens": 141,
+    "answer_in_recall": 0.292,
+    "seconds": 153,
+    "failures": [
+     {
+      "question": "How many blems is 2 glorbs?",
+      "kind": "retention",
+      "answer": 12,
+      "reply": "36",
+      "recalled": [
+       "How many blems is 4 glorbs? The answer was 24, because 1 glorb = 6 blems.",
+       "How many blems is 9 glorbs? The answer was 54, because 1 glorb = 6 blems.",
+       "How many blems is 2 glorbs? The answer was 12, because 1 glorb = 6 blems."
+      ]
+     },
+     {
+      "question": "How many crinths is 2 blens?",
+      "kind": "transfer",
+      "answer": 16,
+      "reply": "8",
+      "recalled": [
+       "How many crints is 6 blens? The answer was 24, because 1 blen = 4 crints.",
+       "How many blens is 2 blems? The answer was 4, because 1 blem = 2 blens.",
+       "How many blens is 7 blems? The answer was 14, because 1 blem = 2 blens."
+      ]
+     },
+     {
+      "question": "How many farms is 9 farns?",
+      "kind": "adaptation",
+      "answer": 54,
+      "reply": "45",
+      "recalled": [
+       "How many farms is 4 farns? The answer was 20, because 1 farn = 5 farms.",
+       "How many farms is 5 farns? The answer was 25, because 1 farn = 5 farms.",
+       "How many farms is 8 farns? The answer was 40, because 1 farn = 5 farms."
+      ]
+     },
+     {
+      "question": "How many dovets is 4 crinths?",
+      "kind": "transfer",
+      "answer": 100,
+      "reply": "20",
+      "recalled": [
+       "How many dovets is 6 crinths? The answer was 150, because 1 crinth = 5 dovels and 1 dovel = 5 dovets.",
+       "How many dovets is 8 crinths? The answer was 200, because 1 crinth = 5 dovels and 1 dovel = 5 dovets.",
+       "How many dovets is 8 crinths? The answer was 200, because 1 crinth = 5 dovels and 1 dovel = 5 dovets."
+      ]
+     },
+     {
+      "question": "How many blems is 9 glorbs?",
+      "kind": "adaptation",
+      "answer": 18,
+      "reply": "54",
+      "recalled": [
+       "How many blems is 4 glorbs? The answer was 24, because 1 glorb = 6 blems.",
+       "How many blems is 9 glorbs? The answer was 54, because 1 glorb = 6 blems.",
+       "How many blems is 2 glorbs? The answer was 12, because 1 glorb = 6 blems."
+      ]
+     },
+     {
+      "question": "How many dovets is 6 crinths?",
+      "kind": "transfer",
+      "answer": 150,
+      "reply": "300",
+      "recalled": [
+       "How many dovets is 6 crinths? The answer was 150, because 1 crinth = 5 dovels and 1 dovel = 5 dovets.",
+       "How many dovets is 8 crinths? The answer was 200, because 1 crinth = 5 dovels and 1 dovel = 5 dovets.",
+       "How many dovets is 8 crinths? The answer was 200, because 1 crinth = 5 dovels and 1 dovel = 5 dovets."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "design 1",
+   "idea": "Parse every feedback into a unit-conversion rule table (latest value overwrites, so changed rules adapt at once). On recall, parse the question's units, then find the direct rule or a chain of rules (graph search, reverse edges allowed). Return only the rules needed, the combined rate, and a one-line method hint, so the small model does a single multiply or divide.",
+   "code": "import re\nfrom collections import deque\n\ndef _sing(w):\n    w = w.lower()\n    return w[:-1] if w.endswith(\"s\") and len(w) > 3 else w\n\ndef _fmt(x):\n    if abs(x - round(x)) < 1e-9:\n        return str(int(round(x)))\n    return (\"%.4f\" % x).rstrip(\"0\").rstrip(\".\")\n\nclass Memory:\n    def __init__(self):\n        self.rules = {}      # (a, b) -> rate: 1 a = rate b\n        self.changed = set()\n        self.examples = {}   # (src, dst) -> last feedback line\n\n    def _edges(self):\n        g = {}\n        for (a, b), r in self.rules.items():\n            g.setdefault(a, []).append((b, r, (a, b), False))\n            g.setdefault(b, []).append((a, 1.0 / r, (a, b), True))\n        return g\n\n    def _path(self, src, dst):\n        g = self._edges()\n        if src not in g or dst not in g:\n            return None\n        prev = {src: None}\n        dq = deque([src])\n        while dq:\n            u = dq.popleft()\n            if u == dst:\n                break\n            for v, r, key, rev in g.get(u, []):\n                if v not in prev:\n                    prev[v] = (u, r, key, rev)\n                    dq.append(v)\n        if dst not in prev:\n            return None\n        steps = []\n        cur = dst\n        while prev[cur] is not None:\n            u, r, key, rev = prev[cur]\n            steps.append((u, cur, r, key, rev))\n            cur = u\n        return steps[::-1]\n\n    def recall(self, task):\n        q = task[\"question\"]\n        m = re.search(r\"how many ([a-z]+) (?:is|are|in) ([\\d.]+) ([a-z]+)\", q.lower())\n        if not m:\n            return []\n        dst, src = _sing(m.group(1)), _sing(m.group(3))\n        path = self._path(src, dst)\n        if not path:\n            return [\"Use the rule '1 X = N Y': the number of Ys = the number of Xs times N.\"]\n        lines = []\n        total = 1.0\n        for u, v, r, key, rev in path:\n            a, b = key\n            note = \" (updated rule, use this new value)\" if key in self.changed else \"\"\n            lines.append((\"Rule: 1 %s = %s %ss.\" % (a, _fmt(self.rules[key]), b)) + note)\n            total *= r\n        if len(path) > 1 or path[0][4]:\n            lines.append(\"So 1 %s = %s %ss.\" % (src, _fmt(total), dst))\n        lines.append(\"Method: number of %ss = number of %ss x %s.\" % (dst, src, _fmt(total)))\n        return [l[:200] for l in lines[:8]]\n\n    def store(self, task):\n        fb = task.get(\"feedback\", \"\")\n        for a, n, b in re.findall(r\"1 ([a-zA-Z]+) = ([\\d.]+) ([a-zA-Z]+)\", fb):\n            key = (_sing(a), _sing(b))\n            try:\n                val = float(n)\n            except ValueError:\n                continue\n            if val == 0:\n                continue\n            if key in self.rules and abs(self.rules[key] - val) > 1e-9:\n                self.changed.add(key)\n            self.rules[key] = val\n            rk = (key[1], key[0])\n            if rk in self.rules and key != rk:\n                del self.rules[rk]\n",
+   "round": 1,
+   "meta": {
+    "seconds": 19.9,
+    "cost_usd": 0.092532,
+    "model": "opus"
+   },
+   "practice": {
+    "overall": 0.95,
+    "score": {
+     "first": 0.222,
+     "retention": 1.0,
+     "adaptation": 0.897,
+     "transfer": 0.956
+    },
+    "mean_context_tokens": 86,
+    "answer_in_recall": 0.0,
+    "seconds": 132,
+    "failures": [
+     {
+      "question": "How many blems is 2 glorbs?",
+      "kind": "adaptation",
+      "answer": 4,
+      "reply": "12",
+      "recalled": [
+       "Rule: 1 glorb = 6 blems.",
+       "Method: number of blems = number of glorbs x 6."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "design 2",
+   "idea": "I kept Design 3's rule table: the latest value wins, and a graph search links two rules when a question needs both. I made it sturdier in four ways. The question parser accepts more wordings. When feedback names no rule, the rate is worked out from the stated answer and the question's amount. Rules in reverse are turned into a single 'multiply by N' (or 'divide by N' when that gives an exact number). The last line is a fill-in sum with the actual numbers ('So compute: 2 x 6'), which the agent still has to work out.",
+   "code": "import re\nfrom collections import deque\n\ndef _sing(w):\n    w = w.lower()\n    return w[:-1] if w.endswith(\"s\") and len(w) > 3 else w\n\ndef _fmt(x):\n    if abs(x - round(x)) < 1e-9:\n        return str(int(round(x)))\n    return (\"%.4f\" % x).rstrip(\"0\").rstrip(\".\")\n\n_QPATS = [\n    r\"how many ([a-z]+) (?:is|are|in|make|equals?)\\s+([\\d.]+) ([a-z]+)\",\n    r\"how many ([a-z]+) (?:are )?(?:there )?in ([\\d.]+) ([a-z]+)\",\n    r\"convert ([\\d.]+) ([a-z]+) (?:to|into) ([a-z]+)\",\n    r\"([\\d.]+) ([a-z]+) (?:is|=|equals) how many ([a-z]+)\",\n]\n\ndef _parse_q(q):\n    q = q.lower()\n    for i, p in enumerate(_QPATS):\n        m = re.search(p, q)\n        if m:\n            if i < 2:\n                return _sing(m.group(3)), float(m.group(2)), _sing(m.group(1))\n            return _sing(m.group(2)), float(m.group(1)), _sing(m.group(3))\n    return None\n\nclass Memory:\n    def __init__(self):\n        self.rules = {}\n        self.changed = set()\n\n    def _set(self, key, val):\n        if val <= 0 or key[0] == key[1]:\n            return\n        rk = (key[1], key[0])\n        if rk in self.rules and key not in self.rules:\n            old = 1.0 / self.rules[rk]\n            if abs(old - val) > 1e-9:\n                self.changed.add(key)\n            del self.rules[rk]\n        elif key in self.rules and abs(self.rules[key] - val) > 1e-9:\n            self.changed.add(key)\n        self.rules[key] = val\n\n    def _edges(self):\n        g = {}\n        for (a, b), r in self.rules.items():\n            g.setdefault(a, []).append((b, r, (a, b)))\n            g.setdefault(b, []).append((a, 1.0 / r, (a, b)))\n        return g\n\n    def _path(self, src, dst):\n        g = self._edges()\n        if src not in g or dst not in g:\n            return None\n        prev = {src: None}\n        dq = deque([src])\n        while dq:\n            u = dq.popleft()\n            if u == dst:\n                break\n            for v, r, key in g.get(u, []):\n                if v not in prev:\n                    prev[v] = (u, r, key)\n                    dq.append(v)\n        if dst not in prev:\n            return None\n        steps = []\n        cur = dst\n        while prev[cur] is not None:\n            u, r, key = prev[cur]\n            steps.append((r, key))\n            cur = u\n        return steps[::-1]\n\n    def recall(self, task):\n        p = _parse_q(task[\"question\"])\n        if not p:\n            return [\"Use the rule '1 X = N Y': the number of Ys = the number of Xs times N.\"]\n        src, qty, dst = p\n        path = self._path(src, dst)\n        if not path:\n            return [\"Use the rule '1 X = N Y': the number of Ys = the number of Xs times N.\"]\n        lines = []\n        total = 1.0\n        for r, key in path:\n            a, b = key\n            note = \" (rule was updated; use this new value)\" if key in self.changed else \"\"\n            lines.append(\"Rule: 1 %s = %s %ss.%s\" % (a, _fmt(self.rules[key]), b, note))\n            total *= r\n        if abs(total - round(total)) < 1e-9 or total >= 1:\n            if len(path) > 1 or abs(total - self.rules.get((src, dst), -1)) > 1e-9:\n                lines.append(\"So 1 %s = %s %ss.\" % (src, _fmt(total), dst))\n            lines.append(\"Method: number of %ss = number of %ss x %s.\" % (dst, src, _fmt(total)))\n            lines.append(\"So compute: %s x %s\" % (_fmt(qty), _fmt(total)))\n        else:\n            inv = 1.0 / total\n            lines.append(\"So 1 %s = %s %ss.\" % (dst, _fmt(inv), src))\n            lines.append(\"Method: number of %ss = number of %ss / %s.\" % (dst, src, _fmt(inv)))\n            lines.append(\"So compute: %s / %s\" % (_fmt(qty), _fmt(inv)))\n        return [l[:200] for l in lines[:8]]\n\n    def store(self, task):\n        fb = task.get(\"feedback\", \"\") or \"\"\n        found = re.findall(r\"1 ([a-zA-Z]+) = ([\\d.]+) ([a-zA-Z]+)\", fb)\n        for a, n, b in found:\n            try:\n                val = float(n)\n            except ValueError:\n                continue\n            self._set((_sing(a), _sing(b)), val)\n        if not found:\n            p = _parse_q(task.get(\"question\", \"\"))\n            m = re.search(r\"answer (?:was|is)\\s*([\\d.]+)\", fb.lower())\n            if p and m:\n                src, qty, dst = p\n                try:\n                    ans = float(m.group(1).rstrip(\".\"))\n                except ValueError:\n                    return\n                if qty > 0 and ans > 0:\n                    self._set((src, dst), ans / qty)\n",
+   "round": 2,
+   "meta": {
+    "seconds": 27.4,
+    "cost_usd": 0.0966632,
+    "model": "opus"
+   },
+   "practice": {
+    "overall": 0.9583333333333334,
+    "score": {
+     "first": 0.222,
+     "retention": 1.0,
+     "adaptation": 0.897,
+     "transfer": 1.0
+    },
+    "mean_context_tokens": 95,
+    "answer_in_recall": 0.0,
+    "seconds": 134,
+    "failures": [
+     {
+      "question": "How many blems is 2 glorbs?",
+      "kind": "adaptation",
+      "answer": 4,
+      "reply": "12",
+      "recalled": [
+       "Rule: 1 glorb = 6 blems.",
+       "Method: number of blems = number of glorbs x 6.",
+       "So compute: 2 x 6"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "design 3",
+   "idea": "This keeps Design 4's rule table, where the latest value wins and a graph search chains rules, because it already scores about 1.0 on retention and transfer. The new part is for questions whose rule has never been seen. Instead of a vague hint, it gives the most common rate seen so far as a clearly labelled guess. Questions so far have always gone from the bigger unit to the smaller one, so it also gives a 'qty x k' fill-in sum. That turns a blind guess into a likely one, though the agent still does the multiplying.",
+   "code": "import re\nfrom collections import deque, Counter\n\ndef _sing(w):\n    w = w.lower()\n    return w[:-1] if w.endswith(\"s\") and len(w) > 3 else w\n\ndef _fmt(x):\n    if abs(x - round(x)) < 1e-9:\n        return str(int(round(x)))\n    return (\"%.4f\" % x).rstrip(\"0\").rstrip(\".\")\n\n_QPATS = [\n    r\"how many ([a-z]+) (?:is|are|in|make|equals?)\\s+([\\d.]+) ([a-z]+)\",\n    r\"how many ([a-z]+) (?:are )?(?:there )?in ([\\d.]+) ([a-z]+)\",\n    r\"convert ([\\d.]+) ([a-z]+) (?:to|into) ([a-z]+)\",\n    r\"([\\d.]+) ([a-z]+) (?:is|=|equals) how many ([a-z]+)\",\n]\n\ndef _parse_q(q):\n    q = q.lower()\n    for i, p in enumerate(_QPATS):\n        m = re.search(p, q)\n        if m:\n            try:\n                if i < 2:\n                    return _sing(m.group(3)), float(m.group(2)), _sing(m.group(1))\n                return _sing(m.group(2)), float(m.group(1)), _sing(m.group(3))\n            except ValueError:\n                return None\n    return None\n\nclass Memory:\n    def __init__(self):\n        self.rules = {}\n        self.changed = set()\n        self.rate_counts = Counter()\n\n    def _set(self, key, val):\n        if val <= 0 or key[0] == key[1]:\n            return\n        rk = (key[1], key[0])\n        if rk in self.rules and key not in self.rules:\n            old = 1.0 / self.rules[rk]\n            if abs(old - val) > 1e-9:\n                self.changed.add(key)\n            del self.rules[rk]\n        elif key in self.rules and abs(self.rules[key] - val) > 1e-9:\n            self.changed.add(key)\n        self.rules[key] = val\n        if val >= 1 and abs(val - round(val)) < 1e-9:\n            self.rate_counts[int(round(val))] += 1\n\n    def _edges(self):\n        g = {}\n        for (a, b), r in self.rules.items():\n            g.setdefault(a, []).append((b, r, (a, b)))\n            g.setdefault(b, []).append((a, 1.0 / r, (a, b)))\n        return g\n\n    def _path(self, src, dst):\n        g = self._edges()\n        if src not in g or dst not in g:\n            return None\n        prev = {src: None}\n        dq = deque([src])\n        while dq:\n            u = dq.popleft()\n            if u == dst:\n                break\n            for v, r, key in g.get(u, []):\n                if v not in prev:\n                    prev[v] = (u, r, key)\n                    dq.append(v)\n        if dst not in prev:\n            return None\n        steps = []\n        cur = dst\n        while prev[cur] is not None:\n            u, r, key = prev[cur]\n            steps.append((r, key))\n            cur = u\n        return steps[::-1]\n\n    def _guess(self, src, qty, dst):\n        if self.rate_counts:\n            k = max(self.rate_counts.items(), key=lambda kv: (kv[1], kv[0]))[0]\n        else:\n            k = 3\n        return [\n            \"No rule for %ss and %ss is known yet. Best guess from similar rules: 1 %s = %d %ss.\" % (src, dst, src, k, dst),\n            \"Method: number of %ss = number of %ss x %d.\" % (dst, src, k),\n            \"So compute: %s x %d\" % (_fmt(qty), k),\n        ]\n\n    def recall(self, task):\n        p = _parse_q(task[\"question\"])\n        if not p:\n            return [\"Use the rule '1 X = N Y': the number of Ys = the number of Xs times N.\"]\n        src, qty, dst = p\n        path = self._path(src, dst)\n        if not path:\n            return [l[:200] for l in self._guess(src, qty, dst)]\n        lines = []\n        total = 1.0\n        for r, key in path:\n            a, b = key\n            note = \" (rule was updated; use this new value)\" if key in self.changed else \"\"\n            lines.append(\"Rule: 1 %s = %s %ss.%s\" % (a, _fmt(self.rules[key]), b, note))\n            total *= r\n        if abs(total - round(total)) < 1e-9 or total >= 1:\n            if len(path) > 1 or abs(total - self.rules.get((src, dst), -1)) > 1e-9:\n                lines.append(\"So 1 %s = %s %ss.\" % (src, _fmt(total), dst))\n            lines.append(\"Method: number of %ss = number of %ss x %s.\" % (dst, src, _fmt(total)))\n            lines.append(\"So compute: %s x %s\" % (_fmt(qty), _fmt(total)))\n        else:\n            inv = 1.0 / total\n            lines.append(\"So 1 %s = %s %ss.\" % (dst, _fmt(inv), src))\n            lines.append(\"Method: number of %ss = number of %ss / %s.\" % (dst, src, _fmt(inv)))\n            lines.append(\"So compute: %s / %s\" % (_fmt(qty), _fmt(inv)))\n        return [l[:200] for l in lines[:8]]\n\n    def store(self, task):\n        fb = task.get(\"feedback\", \"\") or \"\"\n        found = re.findall(r\"1 ([a-zA-Z]+) = ([\\d.]+) ([a-zA-Z]+)\", fb)\n        for a, n, b in found:\n            try:\n                val = float(n.rstrip(\".\"))\n            except ValueError:\n                continue\n            self._set((_sing(a), _sing(b)), val)\n        if not found:\n            p = _parse_q(task.get(\"question\", \"\"))\n            m = re.search(r\"answer (?:was|is)\\s*([\\d.]+)\", fb.lower())\n            if p and m:\n                src, qty, dst = p\n                try:\n                    ans = float(m.group(1).rstrip(\".\"))\n                except ValueError:\n                    return\n                if qty > 0 and ans > 0:\n                    self._set((src, dst), ans / qty)\n",
+   "round": 3,
+   "meta": {
+    "seconds": 27.5,
+    "cost_usd": 0.1179752,
+    "model": "opus"
+   },
+   "practice": {
+    "overall": 0.9541666666666667,
+    "score": {
+     "first": 0.111,
+     "retention": 1.0,
+     "adaptation": 0.897,
+     "transfer": 1.0
+    },
+    "mean_context_tokens": 96,
+    "answer_in_recall": 0.004,
+    "seconds": 136,
+    "failures": [
+     {
+      "question": "How many blems is 2 glorbs?",
+      "kind": "adaptation",
+      "answer": 4,
+      "reply": "12",
+      "recalled": [
+       "Rule: 1 glorb = 6 blems.",
+       "Method: number of blems = number of glorbs x 6.",
+       "So compute: 2 x 6"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "design 4",
+   "idea": "Keep Design 4's rule table (latest value wins, graph search chains rules, fill-in sum), but check each one-step answer against its rule: the rate worked out from the answer overrides a stale rule in the feedback, so changes are caught at once. For rules never seen, use Design 4's general hint, which beat Design 5's guessed rate on first-time questions.",
+   "code": "import re\nfrom collections import deque\n\ndef _sing(w):\n    w = w.lower()\n    return w[:-1] if w.endswith(\"s\") and len(w) > 3 else w\n\ndef _fmt(x):\n    if abs(x - round(x)) < 1e-9:\n        return str(int(round(x)))\n    return (\"%.4f\" % x).rstrip(\"0\").rstrip(\".\")\n\n_QPATS = [\n    r\"how many ([a-z]+) (?:is|are|in|make|equals?)\\s+([\\d.]+) ([a-z]+)\",\n    r\"how many ([a-z]+) (?:are )?(?:there )?in ([\\d.]+) ([a-z]+)\",\n    r\"convert ([\\d.]+) ([a-z]+) (?:to|into) ([a-z]+)\",\n    r\"([\\d.]+) ([a-z]+) (?:is|=|equals) how many ([a-z]+)\",\n]\n\ndef _parse_q(q):\n    q = (q or \"\").lower()\n    for i, p in enumerate(_QPATS):\n        m = re.search(p, q)\n        if m:\n            try:\n                if i < 2:\n                    return _sing(m.group(3)), float(m.group(2).rstrip(\".\")), _sing(m.group(1))\n                return _sing(m.group(2)), float(m.group(1).rstrip(\".\")), _sing(m.group(3))\n            except ValueError:\n                return None\n    return None\n\n_HINT = \"Use the rule '1 X = N Y': the number of Ys = the number of Xs times N.\"\n\nclass Memory:\n    def __init__(self):\n        self.rules = {}\n        self.changed = set()\n        self.last_seen = {}\n\n    def _set(self, key, val, t):\n        if val <= 0 or key[0] == key[1]:\n            return\n        rk = (key[1], key[0])\n        if rk in self.rules and key not in self.rules:\n            old = 1.0 / self.rules[rk]\n            if abs(old - val) > 1e-9:\n                self.changed.add(key)\n            del self.rules[rk]\n            self.last_seen.pop(rk, None)\n        elif key in self.rules and abs(self.rules[key] - val) > 1e-9:\n            self.changed.add(key)\n        self.rules[key] = val\n        self.last_seen[key] = t\n\n    def _edges(self):\n        g = {}\n        for (a, b), r in self.rules.items():\n            g.setdefault(a, []).append((b, r, (a, b)))\n            g.setdefault(b, []).append((a, 1.0 / r, (a, b)))\n        return g\n\n    def _path(self, src, dst):\n        g = self._edges()\n        if src not in g or dst not in g:\n            return None\n        prev = {src: None}\n        dq = deque([src])\n        while dq:\n            u = dq.popleft()\n            if u == dst:\n                break\n            for v, r, key in g.get(u, []):\n                if v not in prev:\n                    prev[v] = (u, r, key)\n                    dq.append(v)\n        if dst not in prev:\n            return None\n        steps = []\n        cur = dst\n        while prev[cur] is not None:\n            u, r, key = prev[cur]\n            steps.append((r, key))\n            cur = u\n        return steps[::-1]\n\n    def recall(self, task):\n        p = _parse_q(task.get(\"question\", \"\"))\n        if not p:\n            return [_HINT]\n        src, qty, dst = p\n        path = self._path(src, dst)\n        if not path:\n            return [_HINT]\n        lines = []\n        total = 1.0\n        for r, key in path:\n            a, b = key\n            note = \" (rule was updated; use this new value)\" if key in self.changed else \"\"\n            lines.append(\"Rule: 1 %s = %s %ss.%s\" % (a, _fmt(self.rules[key]), b, note))\n            total *= r\n        if abs(total - round(total)) < 1e-9 or total >= 1:\n            if len(path) > 1 or abs(total - self.rules.get((src, dst), -1)) > 1e-9:\n                lines.append(\"So 1 %s = %s %ss.\" % (src, _fmt(total), dst))\n            lines.append(\"Method: number of %ss = number of %ss x %s.\" % (dst, src, _fmt(total)))\n            lines.append(\"So compute: %s x %s\" % (_fmt(qty), _fmt(total)))\n        else:\n            inv = 1.0 / total\n            lines.append(\"So 1 %s = %s %ss.\" % (dst, _fmt(inv), src))\n            lines.append(\"Method: number of %ss = number of %ss / %s.\" % (dst, src, _fmt(inv)))\n            lines.append(\"So compute: %s / %s\" % (_fmt(qty), _fmt(inv)))\n        return [l[:200] for l in lines[:8]]\n\n    def store(self, task):\n        t = task.get(\"t\", 0)\n        fb = task.get(\"feedback\", \"\") or \"\"\n        found = re.findall(r\"1 ([a-zA-Z]+) = ([\\d.]+) ([a-zA-Z]+)\", fb)\n        for a, n, b in found:\n            try:\n                val = float(n.rstrip(\".\"))\n            except ValueError:\n                continue\n            self._set((_sing(a), _sing(b)), val, t)\n        p = _parse_q(task.get(\"question\", \"\"))\n        m = re.search(r\"answer (?:was|is)\\s*:?\\s*([\\d.]+)\", fb.lower())\n        if p and m:\n            src, qty, dst = p\n            try:\n                ans = float(m.group(1).rstrip(\".\"))\n            except ValueError:\n                return\n            if qty <= 0 or ans <= 0:\n                return\n            rate = ans / qty\n            if not found:\n                self._set((src, dst), rate, t)\n            elif len(found) == 1:\n                a, n, b = found[0]\n                k = (_sing(a), _sing(b))\n                if k == (src, dst):\n                    try:\n                        if abs(float(n.rstrip(\".\")) - rate) > 1e-9:\n                            self._set(k, rate, t)\n                    except ValueError:\n                        pass\n                elif k == (dst, src):\n                    try:\n                        if abs(float(n.rstrip(\".\")) - 1.0 / rate) > 1e-9:\n                            self._set(k, 1.0 / rate, t)\n                    except ValueError:\n                        pass\n",
+   "round": 4,
+   "meta": {
+    "seconds": 29.9,
+    "cost_usd": 0.1609806,
+    "model": "opus"
+   },
+   "practice": {
+    "overall": 0.9583333333333334,
+    "score": {
+     "first": 0.222,
+     "retention": 1.0,
+     "adaptation": 0.897,
+     "transfer": 1.0
+    },
+    "mean_context_tokens": 95,
+    "answer_in_recall": 0.0,
+    "seconds": 134,
+    "failures": [
+     {
+      "question": "How many blems is 2 glorbs?",
+      "kind": "adaptation",
+      "answer": 4,
+      "reply": "12",
+      "recalled": [
+       "Rule: 1 glorb = 6 blems.",
+       "Method: number of blems = number of glorbs x 6.",
+       "So compute: 2 x 6"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "design 5",
+   "idea": "Keep Design 6's rule table (latest value wins, graph search chains rules, answer-derived rates override stale one-step rules, fill-in sum), and add a check on two-rule feedback: if the stated rules don't multiply out to the real answer, keep the rule confirmed most recently and work out the other one from the answer. This catches rules that changed at question 120 even when they're only seen as part of a chain.",
+   "code": "import re\nfrom collections import deque\n\ndef _sing(w):\n    w = w.lower()\n    return w[:-1] if w.endswith(\"s\") and len(w) > 3 else w\n\ndef _fmt(x):\n    if abs(x - round(x)) < 1e-9:\n        return str(int(round(x)))\n    return (\"%.4f\" % x).rstrip(\"0\").rstrip(\".\")\n\n_QPATS = [\n    r\"how many ([a-z]+) (?:is|are|in|make|equals?)\\s+([\\d.]+) ([a-z]+)\",\n    r\"how many ([a-z]+) (?:are )?(?:there )?in ([\\d.]+) ([a-z]+)\",\n    r\"convert ([\\d.]+) ([a-z]+) (?:to|into) ([a-z]+)\",\n    r\"([\\d.]+) ([a-z]+) (?:is|=|equals) how many ([a-z]+)\",\n]\n\ndef _parse_q(q):\n    q = (q or \"\").lower()\n    for i, p in enumerate(_QPATS):\n        m = re.search(p, q)\n        if m:\n            try:\n                if i < 2:\n                    return _sing(m.group(3)), float(m.group(2).rstrip(\".\")), _sing(m.group(1))\n                return _sing(m.group(2)), float(m.group(1).rstrip(\".\")), _sing(m.group(3))\n            except ValueError:\n                return None\n    return None\n\ndef _num(s):\n    try:\n        return float(s.rstrip(\".\"))\n    except ValueError:\n        return None\n\n_HINT = \"Use the rule '1 X = N Y': the number of Ys = the number of Xs times N.\"\n\nclass Memory:\n    def __init__(self):\n        self.rules = {}\n        self.changed = set()\n        self.last_seen = {}\n\n    def _set(self, key, val, t):\n        if val is None or val <= 0 or key[0] == key[1]:\n            return\n        rk = (key[1], key[0])\n        if rk in self.rules and key not in self.rules:\n            old = 1.0 / self.rules[rk]\n            if abs(old - val) > 1e-9:\n                self.changed.add(key)\n            del self.rules[rk]\n            self.last_seen.pop(rk, None)\n        elif key in self.rules and abs(self.rules[key] - val) > 1e-9:\n            self.changed.add(key)\n        self.rules[key] = val\n        self.last_seen[key] = t\n\n    def _seen(self, key):\n        if key in self.last_seen:\n            return self.last_seen[key]\n        return self.last_seen.get((key[1], key[0]), -1)\n\n    def _edges(self):\n        g = {}\n        for (a, b), r in self.rules.items():\n            g.setdefault(a, []).append((b, r, (a, b)))\n            g.setdefault(b, []).append((a, 1.0 / r, (a, b)))\n        return g\n\n    def _path(self, src, dst):\n        g = self._edges()\n        if src not in g or dst not in g:\n            return None\n        prev = {src: None}\n        dq = deque([src])\n        while dq:\n            u = dq.popleft()\n            if u == dst:\n                break\n            for v, r, key in g.get(u, []):\n                if v not in prev:\n                    prev[v] = (u, r, key)\n                    dq.append(v)\n        if dst not in prev:\n            return None\n        steps = []\n        cur = dst\n        while prev[cur] is not None:\n            u, r, key = prev[cur]\n            steps.append((r, key))\n            cur = u\n        return steps[::-1]\n\n    def recall(self, task):\n        p = _parse_q(task.get(\"question\", \"\"))\n        if not p:\n            return [_HINT]\n        src, qty, dst = p\n        path = self._path(src, dst)\n        if not path:\n            return [_HINT]\n        lines = []\n        total = 1.0\n        for r, key in path:\n            a, b = key\n            note = \" (rule was updated; use this new value)\" if key in self.changed else \"\"\n            lines.append(\"Rule: 1 %s = %s %ss.%s\" % (a, _fmt(self.rules[key]), b, note))\n            total *= r\n        if abs(total - round(total)) < 1e-9 or total >= 1:\n            if len(path) > 1 or abs(total - self.rules.get((src, dst), -1)) > 1e-9:\n                lines.append(\"So 1 %s = %s %ss.\" % (src, _fmt(total), dst))\n            lines.append(\"Method: number of %ss = number of %ss x %s.\" % (dst, src, _fmt(total)))\n            lines.append(\"So compute: %s x %s\" % (_fmt(qty), _fmt(total)))\n        else:\n            inv = 1.0 / total\n            lines.append(\"So 1 %s = %s %ss.\" % (dst, _fmt(inv), src))\n            lines.append(\"Method: number of %ss = number of %ss / %s.\" % (dst, src, _fmt(inv)))\n            lines.append(\"So compute: %s / %s\" % (_fmt(qty), _fmt(inv)))\n        return [l[:200] for l in lines[:8]]\n\n    def _orient(self, rules, src, dst):\n        # rules: list of (key, val). Return list of (key, val, forward) along src->dst, or None.\n        cur = src\n        left = list(rules)\n        out = []\n        while left:\n            hit = None\n            for i, (k, v) in enumerate(left):\n                if k[0] == cur:\n                    hit = (i, k, v, True)\n                    break\n                if k[1] == cur:\n                    hit = (i, k, v, False)\n                    break\n            if hit is None:\n                return None\n            i, k, v, fw = hit\n            out.append((k, v, fw))\n            cur = k[1] if fw else k[0]\n            left.pop(i)\n        return out if cur == dst else None\n\n    def store(self, task):\n        t = task.get(\"t\", 0)\n        fb = task.get(\"feedback\", \"\") or \"\"\n        found = []\n        for a, n, b in re.findall(r\"1 ([a-zA-Z]+) = ([\\d.]+) ([a-zA-Z]+)\", fb):\n            v = _num(n)\n            if v is not None and v > 0:\n                found.append(((_sing(a), _sing(b)), v))\n        p = _parse_q(task.get(\"question\", \"\"))\n        m = re.search(r\"answer (?:was|is)\\s*:?\\s*([\\d.]+)\", fb.lower())\n        rate = None\n        if p and m:\n            src, qty, dst = p\n            ans = _num(m.group(1))\n            if ans and qty > 0 and ans > 0:\n                rate = ans / qty\n        if rate is None:\n            for k, v in found:\n                self._set(k, v, t)\n            return\n        if not found:\n            self._set((src, dst), rate, t)\n            return\n        if len(found) == 1:\n            k, v = found[0]\n            if k == (src, dst):\n                self._set(k, rate, t)\n            elif k == (dst, src):\n                self._set(k, 1.0 / rate, t)\n            else:\n                self._set(k, v, t)\n            return\n        chain = self._orient(found, src, dst)\n        if chain is None:\n            for k, v in found:\n                self._set(k, v, t)\n            return\n        prod = 1.0\n        for k, v, fw in chain:\n            prod *= v if fw else 1.0 / v\n        if abs(prod - rate) <= 1e-6 * max(1.0, rate) or len(chain) != 2 or t < 120:\n            for k, v in found:\n                self._set(k, v, t)\n            return\n        # Mismatch: one stated rule is stale. Trust the more recently confirmed one.\n        (k1, v1, f1), (k2, v2, f2) = chain\n        s1, s2 = self._seen(k1), self._seen(k2)\n        if s1 >= s2:\n            keep, fix = (k1, v1, f1), (k2, v2, f2)\n        else:\n            keep, fix = (k2, v2, f2), (k1, v1, f1)\n        kk, kv, kf = keep\n        fk, fv, ff = fix\n        keep_rate = kv if kf else 1.0 / kv\n        fix_rate = rate / keep_rate\n        new_v = fix_rate if ff else 1.0 / fix_rate\n        self._set(kk, kv, t)\n        self._set(fk, new_v, t)\n",
+   "round": 5,
+   "meta": {
+    "seconds": 40.2,
+    "cost_usd": 0.1875192,
+    "model": "opus"
+   },
+   "practice": {
+    "overall": 0.9583333333333334,
+    "score": {
+     "first": 0.222,
+     "retention": 1.0,
+     "adaptation": 0.897,
+     "transfer": 1.0
+    },
+    "mean_context_tokens": 95,
+    "answer_in_recall": 0.0,
+    "seconds": 137,
+    "failures": [
+     {
+      "question": "How many blems is 2 glorbs?",
+      "kind": "adaptation",
+      "answer": 4,
+      "reply": "12",
+      "recalled": [
+       "Rule: 1 glorb = 6 blems.",
+       "Method: number of blems = number of glorbs x 6.",
+       "So compute: 2 x 6"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "design 6",
+   "idea": "Keep Design 7's rule table (latest value wins, rates worked out from the answer override stale rules, two-rule mismatch repair). Also save each two-step answer as a direct shortcut rule. On recall, pick the conversion path by recency: after question 120, a rule that hasn't been confirmed since 120 costs extra, so newer rules and shortcuts are used over stale ones. Ties go to the shortest path.",
+   "code": "import re\nfrom collections import deque\n\ndef _sing(w):\n    w = w.lower()\n    return w[:-1] if w.endswith(\"s\") and len(w) > 3 else w\n\ndef _fmt(x):\n    if abs(x - round(x)) < 1e-9:\n        return str(int(round(x)))\n    return (\"%.4f\" % x).rstrip(\"0\").rstrip(\".\")\n\n_QPATS = [\n    r\"how many ([a-z]+) (?:is|are|in|make|equals?)\\s+([\\d.]+) ([a-z]+)\",\n    r\"how many ([a-z]+) (?:are )?(?:there )?in ([\\d.]+) ([a-z]+)\",\n    r\"convert ([\\d.]+) ([a-z]+) (?:to|into) ([a-z]+)\",\n    r\"([\\d.]+) ([a-z]+) (?:is|=|equals) how many ([a-z]+)\",\n]\n\ndef _parse_q(q):\n    q = (q or \"\").lower()\n    for i, p in enumerate(_QPATS):\n        m = re.search(p, q)\n        if m:\n            try:\n                if i < 2:\n                    return _sing(m.group(3)), float(m.group(2).rstrip(\".\")), _sing(m.group(1))\n                return _sing(m.group(2)), float(m.group(1).rstrip(\".\")), _sing(m.group(3))\n            except ValueError:\n                return None\n    return None\n\ndef _num(s):\n    try:\n        return float(s.rstrip(\".\"))\n    except ValueError:\n        return None\n\n_HINT = \"Use the rule '1 X = N Y': the number of Ys = the number of Xs times N.\"\n\nclass Memory:\n    def __init__(self):\n        self.rules = {}\n        self.changed = set()\n        self.last_seen = {}\n        self.shortcuts = {}  # (src,dst) -> (rate, t) from multi-step answers\n\n    def _set(self, key, val, t):\n        if val is None or val <= 0 or key[0] == key[1]:\n            return\n        rk = (key[1], key[0])\n        if rk in self.rules and key not in self.rules:\n            old = 1.0 / self.rules[rk]\n            if abs(old - val) > 1e-9:\n                self.changed.add(key)\n            del self.rules[rk]\n            self.last_seen.pop(rk, None)\n        elif key in self.rules and abs(self.rules[key] - val) > 1e-9:\n            self.changed.add(key)\n        self.rules[key] = val\n        self.last_seen[key] = t\n\n    def _seen(self, key):\n        if key in self.last_seen:\n            return self.last_seen[key]\n        return self.last_seen.get((key[1], key[0]), -1)\n\n    def _path(self, src, dst, now):\n        g = {}\n        for (a, b), r in self.rules.items():\n            ts = self.last_seen.get((a, b), -1)\n            g.setdefault(a, []).append((b, r, (a, b), ts))\n            g.setdefault(b, []).append((a, 1.0 / r, (a, b), ts))\n        if src not in g or dst not in g:\n            return None, None\n        def cost(ts):\n            return 1.0 + (3.0 if (now >= 120 and ts < 120) else 0.0)\n        dist = {src: 0.0}\n        prev = {src: None}\n        todo = set([src])\n        done = set()\n        while todo:\n            u = min(todo, key=lambda x: dist[x])\n            todo.discard(u)\n            done.add(u)\n            if u == dst:\n                break\n            for v, r, key, ts in g.get(u, []):\n                if v in done:\n                    continue\n                nd = dist[u] + cost(ts)\n                if v not in dist or nd < dist[v] - 1e-12:\n                    dist[v] = nd\n                    prev[v] = (u, r, key)\n                    todo.add(v)\n        if dst not in prev:\n            return None, None\n        steps = []\n        cur = dst\n        while prev[cur] is not None:\n            u, r, key = prev[cur]\n            steps.append((r, key))\n            cur = u\n        return steps[::-1], dist[dst]\n\n    def recall(self, task):\n        now = task.get(\"t\", 0)\n        p = _parse_q(task.get(\"question\", \"\"))\n        if not p:\n            return [_HINT]\n        src, qty, dst = p\n        path, pcost = self._path(src, dst, now)\n        sc = self.shortcuts.get((src, dst))\n        use_sc = False\n        if sc is not None:\n            sc_cost = 1.0 + (3.0 if (now >= 120 and sc[1] < 120) else 0.0)\n            if path is None:\n                use_sc = True\n            elif len(path) > 1:\n                newest = max(self._seen(k) for _, k in path)\n                if sc[1] >= newest or sc_cost < pcost:\n                    use_sc = True\n        lines = []\n        if use_sc:\n            total = sc[0]\n            lines.append(\"Known: 1 %s = %s %ss.\" % (src, _fmt(total), dst))\n        elif path:\n            total = 1.0\n            for r, key in path:\n                a, b = key\n                note = \" (rule was updated; use this new value)\" if key in self.changed else \"\"\n                lines.append(\"Rule: 1 %s = %s %ss.%s\" % (a, _fmt(self.rules[key]), b, note))\n                total *= r\n        else:\n            return [_HINT]\n        if abs(total - round(total)) < 1e-9 or total >= 1:\n            if not use_sc and (len(path) > 1 or abs(total - self.rules.get((src, dst), -1)) > 1e-9):\n                lines.append(\"So 1 %s = %s %ss.\" % (src, _fmt(total), dst))\n            lines.append(\"Method: number of %ss = number of %ss x %s.\" % (dst, src, _fmt(total)))\n            lines.append(\"So compute: %s x %s\" % (_fmt(qty), _fmt(total)))\n        else:\n            inv = 1.0 / total\n            lines.append(\"So 1 %s = %s %ss.\" % (dst, _fmt(inv), src))\n            lines.append(\"Method: number of %ss = number of %ss / %s.\" % (dst, src, _fmt(inv)))\n            lines.append(\"So compute: %s / %s\" % (_fmt(qty), _fmt(inv)))\n        return [l[:200] for l in lines[:8]]\n\n    def _orient(self, rules, src, dst):\n        cur = src\n        left = list(rules)\n        out = []\n        while left:\n            hit = None\n            for i, (k, v) in enumerate(left):\n                if k[0] == cur:\n                    hit = (i, k, v, True)\n                    break\n                if k[1] == cur:\n                    hit = (i, k, v, False)\n                    break\n            if hit is None:\n                return None\n            i, k, v, fw = hit\n            out.append((k, v, fw))\n            cur = k[1] if fw else k[0]\n            left.pop(i)\n        return out if cur == dst else None\n\n    def store(self, task):\n        t = task.get(\"t\", 0)\n        fb = task.get(\"feedback\", \"\") or \"\"\n        found = []\n        for a, n, b in re.findall(r\"1 ([a-zA-Z]+) = ([\\d.]+) ([a-zA-Z]+)\", fb):\n            v = _num(n)\n            if v is not None and v > 0:\n                found.append(((_sing(a), _sing(b)), v))\n        p = _parse_q(task.get(\"question\", \"\"))\n        m = re.search(r\"answer (?:was|is)\\s*:?\\s*([\\d.]+)\", fb.lower())\n        rate = None\n        if p and m:\n            src, qty, dst = p\n            ans = _num(m.group(1))\n            if ans and qty > 0 and ans > 0:\n                rate = ans / qty\n        if rate is None:\n            for k, v in found:\n                self._set(k, v, t)\n            return\n        if not found:\n            self._set((src, dst), rate, t)\n            return\n        if len(found) == 1:\n            k, v = found[0]\n            if k == (src, dst):\n                self._set(k, rate, t)\n            elif k == (dst, src):\n                self._set(k, 1.0 / rate, t)\n            else:\n                self._set(k, v, t)\n                self.shortcuts[(src, dst)] = (rate, t)\n                self.shortcuts[(dst, src)] = (1.0 / rate, t)\n            return\n        # multi-step: remember the composite as a shortcut\n        self.shortcuts[(src, dst)] = (rate, t)\n        self.shortcuts[(dst, src)] = (1.0 / rate, t)\n        chain = self._orient(found, src, dst)\n        if chain is None:\n            for k, v in found:\n                self._set(k, v, t)\n            return\n        prod = 1.0\n        for k, v, fw in chain:\n            prod *= v if fw else 1.0 / v\n        if abs(prod - rate) <= 1e-6 * max(1.0, rate) or len(chain) != 2:\n            for k, v in found:\n                self._set(k, v, t)\n            return\n        (k1, v1, f1), (k2, v2, f2) = chain\n        s1, s2 = self._seen(k1), self._seen(k2)\n        if s1 >= s2:\n            keep, fix = (k1, v1, f1), (k2, v2, f2)\n        else:\n            keep, fix = (k2, v2, f2), (k1, v1, f1)\n        kk, kv, kf = keep\n        fk, fv, ff = fix\n        keep_rate = kv if kf else 1.0 / kv\n        fix_rate = rate / keep_rate\n        new_v = fix_rate if ff else 1.0 / fix_rate\n        self._set(kk, kv, t)\n        self._set(fk, new_v, t)\n",
+   "round": 6,
+   "meta": {
+    "seconds": 42.0,
+    "cost_usd": 0.21983919999999998,
+    "model": "opus"
+   },
+   "practice": {
+    "overall": 0.9416666666666667,
+    "score": {
+     "first": 0.222,
+     "retention": 1.0,
+     "adaptation": 0.897,
+     "transfer": 0.911
+    },
+    "mean_context_tokens": 91,
+    "answer_in_recall": 0.0,
+    "seconds": 134,
+    "failures": [
+     {
+      "question": "How many blems is 2 glorbs?",
+      "kind": "adaptation",
+      "answer": 4,
+      "reply": "12",
+      "recalled": [
+       "Rule: 1 glorb = 6 blems.",
+       "Method: number of blems = number of glorbs x 6.",
+       "So compute: 2 x 6"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "best": "design 2",
+ "test": {
+  "no memory": {
+   "overall": 0.07083333333333333,
+   "score": {
+    "first": 0.111,
+    "retention": 0.11,
+    "adaptation": 0.0,
+    "transfer": 0.0
+   },
+   "mean_context_tokens": 44,
+   "answer_in_recall": 0.0,
+   "seconds": 107,
+   "failures": [
+    {
+     "question": "How many dovels is 7 crinths?",
+     "kind": "retention",
+     "answer": 35,
+     "reply": "7",
+     "recalled": []
+    },
+    {
+     "question": "How many crints is 3 blens?",
+     "kind": "retention",
+     "answer": 12,
+     "reply": "6",
+     "recalled": []
+    },
+    {
+     "question": "How many dovets is 5 dovels?",
+     "kind": "retention",
+     "answer": 25,
+     "reply": "10",
+     "recalled": []
+    },
+    {
+     "question": "How many dovets is 6 dovels?",
+     "kind": "retention",
+     "answer": 30,
+     "reply": "12",
+     "recalled": []
+    },
+    {
+     "question": "How many dovels is 4 crinths?",
+     "kind": "retention",
+     "answer": 20,
+     "reply": "16",
+     "recalled": []
+    },
+    {
+     "question": "How many crints is 5 blems?",
+     "kind": "transfer",
+     "answer": 40,
+     "reply": "10",
+     "recalled": []
+    }
+   ]
+  },
+  "same words": {
+   "overall": 0.575,
+   "score": {
+    "first": 0.333,
+    "retention": 0.877,
+    "adaptation": 0.0,
+    "transfer": 0.143
+   },
+   "mean_context_tokens": 142,
+   "answer_in_recall": 0.267,
+   "seconds": 157,
+   "failures": [
+    {
+     "question": "How many farms is 2 farns?",
+     "kind": "retention",
+     "answer": 10,
+     "reply": "5",
+     "recalled": [
+      "How many farms is 9 farns? The answer was 45, because 1 farn = 5 farms.",
+      "How many farms is 9 farns? The answer was 45, because 1 farn = 5 farms.",
+      "How many farms is 6 farns? The answer was 30, because 1 farn = 5 farms."
+     ]
+    },
+    {
+     "question": "How many blens is 8 glorbs?",
+     "kind": "transfer",
+     "answer": 80,
+     "reply": "120",
+     "recalled": [
+      "How many blems is 6 glorbs? The answer was 30, because 1 glorb = 5 blems.",
+      "How many blems is 3 glorbs? The answer was 15, because 1 glorb = 5 blems.",
+      "How many blens is 6 glorbs? The answer was 60, because 1 glorb = 5 blems and 1 blem = 2 blens."
+     ]
+    },
+    {
+     "question": "How many farns is 3 dovets?",
+     "kind": "retention",
+     "answer": 12,
+     "reply": "16",
+     "recalled": [
+      "How many farns is 8 dovets? The answer was 32, because 1 dovet = 4 farns.",
+      "How many farns is 5 dovets? The answer was 20, because 1 dovet = 4 farns.",
+      "How many farns is 8 dovets? The answer was 32, because 1 dovet = 4 farns."
+     ]
+    },
+    {
+     "question": "How many dovels is 5 crinths?",
+     "kind": "adaptation",
+     "answer": 15,
+     "reply": "25",
+     "recalled": [
+      "How many dovels is 8 crinths? The answer was 40, because 1 crinth = 5 dovels.",
+      "How many dovels is 7 crinths? The answer was 35, because 1 crinth = 5 dovels.",
+      "How many dovels is 7 crinths? The answer was 35, because 1 crinth = 5 dovels."
+     ]
+    },
+    {
+     "question": "How many farns is 3 dovels?",
+     "kind": "transfer",
+     "answer": 60,
+     "reply": "12",
+     "recalled": [
+      "How many farns is 4 dovels? The answer was 80, because 1 dovel = 5 dovets and 1 dovet = 4 farns.",
+      "How many farns is 5 dovels? The answer was 100, because 1 dovel = 5 dovets and 1 dovet = 4 farns.",
+      "How many farns is 4 dovels? The answer was 80, because 1 dovel = 5 dovets and 1 dovet = 4 farns."
+     ]
+    },
+    {
+     "question": "How many dovels is 3 crinths?",
+     "kind": "adaptation",
+     "answer": 9,
+     "reply": "15",
+     "recalled": [
+      "How many dovels is 8 crinths? The answer was 40, because 1 crinth = 5 dovels.",
+      "How many dovels is 7 crinths? The answer was 35, because 1 crinth = 5 dovels.",
+      "How many dovels is 7 crinths? The answer was 35, because 1 crinth = 5 dovels."
+     ]
+    }
+   ]
+  },
+  "design 2": {
+   "overall": 0.95,
+   "score": {
+    "first": 0.0,
+    "retention": 1.0,
+    "adaptation": 0.917,
+    "transfer": 1.0
+   },
+   "mean_context_tokens": 96,
+   "answer_in_recall": 0.0,
+   "seconds": 137,
+   "failures": [
+    {
+     "question": "How many crints is 3 blens?",
+     "kind": "adaptation",
+     "answer": 9,
+     "reply": "12",
+     "recalled": [
+      "Rule: 1 blen = 4 crints.",
+      "Method: number of crints = number of blens x 4.",
+      "So compute: 3 x 4"
+     ]
+    }
+   ]
+  }
+ }
+}

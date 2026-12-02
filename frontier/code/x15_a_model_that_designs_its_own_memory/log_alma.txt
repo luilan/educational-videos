@@ -1,0 +1,13 @@
+seed no memory: practice 0.183
+seed last 5 lessons: practice 0.212
+seed same words: practice 0.654
+round 1: Parse every feedback into a unit-conversion rule table (latest value overwrites, so changed rules adapt at once). On rec → practice 0.950 
+round 2: I kept Design 3's rule table: the latest value wins, and a graph search links two rules when a question needs both. I ma → practice 0.958 
+round 3: This keeps Design 4's rule table, where the latest value wins and a graph search chains rules, because it already scores → practice 0.954 
+round 4: Keep Design 4's rule table (latest value wins, graph search chains rules, fill-in sum), but check each one-step answer a → practice 0.958 
+round 5: Keep Design 6's rule table (latest value wins, graph search chains rules, answer-derived rates override stale one-step r → practice 0.958 
+round 6: Keep Design 7's rule table (latest value wins, rates worked out from the answer override stale rules, two-rule mismatch  → practice 0.942 
+test no memory: 0.071 {"first": 0.111, "retention": 0.11, "adaptation": 0.0, "transfer": 0.0} answer-in-recall 0.0
+test same words: 0.575 {"first": 0.333, "retention": 0.877, "adaptation": 0.0, "transfer": 0.143} answer-in-recall 0.267
+test design 2: 0.950 {"first": 0.0, "retention": 1.0, "adaptation": 0.917, "transfer": 1.0} answer-in-recall 0.0
+X15 DONE Wed Dec  2 03:36:01 PM UTC 2026

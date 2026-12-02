@@ -1,0 +1,42 @@
+{
+ "first_time_questions": 9,
+ "adaptation_missed_by_memory": [
+  {
+   "t": 123,
+   "question": "How many crints is 3 blens?",
+   "recalled": [
+    "Rule: 1 blen = 4 crints.",
+    "Method: number of crints = number of blens x 4."
+   ]
+  },
+  {
+   "t": 130,
+   "question": "How many crinths is 6 crints?",
+   "recalled": [
+    "Rule: 1 crint = 6 crinths.",
+    "Method: number of crinths = number of crints x 6."
+   ]
+  },
+  {
+   "t": 136,
+   "question": "How many dovels is 8 crinths?",
+   "recalled": [
+    "Rule: 1 crinth = 5 dovels.",
+    "Method: number of dovels = number of crinths x 5."
+   ]
+  }
+ ],
+ "transfer_example": {
+  "t": 152,
+  "question": "How many crinths is 6 blens?",
+  "answer": 72,
+  "recalled": [
+   "Rule: 1 blen = 3 crints. (rule was updated; use this new value)",
+   "Rule: 1 crint = 4 crinths. (rule was updated; use this new value)",
+   "So 1 blen = 12 crinths.",
+   "Method: number of crinths = number of blens x 12.",
+   "So compute: 6 x 12"
+  ]
+ },
+ "ceiling": 0.95
+}
