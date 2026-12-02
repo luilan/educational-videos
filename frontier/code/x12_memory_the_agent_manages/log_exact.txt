@@ -1,0 +1,8 @@
+agent facts + exact lookup
+  task 40: running accuracy 0.65 (156s)
+  task 80: running accuracy 0.65 (320s)
+  task 120: running accuracy 0.62 (508s)
+  task 160: running accuracy 0.61 (715s)
+  task 200: running accuracy 0.65 (907s)
+  task 240: running accuracy 0.65 (1091s)
+agent facts + exact lookup {"first": {"n": 9, "accuracy": 0.1111111111111111}, "retention": {"n": 146, "accuracy": 0.821917808219178}, "adaptation": {"n": 36, "accuracy": 0.9166666666666666}, "transfer": {"n": 49, "accuracy": 0.061224489795918366}} 0.654 hit 0.85 stale(adapt) 0.08  1091s

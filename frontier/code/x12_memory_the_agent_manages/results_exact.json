@@ -1,0 +1,3045 @@
+{
+ "runs": {
+  "agent facts + exact lookup": {
+   "score": {
+    "first": {
+     "n": 9,
+     "accuracy": 0.1111111111111111
+    },
+    "retention": {
+     "n": 146,
+     "accuracy": 0.821917808219178
+    },
+    "adaptation": {
+     "n": 36,
+     "accuracy": 0.9166666666666666
+    },
+    "transfer": {
+     "n": 49,
+     "accuracy": 0.061224489795918366
+    }
+   },
+   "overall": 0.6541666666666667,
+   "mean_context_tokens": 64.04166666666667,
+   "hit_rate": 0.85,
+   "stale_rate_adaptation": 0.08333333333333333,
+   "seconds": 1091.3629817962646,
+   "correct": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "replies": [
+    "12",
+    "9",
+    "15",
+    "640",
+    "9",
+    "6",
+    "10",
+    "16",
+    "10",
+    "45",
+    "20",
+    "30",
+    "15",
+    "12",
+    "4",
+    "30",
+    "8",
+    "45",
+    "40",
+    "120",
+    "21",
+    "45",
+    "18",
+    "32",
+    "18",
+    "45",
+    "30",
+    "120",
+    "20",
+    "25",
+    "30",
+    "210",
+    "18",
+    "8",
+    "120",
+    "30",
+    "60",
+    "35",
+    "30",
+    "48",
+    "35",
+    "210",
+    "35",
+    "40",
+    "20",
+    "24",
+    "30",
+    "15",
+    "10",
+    "40",
+    "20",
+    "12",
+    "28",
+    "12",
+    "560",
+    "16",
+    "24",
+    "35",
+    "45",
+    "10",
+    "16",
+    "12",
+    "30",
+    "60",
+    "160",
+    "36",
+    "150",
+    "54",
+    "40",
+    "32",
+    "32",
+    "30",
+    "24",
+    "16",
+    "16",
+    "40",
+    "20",
+    "12",
+    "6",
+    "20",
+    "48",
+    "35",
+    "48",
+    "84",
+    "28",
+    "12",
+    "42",
+    "54",
+    "30",
+    "30",
+    "40",
+    "12",
+    "6",
+    "20",
+    "35",
+    "32",
+    "560",
+    "6",
+    "15",
+    "12",
+    "45",
+    "10",
+    "10",
+    "8",
+    "30",
+    "40",
+    "32",
+    "30",
+    "35",
+    "40",
+    "35",
+    "32",
+    "450",
+    "72",
+    "16",
+    "20",
+    "24",
+    "75",
+    "40",
+    "8",
+    "12",
+    "6",
+    "40",
+    "12",
+    "10",
+    "18",
+    "12",
+    "6",
+    "160",
+    "28",
+    "36",
+    "32",
+    "35",
+    "20",
+    "40",
+    "48",
+    "40",
+    "36",
+    "6",
+    "8",
+    "40",
+    "10",
+    "160",
+    "24",
+    "12",
+    "40",
+    "36",
+    "25",
+    "15",
+    "12",
+    "10",
+    "28",
+    "48",
+    "21",
+    "75",
+    "32",
+    "24",
+    "45",
+    "32",
+    "8",
+    "30",
+    "9",
+    "12",
+    "40",
+    "40",
+    "45",
+    "25",
+    "30",
+    "15",
+    "8",
+    "36",
+    "25",
+    "20",
+    "20",
+    "27",
+    "28",
+    "25",
+    "25",
+    "10",
+    "60",
+    "84",
+    "24",
+    "14",
+    "225",
+    "32",
+    "9",
+    "40",
+    "60",
+    "20",
+    "24",
+    "12",
+    "20",
+    "40",
+    "35",
+    "45",
+    "30",
+    "20",
+    "30",
+    "10",
+    "24",
+    "24",
+    "12",
+    "60",
+    "15",
+    "6",
+    "6",
+    "18",
+    "30",
+    "9",
+    "45",
+    "20",
+    "24",
+    "40",
+    "36",
+    "40",
+    "10",
+    "35",
+    "30",
+    "54",
+    "2160",
+    "96",
+    "21",
+    "25",
+    "48",
+    "32",
+    "20",
+    "40",
+    "27",
+    "9",
+    "12",
+    "72",
+    "20",
+    "12",
+    "25",
+    "21",
+    "25",
+    "10",
+    "21",
+    "15",
+    "8"
+   ],
+   "edit_log": [
+    {
+     "t": 0,
+     "output": "1 glorb = 5 blems; 1 glb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 glb = 5 blems"
+     ]
+    },
+    {
+     "t": 1,
+     "output": "1 farn = 5 farms",
+     "filed": [
+      "1 farn = 5 farms"
+     ]
+    },
+    {
+     "t": 2,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 3,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 4,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 5,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 6,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 7,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 8,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 9,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 10,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 11,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 12,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 13,
+     "output": "1 dovett = 30 dovets",
+     "filed": [
+      "1 dovett = 30 dovets"
+     ]
+    },
+    {
+     "t": 14,
+     "output": "1 crinth = 5 dovels",
+     "filed": [
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 15,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 16,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 17,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 18,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 19,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 20,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 21,
+     "output": "1 farn = 5 farms",
+     "filed": [
+      "1 farn = 5 farms"
+     ]
+    },
+    {
+     "t": 22,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 23,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 24,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 25,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 26,
+     "output": "1 glorb = 5 blems; 1 glb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 glb = 5 blems"
+     ]
+    },
+    {
+     "t": 27,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 28,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 29,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 30,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 31,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 32,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 33,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 34,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 35,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 36,
+     "output": "1 dovett = 5 dovelles",
+     "filed": [
+      "1 dovett = 5 dovelles"
+     ]
+    },
+    {
+     "t": 37,
+     "output": "1 crinth = 5 dovels",
+     "filed": [
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 38,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 39,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 40,
+     "output": "1 crinth = 5 dovels",
+     "filed": [
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 41,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 42,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 43,
+     "output": "1 crinth = 5 dovels",
+     "filed": [
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 44,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 45,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 46,
+     "output": "1 farm = 5 farms",
+     "filed": [
+      "1 farm = 5 farms"
+     ]
+    },
+    {
+     "t": 47,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 48,
+     "output": "1 farm = 5 farms",
+     "filed": [
+      "1 farm = 5 farms"
+     ]
+    },
+    {
+     "t": 49,
+     "output": "1 crinth = 5 dovels",
+     "filed": [
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 50,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 51,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 52,
+     "output": "1 dovet = 28 farns",
+     "filed": [
+      "1 dovet = 28 farns"
+     ]
+    },
+    {
+     "t": 53,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 54,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 55,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 56,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 57,
+     "output": "1 crinth = 5 dovels",
+     "filed": [
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 58,
+     "output": "1 crinth = 5 dovels",
+     "filed": [
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 59,
+     "output": "1 farm = 5 farms",
+     "filed": [
+      "1 farm = 5 farms"
+     ]
+    },
+    {
+     "t": 60,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 61,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 62,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 63,
+     "output": "1 dovett = 5 dovelles",
+     "filed": [
+      "1 dovett = 5 dovelles"
+     ]
+    },
+    {
+     "t": 64,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 65,
+     "output": "1 blem = 2 blens; 1 blen = 4 crints",
+     "filed": [
+      "1 blem = 2 blens",
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 66,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 67,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 68,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 69,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 70,
+     "output": "1 crint = 6 crinths; 1 crinth = 5 dovels",
+     "filed": [
+      "1 crint = 6 crinths",
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 71,
+     "output": "1 glorb = 5 blems; 1 glb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 glb = 5 blems"
+     ]
+    },
+    {
+     "t": 72,
+     "output": "1 glorb = 5 blems; 1 blem = 2 blens",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 blem = 2 blens"
+     ]
+    },
+    {
+     "t": 73,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 74,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 75,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 76,
+     "output": "1 crinth = 5 dovels; 1 dovel = 2 crinths",
+     "filed": [
+      "1 crinth = 5 dovels",
+      "1 dovel = 2 crinths"
+     ]
+    },
+    {
+     "t": 77,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 78,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 79,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 80,
+     "output": "1 dovett = 30 dovets",
+     "filed": [
+      "1 dovett = 30 dovets"
+     ]
+    },
+    {
+     "t": 81,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 82,
+     "output": "1 dovett = 30 dovets",
+     "filed": [
+      "1 dovett = 30 dovets"
+     ]
+    },
+    {
+     "t": 83,
+     "output": "1 blen = 4 crints; 1 crint = 6 crinths",
+     "filed": [
+      "1 blen = 4 crints",
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 84,
+     "output": "1 dovet = 28 farns",
+     "filed": [
+      "1 dovet = 28 farns"
+     ]
+    },
+    {
+     "t": 85,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 86,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 87,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 88,
+     "output": "1 crint = 6 crinths",
+     "filed": [
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 89,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 90,
+     "output": "1 blem = 2 blens; 1 blen = 4 crints",
+     "filed": [
+      "1 blem = 2 blens",
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 91,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 92,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 93,
+     "output": "1 crinth = 5 dovels; 1 dovel = 2 crinths",
+     "filed": [
+      "1 crinth = 5 dovels",
+      "1 dovel = 2 crinths"
+     ]
+    },
+    {
+     "t": 94,
+     "output": "1 farm = 5 farms",
+     "filed": [
+      "1 farm = 5 farms"
+     ]
+    },
+    {
+     "t": 95,
+     "output": "1 glorb = 5 blems; 1 blem = 2 blens",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 blem = 2 blens"
+     ]
+    },
+    {
+     "t": 96,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 97,
+     "output": "1 dovel = 5 dovets",
+     "filed": [
+      "1 dovel = 5 dovets"
+     ]
+    },
+    {
+     "t": 98,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 99,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 100,
+     "output": "1 farn = 5 farms",
+     "filed": [
+      "1 farn = 5 farms"
+     ]
+    },
+    {
+     "t": 101,
+     "output": "1 farm = 5 farms",
+     "filed": [
+      "1 farm = 5 farms"
+     ]
+    },
+    {
+     "t": 102,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 103,
+     "output": "1 glorb = 5 blems; 1 blem = 2 blens",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 blem = 2 blens"
+     ]
+    },
+    {
+     "t": 104,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 105,
+     "output": "1 blem = 2 blens; 1 blen = 4 crints",
+     "filed": [
+      "1 blem = 2 blens",
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 106,
+     "output": "1 glorb = 5 blems; 1 blem = 2 blens",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 blem = 2 blens"
+     ]
+    },
+    {
+     "t": 107,
+     "output": "1 dovett = 30 dovets",
+     "filed": [
+      "1 dovett = 30 dovets"
+     ]
+    },
+    {
+     "t": 108,
+     "output": "1 crinth = 5 dovels",
+     "filed": [
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 109,
+     "output": "1 crinth = 5 dovels; 1 dovel = 5 dovets; 1 crinth = 50 dovelts; 1 dovelt =",
+     "filed": [
+      "1 crinth = 5 dovels",
+      "1 dovel = 5 dovets",
+      "1 crinth = 50 dovelts"
+     ]
+    },
+    {
+     "t": 110,
+     "output": "1 crint = 6 crinths; 1 crinth = 5 dovels",
+     "filed": [
+      "1 crint = 6 crinths",
+      "1 crinth = 5 dovels"
+     ]
+    },
+    {
+     "t": 111,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 112,
+     "output": "1 crinth = 5 dovels; 1 dovel = 5 dovets; 1 crinth = 5 dovettes; 1 dovette = 5",
+     "filed": [
+      "1 crinth = 5 dovels",
+      "1 dovel = 5 dovets",
+      "1 crinth = 5 dovettes"
+     ]
+    },
+    {
+     "t": 113,
+     "output": "1 blen = 4 crints; 1 crint = 6 crinths",
+     "filed": [
+      "1 blen = 4 crints",
+      "1 crint = 6 crinths"
+     ]
+    },
+    {
+     "t": 114,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 115,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 116,
+     "output": "1 glorb = 5 blems; 1 blem = 2 blens",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 blem = 2 blens"
+     ]
+    },
+    {
+     "t": 117,
+     "output": "1 dovet = 4 farns = 60 farms",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 118,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 119,
+     "output": "1 blen = 4 crints",
+     "filed": [
+      "1 blen = 4 crints"
+     ]
+    },
+    {
+     "t": 120,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 121,
+     "output": "1 glorb = 5 blems; 1 blem = 2 blens",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 blem = 2 blens"
+     ]
+    },
+    {
+     "t": 122,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 123,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 124,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 125,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 126,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 127,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 128,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 129,
+     "output": "1 dovet = 28 farns",
+     "filed": [
+      "1 dovet = 28 farns"
+     ]
+    },
+    {
+     "t": 130,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 131,
+     "output": "1 blen = 3 crints; 1 crint = 4 crinths",
+     "filed": [
+      "1 blen = 3 crints",
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 132,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 133,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 134,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 135,
+     "output": "1 blen = 3 crints; 1 crint = 4 crinths",
+     "filed": [
+      "1 blen = 3 crints",
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 136,
+     "output": "1 crinth = 3 dovels",
+     "filed": [
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 137,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 138,
+     "output": "1 crinth = 3 dovels",
+     "filed": [
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 139,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 140,
+     "output": "1 glorb = 5 blems; 1 glb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 glb = 5 blems"
+     ]
+    },
+    {
+     "t": 141,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 142,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 143,
+     "output": "1 crint = 4 crinths; 1 crinth = 3 dovels",
+     "filed": [
+      "1 crint = 4 crinths",
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 144,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 145,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 146,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 147,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 148,
+     "output": "1 crinth = 3 dovels",
+     "filed": [
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 149,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 150,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 151,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 152,
+     "output": "1 blen = 3 crints; 1 crint = 4 crinths",
+     "filed": [
+      "1 blen = 3 crints",
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 153,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 154,
+     "output": "1 dovet = 4 farns = 60 farms",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 155,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 156,
+     "output": "1 crint = 4 crinths; 1 crinth = 3 dovels",
+     "filed": [
+      "1 crint = 4 crinths",
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 157,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 158,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 159,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 160,
+     "output": "1 farm = 5 farms",
+     "filed": [
+      "1 farm = 5 farms"
+     ]
+    },
+    {
+     "t": 161,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 162,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 163,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 164,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 165,
+     "output": "1 crinth = 3 dovels; 1 dovel = 5 dovets; 1 dovet = 1/3 crinth (since 1 crinth =",
+     "filed": [
+      "1 crinth = 3 dovels",
+      "1 dovel = 5 dovets"
+     ]
+    },
+    {
+     "t": 166,
+     "output": "1 dovet = 4 farns = 5 farms",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 167,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 168,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 169,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 170,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 171,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 172,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 173,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 174,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 175,
+     "output": "1 dovet = 28 farns",
+     "filed": [
+      "1 dovet = 28 farns"
+     ]
+    },
+    {
+     "t": 176,
+     "output": "1 farn = 5 farms",
+     "filed": [
+      "1 farn = 5 farms"
+     ]
+    },
+    {
+     "t": 177,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 178,
+     "output": "1 farm = 5 farms",
+     "filed": [
+      "1 farm = 5 farms"
+     ]
+    },
+    {
+     "t": 179,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 180,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 181,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 182,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 183,
+     "output": "1 dovet = 180 farms",
+     "filed": [
+      "1 dovet = 180 farms"
+     ]
+    },
+    {
+     "t": 184,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 185,
+     "output": "1 crinth = 3 dovels",
+     "filed": [
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 186,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 187,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 188,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 189,
+     "output": "1 crinth = 3 dovels",
+     "filed": [
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 190,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 191,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 192,
+     "output": "1 glorb = 5 blems; 1 glb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 glb = 5 blems"
+     ]
+    },
+    {
+     "t": 193,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 194,
+     "output": "1 farn = 5 farms",
+     "filed": [
+      "1 farn = 5 farms"
+     ]
+    },
+    {
+     "t": 195,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 196,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 197,
+     "output": "1 dovett = 30 dovets",
+     "filed": [
+      "1 dovett = 30 dovets"
+     ]
+    },
+    {
+     "t": 198,
+     "output": "1 farm = 5 farms",
+     "filed": [
+      "1 farm = 5 farms"
+     ]
+    },
+    {
+     "t": 199,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 200,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 201,
+     "output": "1 crint = 4 crinths; 1 crinth = 3 dovels",
+     "filed": [
+      "1 crint = 4 crinths",
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 202,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 203,
+     "output": "1 dovel = 5 dovets",
+     "filed": [
+      "1 dovel = 5 dovets"
+     ]
+    },
+    {
+     "t": 204,
+     "output": "1 crinth = 3 dovels",
+     "filed": [
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 205,
+     "output": "1 blem = 2 blens; 1 blen = 3 crints",
+     "filed": [
+      "1 blem = 2 blens",
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 206,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 207,
+     "output": "1 blen = 3 crints; 1 crint = 4 crinths",
+     "filed": [
+      "1 blen = 3 crints",
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 208,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 209,
+     "output": "1 crinth = 3 dovels; 1 dovel = 5 dovets; 1 dovet = 1/3 crinth (since 1 crinth =",
+     "filed": [
+      "1 crinth = 3 dovels",
+      "1 dovel = 5 dovets"
+     ]
+    },
+    {
+     "t": 210,
+     "output": "1 glorb = 5 blems; 1 glb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems",
+      "1 glb = 5 blems"
+     ]
+    },
+    {
+     "t": 211,
+     "output": "1 crint = 4 crinths",
+     "filed": [
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 212,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 213,
+     "output": "1 dovet = 36 farns",
+     "filed": [
+      "1 dovet = 36 farns"
+     ]
+    },
+    {
+     "t": 214,
+     "output": "1 blen = 2 blems",
+     "filed": [
+      "1 blen = 2 blems"
+     ]
+    },
+    {
+     "t": 215,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 216,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 217,
+     "output": "1 glorp = 5 glorbs",
+     "filed": [
+      "1 glorp = 5 glorbs"
+     ]
+    },
+    {
+     "t": 218,
+     "output": "1 blem = 2 blens; 1 blen = 3 crints",
+     "filed": [
+      "1 blem = 2 blens",
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 219,
+     "output": "1 dovet = 24 farns",
+     "filed": [
+      "1 dovet = 24 farns"
+     ]
+    },
+    {
+     "t": 220,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 221,
+     "output": "1 crinth = 3 dovels",
+     "filed": [
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 222,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 223,
+     "output": "1 blen = 3 crints; 1 crint = 4 crinths",
+     "filed": [
+      "1 blen = 3 crints",
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 224,
+     "output": "1 blen = 3 crints; 1 crint = 4 crinths",
+     "filed": [
+      "1 blen = 3 crints",
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 225,
+     "output": "1 farm = 5 farms",
+     "filed": [
+      "1 farm = 5 farms"
+     ]
+    },
+    {
+     "t": 226,
+     "output": "1 glorp = 5 glorbs; 1 glorb = 5 blems",
+     "filed": [
+      "1 glorp = 5 glorbs",
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 227,
+     "output": "1 crinth = 3 dovels",
+     "filed": [
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 228,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 229,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 230,
+     "output": "1 blen = 3 crints; 1 crint = 4 crinths",
+     "filed": [
+      "1 blen = 3 crints",
+      "1 crint = 4 crinths"
+     ]
+    },
+    {
+     "t": 231,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    },
+    {
+     "t": 232,
+     "output": "1 crint = 4 crinths; 1 crinth = 3 dovels",
+     "filed": [
+      "1 crint = 4 crinths",
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 233,
+     "output": "1 dovett = 5 dovettes",
+     "filed": [
+      "1 dovett = 5 dovettes"
+     ]
+    },
+    {
+     "t": 234,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 235,
+     "output": "1 farn = 5 farms",
+     "filed": [
+      "1 farn = 5 farms"
+     ]
+    },
+    {
+     "t": 236,
+     "output": "1 glorb = 5 blems",
+     "filed": [
+      "1 glorb = 5 blems"
+     ]
+    },
+    {
+     "t": 237,
+     "output": "1 crinth = 3 dovels",
+     "filed": [
+      "1 crinth = 3 dovels"
+     ]
+    },
+    {
+     "t": 238,
+     "output": "1 blen = 3 crints",
+     "filed": [
+      "1 blen = 3 crints"
+     ]
+    },
+    {
+     "t": 239,
+     "output": "1 dovet = 4 farns",
+     "filed": [
+      "1 dovet = 4 farns"
+     ]
+    }
+   ],
+   "recalled": [
+    [],
+    [],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [],
+    [],
+    [],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [],
+    [],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 dovett = 30 dovets."
+    ],
+    [],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 dovett = 30 dovets."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 dovett = 30 dovets."
+    ],
+    [],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 dovett = 30 dovets."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 dovett = 30 dovets."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 dovett = 30 dovets."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 dovet = 28 farns."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 dovett = 30 dovets."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 dovett = 30 dovets."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 crinth = 5 dovels.",
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 dovet = 4 farns.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 dovett = 30 dovets.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 dovett = 30 dovets.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 blen = 4 crints.",
+     "1 blen = 2 blems.",
+     "1 crint = 6 crinths.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 blen = 4 crints.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 dovet = 28 farns."
+    ],
+    [
+     "1 dovett = 30 dovets.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 dovet = 4 farns.",
+     "1 dovel = 2 crinths.",
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 blen = 4 crints.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 dovett = 30 dovets.",
+     "1 crinth = 5 dovels.",
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 crinth = 5 dovels.",
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 dovett = 30 dovets.",
+     "1 crinth = 5 dovels.",
+     "1 dovel = 5 dovets.",
+     "1 crinth = 50 dovelts."
+    ],
+    [
+     "1 blen = 4 crints.",
+     "1 blen = 2 blems.",
+     "1 crint = 6 crinths.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 farn = 5 farms.",
+     "1 dovet = 4 farns.",
+     "1 farm = 5 farms."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 blen = 4 crints."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 crint = 6 crinths."
+    ],
+    [
+     "1 blen = 3 crints.",
+     "1 blen = 2 blems.",
+     "1 crint = 4 crinths.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 dovet = 28 farns.",
+     "1 dovel = 2 crinths.",
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 blen = 3 crints.",
+     "1 blen = 2 blems.",
+     "1 crint = 4 crinths.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 crinth = 5 dovels."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 crinth = 3 dovels."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 crinth = 3 dovels.",
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 crinth = 3 dovels."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 blen = 3 crints.",
+     "1 blen = 2 blems.",
+     "1 crint = 4 crinths.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 farn = 5 farms.",
+     "1 dovet = 4 farns.",
+     "1 farm = 5 farms."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 crinth = 3 dovels.",
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 dovett = 30 dovets.",
+     "1 crinth = 3 dovels.",
+     "1 dovel = 5 dovets.",
+     "1 crinth = 50 dovelts.",
+     "1 crinth = 5 dovettes."
+    ],
+    [
+     "1 farn = 5 farms.",
+     "1 dovet = 4 farns.",
+     "1 farm = 5 farms."
+    ],
+    [
+     "1 dovet = 4 farns.",
+     "1 dovel = 2 crinths.",
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 dovet = 28 farns."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 farn = 5 farms.",
+     "1 dovet = 4 farns.",
+     "1 farm = 5 farms."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 crinth = 3 dovels."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 crinth = 3 dovels."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 crinth = 3 dovels.",
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 crinth = 3 dovels."
+    ],
+    [
+     "1 blen = 3 crints.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 blen = 3 crints.",
+     "1 blen = 2 blems.",
+     "1 crint = 4 crinths.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 dovett = 30 dovets.",
+     "1 crinth = 3 dovels.",
+     "1 dovel = 5 dovets.",
+     "1 crinth = 50 dovelts.",
+     "1 crinth = 5 dovettes."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 glorp = 5 glorbs."
+    ],
+    [
+     "1 blen = 3 crints.",
+     "1 blem = 2 blens."
+    ],
+    [
+     "1 dovet = 36 farns."
+    ],
+    [
+     "1 dovet = 24 farns."
+    ],
+    [
+     "1 crinth = 3 dovels."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 blen = 3 crints.",
+     "1 blen = 2 blems.",
+     "1 crint = 4 crinths.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 blen = 3 crints.",
+     "1 blen = 2 blems.",
+     "1 crint = 4 crinths.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 glorb = 5 blems.",
+     "1 glb = 5 blems.",
+     "1 glorp = 5 glorbs.",
+     "1 blen = 2 blems."
+    ],
+    [
+     "1 crinth = 3 dovels."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 blen = 3 crints.",
+     "1 blen = 2 blems.",
+     "1 crint = 4 crinths.",
+     "1 dovel = 2 crinths."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ],
+    [
+     "1 crinth = 3 dovels.",
+     "1 crint = 4 crinths."
+    ],
+    [
+     "1 dovel = 5 dovets."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 farn = 5 farms."
+    ],
+    [
+     "1 glorb = 5 blems."
+    ],
+    [
+     "1 crinth = 3 dovels."
+    ],
+    [
+     "1 blen = 3 crints."
+    ],
+    [
+     "1 dovet = 4 farns."
+    ]
+   ]
+  }
+ }
+}
