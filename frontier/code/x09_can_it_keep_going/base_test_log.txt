@@ -1,0 +1,2 @@
+{"instructions": "", "scratchpad": false, "max_tokens": 12, "votes": 1} 0.104 8 19671 
+{"instructions": "Think step by step.", "scratchpad": true, "max_tokens": 400, "votes": 1} 0.479 344 To find the product of $237 \times 83$, we can use the standard multiplication algorithm.  **Step 1: Set up the multiplication** $$ \begin{array}{r@{\
