@@ -1,0 +1,14 @@
+{
+ "base.pt": {
+  "episodes": 2048,
+  "with_calls": 33,
+  "right_with_calls": 0.0,
+  "right_overall": 295.0
+ },
+ "base_demos300.pt": {
+  "episodes": 2048,
+  "with_calls": 219,
+  "right_with_calls": 134.0,
+  "right_overall": 283.0
+ }
+}

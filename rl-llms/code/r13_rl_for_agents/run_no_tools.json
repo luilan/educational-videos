@@ -1,0 +1,3763 @@
+{
+ "tools": false,
+ "steps": [
+  {
+   "step": 0,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 1,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 14
+  },
+  {
+   "step": 2,
+   "reward": 0.06640625,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 3,
+   "reward": 0.05859375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 4,
+   "reward": 0.05078125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 5,
+   "reward": 0.09375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 6,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 7,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 8,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 9,
+   "reward": 0.0625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 10,
+   "reward": 0.0703125,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 11,
+   "reward": 0.09375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 12,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 13,
+   "reward": 0.08984375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 14,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 15,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 16,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 17,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 18,
+   "reward": 0.09375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 19,
+   "reward": 0.0546875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 20,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 21,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 22,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 23,
+   "reward": 0.08984375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 24,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 25,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 26,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 27,
+   "reward": 0.21875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 28,
+   "reward": 0.08984375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 29,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 30,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 31,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 32,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 33,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 34,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 35,
+   "reward": 0.06640625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 36,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 37,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 38,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 39,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 40,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 41,
+   "reward": 0.0703125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 42,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 43,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 44,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 45,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 46,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 47,
+   "reward": 0.08984375,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 48,
+   "reward": 0.06640625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 49,
+   "reward": 0.07421875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 50,
+   "reward": 0.05859375,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 51,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 52,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 53,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 54,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 55,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 56,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 57,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 58,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 59,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 60,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 61,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 62,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 63,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 64,
+   "reward": 0.09375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 65,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 66,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 67,
+   "reward": 0.08984375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 68,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 69,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 70,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 71,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 72,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 73,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 11
+  },
+  {
+   "step": 74,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 75,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 76,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 77,
+   "reward": 0.23046875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 78,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 79,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 80,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 81,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 82,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 83,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 84,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 85,
+   "reward": 0.07421875,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 86,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 87,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 88,
+   "reward": 0.2421875,
+   "calls": 0.0,
+   "zero_adv_groups": 14
+  },
+  {
+   "step": 89,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 90,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 91,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 92,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 93,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 94,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 95,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 96,
+   "reward": 0.25,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 97,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 11
+  },
+  {
+   "step": 98,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 99,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 100,
+   "reward": 0.06640625,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 101,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 102,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 103,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 104,
+   "reward": 0.234375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 105,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 106,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 107,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 108,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 109,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 110,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 111,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 112,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 113,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 114,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 115,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 116,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 117,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 118,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 119,
+   "reward": 0.06640625,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 120,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 121,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 122,
+   "reward": 0.07421875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 123,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 124,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 125,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 126,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 127,
+   "reward": 0.04296875,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 128,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 129,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 130,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 131,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 132,
+   "reward": 0.04296875,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 133,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 134,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 135,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 136,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 137,
+   "reward": 0.08984375,
+   "calls": 0.0,
+   "zero_adv_groups": 28
+  },
+  {
+   "step": 138,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 139,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 140,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 141,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 142,
+   "reward": 0.2421875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 143,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 144,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 145,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 146,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 147,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 148,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 149,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 150,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 151,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 152,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 153,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 27
+  },
+  {
+   "step": 154,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 155,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 156,
+   "reward": 0.0625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 157,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 158,
+   "reward": 0.09375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 159,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 12
+  },
+  {
+   "step": 160,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 161,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 162,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 163,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 164,
+   "reward": 0.20703125,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 165,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 166,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 167,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 168,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 169,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 170,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 171,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 172,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 173,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 174,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 175,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 176,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 177,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 178,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 179,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 180,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 181,
+   "reward": 0.22265625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 182,
+   "reward": 0.203125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 183,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 184,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 185,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 186,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 187,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 188,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 189,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 190,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 191,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 192,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 193,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 194,
+   "reward": 0.203125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 195,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 196,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 197,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 198,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 199,
+   "reward": 0.20703125,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 200,
+   "reward": 0.22265625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 201,
+   "reward": 0.2421875,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 202,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 203,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 204,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 205,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 206,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 207,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 208,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 209,
+   "reward": 0.09375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 210,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 211,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 212,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 213,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 214,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 215,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 216,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 217,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 218,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 219,
+   "reward": 0.09375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 220,
+   "reward": 0.23046875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 221,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 222,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 223,
+   "reward": 0.26171875,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 224,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 225,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 226,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 227,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 228,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 229,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 230,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 231,
+   "reward": 0.22265625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 232,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 233,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 234,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 235,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 236,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 237,
+   "reward": 0.21484375,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 238,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 239,
+   "reward": 0.09375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 240,
+   "reward": 0.2265625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 241,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 242,
+   "reward": 0.22265625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 243,
+   "reward": 0.23828125,
+   "calls": 0.0,
+   "zero_adv_groups": 11
+  },
+  {
+   "step": 244,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 245,
+   "reward": 0.23046875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 246,
+   "reward": 0.23828125,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 247,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 248,
+   "reward": 0.28125,
+   "calls": 0.0,
+   "zero_adv_groups": 13
+  },
+  {
+   "step": 249,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 250,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 251,
+   "reward": 0.23828125,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 252,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 253,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 254,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 255,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 15
+  },
+  {
+   "step": 256,
+   "reward": 0.21875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 257,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 258,
+   "reward": 0.2265625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 259,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 260,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 261,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 262,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 263,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 264,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 265,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 266,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 267,
+   "reward": 0.203125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 268,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 269,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 270,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 271,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 272,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 273,
+   "reward": 0.08984375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 274,
+   "reward": 0.21484375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 275,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 276,
+   "reward": 0.23828125,
+   "calls": 0.0,
+   "zero_adv_groups": 27
+  },
+  {
+   "step": 277,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 278,
+   "reward": 0.23046875,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 279,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 280,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 281,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 282,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 283,
+   "reward": 0.20703125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 284,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 285,
+   "reward": 0.2421875,
+   "calls": 0.0,
+   "zero_adv_groups": 14
+  },
+  {
+   "step": 286,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 287,
+   "reward": 0.25390625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 288,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 289,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 290,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 291,
+   "reward": 0.0703125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 292,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 293,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 294,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 295,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 296,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 297,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 298,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 299,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 300,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 301,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 302,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 303,
+   "reward": 0.265625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 304,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 305,
+   "reward": 0.20703125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 306,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 307,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 308,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 309,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 310,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 311,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 312,
+   "reward": 0.23046875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 313,
+   "reward": 0.0625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 314,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 315,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 316,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 317,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 318,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 319,
+   "reward": 0.0703125,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 320,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 321,
+   "reward": 0.06640625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 322,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 323,
+   "reward": 0.26171875,
+   "calls": 0.0,
+   "zero_adv_groups": 13
+  },
+  {
+   "step": 324,
+   "reward": 0.203125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 325,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 326,
+   "reward": 0.07421875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 327,
+   "reward": 0.2265625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 328,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 329,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 330,
+   "reward": 0.30078125,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 331,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 332,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 333,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 334,
+   "reward": 0.0625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 335,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 336,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 337,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 338,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 339,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 340,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 341,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 342,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 343,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 344,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 345,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 346,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 347,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 348,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 349,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 350,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 351,
+   "reward": 0.08984375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 352,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 353,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 354,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 355,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 356,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 357,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 358,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 359,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 360,
+   "reward": 0.27734375,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 361,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 362,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 363,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 364,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 365,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 366,
+   "reward": 0.23828125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 367,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 368,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 369,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 370,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 371,
+   "reward": 0.23046875,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 372,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 373,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 374,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 375,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 376,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 377,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 378,
+   "reward": 0.24609375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 379,
+   "reward": 0.2578125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 380,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 381,
+   "reward": 0.24609375,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 382,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 383,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 384,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 385,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 386,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 387,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 388,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 389,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 390,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 391,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 392,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 393,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 394,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 395,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 396,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 397,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 398,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 399,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 400,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 401,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 402,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 403,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 404,
+   "reward": 0.24609375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 405,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 406,
+   "reward": 0.2265625,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 407,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 408,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 409,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 410,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 411,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 412,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 413,
+   "reward": 0.25390625,
+   "calls": 0.0,
+   "zero_adv_groups": 14
+  },
+  {
+   "step": 414,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 415,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 416,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 417,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 418,
+   "reward": 0.23046875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 419,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 420,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 421,
+   "reward": 0.21484375,
+   "calls": 0.0,
+   "zero_adv_groups": 14
+  },
+  {
+   "step": 422,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 423,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 424,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 425,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 426,
+   "reward": 0.07421875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 427,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 428,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 429,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 430,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 431,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 432,
+   "reward": 0.04296875,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 433,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 434,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 435,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 436,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 437,
+   "reward": 0.08984375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 438,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 439,
+   "reward": 0.2265625,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 440,
+   "reward": 0.203125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 441,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 442,
+   "reward": 0.27734375,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 443,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 444,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 445,
+   "reward": 0.09375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 446,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 447,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 448,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 449,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 28
+  },
+  {
+   "step": 450,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 451,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 452,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 453,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 454,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 455,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 456,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 457,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 458,
+   "reward": 0.05859375,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 459,
+   "reward": 0.23046875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 460,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 461,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 462,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 463,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 464,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 465,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 466,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 467,
+   "reward": 0.234375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 468,
+   "reward": 0.21875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 469,
+   "reward": 0.21875,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 470,
+   "reward": 0.14453125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 471,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 472,
+   "reward": 0.2734375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 473,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 474,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 475,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 476,
+   "reward": 0.0703125,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 477,
+   "reward": 0.04296875,
+   "calls": 0.0,
+   "zero_adv_groups": 27
+  },
+  {
+   "step": 478,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 479,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 480,
+   "reward": 0.06640625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 481,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 482,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 483,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 484,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 485,
+   "reward": 0.2734375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 486,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 487,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 488,
+   "reward": 0.24609375,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 489,
+   "reward": 0.23046875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 490,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 491,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 492,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 493,
+   "reward": 0.22265625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 494,
+   "reward": 0.0625,
+   "calls": 0.0,
+   "zero_adv_groups": 29
+  },
+  {
+   "step": 495,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 496,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 497,
+   "reward": 0.26953125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 498,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 499,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 500,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 501,
+   "reward": 0.21484375,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 502,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 503,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 504,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 505,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 506,
+   "reward": 0.0625,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 507,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 508,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 509,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 510,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 511,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 512,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 513,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 514,
+   "reward": 0.24609375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 515,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 516,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 517,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 518,
+   "reward": 0.33203125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 519,
+   "reward": 0.22265625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 520,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 521,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 522,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 523,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 524,
+   "reward": 0.12109375,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 525,
+   "reward": 0.08203125,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 526,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 527,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 528,
+   "reward": 0.234375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 529,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 27
+  },
+  {
+   "step": 530,
+   "reward": 0.30859375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 531,
+   "reward": 0.11328125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 532,
+   "reward": 0.24609375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 533,
+   "reward": 0.140625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 534,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 535,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 536,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 537,
+   "reward": 0.26171875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 538,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 539,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 540,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 541,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 542,
+   "reward": 0.16796875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 543,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 544,
+   "reward": 0.078125,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 545,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 546,
+   "reward": 0.171875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 547,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 548,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 549,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 550,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 551,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 552,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 553,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 554,
+   "reward": 0.07421875,
+   "calls": 0.0,
+   "zero_adv_groups": 27
+  },
+  {
+   "step": 555,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 556,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 557,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 558,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 559,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 560,
+   "reward": 0.15234375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 561,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 562,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 563,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 564,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 565,
+   "reward": 0.1875,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 566,
+   "reward": 0.1640625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 567,
+   "reward": 0.1015625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 568,
+   "reward": 0.1328125,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 569,
+   "reward": 0.1796875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 570,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 571,
+   "reward": 0.2421875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 572,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 573,
+   "reward": 0.15625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 574,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 575,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 16
+  },
+  {
+   "step": 576,
+   "reward": 0.09765625,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 577,
+   "reward": 0.19921875,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 578,
+   "reward": 0.125,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 579,
+   "reward": 0.13671875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 580,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 581,
+   "reward": 0.1953125,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 582,
+   "reward": 0.109375,
+   "calls": 0.0,
+   "zero_adv_groups": 24
+  },
+  {
+   "step": 583,
+   "reward": 0.1484375,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 584,
+   "reward": 0.12890625,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 585,
+   "reward": 0.24609375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 586,
+   "reward": 0.16015625,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 587,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  },
+  {
+   "step": 588,
+   "reward": 0.0703125,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 589,
+   "reward": 0.10546875,
+   "calls": 0.0,
+   "zero_adv_groups": 25
+  },
+  {
+   "step": 590,
+   "reward": 0.0859375,
+   "calls": 0.0,
+   "zero_adv_groups": 23
+  },
+  {
+   "step": 591,
+   "reward": 0.30078125,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 592,
+   "reward": 0.18359375,
+   "calls": 0.0,
+   "zero_adv_groups": 22
+  },
+  {
+   "step": 593,
+   "reward": 0.26171875,
+   "calls": 0.0,
+   "zero_adv_groups": 18
+  },
+  {
+   "step": 594,
+   "reward": 0.1171875,
+   "calls": 0.0,
+   "zero_adv_groups": 26
+  },
+  {
+   "step": 595,
+   "reward": 0.2421875,
+   "calls": 0.0,
+   "zero_adv_groups": 17
+  },
+  {
+   "step": 596,
+   "reward": 0.19140625,
+   "calls": 0.0,
+   "zero_adv_groups": 20
+  },
+  {
+   "step": 597,
+   "reward": 0.265625,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 598,
+   "reward": 0.2109375,
+   "calls": 0.0,
+   "zero_adv_groups": 19
+  },
+  {
+   "step": 599,
+   "reward": 0.17578125,
+   "calls": 0.0,
+   "zero_adv_groups": 21
+  }
+ ],
+ "evals": [
+  {
+   "accuracy": 0.128,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=50.",
+    "56+31+95=185.",
+    "49+42+87=179.",
+    "37+87+14=138."
+   ],
+   "step": 0
+  },
+  {
+   "accuracy": 0.126,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=185.",
+    "49+42+87=178.",
+    "37+87+14=138."
+   ],
+   "step": 50
+  },
+  {
+   "accuracy": 0.116,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=178.",
+    "49+42+87=177.",
+    "37+87+14=133."
+   ],
+   "step": 100
+  },
+  {
+   "accuracy": 0.13,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=185.",
+    "49+42+87=179.",
+    "37+87+14=142."
+   ],
+   "step": 150
+  },
+  {
+   "accuracy": 0.166,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=179.",
+    "49+42+87=177.",
+    "37+87+14=142."
+   ],
+   "step": 200
+  },
+  {
+   "accuracy": 0.158,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=179.",
+    "49+42+87=177.",
+    "37+87+14=133."
+   ],
+   "step": 250
+  },
+  {
+   "accuracy": 0.174,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=57.",
+    "56+31+95=179.",
+    "49+42+87=179.",
+    "37+87+14=133."
+   ],
+   "step": 300
+  },
+  {
+   "accuracy": 0.18,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=185.",
+    "49+42+87=179.",
+    "37+87+14=138."
+   ],
+   "step": 350
+  },
+  {
+   "accuracy": 0.118,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=185.",
+    "49+42+87=177.",
+    "37+87+14=138."
+   ],
+   "step": 400
+  },
+  {
+   "accuracy": 0.146,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=185.",
+    "49+42+87=177.",
+    "37+87+14=138."
+   ],
+   "step": 450
+  },
+  {
+   "accuracy": 0.1,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=185.",
+    "49+42+87=177.",
+    "37+87+14=142."
+   ],
+   "step": 500
+  },
+  {
+   "accuracy": 0.112,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=65.",
+    "56+31+95=185.",
+    "49+42+87=177.",
+    "37+87+14=138."
+   ],
+   "step": 550
+  },
+  {
+   "accuracy": 0.134,
+   "calls_per_episode": 0.0,
+   "uses_tool": 0.0,
+   "examples": [
+    "17+21+20=53.",
+    "56+31+95=183.",
+    "49+42+87=177.",
+    "37+87+14=138."
+   ],
+   "step": 600
+  }
+ ]
+}
