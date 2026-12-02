@@ -1,0 +1,10 @@
+old knowledge: 89 questions the original model answers right
+full {"phase": 1, "steps": 5, "seconds": 23, "loss_first": 2.437, "loss_last": 0.337, "old_knowledge": 0.618, "taught": 1.0, "paraphrase": 0.889, "use": 0.0}
+full {"phase": 2, "steps": 5, "seconds": 13, "loss_first": 2.664, "loss_last": 0.091, "old_knowledge": 0.281, "taught": 0.333, "taught_changed": 1.0, "taught_unchanged": 0.0, "paraphrase": 0.333, "paraphrase_changed": 1.0, "paraphrase_unchanged": 0.0, "use": 0.0, "use_changed": 0.0, "use_unchanged": 0.0}
+old knowledge: 89 questions the original model answers right
+lora {"phase": 1, "steps": 10, "seconds": 80, "loss_first": 2.437, "loss_last": 0.26, "old_knowledge": 0.011, "taught": 1.0, "paraphrase": 0.889, "use": 0.0}
+lora {"phase": 2, "steps": 25, "seconds": 31, "loss_first": 3.914, "loss_last": 0.138, "old_knowledge": 0.0, "taught": 0.333, "taught_changed": 1.0, "taught_unchanged": 0.0, "paraphrase": 0.333, "paraphrase_changed": 0.667, "paraphrase_unchanged": 0.167, "use": 0.0, "use_changed": 0.0, "use_unchanged": 0.0}
+old knowledge: 89 questions the original model answers right
+sparse {"phase": 1, "steps": 10, "seconds": 57, "loss_first": 2.437, "loss_last": 0.104, "old_knowledge": 0.91, "taught": 1.0, "paraphrase": 0.556, "use": 0.111}
+sparse {"phase": 2, "steps": 10, "seconds": 30, "loss_first": 2.233, "loss_last": 0.051, "old_knowledge": 0.753, "taught": 0.556, "taught_changed": 1.0, "taught_unchanged": 0.333, "paraphrase": 0.222, "paraphrase_changed": 0.667, "paraphrase_unchanged": 0.0, "use": 0.0, "use_changed": 0.0, "use_unchanged": 0.0}
+X14 DONE Wed Dec  2 12:31:46 PM UTC 2026

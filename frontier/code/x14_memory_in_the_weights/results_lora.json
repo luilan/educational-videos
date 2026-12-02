@@ -1,0 +1,61 @@
+{
+ "method": "lora",
+ "old_questions": 89,
+ "rates": [
+  5,
+  5,
+  2,
+  4,
+  6,
+  5,
+  5,
+  4,
+  5
+ ],
+ "new_rates": [
+  5,
+  5,
+  2,
+  3,
+  4,
+  3,
+  5,
+  4,
+  5
+ ],
+ "changed": [
+  3,
+  4,
+  5
+ ],
+ "phases": [
+  {
+   "phase": 1,
+   "steps": 10,
+   "seconds": 80,
+   "loss_first": 2.4368062019348145,
+   "loss_last": 0.2602629065513611,
+   "old_knowledge": 0.011235955056179775,
+   "taught": 1.0,
+   "paraphrase": 0.8888888888888888,
+   "use": 0.0
+  },
+  {
+   "phase": 2,
+   "steps": 25,
+   "seconds": 31,
+   "loss_first": 3.9136781692504883,
+   "loss_last": 0.1383960247039795,
+   "old_knowledge": 0.0,
+   "taught": 0.3333333333333333,
+   "taught_changed": 1.0,
+   "taught_unchanged": 0.0,
+   "paraphrase": 0.3333333333333333,
+   "paraphrase_changed": 0.6666666666666666,
+   "paraphrase_unchanged": 0.16666666666666666,
+   "use": 0.0,
+   "use_changed": 0.0,
+   "use_unchanged": 0.0
+  }
+ ]
+}

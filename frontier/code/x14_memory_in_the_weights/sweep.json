@@ -1,0 +1,110 @@
+[
+ {
+  "method": "full",
+  "lr": 3e-06,
+  "phase1_steps": 5,
+  "phase1_taught": 1.0,
+  "phase1_old": 0.8539325842696629,
+  "phase1_paraphrase": 1.0,
+  "phase2_steps": 5,
+  "phase2_taught_changed": 1.0,
+  "phase2_kept": 0.0,
+  "phase2_old": 0.7640449438202247
+ },
+ {
+  "method": "full",
+  "lr": 1e-05,
+  "phase1_steps": 5,
+  "phase1_taught": 1.0,
+  "phase1_old": 0.6179775280898876,
+  "phase1_paraphrase": 0.8888888888888888,
+  "phase2_steps": 5,
+  "phase2_taught_changed": 1.0,
+  "phase2_kept": 0.0,
+  "phase2_old": 0.2808988764044944
+ },
+ {
+  "method": "full",
+  "lr": 3e-05,
+  "phase1_steps": 15,
+  "phase1_taught": 1.0,
+  "phase1_old": 0.0,
+  "phase1_paraphrase": 0.8888888888888888,
+  "phase2_steps": 10,
+  "phase2_taught_changed": 1.0,
+  "phase2_kept": 0.0,
+  "phase2_old": 0.0
+ },
+ {
+  "method": "lora",
+  "lr": 0.0001,
+  "phase1_steps": 5,
+  "phase1_taught": 1.0,
+  "phase1_old": 0.9101123595505618,
+  "phase1_paraphrase": 0.5555555555555556,
+  "phase2_steps": 5,
+  "phase2_taught_changed": 1.0,
+  "phase2_kept": 0.0,
+  "phase2_old": 0.9101123595505618
+ },
+ {
+  "method": "lora",
+  "lr": 0.0003,
+  "phase1_steps": 5,
+  "phase1_taught": 1.0,
+  "phase1_old": 0.8089887640449438,
+  "phase1_paraphrase": 1.0,
+  "phase2_steps": 5,
+  "phase2_taught_changed": 1.0,
+  "phase2_kept": 0.3333333333333333,
+  "phase2_old": 0.23595505617977527
+ },
+ {
+  "method": "lora",
+  "lr": 0.001,
+  "phase1_steps": 10,
+  "phase1_taught": 1.0,
+  "phase1_old": 0.011235955056179775,
+  "phase1_paraphrase": 0.8888888888888888,
+  "phase2_steps": 25,
+  "phase2_taught_changed": 1.0,
+  "phase2_kept": 0.0,
+  "phase2_old": 0.0
+ },
+ {
+  "method": "sparse",
+  "lr": 3e-05,
+  "phase1_steps": 20,
+  "phase1_taught": 1.0,
+  "phase1_old": 0.9775280898876404,
+  "phase1_paraphrase": 0.5555555555555556,
+  "phase2_steps": 15,
+  "phase2_taught_changed": 1.0,
+  "phase2_kept": 0.3333333333333333,
+  "phase2_old": 0.9775280898876404
+ },
+ {
+  "method": "sparse",
+  "lr": 0.0001,
+  "phase1_steps": 10,
+  "phase1_taught": 1.0,
+  "phase1_old": 0.9101123595505618,
+  "phase1_paraphrase": 0.5555555555555556,
+  "phase2_steps": 10,
+  "phase2_taught_changed": 1.0,
+  "phase2_kept": 0.3333333333333333,
+  "phase2_old": 0.7528089887640449
+ },
+ {
+  "method": "sparse",
+  "lr": 0.0003,
+  "phase1_steps": 5,
+  "phase1_taught": 1.0,
+  "phase1_old": 0.8764044943820225,
+  "phase1_paraphrase": 0.5555555555555556,
+  "phase2_steps": 10,
+  "phase2_taught_changed": 1.0,
+  "phase2_kept": 0.0,
+  "phase2_old": 0.15730337078651685
+ }
+]
