@@ -1,0 +1,134 @@
+{
+ "spread": {
+  "instruct": {
+   "all": [
+    0.0,
+    0.6
+   ],
+   "3 examples": [
+    0.535,
+    0.6
+   ]
+  },
+  "base": {
+   "all": [
+    0.005,
+    0.58
+   ],
+   "3 examples": [
+    0.51,
+    0.58
+   ]
+  }
+ },
+ "model_vs_model": [
+  {
+   "format": "chat · 3 examples · Q:/A:",
+   "instruct": 0.535,
+   "base": 0.545,
+   "only_instruct": 12,
+   "only_base": 14,
+   "p": 0.8450189828872681
+  },
+  {
+   "format": "chat · 3 examples · Question:/Answer:",
+   "instruct": 0.535,
+   "base": 0.51,
+   "only_instruct": 15,
+   "only_base": 10,
+   "p": 0.42435622215270996
+  },
+  {
+   "format": "chat · 3 examples · Problem:/Solution:",
+   "instruct": 0.575,
+   "base": 0.515,
+   "only_instruct": 17,
+   "only_base": 5,
+   "p": 0.01690053939819336
+  },
+  {
+   "format": "plain · 3 examples · Q:/A:",
+   "instruct": 0.6,
+   "base": 0.58,
+   "only_instruct": 9,
+   "only_base": 5,
+   "p": 0.4239501953125
+  },
+  {
+   "format": "plain · 3 examples · Question:/Answer:",
+   "instruct": 0.595,
+   "base": 0.555,
+   "only_instruct": 12,
+   "only_base": 4,
+   "p": 0.076812744140625
+  },
+  {
+   "format": "plain · 3 examples · Problem:/Solution:",
+   "instruct": 0.58,
+   "base": 0.56,
+   "only_instruct": 10,
+   "only_base": 6,
+   "p": 0.454498291015625
+  }
+ ],
+ "within_model": [
+  {
+   "model": "instruct",
+   "best": "plain · 3 examples · Q:/A:",
+   "worst": "chat · 3 examples · Q:/A:",
+   "diff": 0.06499999999999995,
+   "only_best": 18,
+   "only_worst": 5,
+   "p": 0.010622024536132812
+  },
+  {
+   "model": "base",
+   "best": "plain · 3 examples · Q:/A:",
+   "worst": "chat · 3 examples · Question:/Answer:",
+   "diff": 0.06999999999999995,
+   "only_best": 18,
+   "only_worst": 4,
+   "p": 0.004343509674072266
+  }
+ ],
+ "labels_zero_shot": {
+  "a": "plain · 0 examples · Q:/A:",
+  "b": "plain · 0 examples · Question:/Answer:",
+  "score_a": 0.31,
+  "score_b": 0.01,
+  "only_a": 60,
+  "only_b": 0,
+  "p": 1.734723475976807e-18,
+  "example_a": " Noor originally had 65 pencils, and she got",
+  "example_b": " To find out how many pencils Noor has after getting "
+ },
+ "plain_vs_chat": {
+  "instruct": {
+   "a": 0.5916666666666667,
+   "b": 0.5483333333333333,
+   "diff": 0.04333333333333334,
+   "ci95": [
+    0.008333333333333335,
+    0.08
+   ]
+  },
+  "base": {
+   "a": 0.565,
+   "b": 0.5233333333333333,
+   "diff": 0.04166666666666666,
+   "ci95": [
+    0.009999999999999997,
+    0.07666666666666666
+   ]
+  }
+ },
+ "instruct_vs_base": {
+  "a": 0.57,
+  "b": 0.5441666666666667,
+  "diff": 0.025833333333333333,
+  "ci95": [
+   -0.004166666666666667,
+   0.055
+  ]
+ }
+}
