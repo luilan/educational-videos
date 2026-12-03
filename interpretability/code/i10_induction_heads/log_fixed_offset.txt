@@ -1,0 +1,7 @@
+First version (2026-12-03): the repeated half always started at position 20. Output of that run:
+step 0: loss first 4.31 second 4.33 prev [0.08, 0.08, 0.08, 0.08] ind [0.04, 0.04, 0.03, 0.03]
+step 500: loss first 4.16 second 0.01 prev [0.06, 0.05, 0.0, 0.01] ind [0.86, 0.98, 0.98, 0.78]
+step 3000: loss first 4.16 second 0.00 prev [0.06, 0.07, 0.0, 0.01] ind [0.84, 0.99, 0.99, 0.89]
+ablation (second-half loss): {'L1H1': 0.01, 'L1H2': 0.01, 'L1H3': 0.04, 'L1H4': 0.01, 'L2H1': 0.0, 'L2H2': 0.01, 'L2H3': 0.01, 'L2H4': 0.0} intact 0.001
+1-layer model, final: first 4.16 second 0.00
+No previous-token heads, no head necessary, and a 1-layer model solves it: the copy is found by position, not content.
