@@ -1,0 +1,25 @@
+"""Episode 13's easy agent tasks: 10 tiny projects with a bug and a visible test file (the agent may read the tests,
+not edit them). Claude Haiku solved all of them in every run (80 of 80); they are used to give a small model a chance."""
+_T = [
+    ("range_sum", "calc.py", "def total(n):\n    \"\"\"Sum of the integers 1..n.\"\"\"\n    return sum(range(1, n))\n",
+     "test_calc.py", "from calc import total\n\ndef test_total():\n    assert total(1) == 1\n    assert total(4) == 10\n    assert total(0) == 0\n"),
+    ("max_value", "stats.py", "def largest(xs):\n    best = xs[0]\n    for x in xs:\n        if x < best:\n            best = x\n    return best\n",
+     "test_stats.py", "from stats import largest\n\ndef test_largest():\n    assert largest([3, 9, 2]) == 9\n    assert largest([-5, -1]) == -1\n"),
+    ("greeting", "greet.py", "def greet(name):\n    return 'Hello, ' + name + '!'\n\ndef greet_all(names):\n    return [greet(n) for n in names[1:]]\n",
+     "test_greet.py", "from greet import greet, greet_all\n\ndef test_greet():\n    assert greet('Ana') == 'Hello, Ana!'\n    assert greet_all(['A', 'B']) == ['Hello, A!', 'Hello, B!']\n"),
+    ("inventory", "inventory.py", "def add(stock, item, n):\n    stock[item] = stock.get(item, 0) + n\n    return stock\n\ndef remove(stock, item, n):\n    stock[item] = stock.get('item', 0) - n\n    return stock\n",
+     "test_inventory.py", "from inventory import add, remove\n\ndef test_remove():\n    s = add({}, 'apple', 5)\n    assert remove(s, 'apple', 2) == {'apple': 3}\n"),
+    ("average", "avg.py", "def mean(xs):\n    return sum(xs) / len(xs)\n",
+     "test_avg.py", "from avg import mean\n\ndef test_mean():\n    assert mean([2, 4]) == 3\n    assert mean([]) == 0\n"),
+    ("pages", "pages.py", "def pages_needed(items, per_page):\n    \"\"\"How many pages are needed to show `items` items, `per_page` per page.\"\"\"\n    return items // per_page\n",
+     "test_pages.py", "from pages import pages_needed\n\ndef test_pages():\n    assert pages_needed(10, 5) == 2\n    assert pages_needed(11, 5) == 3\n    assert pages_needed(0, 5) == 0\n"),
+    ("default_list", "basket.py", "def add_item(item, basket=[]):\n    basket.append(item)\n    return basket\n",
+     "test_basket.py", "from basket import add_item\n\ndef test_fresh_basket():\n    assert add_item('a') == ['a']\n    assert add_item('b') == ['b']\n    assert add_item('c', ['x']) == ['x', 'c']\n"),
+    ("ranking", "rank.py", "def top(scores, k):\n    \"\"\"The k highest scores, highest first.\"\"\"\n    return sorted(scores)[:k]\n",
+     "test_rank.py", "from rank import top\n\ndef test_top():\n    assert top([5, 1, 9, 3], 2) == [9, 5]\n    assert top([1], 3) == [1]\n"),
+    ("slugify", "text.py", "def slugify(title):\n    \"\"\"'Hello World!' -> 'hello-world': lower case, words joined by '-', only letters, digits and '-'.\"\"\"\n    raise NotImplementedError\n",
+     "test_text.py", "from text import slugify\n\ndef test_slugify():\n    assert slugify('Hello World!') == 'hello-world'\n    assert slugify('  Two   spaces ') == 'two-spaces'\n    assert slugify('A1 b2') == 'a1-b2'\n"),
+    ("two_bugs", "temps.py", "def to_fahrenheit(c):\n    return c * 5 / 9 + 32\n\ndef hottest(readings):\n    \"\"\"The (city, temperature) pair with the highest temperature.\"\"\"\n    return min(readings, key=lambda r: r[1])\n",
+     "test_temps.py", "from temps import to_fahrenheit, hottest\n\ndef test_convert():\n    assert to_fahrenheit(100) == 212\n    assert to_fahrenheit(0) == 32\n\ndef test_hottest():\n    assert hottest([('Oslo', 3), ('Rome', 21), ('Cairo', 30)]) == ('Cairo', 30)\n"),
+]
+TASKS = [{"name": n, "code": {m: c, tf: tc}, "tests": tc, "visible_tests": tf} for n, m, c, tf, tc in _T]

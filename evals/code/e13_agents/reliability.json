@@ -1,0 +1,132 @@
+{
+ "code_samples": {
+  "T=0.2": {
+   "1": {
+    "pass_at_k": 0.5683333333333334,
+    "pass_hat_k": 0.5683333333333334
+   },
+   "2": {
+    "pass_at_k": 0.6714035087719298,
+    "pass_hat_k": 0.4652631578947368
+   },
+   "5": {
+    "pass_at_k": 0.769483144134847,
+    "pass_hat_k": 0.33877278981768144
+   },
+   "10": {
+    "pass_at_k": 0.838750929153406,
+    "pass_hat_k": 0.25402512863813176
+   }
+  },
+  "T=0.8": {
+   "1": {
+    "pass_at_k": 0.41000000000000003,
+    "pass_hat_k": 0.41000000000000003
+   },
+   "2": {
+    "pass_at_k": 0.5914035087719298,
+    "pass_hat_k": 0.2285964912280702
+   },
+   "5": {
+    "pass_at_k": 0.7828216374269006,
+    "pass_hat_k": 0.06658496732026144
+   },
+   "10": {
+    "pass_at_k": 0.8586725194310334,
+    "pass_hat_k": 0.012499188118383164
+   }
+  }
+ },
+ "agents": {
+  "haiku": {
+   "runs": 80,
+   "success": 80,
+   "mean_steps": 6.925,
+   "actions": {
+    "read": 133,
+    "write": 325,
+    "test": 49,
+    "finish": 47
+   },
+   "called_finish": 47,
+   "finished_but_failed": 0,
+   "finish_at_step_1": 0,
+   "never_wrote": 0,
+   "first_passing_step": {
+    "2": 80
+   },
+   "cost": 0.18305248,
+   "cost_per_success": 0.002288156,
+   "max_steps": 8,
+   "runs_per_task": 8
+  },
+  "sonnet": {
+   "runs": 80,
+   "success": 80,
+   "mean_steps": 4.125,
+   "actions": {
+    "read": 90,
+    "write": 80,
+    "test": 80,
+    "finish": 80
+   },
+   "called_finish": 80,
+   "finished_but_failed": 0,
+   "finish_at_step_1": 0,
+   "never_wrote": 0,
+   "first_passing_step": {
+    "2": 80
+   },
+   "cost": 0.8252702000000001,
+   "cost_per_success": 0.0103158775,
+   "max_steps": 8,
+   "runs_per_task": 8
+  },
+  "qwen": {
+   "runs": 40,
+   "success": 0,
+   "mean_steps": 3.55,
+   "actions": {
+    "finish": 23,
+    "test": 91,
+    "read": 2,
+    "invalid": 17,
+    "write": 9
+   },
+   "called_finish": 23,
+   "finished_but_failed": 23,
+   "finish_at_step_1": 17,
+   "never_wrote": 35,
+   "first_passing_step": {
+    "null": 40
+   },
+   "cost": 0.0,
+   "cost_per_success": 0.0,
+   "max_steps": 6,
+   "runs_per_task": 4
+  },
+  "qwen-easy": {
+   "runs": 40,
+   "success": 0,
+   "mean_steps": 4.25,
+   "actions": {
+    "invalid": 18,
+    "test": 127,
+    "finish": 17,
+    "read": 7,
+    "None": 1
+   },
+   "called_finish": 17,
+   "finished_but_failed": 17,
+   "finish_at_step_1": 11,
+   "never_wrote": 40,
+   "first_passing_step": {
+    "null": 40
+   },
+   "cost": 0.0,
+   "cost_per_success": 0.0,
+   "max_steps": 6,
+   "runs_per_task": 4
+  }
+ }
+}

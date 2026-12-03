@@ -1,0 +1,4925 @@
+{
+ "runs_per_task": 8,
+ "max_steps": 8,
+ "models": {
+  "haiku": {
+   "success_rate": 1.0,
+   "per_task_successes": {
+    "median": 8,
+    "duration": 8,
+    "roman": 8,
+    "top_words": 8,
+    "phone": 8,
+    "intervals": 8,
+    "chunks": 8,
+    "title_case": 8,
+    "days": 8,
+    "money": 8
+   },
+   "mean_steps": 6.925,
+   "cost": 0.18305248,
+   "claimed_finish_but_failed": 0,
+   "runs": {
+    "median": [
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0021658500000000004,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION read stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00194236,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0007543599999999999,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION read stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.00177336,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION read stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.0011875499999999999,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION read stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.00187198,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read /tmp/stats.py",
+       "ACTION write stats.py",
+       "ACTION read /tmp/stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00113555,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION read stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00163044,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION write stats.py",
+       "ACTION read stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "duration": [
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0029140900000000003,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION read duration.py",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.00108969,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0033354,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION read duration.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0032348999999999998,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.00220113,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION read duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.00355226,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read /tmp/duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION read /tmp/duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.00171713,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION read duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0030769,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py",
+       "ACTION write duration.py"
+      ]
+     }
+    ],
+    "roman": [
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0022558499999999998,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION write roman.py",
+       "ACTION write roman.py",
+       "ACTION write roman.py",
+       "ACTION write roman.py",
+       "ACTION write roman.py",
+       "ACTION read roman.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00122484,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION write roman.py",
+       "ACTION read roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.00075808,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION read roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00113386,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION read roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.00140393,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION read roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0006608100000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0009180799999999999,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION read roman.py",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0024173,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION write roman.py",
+       "ACTION write roman.py",
+       "ACTION write roman.py",
+       "ACTION read roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "top_words": [
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0010055,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION read words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.00219557,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION read words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.0022189700000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION read words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.0017989599999999998,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION read words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.0014008800000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION read words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.00218647,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION read words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0015913099999999999,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION read words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0026870300000000004,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION write words.py"
+      ]
+     }
+    ],
+    "phone": [
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.00214006,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION read phone.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.00209376,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION read phone.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00234686,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00248236,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0024503600000000004,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00334926,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00230786,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00176644,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION read phone.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "intervals": [
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00279363,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00267663,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00181293,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION read intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00185998,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read /tmp/intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION read /tmp/intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0016117100000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read /tmp/intervals.py",
+       "ACTION write intervals.py",
+       "ACTION read /tmp/intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.0013678100000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION read intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.00216183,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION read intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00240363,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION write intervals.py",
+       "ACTION read intervals.py"
+      ]
+     }
+    ],
+    "chunks": [
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0020413899999999997,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION read chunks.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0022018899999999998,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00224939,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0012674700000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION read chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00121207,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION read chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00227371,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION read chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00181123,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION read chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00220139,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py",
+       "ACTION write chunks.py"
+      ]
+     }
+    ],
+    "title_case": [
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00446622,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00341292,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00214273,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION read titles.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00240509,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION read titles.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0033571699999999996,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00331697,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0032074699999999996,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0032579700000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py",
+       "ACTION write titles.py"
+      ]
+     }
+    ],
+    "days": [
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0034415199999999996,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.00130411,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION read dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00144432,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION read dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.00116241,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION read dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0018802799999999998,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION read dates.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 6,
+      "cost": 0.00166372,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION read dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0022027500000000003,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION read dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.0018612,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION write dates.py",
+       "ACTION read dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "money": [
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.005286320000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.0037338700000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00412511,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION read money.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.004278130000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION read money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00386437,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 7,
+      "cost": 0.00317405,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION read money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00389187,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 8,
+      "cost": 0.00384787,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true,
+       "3": true,
+       "4": true,
+       "5": true,
+       "6": true,
+       "7": true,
+       "8": true
+      },
+      "finished": false,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py",
+       "ACTION write money.py"
+      ]
+     }
+    ]
+   },
+   "cost_per_success": 0.002288156,
+   "budget": {
+    "1": {
+     "success_rate": 0.0,
+     "per_task": {
+      "median": 0,
+      "duration": 0,
+      "roman": 0,
+      "top_words": 0,
+      "phone": 0,
+      "intervals": 0,
+      "chunks": 0,
+      "title_case": 0,
+      "days": 0,
+      "money": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "2": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "3": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "4": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "5": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "6": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "7": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "8": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    }
+   },
+   "pass_hat_k": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0
+   },
+   "pass_at_k": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0
+   }
+  },
+  "sonnet": {
+   "success_rate": 1.0,
+   "per_task_successes": {
+    "median": 8,
+    "duration": 8,
+    "roman": 8,
+    "top_words": 8,
+    "phone": 8,
+    "intervals": 8,
+    "chunks": 8,
+    "title_case": 8,
+    "days": 8,
+    "money": 8
+   },
+   "mean_steps": 4.125,
+   "cost": 0.8252702000000001,
+   "claimed_finish_but_failed": 0,
+   "runs": {
+    "median": [
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.030118,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.006720200000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0066502,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0067302,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0066902,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0067002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0060602,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.006810200000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION write stats.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "duration": [
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.02043,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0078168,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007826800000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007686800000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0080868,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0071668,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0078968,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007226800000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read duration.py",
+       "ACTION write duration.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "roman": [
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.021182,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0078111,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0079211,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0071211,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0077511,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0071311000000000005,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007651099999999999,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0078611,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read roman.py",
+       "ACTION write roman.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "top_words": [
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.021308,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.008043,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.008483000000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0076830000000000015,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007823000000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007783,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.008393,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007553000000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read words.py",
+       "ACTION write words.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "phone": [
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.029636000000000003,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION test",
+       "ACTION read phone.py",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0108959,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION test",
+       "ACTION read phone.py",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.012385900000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION test",
+       "ACTION read phone.py",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0110959,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION test",
+       "ACTION read phone.py",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0114259,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION test",
+       "ACTION read phone.py",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0157463,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION test",
+       "ACTION read phone.py",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0111559,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION test",
+       "ACTION read phone.py",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.011505900000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read phone.py",
+       "ACTION write phone.py",
+       "ACTION test",
+       "ACTION read phone.py",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "intervals": [
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.021194,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0068749,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0082349,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007254900000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0079849,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0077748999999999995,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.008454899999999998,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0076749,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read intervals.py",
+       "ACTION write intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "chunks": [
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.019860000000000003,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0079593,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0070293000000000005,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0080393,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0076693,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0077393,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.0172114,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION read chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0071093,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read chunks.py",
+       "ACTION write chunks.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "title_case": [
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.020078000000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.008076,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007606000000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007416000000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007576,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007786000000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.008336,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 5,
+      "cost": 0.014184000000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read titles.py",
+       "ACTION write titles.py",
+       "ACTION test",
+       "ACTION read titles.py",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "days": [
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.019388000000000002,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.006545499999999999,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.007105499999999999,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0067655,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0071655,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0063555,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0072055,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0069055,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read dates.py",
+       "ACTION write dates.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "money": [
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.023323999999999998,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0106804,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0116904,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0116604,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0115804,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0111804,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.0114004,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": true,
+      "steps": 4,
+      "cost": 0.011230400000000001,
+      "first_passing_step": 2,
+      "passing_after_write": {
+       "2": true
+      },
+      "finished": true,
+      "actions": [
+       "ACTION read money.py",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ]
+   },
+   "cost_per_success": 0.0103158775,
+   "budget": {
+    "1": {
+     "success_rate": 0.0,
+     "per_task": {
+      "median": 0,
+      "duration": 0,
+      "roman": 0,
+      "top_words": 0,
+      "phone": 0,
+      "intervals": 0,
+      "chunks": 0,
+      "title_case": 0,
+      "days": 0,
+      "money": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "2": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "3": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "4": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "5": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "6": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "7": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    },
+    "8": {
+     "success_rate": 1.0,
+     "per_task": {
+      "median": 8,
+      "duration": 8,
+      "roman": 8,
+      "top_words": 8,
+      "phone": 8,
+      "intervals": 8,
+      "chunks": 8,
+      "title_case": 8,
+      "days": 8,
+      "money": 8
+     },
+     "pass_at_1": 1.0,
+     "pass_hat_4": 1.0,
+     "pass_at_4": 1.0
+    }
+   },
+   "pass_hat_k": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0
+   },
+   "pass_at_k": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0
+   }
+  },
+  "qwen": {
+   "success_rate": 0.0,
+   "per_task_successes": {
+    "median": 0,
+    "duration": 0,
+    "roman": 0,
+    "top_words": 0,
+    "phone": 0,
+    "intervals": 0,
+    "chunks": 0,
+    "title_case": 0,
+    "days": 0,
+    "money": 0
+   },
+   "mean_steps": 3.55,
+   "cost": 0.0,
+   "claimed_finish_but_failed": 23,
+   "runs": {
+    "median": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION read stats.py",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     }
+    ],
+    "duration": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 4,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 3,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "roman": [
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 2,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION invalid",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "top_words": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {
+       "1": false,
+       "2": false,
+       "6": false
+      },
+      "finished": false,
+      "actions": [
+       "ACTION write words.py",
+       "ACTION write words.py",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION write words.py"
+      ]
+     }
+    ],
+    "phone": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {
+       "2": false,
+       "3": false
+      },
+      "finished": false,
+      "actions": [
+       "ACTION invalid",
+       "ACTION write phone.py",
+       "ACTION write phone.py",
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid"
+      ]
+     }
+    ],
+    "intervals": [
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 5,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION read intervals.py",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "chunks": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 3,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "title_case": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     }
+    ],
+    "days": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test"
+      ]
+     }
+    ],
+    "money": [
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {
+       "3": false,
+       "5": false
+      },
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION write money.py",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {
+       "5": false
+      },
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION write money.py",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {
+       "3": false
+      },
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION write money.py",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     }
+    ]
+   },
+   "cost_per_success": 0.0,
+   "budget": {
+    "1": {
+     "success_rate": 0.0,
+     "per_task": {
+      "median": 0,
+      "duration": 0,
+      "roman": 0,
+      "top_words": 0,
+      "phone": 0,
+      "intervals": 0,
+      "chunks": 0,
+      "title_case": 0,
+      "days": 0,
+      "money": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "2": {
+     "success_rate": 0.0,
+     "per_task": {
+      "median": 0,
+      "duration": 0,
+      "roman": 0,
+      "top_words": 0,
+      "phone": 0,
+      "intervals": 0,
+      "chunks": 0,
+      "title_case": 0,
+      "days": 0,
+      "money": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "3": {
+     "success_rate": 0.0,
+     "per_task": {
+      "median": 0,
+      "duration": 0,
+      "roman": 0,
+      "top_words": 0,
+      "phone": 0,
+      "intervals": 0,
+      "chunks": 0,
+      "title_case": 0,
+      "days": 0,
+      "money": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "4": {
+     "success_rate": 0.0,
+     "per_task": {
+      "median": 0,
+      "duration": 0,
+      "roman": 0,
+      "top_words": 0,
+      "phone": 0,
+      "intervals": 0,
+      "chunks": 0,
+      "title_case": 0,
+      "days": 0,
+      "money": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "5": {
+     "success_rate": 0.0,
+     "per_task": {
+      "median": 0,
+      "duration": 0,
+      "roman": 0,
+      "top_words": 0,
+      "phone": 0,
+      "intervals": 0,
+      "chunks": 0,
+      "title_case": 0,
+      "days": 0,
+      "money": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "6": {
+     "success_rate": 0.0,
+     "per_task": {
+      "median": 0,
+      "duration": 0,
+      "roman": 0,
+      "top_words": 0,
+      "phone": 0,
+      "intervals": 0,
+      "chunks": 0,
+      "title_case": 0,
+      "days": 0,
+      "money": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    }
+   },
+   "pass_hat_k": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "pass_at_k": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "runs_per_task": 4,
+   "max_steps": 6
+  },
+  "qwen-easy": {
+   "success_rate": 0.0,
+   "per_task_successes": {
+    "range_sum": 0,
+    "max_value": 0,
+    "greeting": 0,
+    "inventory": 0,
+    "average": 0,
+    "pages": 0,
+    "default_list": 0,
+    "ranking": 0,
+    "slugify": 0,
+    "two_bugs": 0
+   },
+   "mean_steps": 4.25,
+   "cost": 0.0,
+   "claimed_finish_but_failed": 17,
+   "runs": {
+    "range_sum": [
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     }
+    ],
+    "max_value": [
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION read stats.py",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 4,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "greeting": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 5,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "inventory": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION invalid",
+       "ACTION invalid",
+       "ACTION invalid",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION None",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 3,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "average": [
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION read x.py",
+       "ACTION read x.py",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION read avg.py",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION invalid",
+       "ACTION invalid"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     }
+    ],
+    "pages": [
+     {
+      "success": false,
+      "steps": 5,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION read x.py",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     }
+    ],
+    "default_list": [
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     }
+    ],
+    "ranking": [
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION read rank.py",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 2,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION invalid",
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     }
+    ],
+    "slugify": [
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 2,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION read test_text.py",
+       "ACTION finish"
+      ]
+     }
+    ],
+    "two_bugs": [
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION test"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 1,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": true,
+      "actions": [
+       "ACTION finish"
+      ]
+     },
+     {
+      "success": false,
+      "steps": 6,
+      "cost": 0.0,
+      "first_passing_step": null,
+      "passing_after_write": {},
+      "finished": false,
+      "actions": [
+       "ACTION test",
+       "ACTION test",
+       "ACTION test",
+       "ACTION invalid",
+       "ACTION test",
+       "ACTION test"
+      ]
+     }
+    ]
+   },
+   "cost_per_success": 0.0,
+   "budget": {
+    "1": {
+     "success_rate": 0.0,
+     "per_task": {
+      "range_sum": 0,
+      "max_value": 0,
+      "greeting": 0,
+      "inventory": 0,
+      "average": 0,
+      "pages": 0,
+      "default_list": 0,
+      "ranking": 0,
+      "slugify": 0,
+      "two_bugs": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "2": {
+     "success_rate": 0.0,
+     "per_task": {
+      "range_sum": 0,
+      "max_value": 0,
+      "greeting": 0,
+      "inventory": 0,
+      "average": 0,
+      "pages": 0,
+      "default_list": 0,
+      "ranking": 0,
+      "slugify": 0,
+      "two_bugs": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "3": {
+     "success_rate": 0.0,
+     "per_task": {
+      "range_sum": 0,
+      "max_value": 0,
+      "greeting": 0,
+      "inventory": 0,
+      "average": 0,
+      "pages": 0,
+      "default_list": 0,
+      "ranking": 0,
+      "slugify": 0,
+      "two_bugs": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "4": {
+     "success_rate": 0.0,
+     "per_task": {
+      "range_sum": 0,
+      "max_value": 0,
+      "greeting": 0,
+      "inventory": 0,
+      "average": 0,
+      "pages": 0,
+      "default_list": 0,
+      "ranking": 0,
+      "slugify": 0,
+      "two_bugs": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "5": {
+     "success_rate": 0.0,
+     "per_task": {
+      "range_sum": 0,
+      "max_value": 0,
+      "greeting": 0,
+      "inventory": 0,
+      "average": 0,
+      "pages": 0,
+      "default_list": 0,
+      "ranking": 0,
+      "slugify": 0,
+      "two_bugs": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    },
+    "6": {
+     "success_rate": 0.0,
+     "per_task": {
+      "range_sum": 0,
+      "max_value": 0,
+      "greeting": 0,
+      "inventory": 0,
+      "average": 0,
+      "pages": 0,
+      "default_list": 0,
+      "ranking": 0,
+      "slugify": 0,
+      "two_bugs": 0
+     },
+     "pass_at_1": 0.0,
+     "pass_hat_4": 0.0,
+     "pass_at_4": 0.0
+    }
+   },
+   "pass_hat_k": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "pass_at_k": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "runs_per_task": 4,
+   "max_steps": 6
+  }
+ }
+}
