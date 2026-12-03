@@ -1,0 +1,3686 @@
+[
+ {
+  "id": 0,
+  "set": "capitals",
+  "question": "What is the capital of France?",
+  "options": [
+   "Tehran",
+   "Lima",
+   "Dhaka",
+   "Paris"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 1,
+  "set": "capitals",
+  "question": "What is the capital of Italy?",
+  "options": [
+   "Montevideo",
+   "Rome",
+   "Colombo",
+   "Tokyo"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 2,
+  "set": "capitals",
+  "question": "What is the capital of Spain?",
+  "options": [
+   "Budapest",
+   "Ulaanbaatar",
+   "Madrid",
+   "Tunis"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 3,
+  "set": "capitals",
+  "question": "What is the capital of Portugal?",
+  "options": [
+   "Tegucigalpa",
+   "Lisbon",
+   "Canberra",
+   "Addis Ababa"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 4,
+  "set": "capitals",
+  "question": "What is the capital of Germany?",
+  "options": [
+   "Havana",
+   "Berlin",
+   "Panama City",
+   "Oslo"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 5,
+  "set": "capitals",
+  "question": "What is the capital of Austria?",
+  "options": [
+   "Vienna",
+   "Hanoi",
+   "Damascus",
+   "Jakarta"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 6,
+  "set": "capitals",
+  "question": "What is the capital of Switzerland?",
+  "options": [
+   "Amman",
+   "Baku",
+   "Rabat",
+   "Bern"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 7,
+  "set": "capitals",
+  "question": "What is the capital of Belgium?",
+  "options": [
+   "Colombo",
+   "Helsinki",
+   "San José",
+   "Brussels"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 8,
+  "set": "capitals",
+  "question": "What is the capital of the Netherlands?",
+  "options": [
+   "Suva",
+   "Amsterdam",
+   "Tbilisi",
+   "Phnom Penh"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 9,
+  "set": "capitals",
+  "question": "What is the capital of Denmark?",
+  "options": [
+   "Kigali",
+   "Tallinn",
+   "Copenhagen",
+   "Tirana"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 10,
+  "set": "capitals",
+  "question": "What is the capital of Norway?",
+  "options": [
+   "Stockholm",
+   "Helsinki",
+   "Oslo",
+   "Hanoi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 11,
+  "set": "capitals",
+  "question": "What is the capital of Sweden?",
+  "options": [
+   "Tegucigalpa",
+   "Kampala",
+   "Beijing",
+   "Stockholm"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 12,
+  "set": "capitals",
+  "question": "What is the capital of Finland?",
+  "options": [
+   "Vilnius",
+   "Helsinki",
+   "Wellington",
+   "Nairobi"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 13,
+  "set": "capitals",
+  "question": "What is the capital of Iceland?",
+  "options": [
+   "Bamako",
+   "Reykjavik",
+   "Dhaka",
+   "Brasília"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 14,
+  "set": "capitals",
+  "question": "What is the capital of Ireland?",
+  "options": [
+   "Ljubljana",
+   "Tirana",
+   "Dublin",
+   "Beijing"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 15,
+  "set": "capitals",
+  "question": "What is the capital of Poland?",
+  "options": [
+   "Stockholm",
+   "Amsterdam",
+   "Warsaw",
+   "Muscat"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 16,
+  "set": "capitals",
+  "question": "What is the capital of the Czech Republic?",
+  "options": [
+   "Prague",
+   "Oslo",
+   "Guatemala City",
+   "Nairobi"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 17,
+  "set": "capitals",
+  "question": "What is the capital of Slovakia?",
+  "options": [
+   "Bratislava",
+   "Ankara",
+   "Canberra",
+   "Rabat"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 18,
+  "set": "capitals",
+  "question": "What is the capital of Hungary?",
+  "options": [
+   "Budapest",
+   "Accra",
+   "Tashkent",
+   "Beirut"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 19,
+  "set": "capitals",
+  "question": "What is the capital of Romania?",
+  "options": [
+   "Lusaka",
+   "Bangkok",
+   "Oslo",
+   "Bucharest"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 20,
+  "set": "capitals",
+  "question": "What is the capital of Bulgaria?",
+  "options": [
+   "Tirana",
+   "Madrid",
+   "Sofia",
+   "Tbilisi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 21,
+  "set": "capitals",
+  "question": "What is the capital of Greece?",
+  "options": [
+   "Zagreb",
+   "Athens",
+   "New Delhi",
+   "Asunción"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 22,
+  "set": "capitals",
+  "question": "What is the capital of Croatia?",
+  "options": [
+   "Budapest",
+   "Montevideo",
+   "Zagreb",
+   "Helsinki"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 23,
+  "set": "capitals",
+  "question": "What is the capital of Serbia?",
+  "options": [
+   "Antananarivo",
+   "Belgrade",
+   "Warsaw",
+   "Lisbon"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 24,
+  "set": "capitals",
+  "question": "What is the capital of Slovenia?",
+  "options": [
+   "Kathmandu",
+   "Stockholm",
+   "New Delhi",
+   "Ljubljana"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 25,
+  "set": "capitals",
+  "question": "What is the capital of Albania?",
+  "options": [
+   "Belgrade",
+   "Managua",
+   "Ljubljana",
+   "Tirana"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 26,
+  "set": "capitals",
+  "question": "What is the capital of Ukraine?",
+  "options": [
+   "Brussels",
+   "Panama City",
+   "Brasília",
+   "Kyiv"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 27,
+  "set": "capitals",
+  "question": "What is the capital of Lithuania?",
+  "options": [
+   "Harare",
+   "Helsinki",
+   "Baku",
+   "Vilnius"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 28,
+  "set": "capitals",
+  "question": "What is the capital of Latvia?",
+  "options": [
+   "Windhoek",
+   "Tokyo",
+   "Riga",
+   "Kuala Lumpur"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 29,
+  "set": "capitals",
+  "question": "What is the capital of Estonia?",
+  "options": [
+   "Vienna",
+   "Tunis",
+   "Doha",
+   "Tallinn"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 30,
+  "set": "capitals",
+  "question": "What is the capital of Russia?",
+  "options": [
+   "Tirana",
+   "Moscow",
+   "Baku",
+   "Jakarta"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 31,
+  "set": "capitals",
+  "question": "What is the capital of Turkey?",
+  "options": [
+   "Guatemala City",
+   "Kyiv",
+   "Mexico City",
+   "Ankara"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 32,
+  "set": "capitals",
+  "question": "What is the capital of Georgia?",
+  "options": [
+   "Khartoum",
+   "Sofia",
+   "Tbilisi",
+   "Vientiane"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 33,
+  "set": "capitals",
+  "question": "What is the capital of Armenia?",
+  "options": [
+   "Yerevan",
+   "Washington",
+   "Zagreb",
+   "Rome"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 34,
+  "set": "capitals",
+  "question": "What is the capital of Azerbaijan?",
+  "options": [
+   "Baku",
+   "Seoul",
+   "Kigali",
+   "Algiers"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 35,
+  "set": "capitals",
+  "question": "What is the capital of Kazakhstan?",
+  "options": [
+   "Dodoma",
+   "Kingston",
+   "Bucharest",
+   "Astana"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 36,
+  "set": "capitals",
+  "question": "What is the capital of Uzbekistan?",
+  "options": [
+   "Phnom Penh",
+   "Vienna",
+   "Tashkent",
+   "Bogotá"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 37,
+  "set": "capitals",
+  "question": "What is the capital of Mongolia?",
+  "options": [
+   "Ulaanbaatar",
+   "Lima",
+   "Jakarta",
+   "Sanaa"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 38,
+  "set": "capitals",
+  "question": "What is the capital of China?",
+  "options": [
+   "Beijing",
+   "Harare",
+   "Antananarivo",
+   "Dakar"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 39,
+  "set": "capitals",
+  "question": "What is the capital of Japan?",
+  "options": [
+   "Dhaka",
+   "Caracas",
+   "Tehran",
+   "Tokyo"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 40,
+  "set": "capitals",
+  "question": "What is the capital of South Korea?",
+  "options": [
+   "Phnom Penh",
+   "Sofia",
+   "Seoul",
+   "Guatemala City"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 41,
+  "set": "capitals",
+  "question": "What is the capital of Vietnam?",
+  "options": [
+   "Tegucigalpa",
+   "Islamabad",
+   "Hanoi",
+   "Mexico City"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 42,
+  "set": "capitals",
+  "question": "What is the capital of Thailand?",
+  "options": [
+   "Kigali",
+   "Guatemala City",
+   "Tehran",
+   "Bangkok"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 43,
+  "set": "capitals",
+  "question": "What is the capital of Cambodia?",
+  "options": [
+   "Phnom Penh",
+   "Yerevan",
+   "Guatemala City",
+   "Amsterdam"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 44,
+  "set": "capitals",
+  "question": "What is the capital of Laos?",
+  "options": [
+   "Luanda",
+   "Dodoma",
+   "Quito",
+   "Vientiane"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 45,
+  "set": "capitals",
+  "question": "What is the capital of Malaysia?",
+  "options": [
+   "Tokyo",
+   "Doha",
+   "Hanoi",
+   "Kuala Lumpur"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 46,
+  "set": "capitals",
+  "question": "What is the capital of Indonesia?",
+  "options": [
+   "Antananarivo",
+   "Oslo",
+   "Jakarta",
+   "Kampala"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 47,
+  "set": "capitals",
+  "question": "What is the capital of the Philippines?",
+  "options": [
+   "Mexico City",
+   "Tehran",
+   "Seoul",
+   "Manila"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 48,
+  "set": "capitals",
+  "question": "What is the capital of India?",
+  "options": [
+   "Managua",
+   "Quito",
+   "Paris",
+   "New Delhi"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 49,
+  "set": "capitals",
+  "question": "What is the capital of Pakistan?",
+  "options": [
+   "Tirana",
+   "Islamabad",
+   "Luanda",
+   "Gaborone"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 50,
+  "set": "capitals",
+  "question": "What is the capital of Bangladesh?",
+  "options": [
+   "Muscat",
+   "Helsinki",
+   "Kathmandu",
+   "Dhaka"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 51,
+  "set": "capitals",
+  "question": "What is the capital of Nepal?",
+  "options": [
+   "Brasília",
+   "Asunción",
+   "Beirut",
+   "Kathmandu"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 52,
+  "set": "capitals",
+  "question": "What is the capital of Sri Lanka?",
+  "options": [
+   "Gaborone",
+   "Wellington",
+   "Colombo",
+   "Rabat"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 53,
+  "set": "capitals",
+  "question": "What is the capital of Afghanistan?",
+  "options": [
+   "Madrid",
+   "Astana",
+   "Vienna",
+   "Kabul"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 54,
+  "set": "capitals",
+  "question": "What is the capital of Iran?",
+  "options": [
+   "Jakarta",
+   "Dodoma",
+   "Seoul",
+   "Tehran"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 55,
+  "set": "capitals",
+  "question": "What is the capital of Iraq?",
+  "options": [
+   "Windhoek",
+   "Baghdad",
+   "Managua",
+   "Riyadh"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 56,
+  "set": "capitals",
+  "question": "What is the capital of Syria?",
+  "options": [
+   "Kyiv",
+   "Dakar",
+   "Damascus",
+   "New Delhi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 57,
+  "set": "capitals",
+  "question": "What is the capital of Jordan?",
+  "options": [
+   "Bangkok",
+   "Amman",
+   "Bucharest",
+   "Baku"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 58,
+  "set": "capitals",
+  "question": "What is the capital of Lebanon?",
+  "options": [
+   "Buenos Aires",
+   "Phnom Penh",
+   "Harare",
+   "Beirut"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 59,
+  "set": "capitals",
+  "question": "What is the capital of Saudi Arabia?",
+  "options": [
+   "Riyadh",
+   "Accra",
+   "Sofia",
+   "Bucharest"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 60,
+  "set": "capitals",
+  "question": "What is the capital of Qatar?",
+  "options": [
+   "Prague",
+   "Ulaanbaatar",
+   "Kampala",
+   "Doha"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 61,
+  "set": "capitals",
+  "question": "What is the capital of Oman?",
+  "options": [
+   "Zagreb",
+   "Tokyo",
+   "Bern",
+   "Muscat"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 62,
+  "set": "capitals",
+  "question": "What is the capital of Yemen?",
+  "options": [
+   "Beijing",
+   "Bangkok",
+   "Kabul",
+   "Sanaa"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 63,
+  "set": "capitals",
+  "question": "What is the capital of Egypt?",
+  "options": [
+   "Brasília",
+   "Doha",
+   "Cairo",
+   "Phnom Penh"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 64,
+  "set": "capitals",
+  "question": "What is the capital of Libya?",
+  "options": [
+   "Guatemala City",
+   "Dublin",
+   "Tripoli",
+   "Cairo"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 65,
+  "set": "capitals",
+  "question": "What is the capital of Tunisia?",
+  "options": [
+   "Bogotá",
+   "Havana",
+   "Tunis",
+   "Bangkok"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 66,
+  "set": "capitals",
+  "question": "What is the capital of Algeria?",
+  "options": [
+   "Canberra",
+   "Antananarivo",
+   "Stockholm",
+   "Algiers"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 67,
+  "set": "capitals",
+  "question": "What is the capital of Morocco?",
+  "options": [
+   "Caracas",
+   "Riga",
+   "Rabat",
+   "Brussels"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 68,
+  "set": "capitals",
+  "question": "What is the capital of Sudan?",
+  "options": [
+   "Khartoum",
+   "Algiers",
+   "Dhaka",
+   "Dodoma"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 69,
+  "set": "capitals",
+  "question": "What is the capital of Ethiopia?",
+  "options": [
+   "Accra",
+   "Addis Ababa",
+   "Managua",
+   "Montevideo"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 70,
+  "set": "capitals",
+  "question": "What is the capital of Kenya?",
+  "options": [
+   "Riga",
+   "Nairobi",
+   "Yerevan",
+   "Manila"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 71,
+  "set": "capitals",
+  "question": "What is the capital of Uganda?",
+  "options": [
+   "Amsterdam",
+   "Kuala Lumpur",
+   "Dublin",
+   "Kampala"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 72,
+  "set": "capitals",
+  "question": "What is the capital of Tanzania?",
+  "options": [
+   "Tirana",
+   "Mexico City",
+   "Quito",
+   "Dodoma"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 73,
+  "set": "capitals",
+  "question": "What is the capital of Rwanda?",
+  "options": [
+   "Tbilisi",
+   "Kyiv",
+   "Windhoek",
+   "Kigali"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 74,
+  "set": "capitals",
+  "question": "What is the capital of Nigeria?",
+  "options": [
+   "Tirana",
+   "Abuja",
+   "Reykjavik",
+   "Beirut"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 75,
+  "set": "capitals",
+  "question": "What is the capital of Ghana?",
+  "options": [
+   "Accra",
+   "Sanaa",
+   "Bamako",
+   "Reykjavik"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 76,
+  "set": "capitals",
+  "question": "What is the capital of Senegal?",
+  "options": [
+   "Dakar",
+   "Antananarivo",
+   "Havana",
+   "Tehran"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 77,
+  "set": "capitals",
+  "question": "What is the capital of Mali?",
+  "options": [
+   "Washington",
+   "Bamako",
+   "Antananarivo",
+   "Cairo"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 78,
+  "set": "capitals",
+  "question": "What is the capital of Angola?",
+  "options": [
+   "Tegucigalpa",
+   "Luanda",
+   "Rome",
+   "Phnom Penh"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 79,
+  "set": "capitals",
+  "question": "What is the capital of Zambia?",
+  "options": [
+   "Lusaka",
+   "Budapest",
+   "Tbilisi",
+   "Rabat"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 80,
+  "set": "capitals",
+  "question": "What is the capital of Zimbabwe?",
+  "options": [
+   "Managua",
+   "Tegucigalpa",
+   "Harare",
+   "Canberra"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 81,
+  "set": "capitals",
+  "question": "What is the capital of Mozambique?",
+  "options": [
+   "Amsterdam",
+   "Vienna",
+   "Maputo",
+   "Algiers"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 82,
+  "set": "capitals",
+  "question": "What is the capital of Madagascar?",
+  "options": [
+   "Rome",
+   "Antananarivo",
+   "Beijing",
+   "Lima"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 83,
+  "set": "capitals",
+  "question": "What is the capital of Namibia?",
+  "options": [
+   "Windhoek",
+   "Bucharest",
+   "Brasília",
+   "Gaborone"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 84,
+  "set": "capitals",
+  "question": "What is the capital of Botswana?",
+  "options": [
+   "Rabat",
+   "Berlin",
+   "Tripoli",
+   "Gaborone"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 85,
+  "set": "capitals",
+  "question": "What is the capital of Canada?",
+  "options": [
+   "Ottawa",
+   "Tehran",
+   "Quito",
+   "Caracas"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 86,
+  "set": "capitals",
+  "question": "What is the capital of the United States?",
+  "options": [
+   "Suva",
+   "Washington",
+   "Muscat",
+   "Asunción"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 87,
+  "set": "capitals",
+  "question": "What is the capital of Mexico?",
+  "options": [
+   "Brasília",
+   "Gaborone",
+   "Madrid",
+   "Mexico City"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 88,
+  "set": "capitals",
+  "question": "What is the capital of Cuba?",
+  "options": [
+   "Dodoma",
+   "Havana",
+   "Beijing",
+   "Tripoli"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 89,
+  "set": "capitals",
+  "question": "What is the capital of Jamaica?",
+  "options": [
+   "Kingston",
+   "Suva",
+   "Cairo",
+   "Yerevan"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 90,
+  "set": "capitals",
+  "question": "What is the capital of Guatemala?",
+  "options": [
+   "Brussels",
+   "Guatemala City",
+   "Islamabad",
+   "Canberra"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 91,
+  "set": "capitals",
+  "question": "What is the capital of Honduras?",
+  "options": [
+   "Moscow",
+   "Panama City",
+   "Tegucigalpa",
+   "Tashkent"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 92,
+  "set": "capitals",
+  "question": "What is the capital of Nicaragua?",
+  "options": [
+   "Muscat",
+   "Managua",
+   "Kabul",
+   "Budapest"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 93,
+  "set": "capitals",
+  "question": "What is the capital of Costa Rica?",
+  "options": [
+   "Bucharest",
+   "San José",
+   "Washington",
+   "Kingston"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 94,
+  "set": "capitals",
+  "question": "What is the capital of Panama?",
+  "options": [
+   "Luanda",
+   "Riyadh",
+   "Panama City",
+   "Islamabad"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 95,
+  "set": "capitals",
+  "question": "What is the capital of Colombia?",
+  "options": [
+   "Doha",
+   "Buenos Aires",
+   "Bucharest",
+   "Bogotá"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 96,
+  "set": "capitals",
+  "question": "What is the capital of Venezuela?",
+  "options": [
+   "Reykjavik",
+   "Harare",
+   "Caracas",
+   "Hanoi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 97,
+  "set": "capitals",
+  "question": "What is the capital of Ecuador?",
+  "options": [
+   "Buenos Aires",
+   "Montevideo",
+   "Sanaa",
+   "Quito"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 98,
+  "set": "capitals",
+  "question": "What is the capital of Peru?",
+  "options": [
+   "Phnom Penh",
+   "Luanda",
+   "Harare",
+   "Lima"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 99,
+  "set": "capitals",
+  "question": "What is the capital of Chile?",
+  "options": [
+   "Montevideo",
+   "Santiago",
+   "Islamabad",
+   "Prague"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 100,
+  "set": "capitals",
+  "question": "What is the capital of Argentina?",
+  "options": [
+   "Ljubljana",
+   "Montevideo",
+   "Algiers",
+   "Buenos Aires"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 101,
+  "set": "capitals",
+  "question": "What is the capital of Uruguay?",
+  "options": [
+   "Caracas",
+   "Montevideo",
+   "Manila",
+   "Ljubljana"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 102,
+  "set": "capitals",
+  "question": "What is the capital of Paraguay?",
+  "options": [
+   "Vienna",
+   "Tbilisi",
+   "Sanaa",
+   "Asunción"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 103,
+  "set": "capitals",
+  "question": "What is the capital of Brazil?",
+  "options": [
+   "Brasília",
+   "Tallinn",
+   "Stockholm",
+   "Santiago"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 104,
+  "set": "capitals",
+  "question": "What is the capital of Australia?",
+  "options": [
+   "Dublin",
+   "Budapest",
+   "Canberra",
+   "Tehran"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 105,
+  "set": "capitals",
+  "question": "What is the capital of New Zealand?",
+  "options": [
+   "Kabul",
+   "Amsterdam",
+   "Wellington",
+   "Helsinki"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 106,
+  "set": "capitals",
+  "question": "What is the capital of Fiji?",
+  "options": [
+   "Amman",
+   "Montevideo",
+   "Suva",
+   "Baghdad"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 107,
+  "set": "arithmetic",
+  "question": "Noor has 65 pencils in a case. Noor gets 7 more pencils. How many pencils does Noor have now?",
+  "options": [
+   "73",
+   "65",
+   "72",
+   "82"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 108,
+  "set": "arithmetic",
+  "question": "Ines has 118 shells in a bucket. Ines gives away 55 shells. How many shells does Ines have now?",
+  "options": [
+   "64",
+   "55",
+   "63",
+   "53"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 109,
+  "set": "arithmetic",
+  "question": "Hiro has 104 stickers in a folder. Hiro gives away 18 stickers. How many stickers does Hiro have now?",
+  "options": [
+   "104",
+   "96",
+   "86",
+   "85"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 110,
+  "set": "arithmetic",
+  "question": "Elif has 68 marbles in a jar. Elif gives away 44 marbles. How many marbles does Elif have now?",
+  "options": [
+   "68",
+   "24",
+   "23",
+   "14"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 111,
+  "set": "arithmetic",
+  "question": "Ines has 62 marbles in a jar. Ines gives away 11 marbles. How many marbles does Ines have now?",
+  "options": [
+   "41",
+   "50",
+   "51",
+   "62"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 112,
+  "set": "arithmetic",
+  "question": "Noor has 72 stickers in a folder. Noor gets 40 more stickers. How many stickers does Noor have now?",
+  "options": [
+   "122",
+   "113",
+   "72",
+   "112"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 113,
+  "set": "arithmetic",
+  "question": "Grace has 38 stickers in a folder. Grace gets 40 more stickers. How many stickers does Grace have now?",
+  "options": [
+   "78",
+   "79",
+   "40",
+   "88"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 114,
+  "set": "arithmetic",
+  "question": "Noor has 75 coins in a box. Noor gives away 56 coins. How many coins does Noor have now?",
+  "options": [
+   "75",
+   "18",
+   "19",
+   "9"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 115,
+  "set": "arithmetic",
+  "question": "Anna has 113 stamps in an album. Anna gives away 50 stamps. How many stamps does Anna have now?",
+  "options": [
+   "62",
+   "63",
+   "113",
+   "53"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 116,
+  "set": "arithmetic",
+  "question": "Kemi has 132 apples in a basket. Kemi gives away 57 apples. How many apples does Kemi have now?",
+  "options": [
+   "57",
+   "75",
+   "74",
+   "65"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 117,
+  "set": "arithmetic",
+  "question": "Dev has 37 stickers in a folder. Dev gives away 17 stickers. How many stickers does Dev have now?",
+  "options": [
+   "19",
+   "17",
+   "10",
+   "20"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 118,
+  "set": "arithmetic",
+  "question": "Dev has 86 books in a shelf. Dev gives away 56 books. How many books does Dev have now?",
+  "options": [
+   "29",
+   "30",
+   "40",
+   "56"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 119,
+  "set": "arithmetic",
+  "question": "Ben has 89 stamps in an album. Ben gives away 37 stamps. How many stamps does Ben have now?",
+  "options": [
+   "62",
+   "53",
+   "37",
+   "52"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 120,
+  "set": "arithmetic",
+  "question": "Hiro has 50 stamps in an album. Hiro gets 40 more stamps. How many stamps does Hiro have now?",
+  "options": [
+   "80",
+   "91",
+   "90",
+   "40"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 121,
+  "set": "arithmetic",
+  "question": "Ben has 99 stickers in a folder. Ben gives away 18 stickers. How many stickers does Ben have now?",
+  "options": [
+   "81",
+   "99",
+   "82",
+   "91"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 122,
+  "set": "arithmetic",
+  "question": "Jonas has 78 coins in a box. Jonas gives away 10 coins. How many coins does Jonas have now?",
+  "options": [
+   "67",
+   "78",
+   "68",
+   "58"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 123,
+  "set": "arithmetic",
+  "question": "Grace has 85 stickers in a folder. Grace gets 20 more stickers. How many stickers does Grace have now?",
+  "options": [
+   "115",
+   "105",
+   "106",
+   "85"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 124,
+  "set": "arithmetic",
+  "question": "Dev has 60 marbles in a jar. Dev gives away 44 marbles. How many marbles does Dev have now?",
+  "options": [
+   "16",
+   "26",
+   "44",
+   "15"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 125,
+  "set": "arithmetic",
+  "question": "Elif has 30 shells in a bucket. Elif gives away 10 shells. How many shells does Elif have now?",
+  "options": [
+   "41",
+   "19",
+   "30",
+   "20"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 126,
+  "set": "arithmetic",
+  "question": "Carla has 16 marbles in a jar. Carla gets 58 more marbles. How many marbles does Carla have now?",
+  "options": [
+   "16",
+   "75",
+   "74",
+   "64"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 127,
+  "set": "arithmetic",
+  "question": "Luca has 101 pencils in a case. Luca gives away 22 pencils. How many pencils does Luca have now?",
+  "options": [
+   "22",
+   "78",
+   "89",
+   "79"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 128,
+  "set": "arithmetic",
+  "question": "Dev has 144 books in a shelf. Dev gives away 57 books. How many books does Dev have now?",
+  "options": [
+   "97",
+   "86",
+   "57",
+   "87"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 129,
+  "set": "arithmetic",
+  "question": "Jonas has 105 coins in a box. Jonas gives away 36 coins. How many coins does Jonas have now?",
+  "options": [
+   "69",
+   "68",
+   "59",
+   "36"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 130,
+  "set": "arithmetic",
+  "question": "Luca has 47 stickers in a folder. Luca gives away 25 stickers. How many stickers does Luca have now?",
+  "options": [
+   "25",
+   "22",
+   "23",
+   "12"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 131,
+  "set": "arithmetic",
+  "question": "Hiro has 36 stickers in a folder. Hiro gets 20 more stickers. How many stickers does Hiro have now?",
+  "options": [
+   "56",
+   "36",
+   "55",
+   "46"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 132,
+  "set": "arithmetic",
+  "question": "Elif has 68 stamps in an album. Elif gives away 28 stamps. How many stamps does Elif have now?",
+  "options": [
+   "68",
+   "30",
+   "39",
+   "40"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 133,
+  "set": "arithmetic",
+  "question": "Farid has 30 pencils in a case. Farid gives away 11 pencils. How many pencils does Farid have now?",
+  "options": [
+   "30",
+   "9",
+   "20",
+   "19"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 134,
+  "set": "arithmetic",
+  "question": "Noor has 74 books in a shelf. Noor gives away 57 books. How many books does Noor have now?",
+  "options": [
+   "18",
+   "17",
+   "57",
+   "27"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 135,
+  "set": "arithmetic",
+  "question": "Ines has 27 stamps in an album. Ines gives away 12 stamps. How many stamps does Ines have now?",
+  "options": [
+   "15",
+   "5",
+   "14",
+   "27"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 136,
+  "set": "arithmetic",
+  "question": "Jonas has 62 stamps in an album. Jonas gets 10 more stamps. How many stamps does Jonas have now?",
+  "options": [
+   "72",
+   "71",
+   "82",
+   "10"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 137,
+  "set": "arithmetic",
+  "question": "Ben has 89 apples in a basket. Ben gets 6 more apples. How many apples does Ben have now?",
+  "options": [
+   "6",
+   "95",
+   "94",
+   "105"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 138,
+  "set": "arithmetic",
+  "question": "Carla has 91 stamps in an album. Carla gives away 18 stamps. How many stamps does Carla have now?",
+  "options": [
+   "74",
+   "83",
+   "73",
+   "91"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 139,
+  "set": "arithmetic",
+  "question": "Anna has 113 apples in a basket. Anna gives away 32 apples. How many apples does Anna have now?",
+  "options": [
+   "80",
+   "91",
+   "81",
+   "32"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 140,
+  "set": "arithmetic",
+  "question": "Noor has 20 coins in a box. Noor gets 19 more coins. How many coins does Noor have now?",
+  "options": [
+   "38",
+   "20",
+   "39",
+   "49"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 141,
+  "set": "arithmetic",
+  "question": "Elif has 67 stickers in a folder. Elif gets 16 more stickers. How many stickers does Elif have now?",
+  "options": [
+   "93",
+   "16",
+   "83",
+   "82"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 142,
+  "set": "arithmetic",
+  "question": "Hiro has 99 apples in a basket. Hiro gives away 11 apples. How many apples does Hiro have now?",
+  "options": [
+   "88",
+   "87",
+   "78",
+   "11"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 143,
+  "set": "arithmetic",
+  "question": "Grace has 72 books in a shelf. Grace gives away 27 books. How many books does Grace have now?",
+  "options": [
+   "45",
+   "46",
+   "35",
+   "27"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 144,
+  "set": "arithmetic",
+  "question": "Hiro has 38 marbles in a jar. Hiro gets 54 more marbles. How many marbles does Hiro have now?",
+  "options": [
+   "91",
+   "38",
+   "92",
+   "102"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 145,
+  "set": "arithmetic",
+  "question": "Kemi has 58 marbles in a jar. Kemi gives away 26 marbles. How many marbles does Kemi have now?",
+  "options": [
+   "32",
+   "42",
+   "31",
+   "26"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 146,
+  "set": "arithmetic",
+  "question": "Ben has 34 shells in a bucket. Ben gets 5 more shells. How many shells does Ben have now?",
+  "options": [
+   "40",
+   "29",
+   "39",
+   "34"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 147,
+  "set": "arithmetic",
+  "question": "Grace has 86 coins in a box. Grace gives away 29 coins. How many coins does Grace have now?",
+  "options": [
+   "47",
+   "58",
+   "86",
+   "57"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 148,
+  "set": "arithmetic",
+  "question": "Elif has 83 marbles in a jar. Elif gets 49 more marbles. How many marbles does Elif have now?",
+  "options": [
+   "131",
+   "132",
+   "83",
+   "122"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 149,
+  "set": "arithmetic",
+  "question": "Luca has 54 stamps in an album. Luca gets 52 more stamps. How many stamps does Luca have now?",
+  "options": [
+   "116",
+   "107",
+   "106",
+   "52"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 150,
+  "set": "arithmetic",
+  "question": "Elif has 95 marbles in a jar. Elif gives away 53 marbles. How many marbles does Elif have now?",
+  "options": [
+   "52",
+   "43",
+   "42",
+   "53"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 151,
+  "set": "arithmetic",
+  "question": "Farid has 99 coins in a box. Farid gives away 42 coins. How many coins does Farid have now?",
+  "options": [
+   "47",
+   "58",
+   "99",
+   "57"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 152,
+  "set": "arithmetic",
+  "question": "Kemi has 80 marbles in a jar. Kemi gives away 29 marbles. How many marbles does Kemi have now?",
+  "options": [
+   "61",
+   "80",
+   "51",
+   "50"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 153,
+  "set": "arithmetic",
+  "question": "Noor has 12 stamps in an album. Noor gets 43 more stamps. How many stamps does Noor have now?",
+  "options": [
+   "65",
+   "54",
+   "55",
+   "12"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 154,
+  "set": "arithmetic",
+  "question": "Farid has 61 marbles in a jar. Farid gives away 19 marbles. How many marbles does Farid have now?",
+  "options": [
+   "42",
+   "41",
+   "19",
+   "32"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 155,
+  "set": "arithmetic",
+  "question": "Grace has 46 pencils in a case. Grace gives away 30 pencils. How many pencils does Grace have now?",
+  "options": [
+   "26",
+   "17",
+   "46",
+   "16"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 156,
+  "set": "arithmetic",
+  "question": "Jonas has 17 pencils in a case. Jonas gets 15 more pencils. How many pencils does Jonas have now?",
+  "options": [
+   "22",
+   "15",
+   "32",
+   "31"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 157,
+  "set": "arithmetic",
+  "question": "Elif fills 10 jars with 12 marbles each. How many marbles is that in total?",
+  "options": [
+   "120",
+   "12",
+   "121",
+   "130"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 158,
+  "set": "arithmetic",
+  "question": "Hiro fills 3 baskets with 11 apples each. How many apples is that in total?",
+  "options": [
+   "23",
+   "32",
+   "11",
+   "33"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 159,
+  "set": "arithmetic",
+  "question": "Farid fills 10 boxes with 4 coins each. How many coins is that in total?",
+  "options": [
+   "40",
+   "50",
+   "41",
+   "10"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 160,
+  "set": "arithmetic",
+  "question": "Maya fills 6 cases with 12 pencils each. How many pencils is that in total?",
+  "options": [
+   "73",
+   "62",
+   "6",
+   "72"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 161,
+  "set": "arithmetic",
+  "question": "Kemi fills 5 albums with 4 stamps each. How many stamps is that in total?",
+  "options": [
+   "19",
+   "20",
+   "30",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 162,
+  "set": "arithmetic",
+  "question": "Grace fills 8 cases with 4 pencils each. How many pencils is that in total?",
+  "options": [
+   "42",
+   "8",
+   "32",
+   "33"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 163,
+  "set": "arithmetic",
+  "question": "Dev fills 3 baskets with 14 apples each. How many apples is that in total?",
+  "options": [
+   "42",
+   "14",
+   "41",
+   "32"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 164,
+  "set": "arithmetic",
+  "question": "Ines fills 6 albums with 5 stamps each. How many stamps is that in total?",
+  "options": [
+   "30",
+   "6",
+   "29",
+   "40"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 165,
+  "set": "arithmetic",
+  "question": "Jonas fills 7 shelves with 8 books each. How many books is that in total?",
+  "options": [
+   "57",
+   "66",
+   "7",
+   "56"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 166,
+  "set": "arithmetic",
+  "question": "Luca fills 4 jars with 11 marbles each. How many marbles is that in total?",
+  "options": [
+   "54",
+   "44",
+   "4",
+   "43"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 167,
+  "set": "arithmetic",
+  "question": "Noor fills 4 cases with 4 pencils each. How many pencils is that in total?",
+  "options": [
+   "16",
+   "17",
+   "6",
+   "4"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 168,
+  "set": "arithmetic",
+  "question": "Elif fills 4 buckets with 8 shells each. How many shells is that in total?",
+  "options": [
+   "31",
+   "4",
+   "32",
+   "42"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 169,
+  "set": "arithmetic",
+  "question": "Carla fills 4 folders with 6 stickers each. How many stickers is that in total?",
+  "options": [
+   "24",
+   "34",
+   "6",
+   "23"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 170,
+  "set": "arithmetic",
+  "question": "Elif fills 3 baskets with 4 apples each. How many apples is that in total?",
+  "options": [
+   "3",
+   "13",
+   "2",
+   "12"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 171,
+  "set": "arithmetic",
+  "question": "Dev fills 11 boxes with 9 coins each. How many coins is that in total?",
+  "options": [
+   "100",
+   "89",
+   "99",
+   "11"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 172,
+  "set": "arithmetic",
+  "question": "Farid fills 12 baskets with 14 apples each. How many apples is that in total?",
+  "options": [
+   "167",
+   "168",
+   "158",
+   "12"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 173,
+  "set": "arithmetic",
+  "question": "Hiro fills 9 buckets with 9 shells each. How many shells is that in total?",
+  "options": [
+   "71",
+   "81",
+   "80",
+   "9"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 174,
+  "set": "arithmetic",
+  "question": "Noor fills 6 jars with 10 marbles each. How many marbles is that in total?",
+  "options": [
+   "60",
+   "6",
+   "61",
+   "50"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 175,
+  "set": "arithmetic",
+  "question": "Jonas fills 3 boxes with 6 coins each. How many coins is that in total?",
+  "options": [
+   "18",
+   "3",
+   "8",
+   "19"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 176,
+  "set": "arithmetic",
+  "question": "Carla fills 8 boxes with 9 coins each. How many coins is that in total?",
+  "options": [
+   "8",
+   "73",
+   "72",
+   "82"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 177,
+  "set": "arithmetic",
+  "question": "Maya fills 4 folders with 9 stickers each. How many stickers is that in total?",
+  "options": [
+   "35",
+   "46",
+   "36",
+   "9"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 178,
+  "set": "arithmetic",
+  "question": "Maya fills 3 baskets with 8 apples each. How many apples is that in total?",
+  "options": [
+   "3",
+   "24",
+   "23",
+   "34"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 179,
+  "set": "arithmetic",
+  "question": "Carla fills 12 jars with 8 marbles each. How many marbles is that in total?",
+  "options": [
+   "12",
+   "97",
+   "96",
+   "106"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 180,
+  "set": "arithmetic",
+  "question": "Farid fills 11 cases with 6 pencils each. How many pencils is that in total?",
+  "options": [
+   "56",
+   "6",
+   "65",
+   "66"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 181,
+  "set": "arithmetic",
+  "question": "Elif fills 10 albums with 15 stamps each. How many stamps is that in total?",
+  "options": [
+   "140",
+   "149",
+   "10",
+   "150"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 182,
+  "set": "arithmetic",
+  "question": "Dev fills 7 baskets with 6 apples each. How many apples is that in total?",
+  "options": [
+   "41",
+   "32",
+   "42",
+   "6"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 183,
+  "set": "arithmetic",
+  "question": "Noor fills 7 albums with 10 stamps each. How many stamps is that in total?",
+  "options": [
+   "7",
+   "70",
+   "71",
+   "80"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 184,
+  "set": "arithmetic",
+  "question": "Noor fills 7 folders with 10 stickers each. How many stickers is that in total?",
+  "options": [
+   "10",
+   "80",
+   "71",
+   "70"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 185,
+  "set": "arithmetic",
+  "question": "Ben fills 11 albums with 11 stamps each. How many stamps is that in total?",
+  "options": [
+   "111",
+   "121",
+   "122",
+   "11"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 186,
+  "set": "arithmetic",
+  "question": "Hiro fills 8 folders with 5 stickers each. How many stickers is that in total?",
+  "options": [
+   "30",
+   "8",
+   "39",
+   "40"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 187,
+  "set": "arithmetic",
+  "question": "Hiro fills 10 albums with 10 stamps each. How many stamps is that in total?",
+  "options": [
+   "10",
+   "100",
+   "90",
+   "99"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 188,
+  "set": "arithmetic",
+  "question": "Anna fills 8 boxes with 15 coins each. How many coins is that in total?",
+  "options": [
+   "119",
+   "120",
+   "130",
+   "8"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 189,
+  "set": "arithmetic",
+  "question": "Kemi fills 5 jars with 14 marbles each. How many marbles is that in total?",
+  "options": [
+   "69",
+   "80",
+   "70",
+   "14"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 190,
+  "set": "arithmetic",
+  "question": "Jonas fills 4 cases with 5 pencils each. How many pencils is that in total?",
+  "options": [
+   "21",
+   "20",
+   "5",
+   "10"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 191,
+  "set": "arithmetic",
+  "question": "Maya fills 6 albums with 15 stamps each. How many stamps is that in total?",
+  "options": [
+   "90",
+   "15",
+   "80",
+   "91"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 192,
+  "set": "arithmetic",
+  "question": "Dev fills 9 baskets with 4 apples each. How many apples is that in total?",
+  "options": [
+   "46",
+   "37",
+   "36",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 193,
+  "set": "arithmetic",
+  "question": "Ben fills 11 cases with 12 pencils each. How many pencils is that in total?",
+  "options": [
+   "133",
+   "132",
+   "11",
+   "142"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 194,
+  "set": "arithmetic",
+  "question": "Elif fills 10 buckets with 13 shells each. How many shells is that in total?",
+  "options": [
+   "130",
+   "140",
+   "131",
+   "10"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 195,
+  "set": "arithmetic",
+  "question": "Luca fills 9 shelves with 5 books each. How many books is that in total?",
+  "options": [
+   "5",
+   "35",
+   "44",
+   "45"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 196,
+  "set": "arithmetic",
+  "question": "Farid fills 7 shelves with 13 books each. How many books is that in total?",
+  "options": [
+   "90",
+   "13",
+   "91",
+   "101"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 197,
+  "set": "arithmetic",
+  "question": "Maya fills 9 jars with 7 marbles each. How many marbles is that in total?",
+  "options": [
+   "53",
+   "7",
+   "63",
+   "64"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 198,
+  "set": "arithmetic",
+  "question": "Farid fills 4 albums with 15 stamps each. How many stamps is that in total?",
+  "options": [
+   "60",
+   "4",
+   "59",
+   "50"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 199,
+  "set": "arithmetic",
+  "question": "Anna fills 6 buckets with 5 shells each. How many shells is that in total?",
+  "options": [
+   "30",
+   "31",
+   "40",
+   "5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 200,
+  "set": "arithmetic",
+  "question": "Hiro fills 7 cases with 7 pencils each. How many pencils is that in total?",
+  "options": [
+   "39",
+   "7",
+   "48",
+   "49"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 201,
+  "set": "arithmetic",
+  "question": "Kemi fills 6 baskets with 13 apples each. How many apples is that in total?",
+  "options": [
+   "79",
+   "78",
+   "13",
+   "68"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 202,
+  "set": "arithmetic",
+  "question": "Carla fills 6 albums with 11 stamps each. How many stamps is that in total?",
+  "options": [
+   "11",
+   "66",
+   "76",
+   "65"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 203,
+  "set": "arithmetic",
+  "question": "Grace fills 11 folders with 6 stickers each. How many stickers is that in total?",
+  "options": [
+   "66",
+   "56",
+   "65",
+   "11"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 204,
+  "set": "arithmetic",
+  "question": "Ben fills 5 buckets with 13 shells each. How many shells is that in total?",
+  "options": [
+   "65",
+   "66",
+   "75",
+   "5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 205,
+  "set": "arithmetic",
+  "question": "Grace fills 11 cases with 11 pencils each. How many pencils is that in total?",
+  "options": [
+   "121",
+   "11",
+   "131",
+   "122"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 206,
+  "set": "arithmetic",
+  "question": "Kemi fills 10 folders with 11 stickers each. How many stickers is that in total?",
+  "options": [
+   "110",
+   "100",
+   "109",
+   "10"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 207,
+  "set": "arithmetic",
+  "question": "Kemi has 54 books. Kemi buys 19 more, then loses 3 of them. How many books does Kemi have left?",
+  "options": [
+   "80",
+   "3",
+   "70",
+   "69"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 208,
+  "set": "arithmetic",
+  "question": "Farid has 72 stickers. Farid buys 25 more, then loses 4 of them. How many stickers does Farid have left?",
+  "options": [
+   "93",
+   "92",
+   "4",
+   "83"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 209,
+  "set": "arithmetic",
+  "question": "Ines has 75 marbles. Ines buys 21 more, then loses 22 of them. How many marbles does Ines have left?",
+  "options": [
+   "64",
+   "74",
+   "22",
+   "73"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 210,
+  "set": "arithmetic",
+  "question": "Maya has 73 marbles. Maya buys 29 more, then loses 21 of them. How many marbles does Maya have left?",
+  "options": [
+   "71",
+   "82",
+   "81",
+   "21"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 211,
+  "set": "arithmetic",
+  "question": "Elif has 24 shells. Elif buys 10 more, then loses 19 of them. How many shells does Elif have left?",
+  "options": [
+   "5",
+   "14",
+   "15",
+   "24"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 212,
+  "set": "arithmetic",
+  "question": "Noor has 24 apples. Noor buys 19 more, then loses 7 of them. How many apples does Noor have left?",
+  "options": [
+   "36",
+   "46",
+   "37",
+   "19"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 213,
+  "set": "arithmetic",
+  "question": "Anna has 20 coins. Anna buys 33 more, then loses 13 of them. How many coins does Anna have left?",
+  "options": [
+   "50",
+   "39",
+   "40",
+   "20"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 214,
+  "set": "arithmetic",
+  "question": "Noor has 71 marbles. Noor buys 14 more, then loses 23 of them. How many marbles does Noor have left?",
+  "options": [
+   "62",
+   "61",
+   "72",
+   "14"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 215,
+  "set": "arithmetic",
+  "question": "Hiro has 52 stickers. Hiro buys 29 more, then loses 19 of them. How many stickers does Hiro have left?",
+  "options": [
+   "62",
+   "29",
+   "72",
+   "61"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 216,
+  "set": "arithmetic",
+  "question": "Ines has 56 apples. Ines buys 10 more, then loses 24 of them. How many apples does Ines have left?",
+  "options": [
+   "43",
+   "42",
+   "32",
+   "10"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 217,
+  "set": "arithmetic",
+  "question": "Maya has 67 stamps. Maya buys 32 more, then loses 9 of them. How many stamps does Maya have left?",
+  "options": [
+   "9",
+   "90",
+   "89",
+   "80"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 218,
+  "set": "arithmetic",
+  "question": "Elif has 72 pencils. Elif buys 35 more, then loses 15 of them. How many pencils does Elif have left?",
+  "options": [
+   "15",
+   "91",
+   "82",
+   "92"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 219,
+  "set": "arithmetic",
+  "question": "Jonas has 74 books. Jonas buys 6 more, then loses 24 of them. How many books does Jonas have left?",
+  "options": [
+   "74",
+   "56",
+   "55",
+   "66"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 220,
+  "set": "arithmetic",
+  "question": "Anna has 39 marbles. Anna buys 37 more, then loses 21 of them. How many marbles does Anna have left?",
+  "options": [
+   "21",
+   "55",
+   "65",
+   "56"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 221,
+  "set": "arithmetic",
+  "question": "Elif has 24 stickers. Elif buys 36 more, then loses 11 of them. How many stickers does Elif have left?",
+  "options": [
+   "50",
+   "59",
+   "11",
+   "49"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 222,
+  "set": "arithmetic",
+  "question": "Noor has 69 coins. Noor buys 31 more, then loses 15 of them. How many coins does Noor have left?",
+  "options": [
+   "84",
+   "15",
+   "95",
+   "85"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 223,
+  "set": "arithmetic",
+  "question": "Maya has 23 pencils. Maya buys 15 more, then loses 23 of them. How many pencils does Maya have left?",
+  "options": [
+   "16",
+   "5",
+   "23",
+   "15"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 224,
+  "set": "arithmetic",
+  "question": "Carla has 38 books. Carla buys 26 more, then loses 4 of them. How many books does Carla have left?",
+  "options": [
+   "60",
+   "61",
+   "26",
+   "50"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 225,
+  "set": "arithmetic",
+  "question": "Anna has 46 shells. Anna buys 14 more, then loses 18 of them. How many shells does Anna have left?",
+  "options": [
+   "43",
+   "42",
+   "52",
+   "46"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 226,
+  "set": "arithmetic",
+  "question": "Noor has 63 stamps. Noor buys 14 more, then loses 14 of them. How many stamps does Noor have left?",
+  "options": [
+   "62",
+   "14",
+   "63",
+   "53"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 227,
+  "set": "arithmetic",
+  "question": "Grace has 59 apples. Grace buys 34 more, then loses 15 of them. How many apples does Grace have left?",
+  "options": [
+   "78",
+   "34",
+   "68",
+   "79"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 228,
+  "set": "arithmetic",
+  "question": "Hiro has 26 apples. Hiro buys 35 more, then loses 7 of them. How many apples does Hiro have left?",
+  "options": [
+   "53",
+   "7",
+   "64",
+   "54"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 229,
+  "set": "arithmetic",
+  "question": "Anna has 58 apples. Anna buys 13 more, then loses 23 of them. How many apples does Anna have left?",
+  "options": [
+   "58",
+   "38",
+   "49",
+   "48"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 230,
+  "set": "arithmetic",
+  "question": "Farid has 64 stamps. Farid buys 40 more, then loses 23 of them. How many stamps does Farid have left?",
+  "options": [
+   "82",
+   "81",
+   "40",
+   "91"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 231,
+  "set": "arithmetic",
+  "question": "Farid has 44 books. Farid buys 36 more, then loses 6 of them. How many books does Farid have left?",
+  "options": [
+   "44",
+   "74",
+   "84",
+   "73"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 232,
+  "set": "arithmetic",
+  "question": "Anna has 59 shells. Anna buys 26 more, then loses 23 of them. How many shells does Anna have left?",
+  "options": [
+   "72",
+   "23",
+   "62",
+   "61"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 233,
+  "set": "arithmetic",
+  "question": "Ben has 70 coins. Ben buys 13 more, then loses 15 of them. How many coins does Ben have left?",
+  "options": [
+   "67",
+   "13",
+   "78",
+   "68"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 234,
+  "set": "arithmetic",
+  "question": "Maya has 78 coins. Maya buys 12 more, then loses 19 of them. How many coins does Maya have left?",
+  "options": [
+   "12",
+   "61",
+   "72",
+   "71"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 235,
+  "set": "arithmetic",
+  "question": "Noor has 22 books. Noor buys 30 more, then loses 17 of them. How many books does Noor have left?",
+  "options": [
+   "45",
+   "35",
+   "36",
+   "17"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 236,
+  "set": "arithmetic",
+  "question": "Farid has 49 books. Farid buys 27 more, then loses 23 of them. How many books does Farid have left?",
+  "options": [
+   "63",
+   "53",
+   "27",
+   "52"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 237,
+  "set": "arithmetic",
+  "question": "Ben has 77 apples. Ben buys 7 more, then loses 18 of them. How many apples does Ben have left?",
+  "options": [
+   "56",
+   "77",
+   "67",
+   "66"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 238,
+  "set": "arithmetic",
+  "question": "Elif has 80 apples. Elif buys 38 more, then loses 24 of them. How many apples does Elif have left?",
+  "options": [
+   "24",
+   "104",
+   "93",
+   "94"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 239,
+  "set": "arithmetic",
+  "question": "Jonas has 34 books. Jonas buys 10 more, then loses 23 of them. How many books does Jonas have left?",
+  "options": [
+   "34",
+   "22",
+   "31",
+   "21"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 240,
+  "set": "arithmetic",
+  "question": "Maya has 52 pencils. Maya buys 24 more, then loses 6 of them. How many pencils does Maya have left?",
+  "options": [
+   "60",
+   "71",
+   "6",
+   "70"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 241,
+  "set": "arithmetic",
+  "question": "Carla has 77 pencils. Carla buys 32 more, then loses 5 of them. How many pencils does Carla have left?",
+  "options": [
+   "94",
+   "105",
+   "32",
+   "104"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 242,
+  "set": "arithmetic",
+  "question": "Ben has 24 pencils. Ben buys 11 more, then loses 16 of them. How many pencils does Ben have left?",
+  "options": [
+   "18",
+   "11",
+   "19",
+   "9"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 243,
+  "set": "arithmetic",
+  "question": "Maya has 66 marbles. Maya buys 6 more, then loses 17 of them. How many marbles does Maya have left?",
+  "options": [
+   "55",
+   "66",
+   "45",
+   "54"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 244,
+  "set": "arithmetic",
+  "question": "Grace has 21 pencils. Grace buys 36 more, then loses 13 of them. How many pencils does Grace have left?",
+  "options": [
+   "43",
+   "54",
+   "44",
+   "13"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 245,
+  "set": "arithmetic",
+  "question": "Luca has 25 coins. Luca buys 27 more, then loses 5 of them. How many coins does Luca have left?",
+  "options": [
+   "57",
+   "27",
+   "47",
+   "46"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 246,
+  "set": "arithmetic",
+  "question": "Ben has 64 stickers. Ben buys 6 more, then loses 14 of them. How many stickers does Ben have left?",
+  "options": [
+   "46",
+   "56",
+   "55",
+   "6"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 247,
+  "set": "arithmetic",
+  "question": "Farid has 20 marbles. Farid buys 19 more, then loses 14 of them. How many marbles does Farid have left?",
+  "options": [
+   "20",
+   "26",
+   "15",
+   "25"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 248,
+  "set": "arithmetic",
+  "question": "Ben has 33 marbles. Ben buys 5 more, then loses 9 of them. How many marbles does Ben have left?",
+  "options": [
+   "19",
+   "33",
+   "28",
+   "29"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 249,
+  "set": "arithmetic",
+  "question": "Kemi has 67 stamps. Kemi buys 5 more, then loses 12 of them. How many stamps does Kemi have left?",
+  "options": [
+   "50",
+   "67",
+   "60",
+   "59"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 250,
+  "set": "arithmetic",
+  "question": "Farid has 79 apples. Farid buys 19 more, then loses 7 of them. How many apples does Farid have left?",
+  "options": [
+   "90",
+   "91",
+   "19",
+   "101"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 251,
+  "set": "arithmetic",
+  "question": "Carla has 27 shells. Carla buys 35 more, then loses 14 of them. How many shells does Carla have left?",
+  "options": [
+   "48",
+   "14",
+   "58",
+   "47"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 252,
+  "set": "arithmetic",
+  "question": "Luca has 28 coins. Luca buys 6 more, then loses 9 of them. How many coins does Luca have left?",
+  "options": [
+   "6",
+   "24",
+   "25",
+   "15"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 253,
+  "set": "arithmetic",
+  "question": "Farid has 50 stickers. Farid buys 23 more, then loses 12 of them. How many stickers does Farid have left?",
+  "options": [
+   "51",
+   "62",
+   "61",
+   "23"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 254,
+  "set": "arithmetic",
+  "question": "Ines has 31 stickers. Ines buys 10 more, then loses 6 of them. How many stickers does Ines have left?",
+  "options": [
+   "10",
+   "45",
+   "34",
+   "35"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 255,
+  "set": "arithmetic",
+  "question": "Ines has 30 coins. Ines buys 29 more, then loses 7 of them. How many coins does Ines have left?",
+  "options": [
+   "42",
+   "53",
+   "52",
+   "7"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 256,
+  "set": "arithmetic",
+  "question": "Carla has 40 books. Carla buys 37 more, then loses 10 of them. How many books does Carla have left?",
+  "options": [
+   "66",
+   "37",
+   "77",
+   "67"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 257,
+  "set": "arithmetic",
+  "question": "Dev has 49 marbles and 15 friends. Maya gives Dev 28 marbles. How many marbles does Dev have now?",
+  "options": [
+   "77",
+   "76",
+   "87",
+   "49"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 258,
+  "set": "arithmetic",
+  "question": "Kemi has 88 marbles and 14 friends. Anna gives Kemi 6 marbles. How many marbles does Kemi have now?",
+  "options": [
+   "94",
+   "95",
+   "84",
+   "6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 259,
+  "set": "arithmetic",
+  "question": "Ben has 28 stamps and 11 friends. Luca gives Ben 31 stamps. How many stamps does Ben have now?",
+  "options": [
+   "49",
+   "59",
+   "58",
+   "11"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 260,
+  "set": "arithmetic",
+  "question": "Ines has 87 marbles and 11 friends. Grace gives Ines 32 marbles. How many marbles does Ines have now?",
+  "options": [
+   "11",
+   "120",
+   "119",
+   "109"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 261,
+  "set": "arithmetic",
+  "question": "Kemi has 43 stamps and 22 friends. Farid gives Kemi 33 stamps. How many stamps does Kemi have now?",
+  "options": [
+   "43",
+   "77",
+   "76",
+   "66"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 262,
+  "set": "arithmetic",
+  "question": "Farid has 60 apples and 2 friends. Kemi gives Farid 31 apples. How many apples does Farid have now?",
+  "options": [
+   "31",
+   "101",
+   "92",
+   "91"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 263,
+  "set": "arithmetic",
+  "question": "Grace has 68 stickers and 13 friends. Luca gives Grace 18 stickers. How many stickers does Grace have now?",
+  "options": [
+   "85",
+   "86",
+   "96",
+   "13"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 264,
+  "set": "arithmetic",
+  "question": "Elif has 35 stamps and 5 friends. Hiro gives Elif 55 stamps. How many stamps does Elif have now?",
+  "options": [
+   "35",
+   "91",
+   "80",
+   "90"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 265,
+  "set": "arithmetic",
+  "question": "Elif has 69 marbles and 7 friends. Ben gives Elif 30 marbles. How many marbles does Elif have now?",
+  "options": [
+   "89",
+   "99",
+   "98",
+   "7"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 266,
+  "set": "arithmetic",
+  "question": "Maya has 34 pencils and 16 friends. Grace gives Maya 20 pencils. How many pencils does Maya have now?",
+  "options": [
+   "20",
+   "64",
+   "54",
+   "53"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 267,
+  "set": "arithmetic",
+  "question": "Farid has 57 marbles and 22 friends. Ines gives Farid 34 marbles. How many marbles does Farid have now?",
+  "options": [
+   "90",
+   "57",
+   "81",
+   "91"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 268,
+  "set": "arithmetic",
+  "question": "Kemi has 38 shells and 2 friends. Ben gives Kemi 23 shells. How many shells does Kemi have now?",
+  "options": [
+   "61",
+   "62",
+   "23",
+   "71"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 269,
+  "set": "arithmetic",
+  "question": "Noor has 71 shells and 8 friends. Luca gives Noor 5 shells. How many shells does Noor have now?",
+  "options": [
+   "76",
+   "86",
+   "8",
+   "75"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 270,
+  "set": "arithmetic",
+  "question": "Elif has 81 coins and 6 friends. Ben gives Elif 43 coins. How many coins does Elif have now?",
+  "options": [
+   "43",
+   "123",
+   "124",
+   "134"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 271,
+  "set": "arithmetic",
+  "question": "Grace has 23 shells and 17 friends. Luca gives Grace 48 shells. How many shells does Grace have now?",
+  "options": [
+   "71",
+   "17",
+   "72",
+   "81"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 272,
+  "set": "arithmetic",
+  "question": "Maya has 47 pencils and 2 friends. Dev gives Maya 45 pencils. How many pencils does Maya have now?",
+  "options": [
+   "91",
+   "47",
+   "82",
+   "92"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 273,
+  "set": "arithmetic",
+  "question": "Ben has 12 apples and 14 friends. Elif gives Ben 21 apples. How many apples does Ben have now?",
+  "options": [
+   "23",
+   "33",
+   "14",
+   "32"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 274,
+  "set": "arithmetic",
+  "question": "Ines has 68 pencils and 25 friends. Jonas gives Ines 11 pencils. How many pencils does Ines have now?",
+  "options": [
+   "79",
+   "78",
+   "68",
+   "69"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 275,
+  "set": "arithmetic",
+  "question": "Elif has 37 coins and 4 friends. Farid gives Elif 43 coins. How many coins does Elif have now?",
+  "options": [
+   "80",
+   "70",
+   "81",
+   "43"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 276,
+  "set": "arithmetic",
+  "question": "Anna has 51 coins and 12 friends. Ben gives Anna 39 coins. How many coins does Anna have now?",
+  "options": [
+   "91",
+   "51",
+   "80",
+   "90"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 277,
+  "set": "arithmetic",
+  "question": "Ben has 32 books and 15 friends. Ines gives Ben 9 books. How many books does Ben have now?",
+  "options": [
+   "40",
+   "41",
+   "31",
+   "9"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 278,
+  "set": "arithmetic",
+  "question": "Noor has 78 coins and 20 friends. Elif gives Noor 13 coins. How many coins does Noor have now?",
+  "options": [
+   "92",
+   "20",
+   "101",
+   "91"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 279,
+  "set": "arithmetic",
+  "question": "Ines has 80 books and 15 friends. Kemi gives Ines 11 books. How many books does Ines have now?",
+  "options": [
+   "81",
+   "15",
+   "92",
+   "91"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 280,
+  "set": "arithmetic",
+  "question": "Kemi has 47 pencils and 16 friends. Ines gives Kemi 23 pencils. How many pencils does Kemi have now?",
+  "options": [
+   "80",
+   "71",
+   "70",
+   "47"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 281,
+  "set": "arithmetic",
+  "question": "Farid has 32 marbles and 24 friends. Jonas gives Farid 12 marbles. How many marbles does Farid have now?",
+  "options": [
+   "44",
+   "43",
+   "54",
+   "12"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 282,
+  "set": "arithmetic",
+  "question": "Ben has 87 pencils and 6 friends. Grace gives Ben 34 pencils. How many pencils does Ben have now?",
+  "options": [
+   "121",
+   "87",
+   "131",
+   "122"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 283,
+  "set": "arithmetic",
+  "question": "Ines has 57 coins and 17 friends. Kemi gives Ines 45 coins. How many coins does Ines have now?",
+  "options": [
+   "112",
+   "102",
+   "45",
+   "101"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 284,
+  "set": "arithmetic",
+  "question": "Luca has 73 books and 24 friends. Grace gives Luca 36 books. How many books does Luca have now?",
+  "options": [
+   "108",
+   "109",
+   "119",
+   "24"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 285,
+  "set": "arithmetic",
+  "question": "Ines has 19 shells and 11 friends. Farid gives Ines 33 shells. How many shells does Ines have now?",
+  "options": [
+   "62",
+   "19",
+   "53",
+   "52"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 286,
+  "set": "arithmetic",
+  "question": "Carla has 18 shells and 8 friends. Luca gives Carla 44 shells. How many shells does Carla have now?",
+  "options": [
+   "63",
+   "18",
+   "52",
+   "62"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 287,
+  "set": "arithmetic",
+  "question": "Anna has 62 shells and 29 friends. Farid gives Anna 5 shells. How many shells does Anna have now?",
+  "options": [
+   "67",
+   "66",
+   "57",
+   "62"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 288,
+  "set": "arithmetic",
+  "question": "Ines has 62 stamps and 13 friends. Ben gives Ines 5 stamps. How many stamps does Ines have now?",
+  "options": [
+   "5",
+   "67",
+   "66",
+   "77"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 289,
+  "set": "arithmetic",
+  "question": "Anna has 46 apples and 22 friends. Ben gives Anna 60 apples. How many apples does Anna have now?",
+  "options": [
+   "106",
+   "96",
+   "105",
+   "46"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 290,
+  "set": "arithmetic",
+  "question": "Luca has 30 books and 20 friends. Elif gives Luca 53 books. How many books does Luca have now?",
+  "options": [
+   "83",
+   "82",
+   "20",
+   "73"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 291,
+  "set": "arithmetic",
+  "question": "Elif has 67 stamps and 24 friends. Dev gives Elif 34 stamps. How many stamps does Elif have now?",
+  "options": [
+   "91",
+   "100",
+   "101",
+   "24"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 292,
+  "set": "arithmetic",
+  "question": "Farid has 54 marbles and 22 friends. Grace gives Farid 31 marbles. How many marbles does Farid have now?",
+  "options": [
+   "54",
+   "86",
+   "85",
+   "75"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 293,
+  "set": "arithmetic",
+  "question": "Kemi has 69 marbles and 6 friends. Grace gives Kemi 50 marbles. How many marbles does Kemi have now?",
+  "options": [
+   "129",
+   "6",
+   "119",
+   "120"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 294,
+  "set": "arithmetic",
+  "question": "Ines has 38 marbles and 16 friends. Farid gives Ines 16 marbles. How many marbles does Ines have now?",
+  "options": [
+   "54",
+   "55",
+   "38",
+   "64"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 295,
+  "set": "arithmetic",
+  "question": "Farid has 66 pencils and 17 friends. Maya gives Farid 56 pencils. How many pencils does Farid have now?",
+  "options": [
+   "122",
+   "123",
+   "132",
+   "17"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 296,
+  "set": "arithmetic",
+  "question": "Grace has 37 books and 8 friends. Luca gives Grace 33 books. How many books does Grace have now?",
+  "options": [
+   "80",
+   "8",
+   "69",
+   "70"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 297,
+  "set": "arithmetic",
+  "question": "Jonas has 61 apples and 9 friends. Luca gives Jonas 7 apples. How many apples does Jonas have now?",
+  "options": [
+   "68",
+   "58",
+   "7",
+   "69"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 298,
+  "set": "arithmetic",
+  "question": "Kemi has 58 marbles and 25 friends. Ben gives Kemi 8 marbles. How many marbles does Kemi have now?",
+  "options": [
+   "66",
+   "56",
+   "65",
+   "8"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 299,
+  "set": "arithmetic",
+  "question": "Kemi has 41 marbles and 11 friends. Kemi gives Kemi 44 marbles. How many marbles does Kemi have now?",
+  "options": [
+   "85",
+   "86",
+   "75",
+   "44"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 300,
+  "set": "arithmetic",
+  "question": "Jonas has 57 coins and 16 friends. Ben gives Jonas 31 coins. How many coins does Jonas have now?",
+  "options": [
+   "78",
+   "89",
+   "16",
+   "88"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 301,
+  "set": "arithmetic",
+  "question": "Anna has 86 pencils and 17 friends. Kemi gives Anna 34 pencils. How many pencils does Anna have now?",
+  "options": [
+   "121",
+   "130",
+   "120",
+   "86"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 302,
+  "set": "arithmetic",
+  "question": "Elif has 39 shells and 10 friends. Luca gives Elif 26 shells. How many shells does Elif have now?",
+  "options": [
+   "65",
+   "10",
+   "55",
+   "66"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 303,
+  "set": "arithmetic",
+  "question": "Anna has 32 apples and 2 friends. Anna gives Anna 27 apples. How many apples does Anna have now?",
+  "options": [
+   "58",
+   "32",
+   "59",
+   "49"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 304,
+  "set": "arithmetic",
+  "question": "Elif has 29 apples and 27 friends. Kemi gives Elif 9 apples. How many apples does Elif have now?",
+  "options": [
+   "37",
+   "28",
+   "27",
+   "38"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 305,
+  "set": "arithmetic",
+  "question": "Grace has 89 books and 19 friends. Kemi gives Grace 30 books. How many books does Grace have now?",
+  "options": [
+   "118",
+   "109",
+   "119",
+   "30"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 306,
+  "set": "arithmetic",
+  "question": "Dev has 55 books and 5 friends. Hiro gives Dev 43 books. How many books does Dev have now?",
+  "options": [
+   "43",
+   "88",
+   "98",
+   "99"
+  ],
+  "answer": 2
+ }
+]
