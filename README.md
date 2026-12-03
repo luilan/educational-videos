@@ -13,7 +13,7 @@ Source code for animated, narrated explainer videos in the style of 3Blue1Brown,
 | [How Generative Models Work](generative/) | 18 (G01–G18) | ~46 min | Models that make pictures and sound: autoencoders, VAEs, GANs, diffusion, flow matching, guidance, CLIP, latent diffusion, then spectrograms, audio codecs, text to speech and Whisper. Every model trains on a CPU |
 | [Reinforcement Learning for LLMs](rl-llms/) | 14 (R01–R14) | ~32 min | RL the way language models use it, written from scratch: REINFORCE, baselines, the KL leash, PPO, GRPO, reward models and reward hacking, verifiable rewards, reasoning, agents and self-play |
 | [The Frontier: Self-Improvement and Memory](frontier/) | 16 (X01–X16) | ~37 min | Current research, rebuilt at small scale: models that edit their own weights (weight-space programming, self-rewriting), agents that rewrite their own harness, and memory for agents, upgraded episode by episode |
-| [Interpretability, Hands-On](interpretability/) | 14 planned ([plan](interpretability/PLAN.md)) | in production | Open a model and test every explanation: activations, probes and controls, the logit lens, patching, superposition, sparse autoencoders, steering, induction heads, a circuit for addition, fact editing and illusions |
+| [Interpretability, Hands-On](interpretability/) | 14 (I01–I14) | ~28 min | Open a model and test every explanation: activations, probes and controls, the logit lens, patching, superposition, sparse autoencoders, steering, induction heads, a circuit for addition, fact editing, illusions, and a finale that scores our explanation (predict, control, compress) |
 
 Foundations is an optional pre-series: each video ends by pointing to the main episodes that use it.
 

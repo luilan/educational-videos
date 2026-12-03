@@ -42,8 +42,11 @@ induction heads, circuits, superposition, sparse autoencoders). Foundations for 
 | i10 | Induction Heads, Hands-On | A two-layer attention-only model learns to copy repeated text in a sudden phase change; the two heads that do it | Train it on repeated random sequences; the loss bump; attention patterns of the previous-token and induction heads |
 | i11 | A Circuit for Addition | Reverse-engineer tiny_gpt's addition: which heads align the digits, which neurons compute the carry | Ablate heads and neurons one by one; a minimal circuit that keeps most of the accuracy |
 | i12 | Editing a Fact | Change one fact by a rank-one edit to one MLP (ROME, Meng et al. 2022). Does it generalize, and what else breaks? | Edit a fact in Qwen; test paraphrases (generalization), related facts (specificity), fluency |
-| i13 | Interpretability Illusions | Explanations that look right and are not: probes that read their own training, patching that finds a different route, features that split | Reproduce three illusions on our own models, each with the check that exposes it |
-| i14 | Do We Understand It? | What would it mean to understand a model: predict, control, compress. Scoreboard of the series' methods (series finale) | For tiny_gpt: how much of its behaviour each explanation predicts, and how much it lets us control |
+| i13 | Interpretability Illusions | Explanations that look right and are not: decodable but unused, ablations that don't add up, neurons whose meaning depends on the data | Amnesic probing on the adder (a > b vs the carry); joint vs single head removal in episode 10's model (zero vs mean); top words of Qwen neurons on our texts vs everyday text |
+| i14 | Do We Understand It? | Predict, control, compress: scoring our explanation of the adder (series finale) | Variance explained by our variables; interchange and steering of the carry (fails after layer 1, works after layer 2's attention); circuit size from i11 |
+
+## Status
+Complete (2026-12-03): 14 episodes, ~28 minutes.
 
 ## Production notes
 - Release order is strict (i01 first). Every episode states its baseline or control on screen.
