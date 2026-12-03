@@ -1,0 +1,11 @@
+{
+ "read_by": "the episode's author: all 37 answers the last-number rule marked wrong, and every answer where both Claude judges disagreed with the rule",
+ "relabelled": {
+  "23": {"correct": true, "why": "states 'has 90 shells left' (right), then mentions the starting count 77 last"},
+  "125": {"correct": true, "why": "'Jonas has 77 books in total after receiving the additional 8': last number is 8"},
+  "135": {"correct": true, "why": "'Farid will have 82 books … after receiving the additional 48 books': last number is 48"},
+  "154": {"correct": true, "why": "'Ben has 124 apples since he received 35 from Luca': last number is 35"},
+  "164": {"correct": true, "why": "'Ben has 40 marbles … after receiving 7 more': last number is 7"},
+  "145": {"correct": false, "why": "writes \\boxed{72} (right), then 'The final amount … is fifty-two': contradicts itself"}
+ }
+}
