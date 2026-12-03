@@ -1,0 +1,20 @@
+{
+ "direct | greedy | 256 tokens": {
+  "one step": 0.32,
+  "times": 0.84,
+  "two steps": 0.04,
+  "distractor": 0.2
+ },
+ "3-shot | greedy | 256 tokens": {
+  "one step": 0.9,
+  "times": 0.96,
+  "two steps": 0.1,
+  "distractor": 0.52
+ },
+ "steps | greedy | 256 tokens": {
+  "one step": 1.0,
+  "times": 0.98,
+  "two steps": 0.98,
+  "distractor": 0.92
+ }
+}

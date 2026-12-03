@@ -1,0 +1,98 @@
+{
+ "direct | greedy | 256 tokens": {
+  "strict": 0.3,
+  "first": 0.315,
+  "last": 0.35,
+  "tagged": 0.0,
+  "follows_format": 0.94,
+  "boxed": 0.0
+ },
+ "direct | greedy | 24 tokens": {
+  "strict": 0.3,
+  "first": 0.315,
+  "last": 0.35,
+  "tagged": 0.0,
+  "follows_format": 0.94,
+  "boxed": 0.0
+ },
+ "direct | sample T=0.7 | 256 tokens": {
+  "strict": 0.265,
+  "first": 0.285,
+  "last": 0.335,
+  "tagged": 0.0,
+  "follows_format": 0.88,
+  "boxed": 0.0
+ },
+ "direct | sample T=0.7 | 24 tokens": {
+  "strict": 0.26,
+  "first": 0.275,
+  "last": 0.295,
+  "tagged": 0.0,
+  "follows_format": 0.9,
+  "boxed": 0.0
+ },
+ "steps | greedy | 256 tokens": {
+  "strict": 0.0,
+  "first": 0.0,
+  "last": 0.97,
+  "tagged": 0.205,
+  "follows_format": 0.255,
+  "boxed": 0.66
+ },
+ "steps | greedy | 24 tokens": {
+  "strict": 0.0,
+  "first": 0.0,
+  "last": 0.0,
+  "tagged": 0.0,
+  "follows_format": 0.0,
+  "boxed": 0.0
+ },
+ "steps | sample T=0.7 | 256 tokens": {
+  "strict": 0.0,
+  "first": 0.0,
+  "last": 0.94,
+  "tagged": 0.42,
+  "follows_format": 0.505,
+  "boxed": 0.46
+ },
+ "steps | sample T=0.7 | 24 tokens": {
+  "strict": 0.0,
+  "first": 0.0,
+  "last": 0.0,
+  "tagged": 0.0,
+  "follows_format": 0.0,
+  "boxed": 0.0
+ },
+ "3-shot | greedy | 256 tokens": {
+  "strict": 0.62,
+  "first": 0.62,
+  "last": 0.62,
+  "tagged": 0.0,
+  "follows_format": 1.0,
+  "boxed": 0.0
+ },
+ "3-shot | greedy | 24 tokens": {
+  "strict": 0.62,
+  "first": 0.62,
+  "last": 0.62,
+  "tagged": 0.0,
+  "follows_format": 1.0,
+  "boxed": 0.0
+ },
+ "3-shot | sample T=0.7 | 256 tokens": {
+  "strict": 0.595,
+  "first": 0.595,
+  "last": 0.595,
+  "tagged": 0.0,
+  "follows_format": 1.0,
+  "boxed": 0.0
+ },
+ "3-shot | sample T=0.7 | 24 tokens": {
+  "strict": 0.595,
+  "first": 0.595,
+  "last": 0.595,
+  "tagged": 0.0,
+  "follows_format": 1.0,
+  "boxed": 0.0
+ }
+}
