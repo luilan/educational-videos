@@ -111,13 +111,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 4,
-   "content_hash": "8f816366e4ef9226",
-   "file": "rl-llms-v4.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/rl-llms-v4.zip",
-   "size": 5452556,
-   "sha256": "05ade72d6551e9b64042add30bf863aefb4396e12d830b5801d8ad68f7d0b8d9",
-   "lessons": 10
+   "version": 5,
+   "content_hash": "48334d08d0bac5a7",
+   "file": "rl-llms-v5.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/rl-llms-v5.zip",
+   "size": 7362202,
+   "sha256": "ff3da2d75c01df2b9dff1ab181a6d2a2daf822751c9ca4e1fbd7f24811892dbf",
+   "lessons": 14
   },
   {
    "id": "frontier",
@@ -128,13 +128,30 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 5,
-   "content_hash": "7cd7025dbfa9c3e4",
-   "file": "frontier-v5.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v5.zip",
-   "size": 5438875,
-   "sha256": "1b17deb832dbf5338b65611c09a76067d38b5d84a0656afb2dc2fc94b183e3b2",
-   "lessons": 9
+   "version": 6,
+   "content_hash": "7a46a5f7518bbca1",
+   "file": "frontier-v6.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v6.zip",
+   "size": 8976079,
+   "sha256": "f2ee8711d95b3d876c195fcf74e3b9ba0e77d24ef74a84c3c56166d7e5065d6c",
+   "lessons": 16
+  },
+  {
+   "id": "interpretability",
+   "title": "Interpretability, Hands-On",
+   "description": "Open a model and test every explanation: probes, the logit lens, patching, sparse autoencoders, steering, circuits, fact editing and illusions.",
+   "subject": "Machine learning",
+   "order": 9,
+   "requires": [
+    "how-llms-work"
+   ],
+   "version": 1,
+   "content_hash": "b669b5814e780009",
+   "file": "interpretability-v1.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/interpretability-v1.zip",
+   "size": 4889913,
+   "sha256": "e26e718edb91f0ad8620e655655b5a4d414cf5c8cc37acb1ae886cbeb9248392",
+   "lessons": 11
   }
  ],
  "app": {
