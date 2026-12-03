@@ -14,6 +14,7 @@ Source code for animated, narrated explainer videos in the style of 3Blue1Brown,
 | [Reinforcement Learning for LLMs](rl-llms/) | 14 (R01–R14) | ~32 min | RL the way language models use it, written from scratch: REINFORCE, baselines, the KL leash, PPO, GRPO, reward models and reward hacking, verifiable rewards, reasoning, agents and self-play |
 | [The Frontier: Self-Improvement and Memory](frontier/) | 16 (X01–X16) | ~37 min | Current research, rebuilt at small scale: models that edit their own weights (weight-space programming, self-rewriting), agents that rewrite their own harness, and memory for agents, upgraded episode by episode |
 | [Interpretability, Hands-On](interpretability/) | 14 (I01–I14) | ~28 min | Open a model and test every explanation: activations, probes and controls, the logit lens, patching, superposition, sparse autoencoders, steering, induction heads, a circuit for addition, fact editing, illusions, and a finale that scores our explanation (predict, control, compress) |
+| [Evaluating LLMs, Hands-On](evals/) | 14 planned ([plan](evals/PLAN.md)) | in production | When is a benchmark number real? Error bars, prompt and format sensitivity, answer scoring, multiple choice, contamination, item difficulty, overfitting the benchmark, calibration, LLM judges and their biases, pass@k, agents |
 
 Foundations is an optional pre-series: each video ends by pointing to the main episodes that use it.
 

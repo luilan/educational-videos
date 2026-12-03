@@ -222,6 +222,16 @@ BATCHED = {
         "where": "Episode {n} of Interpretability, Hands-On. Background: the How LLMs Work playlist and the "
                  "Deep Dive interpretability episodes.",
     },
+    "evals": {
+        "prefix": "e", "label": "Evaluating LLMs, Hands-On",
+        "playlist": ("Evaluating LLMs, Hands-On",
+                     "When is a benchmark number real? Build evaluations from scratch and attack them: error bars, "
+                     "prompt and format sensitivity, answer scoring, multiple choice, contamination, item difficulty, "
+                     "overfitting the benchmark, calibration, LLM judges and their biases, pass@k and agents. On "
+                     "Qwen models and benchmarks we write ourselves, all on a CPU. Every episode has a study guide "
+                     "(PDF) and runnable code."),
+        "where": "Episode {n} of Evaluating LLMs, Hands-On. Background: the How LLMs Work playlist.",
+    },
 }
 PRACTICE = "llms-in-practice"
 

@@ -214,3 +214,25 @@ class InterpCover(Scene):
                     Text("Hands-On", font_size=48, weight=BOLD),
                     Text("Open the model, and test every explanation", font_size=30, color=GREY_B)).arrange(DOWN, buff=0.25)
         self.add(fit(tb, row, Text("probes · patching · features · circuits · runnable code", font_size=22, color=GREY_C)))
+
+
+class EvalsCover(Scene):
+    def construct(self):
+        # two benchmark scores with error bars that overlap, and a check mark / question mark verdict
+        base, unit = -1.2, 3.2
+        bars = VGroup()
+        for i, (v, lo, hi, col) in enumerate(((0.71, 0.64, 0.78, BLUE_C), (0.68, 0.61, 0.75, ORANGE))):
+            x = i * 1.3
+            r = Rectangle(width=0.8, height=v * unit, stroke_width=0, fill_color=col, fill_opacity=0.9).move_to([x, base, 0], aligned_edge=DOWN)
+            eb = VGroup(Line([x, base + lo * unit, 0], [x, base + hi * unit, 0], color=PURPLE_B, stroke_width=6),
+                        Line([x - 0.2, base + lo * unit, 0], [x + 0.2, base + lo * unit, 0], color=PURPLE_B, stroke_width=6),
+                        Line([x - 0.2, base + hi * unit, 0], [x + 0.2, base + hi * unit, 0], color=PURPLE_B, stroke_width=6))
+            lab = Text(f"{round(v * 100)}%", font_size=30, color=col).next_to(eb, UP, buff=0.1)
+            bars.add(VGroup(r, eb, lab))
+        axis = Line([-0.7, base, 0], [2.0, base, 0], color=GREY_B)
+        q = Text("real?", font_size=40, color=YELLOW)
+        art = VGroup(VGroup(axis, bars), q).arrange(RIGHT, buff=0.6)
+        tb = VGroup(Text("Evaluating LLMs", font_size=64, weight=BOLD, color=YELLOW),
+                    Text("Hands-On", font_size=48, weight=BOLD),
+                    Text("When is a benchmark number real?", font_size=30, color=GREY_B)).arrange(DOWN, buff=0.25)
+        self.add(fit(tb, art, Text("error bars · prompts · contamination · judges · runnable code", font_size=22, color=GREY_C)))

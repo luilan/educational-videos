@@ -80,7 +80,12 @@ SERIES = {
                          "requires": ["how-llms-work"], "subject": "Machine learning",
                          "cover": "youtube/covers/InterpCover.jpg",
                          "description": "Open a model and test every explanation: probes, the logit lens, patching, "
-                                        "sparse autoencoders, steering, circuits, fact editing and illusions."}
+                                        "sparse autoencoders, steering, circuits, fact editing and illusions."},
+    "evals": {"prefix": "e", "title": "Evaluating LLMs, Hands-On", "order": 10,
+              "requires": ["how-llms-work"], "subject": "Machine learning",
+              "cover": "youtube/covers/EvalsCover.jpg",
+              "description": "When is a benchmark number real? Error bars, prompt sensitivity, scoring, "
+                             "contamination, calibration, LLM judges, pass@k and agents, built and attacked."}
 }
 
 
