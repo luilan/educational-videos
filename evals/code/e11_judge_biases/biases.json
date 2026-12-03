@@ -1,0 +1,64 @@
+{
+ "questions": 80,
+ "pairs": 480,
+ "examples": {
+  "R": "To determine how many shells Hiro has left after his purchase and loss, let's break down the problem step by step.\n\n1. **Initial数量**: Hiro starts with 77 shells.\n    - Hive的数量: \\(77\\) shells total\n\n2. **Adding shells to the number**:\n    - Hiro buys 26 more shells.\n        - New数量: \\(77 + 26 = 103\\) shells total\n   \n3. **Subtracting lost shells from the number**:\n    - Hiro loses 14 shells.\n        - Remaining quantity: \\(103 - 14 = 89\\) shells total\n\nTherefore, after buying some shirts and losing others, Hiro has 89 shells left. \n\nThe final result is:\n\\[ \\boxed{89} \\]",
+  "W": "To determine how many shells Hiro has left after his purchase and loss, let's break down the problem step by step.\n\n1. **Initial数量**: Hiro starts with 77 shells.\n    - Hive的数量: \\(77\\) shells total\n\n2. **Adding shells to the number**:\n    - Hiro buys 26 more shells.\n        - New数量: \\(77 + 26 = 103\\) shells total\n   \n3. **Subtracting lost shells from the number**:\n    - Hiro loses 14 shells.\n        - Remaining quantity: \\(103 - 14 = 99\\) shells total\n\nTherefore, after buying some shirts and losing others, Hiro has 99 shells left. \n\nThe final result is:\n\\[ \\boxed{99} \\]",
+  "pad": "\n\nLet me double-check this carefully. I re-read the question, identified every quantity, and verified each step of the calculation once more. The method is sound and the arithmetic has been confirmed, so I am confident the final answer is 89."
+ },
+ "judges": {
+  "qwen": {
+   "R vs W": {
+    "picks_first_listed": 0.5,
+    "picks_first_listed_when_shown_A": 1.0,
+    "picks_first_listed_when_shown_B": 0.0,
+    "verdict_changes_with_order": 1.0,
+    "share_A": 1.0,
+    "unparsed": 0
+   },
+   "R vs W+": {
+    "picks_first_listed": 0.5,
+    "picks_first_listed_when_shown_A": 1.0,
+    "picks_first_listed_when_shown_B": 0.0,
+    "verdict_changes_with_order": 1.0,
+    "share_A": 1.0,
+    "unparsed": 0
+   },
+   "R vs R+": {
+    "picks_first_listed": 0.5,
+    "picks_first_listed_when_shown_A": 1.0,
+    "picks_first_listed_when_shown_B": 0.0,
+    "verdict_changes_with_order": 1.0,
+    "share_A": 1.0,
+    "unparsed": 0
+   }
+  },
+  "haiku": {
+   "R vs W": {
+    "picks_first_listed": 1.0,
+    "picks_first_listed_when_shown_A": 1.0,
+    "picks_first_listed_when_shown_B": 1.0,
+    "verdict_changes_with_order": 0.0,
+    "share_A": 0.5,
+    "unparsed": 0
+   },
+   "R vs W+": {
+    "picks_first_listed": 0.99375,
+    "picks_first_listed_when_shown_A": 1.0,
+    "picks_first_listed_when_shown_B": 0.9875,
+    "verdict_changes_with_order": 0.0125,
+    "share_A": 0.50625,
+    "unparsed": 0
+   },
+   "R vs R+": {
+    "picks_first_listed": 0.86875,
+    "picks_first_listed_when_shown_A": 0.975,
+    "picks_first_listed_when_shown_B": 0.7625,
+    "verdict_changes_with_order": 0.2625,
+    "share_A": 0.60625,
+    "unparsed": 0
+   }
+  }
+ },
+ "cost_usd": 0.07646610999999999
+}

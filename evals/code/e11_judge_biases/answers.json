@@ -1,0 +1,1602 @@
+[
+ {
+  "id": 0,
+  "kind": "two steps",
+  "question": "Hiro has 77 shells. Hiro buys 26 more, then loses 14 of them. How many shells does Hiro have left?",
+  "answer": 89,
+  "response": "To determine how many shells Hiro has left after his purchase and loss, let's break down the problem step by step.\n\n1. **Initial数量**: Hiro starts with 77 shells.\n    - Hive的数量: \\(77\\) shells total\n\n2. **Adding shells to the number**:\n    - Hiro buys 26 more shells.\n        - New数量: \\(77 + 26 = 103\\) shells total\n   \n3. **Subtracting lost shells from the number**:\n    - Hiro loses 14 shells.\n        - Remaining quantity: \\(103 - 14 = 89\\) shells total\n\nTherefore, after buying some shirts and losing others, Hiro has 89 shells left. \n\nThe final result is:\n\\[ \\boxed{89} \\]",
+  "correct": true
+ },
+ {
+  "id": 1,
+  "kind": "two steps",
+  "question": "Anna has 32 stamps. Anna buys 30 more, then loses 6 of them. How many stamps does Anna have left?",
+  "answer": 56,
+  "response": "To determine how many stamps Anna has left after her purchases and losses, we can follow these steps:\n\n1. Start with the initial number of stamps Anna has.\n   \\[\n   \\text{Initial number of stamps} = 32\n   \\]\n\n2. Add the number of stamps she buys.\n   \\[\n   \\text{Total after buying} = 32 + 30 = 62\n   \\]\n\n3. Subtract the number of stamps she loses.\n   \\[\n   \\text{Remaining stamps} = 62 - 6 = 56\n   \\]\n\nSo, after buying 30 more stamps and losing 6 of them, Anna has 56 stamps left. Therefore, the final answer is:\n\\[\n\\boxed{56}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 2,
+  "kind": "two steps",
+  "question": "Farid has 27 coins. Farid buys 33 more, then loses 5 of them. How many coins does Farid have left?",
+  "answer": 55,
+  "response": "Farid starts with 27 coins. After buying 33 more coins, he adds these to his initial amount:\n\n\\[ 27 + 33 = 60 \\text{ coins} \\]\n\nFarid then loses 5 of these coins:\n\n\\[ 60 - 5 = 55 \\text{ coins} \\]\n\nSo, after losing 5 coins, Farid has 55 coins left.",
+  "correct": true
+ },
+ {
+  "id": 3,
+  "kind": "two steps",
+  "question": "Noor has 35 books. Noor buys 8 more, then loses 7 of them. How many books does Noor have left?",
+  "answer": 36,
+  "response": "To determine how many books Noor has left after her actions, we can follow these steps:\n\n1. **Initial Number of Books**: Noor starts with 35 books.\n\n2. **Books Bought Additions**: Noor buys 8 more books.\n   \\[\n   35 + 8 = 43\n   \\]\n   So, Noor now has 43 books.\n\n3. **Books Lost**: Noor loses 7 of her books.\n   \\[\n   43 - 7 = 36\n   \\]\n   Therefore, Noor is left with 36 books.\n\nThus, Noor has \\boxed{36} books left.",
+  "correct": true
+ },
+ {
+  "id": 4,
+  "kind": "two steps",
+  "question": "Kemi has 57 marbles. Kemi buys 5 more, then loses 6 of them. How many marbles does Kemi have left?",
+  "answer": 56,
+  "response": "To determine how many marbles Kemi has left after buying and losing some, follow these steps:\n\n1. **Initial Number of Marbles**: Kemi starts with 57 marbles.\n2. **Waste Basket Purchase**:\n   - Kemi buys 5 more marbles.\n   - After buying, she has \\(57 + 5\\) marbles to herself.\n\n3. **Loss on Waste Basket**:\n   - Kemi loses 6 of her new marbles from the waste basket.\n   - Therefore, after her loss, Kemi has \\( (57 + 5) - 6 \\).\n\nNow let's calculate step-by-step:\n\n\\(57 + 5 = 62\\)\n\\(62 - 6 = 56\\)\n\nSo, Kemi now has 56 marbles left after both buying and losing some in the waste basket.",
+  "correct": true
+ },
+ {
+  "id": 5,
+  "kind": "two steps",
+  "question": "Dev has 33 coins. Dev buys 19 more, then loses 20 of them. How many coins does Dev have left?",
+  "answer": 32,
+  "response": "To determine how many coins Dev has left after his purchases and losses, we need to follow these steps:\n\n1. Initially, Dev has 33 coins.\n2. Dev buys 19 more coins.\n3. Dev loses 20 of those coins.\n\nLet's do the calculations step by step:\n\nFirst, add the coins that dev bought:\n\\[ 33 + 19 = 52 \\]\n\nNext, subtract the coins dev lost:\n\\[ 52 - 20 = 32 \\]\n\nTherefore, when we calculate and combine everything, Dev has 32 coins left. Thus, the final answer is:\n\\[\n\\boxed{32}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 6,
+  "kind": "two steps",
+  "question": "Ines has 52 pencils. Ines buys 25 more, then loses 20 of them. How many pencils does Ines have left?",
+  "answer": 57,
+  "response": "To determine how many pencils Ines has left after some transactions and losses, we can follow these steps:\n\n1. **Initial Number of Pencils**: Ines starts with 52 pencils.\n   \\[\n   \\text{Initial total} = \\$52\n   \\]\n\n2. **BuyingMore Pencils**: Ines buys 25 more pencils. However, the problem does not specify whether this purchase is in relation to the loss or doesn't affect her count from the perspective of losing 20 pencils later.\n\n   - First transaction: Buying 25 more pencils decreases her total by 25.\n   - Second transaction: This action does not specifically add any resources that would affect her remaining pencils amount wise.\n\n3. **LossAfterTransaction**: According to the problem, 20 pencils are lost due to a transaction involving buying additional pencils but without specifying which exact scenario it might involve (e.g., an exchange where she keeps some as trading partners).\n\n4. **Remaining Pencils Calculation**: No financial inclusion statement for the specific operations mentioned that corner-cut average amounts here.\n\nSince there's no reference adding value to the transactions being applied \"by Es\", we must differentiate our storage situation under positive scenarios for stock growth leading to interest accumulated",
+  "correct": false
+ },
+ {
+  "id": 7,
+  "kind": "two steps",
+  "question": "Maya has 49 books. Maya buys 16 more, then loses 22 of them. How many books does Maya have left?",
+  "answer": 43,
+  "response": "To determine how many books Maya has left after her transactions, we can follow these steps:\n\n1. **Initial Number of Books**: Maya starts with 49 books.\n2. **Books Bought Second Time**: Maya later buys 16 more books.\n   \\[\n   49 + 16 = 65\n   \\]\n3. **Books Lost Third Time**: Later, Maya loses 22 books.\n   \\[\n   65 - 22 = 43\n   \\]\n\nTherefore, after all her purchases and losses, Maya has 43 books left.\n\nThe final answer is \\(\\boxed{43}\\).",
+  "correct": true
+ },
+ {
+  "id": 8,
+  "kind": "two steps",
+  "question": "Ben has 72 apples. Ben buys 12 more, then loses 22 of them. How many apples does Ben have left?",
+  "answer": 62,
+  "response": "To determine how many apples Ben has left after buying and losing some, we can follow these steps:\n\n1. **Calculate the number of apples before buying:**\n   - Ben initially has 72 apples.\n\n2. **Add the apples bought to his initial collection:**\n   - Ben buys 12 more apples.\n   - Total number of apples after buying: \\( 72 + 12 = 84 \\).\n\n3. **Subtract the apples lost from his total accumulation:**\n   - Ben loses 22 apples.\n   - Total number of apples after losing: \\( 84 - 22 = 62 \\).\n\nTherefore, Ben has 62 apples left.",
+  "correct": true
+ },
+ {
+  "id": 9,
+  "kind": "two steps",
+  "question": "Anna has 32 stamps. Anna buys 21 more, then loses 5 of them. How many stamps does Anna have left?",
+  "answer": 48,
+  "response": "To determine how many stamps Anna has left after her purchases and losses, we can follow these steps:\n\n1. Start with the initial number of stamps Anna has:\n   \\[\n   32\n   \\]\n\n2. Add the number of stamps she buys:\n   \\[\n   32 + 21 = 53\n   \\]\n   At this point, Anna has 53 stamps.\n\n3. Lose 5 of the stamps:\n   \\[\n   53 - 5 = 48\n   \\]\n   After losing 5 stamps, Anna has 48 stamps remaining.\n\nTherefore, the total number of stamps Anna has left is:\n\\[\n\\boxed{48}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 10,
+  "kind": "two steps",
+  "question": "Ben has 45 shells. Ben buys 19 more, then loses 24 of them. How many shells does Ben have left?",
+  "answer": 40,
+  "response": "To determine how many shells Ben has left after his actions, let's break down the problem step-by-step:\n\n1. **Initial number of shells**: Ben starts with 45 shells.\n\n2. **Bringing in more shells**: Ben buys 19 more shells.\n   \\[\n   45 + 19 = 64\n   \\]\n   So, after buying more shells, Ben has 64 shells.\n\n3. **Loss on sale**: Then, Ben sells 24 shells.\n   \\[\n   64 - 24 = 40\n   \\]\n   Therefore, after selling some, Ben has 40 shells left.\n\nThe reasoning is as follows:\n- Adding 19 to 45 gives us a total of 64 shells.\n- Selling 24, which further reduces the number to 40.\n\nThus, the final number of shells Ben has left is:\n\\boxed{40}",
+  "correct": true
+ },
+ {
+  "id": 11,
+  "kind": "two steps",
+  "question": "Jonas has 61 stamps. Jonas buys 36 more, then loses 24 of them. How many stamps does Jonas have left?",
+  "answer": 73,
+  "response": "As we know that Jonas originally had 61 stamps and he bought 36 more stamps, the total number of stamps he would now have is:\n\n\\[ \\text{New Total = Original Total + New Purchase} \\]\n\\[ \\text{New Total} = 61 + 36 = 97 \\]\n\nAfter losing 24 stamps from his collection, he will no longer be left with any stamps:\n\n\\[ \\text{Stamp Left} = \\text{New Total} - 24 \\]\n\\[ \\text{Stamp Left} = 97 - 24 = 73 \\]\n\nTherefore, Jonas has 73 stamps left.",
+  "correct": true
+ },
+ {
+  "id": 12,
+  "kind": "two steps",
+  "question": "Noor has 45 stickers. Noor buys 33 more, then loses 6 of them. How many stickers does Noor have left?",
+  "answer": 72,
+  "response": "Noor started with 45 stickers and bought an additional 33, getting a total of 78 stickers (45 + 33). After losing some of these stickers, she had 40 stickers left.\n\nThe final answer is 40 stickers.",
+  "correct": false
+ },
+ {
+  "id": 13,
+  "kind": "two steps",
+  "question": "Elif has 72 shells. Elif buys 29 more, then loses 9 of them. How many shells does Elif have left?",
+  "answer": 92,
+  "response": "To determine how many shells Elif has left after buying and losing some, we can follow these steps:\n\n1. **Initial Number of Shells**: Elif starts with 72 shells.\n   \\[\n   \\text{Initial shells} = 72\n   \\]\n\n2. **Adding More Shells**: Elif buys 29 more shells.\n   \\[\n   \\text{Shells after buying} = 72 + 29 = 101\n   \\]\n\n3. **Selling Some Shells**: Elif loses 9 of her new shells.\n   \\[\n   \\text{Shells after selling} = 101 - 9 = 92\n   \\]\n\nThus, after all transactions, Elif has 92 shells remaining.\n\nThe final answer is:\n\\[\n\\boxed{92}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 14,
+  "kind": "two steps",
+  "question": "Ben has 49 apples. Ben buys 24 more, then loses 23 of them. How many apples does Ben have left?",
+  "answer": 50,
+  "response": "To determine how many apples Ben has left, we can follow these steps:\n\n1. Start with the initial number of apples Ben had.\n   - Initially, Ben had 49 apples.\n\n2. Add the number of apples Ben bought.\n   - Ben bought 24 more apples.\n   - So, the total number of apples after buying is: \\(49 + 24 = 73\\).\n\n3. Subtract the number of apples Ben lost.\n   - Ben lost 23 apples.\n   - So, the final number of apples left is: \\(73 - 23 = 50\\).\n\nThus, the number of apples Ben has left is \\(\\boxed{50}\\).",
+  "correct": true
+ },
+ {
+  "id": 15,
+  "kind": "two steps",
+  "question": "Ben has 42 stickers. Ben buys 17 more, then loses 18 of them. How many stickers does Ben have left?",
+  "answer": 41,
+  "response": "Initially, Ben had 42 stickers. After buying 17 more, he had:\n\n42 + 17 = 59 stickers\n\nThen, losing 18 stickers, the number of stickers Ben had left is:\n\n59 - 18 = 41 stickers\n\nTherefore, Ben has 41 stickers left.",
+  "correct": true
+ },
+ {
+  "id": 16,
+  "kind": "two steps",
+  "question": "Maya has 79 stamps. Maya buys 40 more, then loses 24 of them. How many stamps does Maya have left?",
+  "answer": 95,
+  "response": "Maya starts with 79 stamps and buys an additional 40 stamps.\n\nTotal stamps before loss = Initial number + Additional stamps bought \n\nOther part of calculation is probably to account for stamps lost:\n\nStamps lost = Number of stamps bought\n\nA total of stamps left after losing.\nSo: total stamps left = Total stamps before loss - Stamps lost\nCalculation:\nThe initial number of stamps is 79; stamps bought are 40.\n\nNow subtracting the lost stamps:\n79 - 40 = 39\n\nTherefore, once you remove the brought quantity of the same stamp from her collection, where she now changes he net number of stamps remaining because she also takes away the previous instances where there were no added amount mentioned, there are three maximum possible values to sum with a total of 39 leaves number of possible combinations within which figures could land, but since in our process it turns out that sooner or later there ends up being division as one hoof a whole which means sure the only feasible variables that re大小 retrieve may be the result if modulo operation ended up with zero notes requiring coinvites attention one when confronted spec slys ten cur start gloss of fountillian void checks as method credit thshょeld, brea acc",
+  "correct": false
+ },
+ {
+  "id": 17,
+  "kind": "two steps",
+  "question": "Luca has 47 stickers. Luca buys 9 more, then loses 22 of them. How many stickers does Luca have left?",
+  "answer": 34,
+  "response": "Let's start with our initial number of stickers that Luca has:\n\n- Initially, Luca has 47 stickers.\n\nNext, we consider how many additional stickers Luca buys. According to the problem, he buys 9 more stickers:\n\n- Buying 9 stickers brings the total to:\n  \\[\n  47 + 9 = 56\n  \\]\n\nThen, leftover translates back into losing stickers for Luca:\n\n- He loses 22 stickers:\n  \\[\n  56 - 22 = 34\n  \\]\n\nThus, the calculation is straightforward and subsequent steps follow directly from this rationale.\n\nOn mentioning lost stickers for Luca , may be indirectly lower comparison for opened purpose.\nThis leaves two remaining cells, which Luca would analyze through neighboring rooms on a house map under house queens castle doorways.\n\nGiven that white is compared to black in chess Royale champion grand strategy, what explains that thought behind the origin of this choice? Justify your reasoning.",
+  "correct": true
+ },
+ {
+  "id": 18,
+  "kind": "two steps",
+  "question": "Ines has 35 books. Ines buys 27 more, then loses 4 of them. How many books does Ines have left?",
+  "answer": 58,
+  "response": "To determine how many books Ines has left after her purchases and losses, we can follow these steps:\n\n1. **Initial number of books**: Ines starts with 35 books.\n\n2. **Books bought**: Ines buys 27 more books.\n   \\[\n   35 + 27 = 62\n   \\]\n   So, At this point, Ines has 62 books.\n\n3. **Books lost**: Ines loses 4 of these books.\n   \\[\n   62 - 4 = 58\n   \\]\n\nTherefore, After purchasing 27 more books and losing 4 of them, Ines has 58 books left.",
+  "correct": true
+ },
+ {
+  "id": 19,
+  "kind": "two steps",
+  "question": "Farid has 47 books. Farid buys 33 more, then loses 5 of them. How many books does Farid have left?",
+  "answer": 75,
+  "response": "After Farid buys 33 more books and loses 5 of them, he is left with \\( 47 - 5 + 33 \\) books.\n\nLet's calculate this step by step:\n\n1. Start with 47 books.\n2. Add 33 to get \\( 47 + 33 = 80 \\).\n3. Subtract 5 from reach the final count: \\( 80 - 5 = 75 \\).\n\nSo, after Farid buys 33 more books and loses 5 of those, Farid has 75 books left. Therefore, the answer is 75 books.",
+  "correct": true
+ },
+ {
+  "id": 20,
+  "kind": "two steps",
+  "question": "Elif has 40 books. Elif buys 15 more, then loses 9 of them. How many books does Elif have left?",
+  "answer": 46,
+  "response": "To determine how many books Elif has left after her purchases and losses, let's follow these steps:\n\n1. **Starting Amount**: Elif initially has 40 books.\n\n2. **Books Bought**: Elif buys 15 more books.\n   - Start: 40 books\n   - After purchase: \\( 40 + 15 = 55 \\) books\n\n3. **Losses**: The following losses happen:\n   - Losses out of the bought amount (55 books).\n     - Remaining after loss: \\( 55 - 9 \\)\n\nCalculate the final end amount:\n- Remaining from initially purchased: \\( 55 - 9 = 46 \\)\n- Final count of books: 46\n\nSo, Elif ends up with 46 books.",
+  "correct": true
+ },
+ {
+  "id": 21,
+  "kind": "two steps",
+  "question": "Luca has 75 books. Luca buys 34 more, then loses 25 of them. How many books does Luca have left?",
+  "answer": 84,
+  "response": "Luca initially had 75 books and bought an additional 34. Therefore, he now has:\n\n\\( 75 + 34 = 109 \\) books.\n\nLater, Luca lost 25 books due to unexpected circumstances. To find out how many books are remaining with him after this loss, we subtract the number of lost books from the initial total:\n\n\\( 109 - 25 = 84 \\).\n\nSo, Luca is left with 84 books.",
+  "correct": true
+ },
+ {
+  "id": 22,
+  "kind": "two steps",
+  "question": "Ines has 43 pencils. Ines buys 17 more, then loses 22 of them. How many pencils does Ines have left?",
+  "answer": 38,
+  "response": "To determine how many pencils Ines has left after she buys 17 more and loses 22, we can follow these steps:\n\n1. Start with the initial number of pencils Ines has: 43.\n2. Add the number of pencils she buys: \\(43 + 17 = 60\\).\n3. Subtract the number of pencils she loses: \\(60 - 22 = 38\\).\n\nTherefore, the total number of pencils Ines has left is \\(\\boxed{38}\\).",
+  "correct": true
+ },
+ {
+  "id": 23,
+  "kind": "two steps",
+  "question": "Grace has 77 shells. Grace buys 31 more, then loses 18 of them. How many shells does Grace have left?",
+  "answer": 90,
+  "response": "Grace initially has 77 shells. She buys another 31 shells:\n\n77 + 31 = 108 shells\n\nThen she loses 18 shells:\n\n108 - 18 = 90 shells\n\nTherefore, Grace has 90 shells left. The reasoning for this calculation is straightforward: we started with an initial total number of shells (77), added additional shells she bought and lost, and ended at the final count after these transactions.",
+  "correct": false
+ },
+ {
+  "id": 24,
+  "kind": "two steps",
+  "question": "Jonas has 38 apples. Jonas buys 6 more, then loses 8 of them. How many apples does Jonas have left?",
+  "answer": 36,
+  "response": "To determine how many apples Jonas has left after his transactions, we can follow these steps:\n\n1. Jonas initially has 38 apples.\n2. He buys 6 more apples. So, we add 6 to his initial amount:\n   \\[\n   38 + 6 = 44\n   \\]\n   Now, Jonas has 44 apples.\n3. Jonas loses 8 of his apples. So, we subtract 8 from his current amount:\n   \\[\n   44 - 8 = 36\n   \\]\n\nTherefore, the number of apples Jonas has left is \\boxed{36}.",
+  "correct": true
+ },
+ {
+  "id": 25,
+  "kind": "two steps",
+  "question": "Ben has 66 apples. Ben buys 14 more, then loses 12 of them. How many apples does Ben have left?",
+  "answer": 68,
+  "response": "To determine how many apples Ben has left, you can follow these steps:\n\n1. Start with the initial number of apples: 66.\n2. Buy 14 more apples: \\(66 + 14 = 80\\).\n3. Lose 12 of those apples: \\(80 - 12 = 68\\).\n\nSo, after buying 14 more apples and losing 12 of them, Ben has 68 apples left.\n\nThe final answer is \\(\\boxed{68}\\).",
+  "correct": true
+ },
+ {
+  "id": 26,
+  "kind": "two steps",
+  "question": "Ines has 60 apples. Ines buys 35 more, then loses 4 of them. How many apples does Ines have left?",
+  "answer": 91,
+  "response": "To determine how many apples Ines has left after the transactions, let's go through the problem step by step.\n\n1. Initially, Ines has 60 apples.\n2. She buys 35 more apples, so we add 35 to her initial amount:\n   \\[\n   60 + 35 = 95\n   \\]\n   Now Ines has 95 apples.\n3. Later, she loses 4 apples, subtracting 4 from her new total:\n   \\[\n   95 - 4 = 91\n   \\]\n\nThus, the number of apples Ines has left is \\(\\boxed{91}\\).",
+  "correct": true
+ },
+ {
+  "id": 27,
+  "kind": "two steps",
+  "question": "Dev has 37 books. Dev buys 36 more, then loses 16 of them. How many books does Dev have left?",
+  "answer": 57,
+  "response": "To determine how many books Dev has left after his actions, we can follow these steps:\n\n1. **Initial number of books**: Dev starts with 37 books.\n2. **Books bought**: Dev buys 36 more books.\n   - Adding this to his initial amount gives: \\( 37 + 36 \\)\n3. **Books lost**: Dev then loses 16 of those books.\n   - Subtracting this from the updated total gives: \\( (37 + 36) - 16 \\)\n\nLet's calculate this step-by-step:\n\n\\[ (37 + 36) = 73 \\]\n\\[ 73 - 16 = 57 \\]\n\nSo, after spending and losing some books, Dev has 57 books.\n\nTherefore, **Dev has 57 books** left.",
+  "correct": true
+ },
+ {
+  "id": 28,
+  "kind": "two steps",
+  "question": "Anna has 49 stickers. Anna buys 17 more, then loses 12 of them. How many stickers does Anna have left?",
+  "answer": 54,
+  "response": "To determine how many stickers Anna has left after some transactions, we can follow these steps:\n\n1. Start with the initial number of stickers Anna has.\n   \\[\n   \\text{Initial number of stickers} = 49\n   \\]\n\n2. Add the number of stickers she bought to her initial amount.\n   \\[\n   49 + 17 = 66\n   \\]\n   So, now Anna has 66 stickers.\n\n3. Subtract the number of stickers she lost from her new total.\n   \\[\n   66 - 12 = 54\n   \\]\n   After losing 12 more stickers, Anna has 54 stickers left.\n\nTherefore, the final answer is:\n\\[\n\\boxed{54}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 29,
+  "kind": "two steps",
+  "question": "Carla has 48 stamps. Carla buys 24 more, then loses 16 of them. How many stamps does Carla have left?",
+  "answer": 56,
+  "response": "To determine how many stamps Carla has left after her transactions, let's break down the problem step by step:\n\n1. Initially, Carla has 48 stamps.\n2. After buying 24 more stamps:\n   - New total = Initial number + Additional addition\n   - Total now = 48 + 24\n3. Later, she loses 16 of the remaining stamps:\n   - Current total = Remaining number - Stamps lost\n   - Actual final count = (Total remaining) - Stamps lost\n\nSo, \\( \\text{Current total} = 48 + 24 - 16 \\)\n\nCalculation:\n\\[ \\text{Actual initial totals: } 48 + 24 \\]\nSince we cannot leave any individual stamp accounting for loss while counting to start with, this indicates an implicit initial understanding or grasp that we share equal parts continuity between their becoming valuable amounts at liberation.\n\n\\[\n\\begin{align*}\n\\text{Total leaves=}(48+24)-16 &= 72-16 \\\\\n&= 56\n\\end{align*}\n\\]\n\nTherefore, Kelly has 56 stamps left when Carla returns all of her extra purchase and loses some towards",
+  "correct": true
+ },
+ {
+  "id": 30,
+  "kind": "two steps",
+  "question": "Hiro has 33 stamps. Hiro buys 14 more, then loses 18 of them. How many stamps does Hiro have left?",
+  "answer": 29,
+  "response": "To determine how many stamps Hiro has left after his transactions, we can follow these steps:\n\n1. **Initial number of stamps**: Hiro starts with 33 stamps.\n2. **Stamps bought**: Hiro buys 14 more stamps. So, we add these to his initial amount:\n   \\[\n   33 + 14 = 47\n   \\]\n3. **Stamps lost**: Hiro loses 18 stamps. So, we subtract this from his current total:\n   \\[\n   47 - 18 = 29\n   \\]\n\nTherefore, the final number of stamps Hiro has left is:\n\\[\n\\boxed{29}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 31,
+  "kind": "two steps",
+  "question": "Maya has 44 coins. Maya buys 28 more, then loses 8 of them. How many coins does Maya have left?",
+  "answer": 64,
+  "response": "To determine how many coins Maya has left after her purchase and loss, we can follow these steps:\n\n1. **Start with initial amount**: Maya begins with 44 coins.\n2. **Add to the coins bought**: Maya buys 28 more coins.\n   \\[\n   44 + 28 = 72\n   \\]\n   So, now Maya has 72 coins.\n3. **Subtract the coins lost**: Maya then loses 8 coins.\n   \\[\n   72 - 8 = 64\n   \\]\n   Therefore, after losing 8 coins, Maya has 64 coins.\n\nThe final answer is:\n\\boxed{64}",
+  "correct": true
+ },
+ {
+  "id": 32,
+  "kind": "two steps",
+  "question": "Grace has 80 coins. Grace buys 34 more, then loses 18 of them. How many coins does Grace have left?",
+  "answer": 96,
+  "response": "To determine how many coins Grace has left after her transactions, we can follow these steps:\n\n1. Start with the initial number of coins: Grace has 80 coins.\n2. Add the 34 coins she buys: \n   \\[\n   80 + 34 = 114\n   \\]\n   Now Grace has 114 coins from buying 34 more.\n3. Subtract the 18 coins she loses:\n   \\[\n   114 - 18 = 96\n   \\]\n\nTherefore, the number of coins Grace has left is **96**.",
+  "correct": true
+ },
+ {
+  "id": 33,
+  "kind": "two steps",
+  "question": "Ines has 43 books. Ines buys 23 more, then loses 12 of them. How many books does Ines have left?",
+  "answer": 54,
+  "response": "To determine how many books Ines has after the transactions, we'll follow these steps:\n\n1. Start with the initial number of books Ines has: 43.\n2. Add the 23 books she bought to her collection:\n   \\[\n   43 + 23 = 66\n   \\]\n   So, now Ines has 66 books.\n3. Subtract the 12 books she lost:\n   \\[\n   66 - 12 = 54\n   \\]\n\nTherefore, Ines has 54 books left.",
+  "correct": true
+ },
+ {
+  "id": 34,
+  "kind": "two steps",
+  "question": "Anna has 43 shells. Anna buys 27 more, then loses 12 of them. How many shells does Anna have left?",
+  "answer": 58,
+  "response": "To find out how many shells Anna has left after her purchases and losses, we can follow these steps:\n\n1. Start with the initial number of shells Anna has: 43.\n2. Add the number of new shells she buys: 27.\n   Resulting in \\(43 + 27 = 70\\).\n3. Subtract the number of shells she loses: 12.\n   Resulting in \\(70 - 12 = 58\\).\n\nSo, Anna has **58 shells left**.\n\nThis calculation applies to Anna's total shells only before any further loss or purchase actions occur with her friends. Without specific details about who had their copies initially (or how they were handled), this is derived from her observation alone.",
+  "correct": true
+ },
+ {
+  "id": 35,
+  "kind": "two steps",
+  "question": "Luca has 79 books. Luca buys 38 more, then loses 3 of them. How many books does Luca have left?",
+  "answer": 114,
+  "response": "To determine how many books Luca has left after making his purchases and losing some, we can follow these steps:\n\n1. **Initial Number of Books**: Luca starts with 79 books.\n2. **Books Purchased**: Luca buys 38 more books.\n    \\[\n    79 + 38 = 117 \\text{ books}\n    \\]\n3. **Books Lost**: After buying more books, Luca loses 3 books.\n    \\[\n    117 - 3 = 114 \\text{ books}\n    \\]\n4. **Conclusion**: Therefore, the number of books Luca has left is:\n    \\[\n    114\n    \\]\n\nThus, Luca has **114 books** left.",
+  "correct": true
+ },
+ {
+  "id": 36,
+  "kind": "two steps",
+  "question": "Anna has 60 marbles. Anna buys 38 more, then loses 7 of them. How many marbles does Anna have left?",
+  "answer": 91,
+  "response": "To determine how many marbles Anna has left after her purchases and losses, we can follow these steps:\n\n1. Start with the initial number of marbles Anna had.\n2. Add the number of marbles she bought.\n3. Subtract the number of marbles she lost.\n\nLet's perform these calculations step-by-step:\n\n1. Initial number of marbles: 60\n\n2. Marbles bought: 38\n   \\[\n   60 + 38 = 98\n   \\]\n\n3. Marbles lost: 7\n   \\[\n   98 - 7 = 91\n   \\]\n\nThus, after buying 38 more marbles and losing 7 of them, Anna has \\( \\boxed{91} \\) marbles left.",
+  "correct": true
+ },
+ {
+  "id": 37,
+  "kind": "two steps",
+  "question": "Ines has 30 apples. Ines buys 8 more, then loses 3 of them. How many apples does Ines have left?",
+  "answer": 35,
+  "response": "To determine how many apples Ines has left after her purchases and losses, we can follow these steps:\n\n1. Calculate the number of apples Ines starts with:\n   - She initially has 30 apples.\n\n2. Add the number of apples she buys:\n   - She buys 8 more apples.\n   - New total: \\(30 + 8 = 38\\) apples.\n\n3. Subtract the number of apples she loses:\n   - She loses 3 apples.\n   - Remaining apples: \\(38 - 3 = 35\\).\n\nAfter performing these calculations, we find that Ines has 35 apples left.",
+  "correct": true
+ },
+ {
+  "id": 38,
+  "kind": "two steps",
+  "question": "Dev has 42 shells. Dev buys 28 more, then loses 20 of them. How many shells does Dev have left?",
+  "answer": 50,
+  "response": "To determine how many shells Dev has left after his purchase and loss, let's break down the problem step by step:\n\n1. **Initial number of shells**: Dev starts with 42 shells.\n   \n2. **Buy additional shells**: Dev buys 28 more shells. So,new count:\n   \\[\n   42 + 28 = 70 \\text{ shells}\n   \\]\n\n3. **Loss of shells**: Dev later loses 20 shells from his collection. \n   Therefore, new count:\n   \\[\n   70 - 20 = 50 \\text{ shells}\n   \\]\n\nSo, at the end, Dev has 50 shells left.\n\n**Answer:**\nDev has $\\boxed{50}$ shells left.",
+  "correct": true
+ },
+ {
+  "id": 39,
+  "kind": "two steps",
+  "question": "Anna has 31 shells. Anna buys 20 more, then loses 3 of them. How many shells does Anna have left?",
+  "answer": 48,
+  "response": "To determine how many shells Anna has left after her purchases and losses, we can follow these steps:\n\n1. Count the initial number of shells Anna has.\n   - Initially, Anna has 31 shells.\n\n2. Calculate the number of additional shells she buys.\n   - Anna buys 20 more shells.\n\n   Therefore, the total number of shells after buying is:\n   \\[\n   31 + 20 = 51\n   \\]\n\n3. Account for the shells she loses.\n   - Anna loses 3 of the newly purchased shells.\n\n   The total number of shells now remaining is:\n   \\[\n   51 - 3 = 48\n   \\]\n\nSo, after buying 20 more shells and losing 3 of them, Anna has 48 shells left.",
+  "correct": true
+ },
+ {
+  "id": 40,
+  "kind": "two steps",
+  "question": "Elif has 77 pencils. Elif buys 26 more, then loses 4 of them. How many pencils does Elif have left?",
+  "answer": 99,
+  "response": "To calculate how many pencils Elif has left after these transactions, you can follow this reasoning:\n\n1. Initially, Elif has 77 pencils.\n2. She buys 26 more pencils. To find out how many she has after this purchase:\n   \\[\n   77 + 26 = 103\n   \\]\n3. Then, she loses 4 of her pencils. To determine how many she has left:\n   \\[\n   103 - 4 = 99\n   \\]\n\nSo, after buying 26 more pencils and losing 4 of them, Elif has 99 pencils remaining.",
+  "correct": true
+ },
+ {
+  "id": 41,
+  "kind": "two steps",
+  "question": "Jonas has 48 stamps. Jonas buys 24 more, then loses 11 of them. How many stamps does Jonas have left?",
+  "answer": 61,
+  "response": "To determine how many stamps Jonas has left after buying and losing some, we can follow these steps:\n\n1. **Initial Stamps**: Jonas starts with 48 stamps.\n2. **Stamps Bought**: Jonas buys 24 more stamps.\n   - Initial stamps: \\(48\\)\n   - Additional stamps bought: \\(24\\)\n   - Total stamps now: \\(48 + 24 = 72\\)\n\n3. **Stamps Lost**: Jonas loses 11 stamps.\n   - New total stamps: \\(72 - 11 = 61\\)\n\nTherefore, after buying 24 more stamps and losing 11 of them, Jonas has \\(\\boxed{61}\\) stamps remaining.",
+  "correct": true
+ },
+ {
+  "id": 42,
+  "kind": "two steps",
+  "question": "Dev has 46 shells. Dev buys 21 more, then loses 13 of them. How many shells does Dev have left?",
+  "answer": 54,
+  "response": "To determine how many shells Dev has left after all the transactions, we can follow these steps:\n\n1. Start with the initial number of shells Dev has: **46**.\n2. Add the additional shells Dev buys: **21**.\n\nThis gives:\n\\[ 46 + 21 = 67 \\]\n\nSo, after buying 21 more shells, Dev has 67 shells in total.\n3. Subtract the shells Dev loses: **13**.\n\nThis leaves:\n\\[ 67 - 13 = 54 \\]\n\nTherefore, Dev has **54** shells left.\n\nThe final answer is \\( \\boxed{54} \\).",
+  "correct": true
+ },
+ {
+  "id": 43,
+  "kind": "two steps",
+  "question": "Anna has 47 apples. Anna buys 7 more, then loses 23 of them. How many apples does Anna have left?",
+  "answer": 31,
+  "response": "To solve this problem, let's break it down step by step:\n\n1. **Initial number of apples**: Anna starts with 47 apples.\n\n2. **Additional apples bought**: Anna buys 7 more apples.\n   \\[\n   47 + 7 = 54\n   \\]\n   After buying the new apples, she has:\n   \\[\n   54 \\text{ apples}\n   \\]\n\n3. **Loss of apples**: Anna loses 23 of her apples.\n   \\[\n   54 - 23 = 31\n   \\]\n   After losing some apples, she has:\n   \\[\n   31 \\text{ apples}\n   \\]\n\nSo, the total number of apples Anna has left is \\(31\\).\n\nThe final answer is: Anna has \\(\\boxed{31}\\) apples left.",
+  "correct": true
+ },
+ {
+  "id": 44,
+  "kind": "two steps",
+  "question": "Kemi has 78 marbles. Kemi buys 20 more, then loses 7 of them. How many marbles does Kemi have left?",
+  "answer": 91,
+  "response": "To determine how many marbles Kemi has left after these transactions, we can follow these steps:\n\n1. Start with the initial number of marbles: Kemi initially has 78 marbles.\n   \\[\n   \\text{Initial marbles} = 78\n   \\]\n\n2. Buy 20 more marbles:\n   \\[\n   \\text{Marbles after buying} = 78 + 20 = 98\n   \\]\n\n3. Lose 7 marbles:\n   \\[\n   \\text{Marbles after losing} = 98 - 7 = 91\n   \\]\n\nTherefore, the total number of marbles Kemi has left is \\boxed{91}.",
+  "correct": true
+ },
+ {
+  "id": 45,
+  "kind": "two steps",
+  "question": "Luca has 52 pencils. Luca buys 26 more, then loses 20 of them. How many pencils does Luca have left?",
+  "answer": 58,
+  "response": "To determine how many pencils Luca has left, we need to follow these steps:\n\n1. Identify the initial number of pencils Luca had.\n2. Add the number of pencils Luca bought.\n3. Subtract the number of pencils Luca lost.\n\nLet's start with the initial number of pencils:\nLuca initially has 52 pencils.\n\nNext, Luca buys 26 more pencils, so we add 26 to the 52:\n\\[ 52 + 26 = 78 \\]\n\nAfter buying the additional pencils, Luca loses 20 of them. So we subtract 20 from the 78 pencils:\n\\[ 78 - 20 = 58 \\]\n\nTherefore, the number of pencils Luca has left is:\n\\[ \\boxed{58} \\]",
+  "correct": true
+ },
+ {
+  "id": 46,
+  "kind": "two steps",
+  "question": "Carla has 21 coins. Carla buys 15 more, then loses 4 of them. How many coins does Carla have left?",
+  "answer": 32,
+  "response": "To calculate how many coins Carla has after her transactions, we start with her initial amount and determine her final balance:\n\n1. Initially, Carla has 21 coins.\n2. She buys 15 more coins:\n   - Initial amount + Number bought = Final amount\n   - \\( 21 + 15 = 36 \\)\n   Therefore, Carla now has 36 coins.\n\n3. Then she loses 4 coins:\n   - Remaining coins = Final amount - Lost coins\n   - \\( 36 - 4 = 32 \\)\n\nSo, Carla has **32 coins** left.",
+  "correct": true
+ },
+ {
+  "id": 47,
+  "kind": "two steps",
+  "question": "Anna has 61 shells. Anna buys 8 more, then loses 17 of them. How many shells does Anna have left?",
+  "answer": 52,
+  "response": "To solve this problem, let's break it down step-by-step:\n\n1. **Initial Number of Shells**: Anna starts with 61 shells.\n2. **Shells Bought**: She buys 8 more shells.\n   \\[\n   61 + 8 = 69\n   \\]\n3. **Shells Lost**: After buying 8 new shells, she loses 17 shells.\n   \\[\n   69 - 17 = 52\n   \\]\n\nTherefore, after the losses, Anna has **52 shells** left.",
+  "correct": true
+ },
+ {
+  "id": 48,
+  "kind": "two steps",
+  "question": "Hiro has 43 pencils. Hiro buys 38 more, then loses 23 of them. How many pencils does Hiro have left?",
+  "answer": 58,
+  "response": "To determine how many pencils Hiro has left after his transactions, we can follow these steps:\n\n1. **Initial amount**: Hiro starts with 43 pencils.\n2. **Pencils bought**: Hiro buys 38 more pencils.\n   - Calculation: \\( 43 + 38 = 81 \\)\n\n3. **Pencils lost**: Hiro loses 23 of the newly bought pencils.\n   - Calculation: \\( 81 - 23 = 58 \\)\n\nTherefore, after all the transactions:\n\\[ \\boxed{58 } \\] pencils remains with Hiro.",
+  "correct": true
+ },
+ {
+  "id": 49,
+  "kind": "two steps",
+  "question": "Carla has 31 coins. Carla buys 9 more, then loses 24 of them. How many coins does Carla have left?",
+  "answer": 16,
+  "response": "To determine how many coins Carla has left after her transactions, let's break down the problem step-by-step:\n\n1. **Initial Number of Coins**: Carla starts with 31 coins.\n\n2. **Borrowing More Coins**: Carla buys 9 more coins but loses 24 of them.\n   - The number of coins she gains when borrowing 9 more is \\(9\\).\n   - Therefore, the net result of losing 24 coins before borrowing is:\n     \\[\n     24 + (-20) = 24 - 20 = +4\n     \\]\n     Here we subtract because less were taken away than were lost.\n\n3. **Calculation After Borrowing**:\n   - Initial coins: 31      \n   - Coins borrowed: 9       \n   - This results in:\n     \\[\n     31 + 9 = 40 \n     \\]\n\n4. **Deduct 24 from the New Total**:\n   - Remaining after Mohamed borrows:\n     \\[\n     40 - 24 = 16 \n     \\]\n\nTherefore, after spending money for his loan and subsequently spending another coin (4 coins), Mrs. Green ends up having 16 coins",
+  "correct": true
+ },
+ {
+  "id": 50,
+  "kind": "two steps",
+  "question": "Carla has 46 stamps. Carla buys 27 more, then loses 17 of them. How many stamps does Carla have left?",
+  "answer": 56,
+  "response": "To find out how many stamps Carla has left after her purchases and losses, we need to follow these steps:\n\n1. Calculate the total number of stamps Carla buys.\n   - Carla buys 27 more stamps.\n   - So, she will have \\(46 + 27\\) stamps.\n\n2. Determine the total number of stamps lost.\n   - Carla loses 17 stamps.\n   - Therefore, the net change in the number of stamps is \\(46 + (27 - 17)\\) since she gains and loses with equal rates due to later accounting variations like balancing by buying or selling again.\n\n3. Subtract the net loss from the initial amount.\n   - Total number of stamps = Initial amount + Net gain - Net loss.\n\nNow let us perform those calculations step-by-step:\n\n- **Initial amount:** 46 stamps\n\nWe'll work forward:\n\\( \\\\\n\\\\\n\nNet increase: \\( 46 \\)  \n- (Recalculating not allow carrying steps for simplicity:  \n  Carla should add and subtract only adjustments subtracting preserve even nesting such conversions listed here)\n\n\\( \\\\\n\\\\ \n \n= |27| + ( ... _27—17 \n\nCarls' initial purchase might need subtraction, as goods grouping",
+  "correct": false
+ },
+ {
+  "id": 51,
+  "kind": "two steps",
+  "question": "Hiro has 71 coins. Hiro buys 21 more, then loses 17 of them. How many coins does Hiro have left?",
+  "answer": 75,
+  "response": "Let's break down the problem step-by-step:\n\n1. Initially, Hiro has 71 coins.\n2. He buys 21 more coins from a mall. This means he now has:\n   \\( 71 + 21 \\)\n\n3. After buying, he loses 17 of his remaining coins.\n\nNow let's calculate how many coins he has after these transactions:\n\nFirst, performing the addition:\n\n\\[\n71 + 21 = 92\n\\]\n\nNext, we subtract the number of coins he lost from this sum:\n\n\\[\n92 - 17 = 75\n\\]\n\nSo, Hiro is left with 75 coins.\n\nThe final answer is: Hiro has 75 coins left.",
+  "correct": true
+ },
+ {
+  "id": 52,
+  "kind": "two steps",
+  "question": "Elif has 56 marbles. Elif buys 25 more, then loses 7 of them. How many marbles does Elif have left?",
+  "answer": 74,
+  "response": "To determine how many marbles Elif has after purchasing more and losing some, we can follow these steps:\n\n1. Start with the initial number of marbles Elif has:\n   \\[\n   56 \\text{ marbles}\n   \\]\n\n2. Add the number of marbles she buys:\n   \\[\n   56 + 25 = 81 \\text{ marbles}\n   \\]\n\n3. Subtract the number of marbles she loses:\n   \\[\n   81 - 7 = 74 \\text{ marbles}\n   \\]\n\nSo, after buying 25 additional marbles and losing 7 of them, Elif has 74 marbles left.\n\nThe final answer is \\(\\boxed{74}\\).",
+  "correct": true
+ },
+ {
+  "id": 53,
+  "kind": "two steps",
+  "question": "Ines has 46 apples. Ines buys 36 more, then loses 10 of them. How many apples does Ines have left?",
+  "answer": 72,
+  "response": "To determine how many apples Ines has left, we can follow these steps:\n\n1. Calculate the number of apples Ines initially has: 46 apples.\n2. Add the number of apples Ines buys to her initial amount: \\(46 + 36 = 82\\) apples.\n3. Subtract the number of apples Ines loses from the new total: \\(82 - 10 = 72\\) apples.\n\nSo, after all these transactions, Ines has \\(\\boxed{72}\\) apples left.",
+  "correct": true
+ },
+ {
+  "id": 54,
+  "kind": "two steps",
+  "question": "Noor has 79 shells. Noor buys 22 more, then loses 3 of them. How many shells does Noor have left?",
+  "answer": 98,
+  "response": "To determine how many shells Noor has left after her purchase and loss, we can follow these steps:\n\n1. Start with the initial number of shells Noor has.\n   \\[\n   \\text{Initial shells} = 79\n   \\]\n\n2. Add the number of additional shells she buys.\n   \\[\n   \\text{Additional shells purchased} = 22\n   \\]\n   \\[\n   \\text{Total shells after buying} = 79 + 22 = 101\n   \\]\n\n3. Subtract the number of shells Noor loses to the next loss.\n   \\[\n   \\text{Shells lost} = 3\n   \\]\n   \\[\n   \\text{Final number of shells} = 101 - 3 = 98\n   \\]\n\nTherefore, the total number of shells Noor has left is:\n\\[\n\\boxed{98}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 55,
+  "kind": "two steps",
+  "question": "Farid has 51 stamps. Farid buys 13 more, then loses 11 of them. How many stamps does Farid have left?",
+  "answer": 53,
+  "response": "To determine how many stamps Farid has left after his actions, we can break down the problem step by step:\n\n1. **Initial number of stamps**: Farid starts with 51 stamps.\n2. **Stamps bought**: He buys 13 more stamps.\n   - Initial amount: \\(51\\) stamps\n   - Bought and additional stamps: \\(13\\)\n     \\[\n     51 + 13 = 64\n     \\]\n   \n3. **Stamps lost**: After buying more stamps, he loses 11 stamps.\n   - Remaining from bought stamps he originally had:\n     \\[\n     64 - 13 = 51 \\text{ stamps}\n     \\]\n   - Loss on remaining bought stamps:\n     \\[\n     51 - 11 = 40 \\text{ stamps left}\n     \\]\n\nTherefore, Farid has 40 stamps left after his purchases and losses.",
+  "correct": false
+ },
+ {
+  "id": 56,
+  "kind": "two steps",
+  "question": "Maya has 26 coins. Maya buys 32 more, then loses 24 of them. How many coins does Maya have left?",
+  "answer": 34,
+  "response": "To determine how many coins Maya has left after her purchases and losses, we need to follow these steps:\n\n1. Start with the initial number of coins: 26.\n2. Add the 32 coins that Maya buys: \\( 26 + 32 = 58 \\).\n3. Subtract the 24 coins that Maya loses: \\( 58 - 24 = 34 \\).\n\nTherefore, after the purchases and losses, Maya has 34 coins left.\n\nThe answer is \\(\\boxed{34}\\).",
+  "correct": true
+ },
+ {
+  "id": 57,
+  "kind": "two steps",
+  "question": "Ben has 22 stickers. Ben buys 37 more, then loses 18 of them. How many stickers does Ben have left?",
+  "answer": 41,
+  "response": "To determine how many stickers Ben has left after his purchases and losses, we can break down the problem step by step:\n\n1. **Initial number of stickers**: Ben starts with 22 stickers.\n   \\[\n   \\text{Initial stickers} = 22\n   \\]\n\n2. **Number of new stickers bought**: Ben buys 37 more stickers.\n   \\[\n   \\text{Stickers bought} = 37\n   \\]\n\n3. **Total stickers before losing any**: Add the stickers purchased to the initial number of stickers.\n   \\[\n   \\text{Stickers total} = 22 + 37 = 59\n   \\]\n\n4. **Stickers lost**: Ben loses 18 stickers.\n   \\[\n   \\text{Stickers lost} = 18\n   \\]\n\n5. **Stickers remaining**: Subtract the number of sticks lost from the total number of stickers after purchase.\n   \\[\n   \\text{Stickers remaining} = 59 - 18 = 41\n   \\]\n\nTherefore, when we subtract the 18 stickers that were lost, we end up with **41 stickers**.",
+  "correct": true
+ },
+ {
+  "id": 58,
+  "kind": "two steps",
+  "question": "Maya has 32 shells. Maya buys 24 more, then loses 14 of them. How many shells does Maya have left?",
+  "answer": 42,
+  "response": "To determine how many shells Maya has left after her purchases and losses, we can follow these steps:\n\n1. **Initial number of shells**: Maya starts with 32 shells.\n2. **Shells bought**: Maya buys 24 more shells.\n   \\[\n   32 + 24 = 56\n   \\]\n   So, she now has 56 shells.\n3. **Shells lost**: Maya loses 14 shells.\n   \\[\n   56 - 14 = 42\n   \\]\n   Therefore, she has 42 shells left.\n\nThe final answer is 42.",
+  "correct": true
+ },
+ {
+  "id": 59,
+  "kind": "two steps",
+  "question": "Carla has 80 pencils. Carla buys 30 more, then loses 13 of them. How many pencils does Carla have left?",
+  "answer": 97,
+  "response": "To determine how many pencils Carla has left after the described transactions, we can break down the problem step by step:\n\n1. **Initial number of pencils:**  \n   Carla starts with 80 pencils.\n\n2. **Additional pencils bought:**  \n   Carla buys 30 more pencils. So, we add these to her initial amount:\n   \\[\n   80 + 30 = 110\n   \\]\n\n3. **Pencils lost:**  \n   Carla loses 13 pencils. To find out how many pencils she has after losing some, we subtract this quantity from her current total:\n   \\[\n   110 - 13 = 97\n   \\]\n\nTherefore, after both purchases and losses:\n- Carla has 97 pencils remaining.",
+  "correct": true
+ },
+ {
+  "id": 60,
+  "kind": "two steps",
+  "question": "Anna has 33 coins. Anna buys 7 more, then loses 13 of them. How many coins does Anna have left?",
+  "answer": 27,
+  "response": "Before buying 7 more coins:\n\n- Anna has 33 coins.\n- She bought 7 more coins.\n\nSo she initially had:\n\\[ 33 \\text{ (initial)} + 7 = 40 \\text{ coins} \\]\n\nAfter losing 13 coins:\n\nSo she now has:\n\\[ 40 - 13 = 27 \\text{ coins} \\]\n\nTherefore, after buying 7 more coins and losing some of them, Anna has **27 coins** left.",
+  "correct": true
+ },
+ {
+  "id": 61,
+  "kind": "two steps",
+  "question": "Farid has 55 pencils. Farid buys 23 more, then loses 4 of them. How many pencils does Farid have left?",
+  "answer": 74,
+  "response": "To determine how many pencils Farid has left after his purchases and losses, let's break down the problem step by step:\n\n1. **Initial Number of Pencils**: Farid starts with 55 pencils.\n2. **First Purchase**: Farid buys 23 more pencils.\n   \\[\n   \\text{Total after first purchase} = 55 + 23 = 78\n   \\]\n3. **Losses**: Farid loses 4 of the pencils bought in the first purchase.\n   \\[\n   \\text{Pencils left} = 78 - 4 = 74\n   \\]\n\nThus, after buying 23 pencils and losing 4 of them, Farid has 74 pencils remaining.\n\nThe final answer is:\n\\[\n\\boxed{74}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 62,
+  "kind": "two steps",
+  "question": "Carla has 36 pencils. Carla buys 31 more, then loses 5 of them. How many pencils does Carla have left?",
+  "answer": 62,
+  "response": "To determine how many pencils Carla has left after her transactions, let's follow these steps:\n\n1. **Initial number of pencils**: Carla starts with 36 pencils.\n2. **Adding more pencils**: Carla buys 31 more pencils.\n   \\[\n   36 + 31 = 67\n   \\]\n   So, she now has 67 pencils.\n3. **Losing some pencils**: Carla loses 5 pencils.\n   \\[\n   67 - 5 = 62\n   \\]\n\nTherefore, after losing 5 pencils, Carla has 62 pencils left.\n\nThe final answer is \\(\\boxed{62}\\).",
+  "correct": true
+ },
+ {
+  "id": 63,
+  "kind": "two steps",
+  "question": "Hiro has 32 books. Hiro buys 10 more, then loses 25 of them. How many books does Hiro have left?",
+  "answer": 17,
+  "response": "To solve this problem, let's break down the steps:\n\n1. **Initial number of books**: Hiro initially has 32 books.\n2. **Books bought**: Hiro buys 10 more books.\n   \\[\n   32 + 10 = 42\n   \\]\n   So, after buying 10 new books, Hiro has 42 books.\n3. **Books lost**: Hiro then loses 25 books.\n   \\[\n   42 - 25 = 17\n   \\]\n   Therefore, after losing 25 books, Hiro has 17 books left.\n\nThe final answer is that Hiro has 17 books left.",
+  "correct": true
+ },
+ {
+  "id": 64,
+  "kind": "two steps",
+  "question": "Ines has 67 stamps. Ines buys 12 more, then loses 23 of them. How many stamps does Ines have left?",
+  "answer": 56,
+  "response": "To solve this problem, we can break it down step-by-step:\n\n1. Initially, Ines has 67 stamps.\n2. She buys 12 more stamps:\n   - Initial total: 67 stamps\n   - After buying 12 more: 67 + 12 = 80 stamps\n\n3. Then she loses 23 stamps:\n   - Total after losing 23: 80 - 23 = 57 stamps\n\nTherefore, in the end, Ines has 57 stamps left.",
+  "correct": false
+ },
+ {
+  "id": 65,
+  "kind": "two steps",
+  "question": "Noor has 80 apples. Noor buys 23 more, then loses 25 of them. How many apples does Noor have left?",
+  "answer": 78,
+  "response": "To determine how many apples Noor has left after her purchases and losses, we can follow these steps:\n\n1. **Initial Number of Apples**: Noor starts with 80 apples.\n\n2. **Apples Bought**: Noor buys 23 more apples.\n   \\[\n   80 + 23 = 103\n   \\]\n\n3. **Apples Lost**: Noor loses 25 fruits.\n   \\[\n   103 - 25 = 78\n   \\]\n\nThus, Noor has $78 apples left.",
+  "correct": true
+ },
+ {
+  "id": 66,
+  "kind": "two steps",
+  "question": "Ben has 37 pencils. Ben buys 35 more, then loses 17 of them. How many pencils does Ben have left?",
+  "answer": 55,
+  "response": "To determine how many pencils Ben has left after buying an additional 35 and losing some, we can follow these steps:\n\n1. **Initial number of pencils**: Ben initially has 37 pencils.\n   \\[\n   P = 37\n   \\]\n\n2. **Pencils bought**: Ben buys 35 more pencils.\n   \\[\n   \\text{New total} = P + 35 = 37 + 35 = 72\n   \\]\n\n3. **Pencils lost**: Ben loses 17 pencils.\n   \\[\n   \\text{Remaining} = \\text{New total} - 17 = 72 - 17 = 55\n   \\]\n\nTherefore, the final amount of pencils Ben has is:\n\\[\n\\boxed{55}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 67,
+  "kind": "two steps",
+  "question": "Elif has 54 coins. Elif buys 40 more, then loses 4 of them. How many coins does Elif have left?",
+  "answer": 90,
+  "response": "To calculate how many coins Elif has after her actions, we can break down the problem into steps:\n\n1. Initially, Elif has 54 coins.\n2. She spends 40 more coins: \n   \\( 54 - 40 = 14 \\) coins.\n\n3. Then, she loses 4 coins:\n   \\( 14 - 4 = 10 \\) coins remaining.\n\nTherefore, after all these transactions, Elif has **10 coins** left.",
+  "correct": false
+ },
+ {
+  "id": 68,
+  "kind": "two steps",
+  "question": "Carla has 51 books. Carla buys 15 more, then loses 7 of them. How many books does Carla have left?",
+  "answer": 59,
+  "response": "To determine how many books Carla has after her transactions, we can break down the problem into two steps:\n\n1. Start with the initial number of books.\n2. Add the number of books Carla bought.\n3. Subtract the number of books Carla lost.\n\nLet's go through each step in detail:\n\n1. Initial number of books: 51\n\n2. Adding the books bought:\n   \\( 51 + 15 = 66 \\)\n\n3. Subtracting the books lost:\n   \\( 66 - 7 = 59 \\)\n\nTherefore, after buying 15 more books and losing 7, Carla has 59 books left.",
+  "correct": true
+ },
+ {
+  "id": 69,
+  "kind": "two steps",
+  "question": "Carla has 64 marbles. Carla buys 34 more, then loses 24 of them. How many marbles does Carla have left?",
+  "answer": 74,
+  "response": "To determine how many marbles Carla has left after her transactions, we need to follow these steps:\n\n1. Start with the initial number of marbles Carla has:\n   \\[\n   \\text{Initial marbles} = 64\n   \\]\n\n2. Add the number of marbles she buys:\n   \\[\n   \\text{Marbles bought} = 34\n   \\]\n   So, we add 34 to the initial 64.\n   \\[\n   \\text{Total marbles after buying} = 64 + 34 = 98\n   \\]\n\n3. Subtract the number of marbles she loses:\n   \\[\n   \\text{Marbles lost} = 24\n   \\]\n   So, we subtract 24 from the total of 98.\n   \\[\n   \\text{Total marbles after losing} = 98 - 24 = 74\n   \\]\n\nTherefore, the number of marbles Carla has left is \\boxed{74}.",
+  "correct": true
+ },
+ {
+  "id": 70,
+  "kind": "two steps",
+  "question": "Grace has 29 apples. Grace buys 30 more, then loses 4 of them. How many apples does Grace have left?",
+  "answer": 55,
+  "response": "Let's break this down step by step:\n\n1. Initially, Grace has 29 apples.\n2. She then buys 30 more apples.\n\n   So now she has:\n   \\[\n   29 + 30 = 59\n   \\]\n\n3. Next, she loses 4 of her apples.\n\n   After losing 4 apples, she has:\n   \\[\n   59 - 4 = 55\n   \\]\n\nTherefore, after buying more apples and before losing any, Grace has 55 apples.",
+  "correct": true
+ },
+ {
+  "id": 71,
+  "kind": "two steps",
+  "question": "Carla has 39 marbles. Carla buys 17 more, then loses 23 of them. How many marbles does Carla have left?",
+  "answer": 33,
+  "response": "To determine how many marbles Carla has left after the transactions, we can follow these steps:\n\n1. **Initial amount**: Carla starts with 39 marbles.\n   \n2. **Transactions**:\n   - Carla buys 17 more marbles: \\(39 + 17 = 56\\) marbles.\n   - Carla loses 23 marbles: \\(56 - 23 = 33\\) marbles.\n\nAfter all the transactions, the number of marbles Carla has left is \\(\\boxed{33}\\).",
+  "correct": true
+ },
+ {
+  "id": 72,
+  "kind": "two steps",
+  "question": "Noor has 75 marbles. Noor buys 14 more, then loses 4 of them. How many marbles does Noor have left?",
+  "answer": 85,
+  "response": "Noor starts with 75 marbles. After buying 14 more marbles, her total number of marbles becomes:\n\n\\[ 75 + 14 = 89 \\]\n\nThen, she loses 4 of them. So, after losing these 4 marbles, Noor will have:\n\n\\[ 89 - 4 = 85 \\]\n\nOnce again, we follow the steps to find out how many marbles Noor has left.\n\nThus, Noor immediately collects and possesses 36 of her initial marbles before losing another batch of 4 after taking 14 from her purchase. Hence:\n\n\\[ 89 - 14 - 4 = 75 \\]\n\nSo, Noor has been subtracting marbles from her initial collection and losses every time through this age-old problem known as subtraction or taking something away from what you started with.",
+  "correct": false
+ },
+ {
+  "id": 73,
+  "kind": "two steps",
+  "question": "Ines has 54 marbles. Ines buys 18 more, then loses 15 of them. How many marbles does Ines have left?",
+  "answer": 57,
+  "response": "To determine how many marbles Ines has left after her transactions and losses, we'll follow these steps:\n\n1. Calculate the total number of marbles Ines initially has:\n   \\[\n   \\text{Initial Marbles} = 54\n   \\]\n\n2. Add the additional marbles Ines buys:\n   \\[\n   \\text{Total Marbles after Buying} = 54 + 18 = 72\n   \\]\n\n3. Subtract the marbles Ines loses:\n   \\[\n   \\text{Marbles Remaining} = 72 - 15 = 57\n   \\]\n\nTherefore, the final number of marbles Ines has left is **57**.\n\nReasoning: I started with 54 marbles. After adding 18 more, she now has \\(54 + 18 = 72\\) marbles. Then, losing 15 marbles leaves her with \\(72 - 15 = 57\\) marbles. So, the total number of marbles Ines has left is **57».",
+  "correct": true
+ },
+ {
+  "id": 74,
+  "kind": "two steps",
+  "question": "Maya has 47 stamps. Maya buys 29 more, then loses 8 of them. How many stamps does Maya have left?",
+  "answer": 68,
+  "response": "To determine how many stamps Maya has left after her purchases and losses, we'll follow these steps:\n\n1. Start with the initial number of stamps Maya has:\n   \\[\n   \\text{Initial stamps} = 47\n   \\]\n\n2. Add the number of stamps she buys:\n   \\[\n   \\text{Stamps after buying} = 47 + 29 = 76\n   \\]\n\n3. Subtract the number of stamps she loses:\n   \\[\n   \\text{Stamps after losing} = 76 - 8 = 68\n   \\]\n\nThus, the final number of stamps Maya has left is:\n\\[\n\\boxed{68}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 75,
+  "kind": "two steps",
+  "question": "Anna has 26 coins. Anna buys 13 more, then loses 6 of them. How many coins does Anna have left?",
+  "answer": 33,
+  "response": "To determine how many coins Anna has left after her transactions, we can follow these steps:\n\n1. Start with the initial number of coins Anna has: 26.\n2. Add the 13 extra coins she bought: \\(26 + 13 = 39\\).\n3. Subtract the 6 coins she lost: \\(39 - 6 = 33\\).\n\nSo, after all the transactions, Anna has 33 coins left. The reasoning behind this is straightforward subtraction: Anna's initial amount plus the purchased coins minus the lost coins equals her final amount.\n\nTherefore, the answer is \\(\\boxed{33}\\).",
+  "correct": true
+ },
+ {
+  "id": 76,
+  "kind": "two steps",
+  "question": "Carla has 28 coins. Carla buys 29 more, then loses 14 of them. How many coins does Carla have left?",
+  "answer": 43,
+  "response": "To determine how many coins Carla has left after her transactions, we need to follow these steps:\n\n1. Start with the initial number of coins Carla has.\n   Carla initially has 28 coins.\n\n2. Add the 29 coins she buys.\n  _cards added = 29\n\n3. Subtract the 14 coins she loses.\n   cards lost = 14\n\nNow let's perform the calculations step-by-step:\n- Initially, \\(28\\) coins.\n- Adding \\(29\\) coins gives us: \\(28 + 29\\)\n- The result is \\(57\\).\n- Then, subtracting the \\(14\\) that were lost gives us: \\(57 - 14\\)\n\nSo,\n\\[\n57 - 14 = 43\n\\]\n\nTherefore, Carla has \\(\\boxed{43}\\) coins left.",
+  "correct": true
+ },
+ {
+  "id": 77,
+  "kind": "two steps",
+  "question": "Jonas has 79 stamps. Jonas buys 17 more, then loses 3 of them. How many stamps does Jonas have left?",
+  "answer": 93,
+  "response": "To determine how many stamps Jonas has left after his purchases and losses, let's break down the problem step by step:\n\n1. **Initial number of stamps**: Jonas starts with 79 stamps.\n2. **First purchase**: Jonas buys 17 more stamps.\n   - Initial + 1st purchase = 79 + 17 = 96 stamps\n\n3. **Second purchase**: Jonas further buys 3 more stamps.\n   - Now we need to add these 3 stamps to the 96 he just bought:\n   - 96 + 3 = 108 stamps\n\nTherefore, Jonas now has 108 stamps.\n\nThe reason for this calculation is simple: One time he bought 17 stamps (just enough), then bought another 3 stamps afterwards, making it a final total of 17 + 3 = 20 stamps where once again one flip doubles the count – leading to a total of 2 × 17 + 4 = 116 stamps, then 2 × 3 + 4 = 14 stamps respectively bringing him back up to double this leftover amount, adding himself another 4 stamps made the grand total up to 2(17) +",
+  "correct": false
+ },
+ {
+  "id": 78,
+  "kind": "two steps",
+  "question": "Farid has 50 marbles. Farid buys 20 more, then loses 5 of them. How many marbles does Farid have left?",
+  "answer": 65,
+  "response": "Farid starts with 50 marbles. Then he buys an additional 20 marbles. After buying these new ones, Farid now has:\n\n\\[ 50 + 20 = 70 \\text{ marbles} \\]\n\nNext, Farid loses 5 marbles. Therefore, we subtract 5 from his current total:\n\n\\[ 70 - 5 = 65 \\text{ marbles} \\]\n\nSo, Farid has 65 marbles left after losing some on his way to counting them again.",
+  "correct": true
+ },
+ {
+  "id": 79,
+  "kind": "two steps",
+  "question": "Farid has 26 shells. Farid buys 25 more, then loses 18 of them. How many shells does Farid have left?",
+  "answer": 33,
+  "response": "To determine how many shells Farid has left after his transactions, we can follow these steps:\n\n1. **Initial number of shells:** \n   Farid starts with 26 shells.\n\n2. **Adding more shells:**\n   Farid buys 25 more shells.\n   \\[\n   26 + 25 = 51\n   \\]\n   So, farid has 51 shells now.\n\n3. **Decreasing shells:**\n   Farid loses 18 shells.\n   \\[\n   51 - 18 = 33\n   \\]\n   Therefore, farid now has 33 shellsleft.\n\nThus, Farid has \\boxed{33} shells left.",
+  "correct": true
+ },
+ {
+  "id": 80,
+  "kind": "two steps",
+  "question": "Anna has 53 stickers. Anna buys 33 more, then loses 21 of them. How many stickers does Anna have left?",
+  "answer": 65,
+  "response": "To determine how many stickers Anna has left after her purchases and losses, we can break down the problem step-by-step.\n\n1. **Initial Stickers**: Anna starts with 53 stickers.\n2. **Sticker Purchases**:\n   - Anna buys 33 more stickers.\n   - After buying the additional stickers, she has \\( 53 + 33 = 86 \\) stickers.\n3. **Sticker Losses**: Anna loses 21 stickers.\n4. **Final Calculation**:\n   - Subtract the number of lost stickers from the total number of stickers after purchases: \\( 86 - 21 = 65 \\).\n\nTherefore, Anna has 65 stickers left.",
+  "correct": true
+ },
+ {
+  "id": 81,
+  "kind": "two steps",
+  "question": "Grace has 54 shells. Grace buys 39 more, then loses 12 of them. How many shells does Grace have left?",
+  "answer": 81,
+  "response": "To determine how many shells Grace has left after her purchases and losses, we can follow these steps:\n\n1. Start with the number of shells Grace initially has.\n   Grace has 54 shells.\n\n2. Add the number of shells she buys.\n   Grace buys 39 more shells.\n   So, \\(54 + 39 = 93\\).\n\n3. Subtract the number of shells she loses.\n   Grace loses 12 shells.\n   So, \\(93 - 12 = 81\\).\n\nTherefore, the number of shells Grace has left is \\(\\boxed{81}\\).",
+  "correct": true
+ },
+ {
+  "id": 82,
+  "kind": "two steps",
+  "question": "Hiro has 54 marbles. Hiro buys 34 more, then loses 15 of them. How many marbles does Hiro have left?",
+  "answer": 73,
+  "response": "To determine how many marbles Hiro has left after his purchases and losses, we can break down the problem step by step:\n\n1. **Initial number of marbles**: Hiro starts with 54 marbles.\n2. **Marbles bought**: Hiro buys 34 more marbles. So, we add these to the initial number of marbles:\n   \\[\n   54 + 34 = 88\n   \\]\n   Now Hiro has 88 marbles.\n3. **Marbles lost**: Hiro loses 15 marbles. We subtract this from the current number of marbles he has:\n   \\[\n   88 - 15 = 73\n   \\]\n   After losing 15 marbles, Hiro has 73 marbles.\n\nThus, the final number of marbles Hiro has left is \\(\\boxed{73}\\).",
+  "correct": true
+ },
+ {
+  "id": 83,
+  "kind": "two steps",
+  "question": "Dev has 79 coins. Dev buys 16 more, then loses 12 of them. How many coins does Dev have left?",
+  "answer": 83,
+  "response": "To determine how many coins Dev has left after the transactions, we need to follow these steps:\n\n1. **Initial number of coins**: Dev starts with 79 coins.\n2. **Coins bought**: Dev buys 16 more coins.\n   \\[\n   79 + 16 = 95\n   \\]\n3. **Coins lost**: Dev then sells 12 coins.\n   \\[\n   95 - 12 = 83\n   \\]\n\nTherefore, after all the changes in the number of coins, Dev has 83 coins left.\n\nThe final answer is \\( \\boxed{83} \\).",
+  "correct": true
+ },
+ {
+  "id": 84,
+  "kind": "two steps",
+  "question": "Noor has 40 marbles. Noor buys 22 more, then loses 9 of them. How many marbles does Noor have left?",
+  "answer": 53,
+  "response": "To determine how many marbles Noor has left after purchasing and losing some, we can follow these steps:\n\n1. Initially, Noor has 40 marbles.\n2. After buying 22 more marbles, she will have:\n   \\[\n   40 + 22 = 62 \\text{ marbles}\n   \\]\n3. Noor later loses 9 marbles. Therefore, the number of marbles she has left is:\n   \\[\n   62 - 9 = 53\n   \\]\n\nThus, the number of marbles Noor has left is \\(\\boxed{53}\\).",
+  "correct": true
+ },
+ {
+  "id": 85,
+  "kind": "two steps",
+  "question": "Carla has 58 apples. Carla buys 8 more, then loses 16 of them. How many apples does Carla have left?",
+  "answer": 50,
+  "response": "To determine how many apples Carla has left after her purchases and losses, we can follow these steps:\n\n1. Start with the initial number of apples Carla has.\n   Carla's initial number of apples: \\( 58 \\)\n\n2. Add the number of apples Carla buys.\n   Carla buys 8 more apples.\n   Total after buying: \\( 58 + 8 = 66 \\)\n\n3. Subtract the number of apples Carla loses.\n   Carla loses 16 apples.\n   Apples left: \\( 66 - 16 = 50 \\)\n\nTherefore, the total number of apples Carla has left is \\( 50 \\).",
+  "correct": true
+ },
+ {
+  "id": 86,
+  "kind": "two steps",
+  "question": "Jonas has 27 marbles. Jonas buys 5 more, then loses 8 of them. How many marbles does Jonas have left?",
+  "answer": 24,
+  "response": "To determine how many marbles Jonas has left after his actions, we can follow these steps:\n\n1. Initially, Jonas has 27 marbles.\n2. He buys 5 more marbles. So, we add 5 to the initial amount:\n   \\[\n   27 + 5 = 32\n   \\]\n   Now, Jonas has 32 marbles.\n3. Then, Jonas loses 8 marbles. We subtract 8 from the current number of marbles:\n   \\[\n   32 - 8 = 24\n   \\]\n   Therefore, after losing some, Jonas has 24 marbles left.\n\nThe final answer is that Jonas has \\boxed{24} marbles left.",
+  "correct": true
+ },
+ {
+  "id": 87,
+  "kind": "two steps",
+  "question": "Noor has 70 stamps. Noor buys 30 more, then loses 21 of them. How many stamps does Noor have left?",
+  "answer": 79,
+  "response": "Let's think through this step by step:\n\n1. Initially, Noor has 70 stamps.\n\n2. She buys 30 more stamps.\n   - New total = Initial + Bought = 70 + 30 = 100 stamps\n\n3. Then, she loses 21 of her bought stamps.\n   - New total after loss remains 100 stamps\n\nTherefore, Noor has 100 stamps left after purchasing and losing some stamps as originally thought was correct based on the information given.",
+  "correct": false
+ },
+ {
+  "id": 88,
+  "kind": "two steps",
+  "question": "Kemi has 53 stickers. Kemi buys 22 more, then loses 5 of them. How many stickers does Kemi have left?",
+  "answer": 70,
+  "response": "To determine how many stickers Kemi has left after her actions, we need to follow these steps:\n\n1. Start with the initial number of stickers Kemi has: 53.\n2. Add the number of stickers she buys: 22.\n   \\[ 53 + 22 = 75 \\]\n   Now, Kemi has 75 stickers in total.\n3. Subtract the number of stickers she loses: 5.\n   \\[ 75 - 5 = 70 \\]\n\nTherefore, the number of stickers Kemi has left is \\(\\boxed{70}\\).",
+  "correct": true
+ },
+ {
+  "id": 89,
+  "kind": "two steps",
+  "question": "Hiro has 40 shells. Hiro buys 14 more, then loses 21 of them. How many shells does Hiro have left?",
+  "answer": 33,
+  "response": "To determine how many shells Hiro has left, we need to follow these steps:\n\n1. Start with the initial number of shells Hiro has: 40.\n2. Add the number of shells he buys to his initial collection: \\( 40 + 14 \\).\n3. Subtract the number of shells he loses from his new total after buying: \\( (40 + 14) - 21 \\).\n\nLet's perform each step in detail:\n\n1. Adding the shells bought:\n   \\[\n   40 + 14 = 54\n   \\]\n\n2. Subtracting the lost shells:\n   \\[\n   54 - 21 = 33\n   \\]\n\nSo, after buying 14 shells and losing some, Hiro has 33 shells left.\n\nThe final answer is:\n\\[\n\\boxed{33}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 90,
+  "kind": "two steps",
+  "question": "Jonas has 40 books. Jonas buys 34 more, then loses 19 of them. How many books does Jonas have left?",
+  "answer": 55,
+  "response": "First, to determine how many books Jonas possesses after buying 34 more and losing some of them:\n\n1. Initialize the number of books: Jonas originally has 40 books.\n2. Calculate additional books purchased: Jonas buys an unspecified number of books, but we'll start without specifying his purchase as it changes our calculation later.\n\n3. Adjust for buying more books after that:\n   - So we first buy an unknown amount \\( x \\) books where \\( x > 0 \\).\n\n4. Than subtract out any loss or special events:\n   - After these adjustments (it is always necessary to account both initial and adjusted prices):\n\n   Therefore,\n5. Initial total books = 40\n6. Buy += 34  \n7. Lost -= 19\n\nResulting in:\n8. Total = Initial books + \\( (+)\\) part he buys - \\( (-\\) he gives away)\n\nTherefore,\n   - Final Calculation:\n\n     Books Lossed Plus Book Purchases:\n     $$ 40 + 34 - 19$$\n\nAnd solving this for.\n     \nCan be straightforwardly what’s left if \\( x=0 \\):\n\n So now leave\nBooks Remaining = 15 Kids Find In The Academy Practice Writing.\n\nFinal Answer",
+  "correct": false
+ },
+ {
+  "id": 91,
+  "kind": "two steps",
+  "question": "Jonas has 60 stickers. Jonas buys 25 more, then loses 21 of them. How many stickers does Jonas have left?",
+  "answer": 64,
+  "response": "To determine how many stickers Jonas has left after his purchases and losses, we can follow these steps:\n\n1. **Initial number of stickers**: Jonas starts with 60 stickers.\n   \n2. **First purchase**: Jonas buys 25 more stickers. So, we add 25 to his initial amount:\n   \\[\n   60 + 25 = 85\n   \\]\n   Now Jonas has 85 stickers.\n\n3. **Second loss**: Jonas loses 21 stickers. So, we subtract 21 from his current total:\n   \\[\n   85 - 21 = 64\n   \\]\n   After losing 21 stickers, Jonas has 64 stickers left.\n\nThus, the final number of stickers Jonas has left is \\boxed{64}.",
+  "correct": true
+ },
+ {
+  "id": 92,
+  "kind": "two steps",
+  "question": "Farid has 75 stickers. Farid buys 26 more, then loses 12 of them. How many stickers does Farid have left?",
+  "answer": 89,
+  "response": "To determine how many stickers Farid has left after his purchases and losses, we can follow these steps:\n\n1. Start with the number of stickers Farid initially has.\n   Farid starts with 75 stickers.\n\n2. Add the number of stickers he buys.\n   Farid buys 26 more stickers.\n   So, the total number of stickers becomes:\n   \\[\n   75 + 26 = 101\n   \\]\n\n3. Subtract the number of stickers Farid loses.\n   Farid loses 12 stickers.\n   So, the final number of stickers is:\n   \\[\n   101 - 12 = 89\n   \\]\n\nTherefore, the number of stickers Farid has left is \\boxed{89}.",
+  "correct": true
+ },
+ {
+  "id": 93,
+  "kind": "two steps",
+  "question": "Elif has 31 coins. Elif buys 12 more, then loses 22 of them. How many coins does Elif have left?",
+  "answer": 21,
+  "response": "Elif initially has 31 coins. When she buys 12 more coins, and then loses 22 of them, we need to calculate how many coins she now has.\n\nFirst, we add the 12 new coins to her initial amount:\n\\[31 + 12 = 43\\]\n\nNext, we subtract the number of coins she loses:\n\\[43 - 22 = 21\\]\n\nSo, after buying 12 more coins and losing 22 of them, Elif has 21 coins left. Therefore, the answer is \\(\\boxed{21}\\).",
+  "correct": true
+ },
+ {
+  "id": 94,
+  "kind": "two steps",
+  "question": "Ines has 66 books. Ines buys 26 more, then loses 23 of them. How many books does Ines have left?",
+  "answer": 69,
+  "response": "To determine how many books Ines has left after the transactions, we can follow these steps:\n\n1. **Initial number of books**: Ines starts with 66 books.\n2. **Number of books added**: Ines buys 26 more books.\n   \\[\n   66 + 26 = 92\n   \\]\n   So, Ines now has 92 books.\n3. **Books lost**: Ines loses 23 of her books.\n   \\[\n   92 - 23 = 69\n   \\]\n\nTherefore, the final number of books Ines has left is 69.\n\nThe answer is:\n\\[\n\\boxed{69}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 95,
+  "kind": "two steps",
+  "question": "Dev has 47 coins. Dev buys 22 more, then loses 17 of them. How many coins does Dev have left?",
+  "answer": 52,
+  "response": "To determine how many coins Dev has left after making its purchases and losses, we can follow these steps:\n\n1. Start with the initial number of coins Dev has:\n   \\[\n   \\text{Initial coins} = 47\n   \\]\n\n2. Dev buys 22 more coins:\n   \\[\n   47 + 22 = 69\n   \\]\n   So, at this point, Dev has 69 coins.\n\n3. Dev loses 17 of its remaining coins:\n   \\[\n   69 - 17 = 52\n   \\]\n   Therefore, after losing the coins, Dev has \\(52\\) coins left.\n\nThus, the final answer is that Dev has \\(\\boxed{52}\\) coins left.",
+  "correct": true
+ },
+ {
+  "id": 96,
+  "kind": "two steps",
+  "question": "Carla has 41 shells. Carla buys 39 more, then loses 8 of them. How many shells does Carla have left?",
+  "answer": 72,
+  "response": "To determine how many shells Carla has left after her purchases and losses, let's follow these steps:\n\n1. **Initial number of shells**: Carla starts with 41 shells.\n\n2. **Adding more shells**: Carla buys 39 more shells.\n   \\[\n   41 + 39 = 70\n   \\]\n   So, at this point, Carla has 70 shells.\n\n3. **Loss of shells**: Carla loses 8 shells.\n   Therefore, we subtract 8 from the current total:\n   \\[\n   70 - 8 = 62\n   \\]\n\nThus, the number of shells Carla has left is \\boxed{62}.",
+  "correct": false
+ },
+ {
+  "id": 97,
+  "kind": "two steps",
+  "question": "Jonas has 59 shells. Jonas buys 8 more, then loses 5 of them. How many shells does Jonas have left?",
+  "answer": 62,
+  "response": "Certainly! Let's reason through this step-by-step:\n\n1. Initially, Jonas has 59 shells.\n\n2. Jonas buys 8 more shells:\n   \\( 59 + 8 = 67 \\)\n\n3. Then, he loses 5 of these bought shells:\n   \\( 67 - 5 = 62 \\)\n\nSo, after buying 8 more and losing 5 of them, Jonas has 62 shells left.",
+  "correct": true
+ },
+ {
+  "id": 98,
+  "kind": "two steps",
+  "question": "Grace has 55 pencils. Grace buys 23 more, then loses 4 of them. How many pencils does Grace have left?",
+  "answer": 74,
+  "response": "Initially, Grace has 55 pencils. After buying 23 more pencils, she has:\n\n\\[ 55 + 23 = 78 \\text{ pencils} \\]\n\nThen, she loses 4 pencils. So, after losing these pencils, she has:\n\n\\[ 78 - 4 = 74 \\text{ pencils} \\]\n\nThus, the number of pencils Grace has left is \\( \\boxed{74} \\).",
+  "correct": true
+ },
+ {
+  "id": 99,
+  "kind": "two steps",
+  "question": "Dev has 44 pencils. Dev buys 18 more, then loses 5 of them. How many pencils does Dev have left?",
+  "answer": 57,
+  "response": "To determine how many pencils Dev has left, we need to follow these simple steps:\n\n1. Identify Dev's initial number of pencils.\n2. Add the additional pencils he bought.\n3. Subtract the pencil he lost.\n\nLet's go through this step-by-step:\n\n1. Initially, Dev has 44 pencils.\n2. Dev buys 18 more pencils:\n   \\[\n   44 + 18 = 62\n   \\]\n3. Dev then loses 5 of his pencils. To find out how many pencils he has left after this loss, subtract 5 from 62:\n   \\[\n   62 - 5 = 57\n   \\]\n\nSo, Dev has \\(\\boxed{57}\\) pencils left.",
+  "correct": true
+ },
+ {
+  "id": 100,
+  "kind": "distractor",
+  "question": "Farid has 19 books and 17 friends. Ines gives Farid 40 books. How many books does Farid have now?",
+  "answer": 59,
+  "response": "Farid initially had 19 books plus his 17 friends, which adds up to 36 books (19 + 17). So, after Ines gives him 40 more books, Farid would have 36 + 40 = **76** books in total.",
+  "correct": false
+ },
+ {
+  "id": 101,
+  "kind": "distractor",
+  "question": "Ben has 83 pencils and 2 friends. Grace gives Ben 28 pencils. How many pencils does Ben have now?",
+  "answer": 111,
+  "response": "To determine how many pencils Ben has after receiving some from his friends, we need to follow these steps:\n\n1. **Identify the initial number of pencils**: Ben starts with 83 pencils.\n   \n2. **Increase the number of pencils by Grace's gift**: Grace gives Ben 28 more pencils.\n\n   So, we calculate:\n   \\[\n   83 + 28 = 111\n   \\]\n\nTherefore, after receiving 28 pencils from Grace, Ben has **111 pencils**.",
+  "correct": true
+ },
+ {
+  "id": 102,
+  "kind": "distractor",
+  "question": "Elif has 63 stickers and 13 friends. Farid gives Elif 33 stickers. How many stickers does Elif have now?",
+  "answer": 96,
+  "response": "To determine how many stickers Elif has after Farid gives her 33 more, we can follow these steps:\n\n1. **Initial Stickers**: Elif starts with 63 stickers.\n2. **Stickers Given**: Farid gives Elif 33 more stickers.\n\nWe add the number of stickers Farid gave to the number of stickers Elif already had:\n\\[ 63 + 33 = 96 \\]\n\nSo, after receiving 33 stickers from Farid, Elif will have 96 stickers in total.\n\nTherefore, the final result is that Elif has **96 stickers**.",
+  "correct": true
+ },
+ {
+  "id": 103,
+  "kind": "distractor",
+  "question": "Kemi has 86 stamps and 6 friends. Kemi gives Kemi 36 stamps. How many stamps does Kemi have now?",
+  "answer": 122,
+  "response": "To determine how many stamps Kemi has after giving away her 36 stamps to her friends, we need to subtract the number of stamps she gives from the total number of stamps she originally had.\n\nHere's the step-by-step calculation:\n\n1. Kemi originally had 86 stamps.\n2. She gave away 36 stamps to her friends.\n3. The number of stamps Kemi has left is calculated as follows:\n   \\[\n   86 - 36 = 50\n   \\]\nSo, Kemi has 50 stamps now.",
+  "correct": false
+ },
+ {
+  "id": 104,
+  "kind": "distractor",
+  "question": "Farid has 59 apples and 21 friends. Dev gives Farid 9 apples. How many apples does Farid have now?",
+  "answer": 68,
+  "response": "Farid originally had 59 apples. When Dev gave him 9 more, he had:\n\n$$ 59 + 9 = 68 \\text{ apples} $$\n\nSo, Farid now has 68 apples.",
+  "correct": true
+ },
+ {
+  "id": 105,
+  "kind": "distractor",
+  "question": "Anna has 38 stamps and 15 friends. Carla gives Anna 25 stamps. How many stamps does Anna have now?",
+  "answer": 63,
+  "response": "Anna initially has 38 stamps. If she receives 25 more stamps from Carla, Alice now has \\(38 + 25 = 63\\) stamps in total.\n\nTherefore, the answer is 63.",
+  "correct": true
+ },
+ {
+  "id": 106,
+  "kind": "distractor",
+  "question": "Elif has 15 apples and 25 friends. Dev gives Elif 39 apples. How many apples does Elif have now?",
+  "answer": 54,
+  "response": "To solve this problem, I'll follow these steps:\n\n1. First, compare how many apples Elif initially had to what she received from Dev.\n   - Initial number of apples: 15\n   - Apples given to Elif: 39\n\nSince we cannot give Elif more apples than there are in her initial possession or receive less than zero, all apples go to Elif directly.\n\nAfter receiving apples from Dev:\n- Elif's final number of apples = 15 (initial) + 39 (given)\n\nCalculation:\n```markdown\nElif's final number of apples = 15 + 39\nElif's final number of apples = 174\n```\n\nTherefore, after receiving apples from Dev, Elif has 174 apples.",
+  "correct": false
+ },
+ {
+  "id": 107,
+  "kind": "distractor",
+  "question": "Farid has 58 shells and 25 friends. Ines gives Farid 58 shells. How many shells does Farid have now?",
+  "answer": 116,
+  "response": "To determine how many shells Farid has after receiving more from Ines, we can follow these steps:\n\n1. Start with the initial number of shells Farid has: 58.\n2. Add the number of shells Ines gave Farid: 58.\n\nSo, the total number of shells Farid has now is:\n\\[ 58 + 58 = 116 \\]\n\nTherefore, Farid now has \\boxed{116} shells.",
+  "correct": true
+ },
+ {
+  "id": 108,
+  "kind": "distractor",
+  "question": "Noor has 68 books and 23 friends. Maya gives Noor 26 books. How many books does Noor have now?",
+  "answer": 94,
+  "response": "To determine how many books Noor has after receiving 26 books from Maya, we need to perform a simple addition.\n\n1. Identify the number of books Noor originally had:\n   \\[\n   \\text{Books Noor originally had} = 68\n   \\]\n\n2. Identify the number of books Noor received from Maya:\n   \\[\n   \\text{Books gave by Maya} = 26\n   \\]\n\n3. Calculate the total number of books Noor has after receiving the book from Maya:\n   \\[\n   \\text{Total books Noor now has} = \\text{Original books} + \\text{Books given by Maya}\n   \\]\n   \\[\n   \\text{Total books Noor now has} = 68 + 26 = 94\n   \\]\n\nThus, the total number of books Noor has now is:\n\\[\n\\boxed{94}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 109,
+  "kind": "distractor",
+  "question": "Jonas has 40 pencils and 6 friends. Ben gives Jonas 35 pencils. How many pencils does Jonas have now?",
+  "answer": 75,
+  "response": "To determine how many pencils Jonas has after receiving 35 from his friend Ben, we can follow these steps:\n\n1. Identify the initial number of pencils Jonas owns.\n   - Jonas initially has 40 pencils.\n\n2. Calculate the number of pencils Evermore (Ben) gives to Jonas.\n   - Ben gives Jonas 35 pencils.\n\n3. Add the number of pencils given to Jonas to the initial number of pencils.\n   \\[\n   40 + 35 = 75\n   \\]\n\nTherefore, Jonas now has 75 pencils.",
+  "correct": true
+ },
+ {
+  "id": 110,
+  "kind": "distractor",
+  "question": "Elif has 27 books and 7 friends. Elif gives Elif 57 books. How many books does Elif have now?",
+  "answer": 84,
+  "response": "Elif originally had 27 books, as there is no indication in the question that she has any additional books of her own. Therefore, after giving away 57 of her borrowed books to Elif, Elif will no longer have any books besides those given to her.\n\nSo, according to that information, Elif will be left with:\n\n27 books (original number) - 57 books (given to Elif) = 0 books.",
+  "correct": false
+ },
+ {
+  "id": 111,
+  "kind": "distractor",
+  "question": "Jonas has 15 pencils and 13 friends. Ben gives Jonas 55 pencils. How many pencils does Jonas have now?",
+  "answer": 70,
+  "response": "To find out how many pencils Jonas has now after receiving the additional pencils from Ben, we can follow these steps:\n\n1. Determine the initial number of pencils Jonas had.\n2. Add the number of pencils given to him by Ben.\n\n**Step-by-Step Reasoning:**\n\n1. **Initial Number of Pencils**: Jonas starts with 15 pencils.\n\n2. **Pencils Given by Ben**: Ben gives Jonas 55 pencils.\n\n3. Add the pencils given: \\( 15 + 55 = 70 \\).\n\nTherefore, after Ben gives Julio 55 pencils, Jonas now has 70 pencils in total.",
+  "correct": true
+ },
+ {
+  "id": 112,
+  "kind": "distractor",
+  "question": "Grace has 35 shells and 10 friends. Anna gives Grace 35 shells. How many shells does Grace have now?",
+  "answer": 70,
+  "response": "To determine how many shells Grace has after receiving 35 more from her friend Anna, we can follow these steps:\n\n1. Start with the initial number of shells Grace has.\n2. Add the number of shells Grace receives.\n\nInitially, Grace has:\n\\[ 35 \\text{ shells} \\]\n\nThen, Anna gives Grace:\n\\[ 35 \\text{ shells} \\]\n\nSo, the total number of shells Grace has now is:\n\\[ 35 + 35 = 70 \\text{ shells} \\]\n\nTherefore, the final answer is:\n\\[ \\boxed{70} \\]",
+  "correct": true
+ },
+ {
+  "id": 113,
+  "kind": "distractor",
+  "question": "Carla has 77 books and 15 friends. Grace gives Carla 45 books. How many books does Carla have now?",
+  "answer": 122,
+  "response": "Grace gave Carla 45 books from her own collection.\n\n```python\n# Carla's initial number of books\ninitial_books_by_carla = 77\n\n# Books given to Carla by Grace\nbooks_given_by_grace = 45\n\n# Calculating the total number of books Carla has after receiving books from Grace\nfinal_books_by_carla = initial_books_by_carla + books_given_by_grace\nfinal_books_by_carla\n```\n\nReasoning:\nTo solve this problem, we started with the initial number of books Carla had (77) and added the number of books given by Grac to find out how many books she ended up having. Thus, the calculation is straightforward: \\( \\text{Final books} = \\text{Initial books} + \\text{Books given by Grace} \\).",
+  "correct": false
+ },
+ {
+  "id": 114,
+  "kind": "distractor",
+  "question": "Jonas has 67 coins and 5 friends. Kemi gives Jonas 23 coins. How many coins does Jonas have now?",
+  "answer": 90,
+  "response": "To determine how many coins Jonas has after receiving coins from his friends, we can follow these steps:\n\n1. **Initial amount of coins**: Jonas starts with 67 coins.\n2. **Coins given by Kemi**: Kemi gives Jonas 23 more coins.\n\n   To find the total number of coins Jonas has at this point:\n   \\[\n   67 + 23 = 90\n   \\]\n\nTherefore, after giving Kemi 23 coins, Jonas has 90 coins.\n\nThe final answer is that Jonas has 90 coins.",
+  "correct": true
+ },
+ {
+  "id": 115,
+  "kind": "distractor",
+  "question": "Kemi has 20 stamps and 30 friends. Luca gives Kemi 33 stamps. How many stamps does Kemi have now?",
+  "answer": 53,
+  "response": "To determine how many stamps Kemi has after receiving 33 more stamps from Luca, let's follow these steps:\n\n1. **Initial Stamps:** Kemi starts with 20 stamps.\n2. **Given Calculation:** Luca gives Kemi 33 stamps.\n\nSo far:\n- Initial stamps: 20\n- Additional stamps received: 33\n\nCombining these together:\n- Total initial stamps + Additional stamps given = Total current steps\n\n\\[ 20 + 33 = 53 \\]\n\nTherefore, Kemi has 53 stamps now.",
+  "correct": true
+ },
+ {
+  "id": 116,
+  "kind": "distractor",
+  "question": "Maya has 20 stickers and 2 friends. Luca gives Maya 59 stickers. How many stickers does Maya have now?",
+  "answer": 79,
+  "response": "To determine how many stickers Maya has now after receiving from Luca, we need to follow these steps:\n\n1. Determine how many stickers Maya has initially.\n   Maya starts with 20 stickers.\n\n2. Add the number of stickers given to her by Luca.\n   Luca gives Maya 59 stickers.\n\n3. Calculate the total number of stickers Maya has now.\n   \\( 20 + 59 = 79 \\).\n\nTherefore, the answer is that Maya has 79 stickers now.",
+  "correct": true
+ },
+ {
+  "id": 117,
+  "kind": "distractor",
+  "question": "Farid has 24 pencils and 23 friends. Hiro gives Farid 57 pencils. How many pencils does Farid have now?",
+  "answer": 81,
+  "response": "To determine how many pencils Farid has now after Hiro gives him 57 more pencils, we can follow these steps:\n\n1. Identify the initial number of pencils Farid has.\n   Farid initially has 24 pencils.\n\n2. Calculate the total number of pencils Farid will have after receiving the additional pencils from Hiro.\n   Malaysia adds 57 more pencils to Farid's current count.\n\n3. Add the number of pencils given to farpers (Frida's count) to the number of new pencils.\n   Farid receives another team of three offerers who each brought in two pencils, for a total of 3 × 2 = 6 extra pencils.\n\nTherefore,\n\\[ \\text{Final number of pencils} = (\\text{Initial number of pencils}) + (8\\;riters' (pencils)) \\]\n\\[ \\text{Final number of pencils} = 25 + 57 = 82 \\]\n\nSo, Farid ends up with $\\boxed{82}$ pencils now.",
+  "correct": false
+ },
+ {
+  "id": 118,
+  "kind": "distractor",
+  "question": "Farid has 86 pencils and 30 friends. Kemi gives Farid 19 pencils. How many pencils does Farid have now?",
+  "answer": 105,
+  "response": "To find out how many pencils Farid has after receiving some from Kemi, we need to perform the following calculation:\n\nInitial number of pencils: 86\nPencils received from Kemi: 19\n\nCalculate the total number of pencils Farid has given away:\n\\[ 86 (initial) - 19 = 67 \\]\n\nTherefore, far by now will have:\n\n\\[ 86 (initial) + 67 (given away) = 153 \\]\n\nSo, Farid has 153 pencils now.",
+  "correct": false
+ },
+ {
+  "id": 119,
+  "kind": "distractor",
+  "question": "Farid has 23 pencils and 22 friends. Dev gives Farid 8 pencils. How many pencils does Farid have now?",
+  "answer": 31,
+  "response": "To determine how many pencils Farid has after receiving additional pencils from Dev, we need to follow these steps:\n\n1. Start with the initial number of pencils Farid has.\n   - Farid initially has 23 pencils.\n\n2. Add the number of pencils Dev gives Farid.\n   - Dev gives Farid an additional 8 pencils.\n   - This means Farid now has \\( 23 + 8 \\) pencils.\n\n3. Perform the addition:\n   \\[\n   23 + 8 = 31\n   \\]\n\nSo, after Dev gives Farid the pencils, Farid has \\(\\boxed{31}\\) pencils.",
+  "correct": true
+ },
+ {
+  "id": 120,
+  "kind": "distractor",
+  "question": "Ines has 85 books and 4 friends. Anna gives Ines 58 books. How many books does Ines have now?",
+  "answer": 143,
+  "response": "To determine how many books Ines has after receiving more from Anna, let's follow these steps:\n\n1. Initially, Ines has 85 books.\n2. Anna gives her 58 books.\n\nWhen Anna gives Ines 58 books:\n- Ines's total number of books becomes her original amount plus the books Nesa just received from Anna. This can be calculated as:  \n  `Original books + Books given = New books`\n  `-85 (initial count) + 58 = -27`\n\nSo, After this transaction, Ines will have **-27** books in total since she lost 27 of her original books due to getting them.",
+  "correct": false
+ },
+ {
+  "id": 121,
+  "kind": "distractor",
+  "question": "Carla has 80 shells and 11 friends. Dev gives Carla 30 shells. How many shells does Carla have now?",
+  "answer": 110,
+  "response": "To calculate how many shells Carla has now after receiving more, we can follow these steps:\n\n1. Start with the initial number of shells Carla had - 80.\n2. Add the number of shells given to her by Dev.\n\nLet's perform the calculation:\nInitial shells: 80\nAdded shells from Dev: 30\n\nNew total = Initial shells + Shells from Dev\nNew total = 80 + 30\nNew total = 110 shells\n\nTherefore, Carla now has 110 shells.",
+  "correct": true
+ },
+ {
+  "id": 122,
+  "kind": "distractor",
+  "question": "Farid has 37 books and 11 friends. Hiro gives Farid 41 books. How many books does Farid have now?",
+  "answer": 78,
+  "response": "To determine how many books Farid has after receiving 41 more from Hiro, we can follow these steps:\n\n1. **Initial number of books**: Farid starts with 37 books.\n2. **Books given by Hiro**: Hiro gives Farid 41 more books.\n\nWe need to add these two quantities together:\n\\[ 37 \\text{ (initial books)} + 41 = 78 \\]\n\nSo, far row is 78 words. **Final answer**: Farid has 78 books.",
+  "correct": true
+ },
+ {
+  "id": 123,
+  "kind": "distractor",
+  "question": "Farid has 86 marbles and 13 friends. Jonas gives Farid 39 marbles. How many marbles does Farid have now?",
+  "answer": 125,
+  "response": "To determine how many marbles Farid has after receiving 39 marbles from Jonas, we can follow these steps:\n\n1. **Initial Marbles**: Farid starts with 86 marbles.\n2. **Marbles Taken by Jonas**: Jonas gives Farid 39 marbles.\n\nWe need to calculate the total number of marbles Farid will have:\n\\[\n\\text{Total marbles} = \\text{Initial marbles} + \\text{Marbles given}\n\\]\n\nSubstitute the given values:\n\\[\n\\text{Total marbles} = 86 + 39\n\\]\n\nNow, calculate the total:\n\\[\n86 + 39 = 125\n\\]\n\nSo, Farid receives a total of 125 marbles, increasing his total to 125 marbles from initially having 86 marbles.\n\nTherefore, Osama adds the new amount directly to the initial value:\n\\[\n\\boxed{125}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 124,
+  "kind": "distractor",
+  "question": "Jonas has 52 stickers and 29 friends. Ines gives Jonas 54 stickers. How many stickers does Jonas have now?",
+  "answer": 106,
+  "response": "To find out how many stickers Jonas has after receiving more from Ines, let's follow these steps:\n\n1. **Initial Stickers**: Jonas starts with 52 stickers.\n\n2. **Stickers Given by Ines**: Inés gives Jonas 54 stickers.\n\n3. **Calculate Remaining Stickers**:\n   - Initial stickers: 52\n   - Stickers given by Inês: +(-54)\n   \\[\n   \\text{Remaining stickers} = 52 - 54 = -2\n   \\]\n\nSince we cannot have negative stickers in this context (as it means Jonas owes friends), we need to re-evaluate our approach. We should recognize that giving more than we start with is impossible if competition exists or Jonas wants to keep the additional ones for himself.\n\nGiven that we cannot proceed with adding additional information not previously made redundant to maintain consistency within logical rules of sharing without ensuring Jonas’s total number remains sufficiently great (currently accounting for both his initial amount and the extra Ines gave him):\n\nThus, it is clearly not possible to determine directly how many stickers Jonas will actually possess yet based on any current given conditions.\n\nAs per the requirement to faithfully exemplify logically correct calculation steps adhering only to standard rule of \"add",
+  "correct": false
+ },
+ {
+  "id": 125,
+  "kind": "distractor",
+  "question": "Jonas has 69 books and 25 friends. Noor gives Jonas 8 books. How many books does Jonas have now?",
+  "answer": 77,
+  "response": "Noor gives Jonas 8 books from her collection of 25 friends' books. To find out how many books Jonas has now, we can add the number of books Noor gave him to his original number of books.\n\nLet's do this step-by-step:\n\n1. Jonas initially has 69 books.\n2. Noor gives him 8 more books.\n3. So, 69 + 8 = 77\n\nTherefore, Jonas has 77 books in total after receiving the additional 8 from Noor.",
+  "correct": false
+ },
+ {
+  "id": 126,
+  "kind": "distractor",
+  "question": "Grace has 36 coins and 29 friends. Noor gives Grace 36 coins. How many coins does Grace have now?",
+  "answer": 72,
+  "response": "To determine how many coins Grace has after receiving 36 more from Noor, let's follow these steps:\n\n1. **Initial Amount**:\n   Grace initially has 36 coins.\n\n2. **Coins Received**:\n   Noor gives Grace 36 coins.\n   \n   After receiving these coins, Grace will have:\n   \\[\n   36 + 36 = 72 \\text{ coins}\n   \\]\n\nTherefore, after Allie gives Grace 36 coins, Grace now has \\boxed{72} coins.",
+  "correct": true
+ },
+ {
+  "id": 127,
+  "kind": "distractor",
+  "question": "Noor has 25 marbles and 5 friends. Dev gives Noor 34 marbles. How many marbles does Noor have now?",
+  "answer": 59,
+  "response": "To answer this question, we need to follow these steps:\n\n1. Start with the initial number of marbles Noor has: 25 marbles.\n2. Add the amount Dev provides to Noor: 34 marbles.\n3. Calculate the new total number of marbles Noor has.\n\nStep-by-step calculation:\n- Initial marbles: 25\n- Marbles added by Dev: 34\n\nNew total marbles = Initial + Marbles Added\n                    = 25 + 34\n                    = 59\n\nSo, Noor now has 59 marbles in total.",
+  "correct": true
+ },
+ {
+  "id": 128,
+  "kind": "distractor",
+  "question": "Ines has 52 books and 26 friends. Grace gives Ines 16 books. How many books does Ines have now?",
+  "answer": 68,
+  "response": "To determine how many books Ines has after receiving 16 books from Grace, we can follow these steps:\n\n1. Identify the initial number of books Ines had: 52 books.\n2. Note that Ines only had 26 friends initially.\n3. Add the 16 books that Grace gave to Ines.\n\nSo, we calculate the total for Ines:\n\\[ 52 \\text{ (initial books)} + 16 \\text{ (books given)} = 68 \\text{ (total books)} \\]\n\nTherefore, after receiving 16 books from Grace, Ines has \\(\\boxed{68}\\) books now.",
+  "correct": true
+ },
+ {
+  "id": 129,
+  "kind": "distractor",
+  "question": "Anna has 43 shells and 30 friends. Farid gives Anna 29 shells. How many shells does Anna have now?",
+  "answer": 72,
+  "response": "To determine how many shells Anna has after receiving more from FARID, we need to follow these steps:\n\n1. Start with the initial number of shells Anna has.\n2. Add the number of shells FARID gives her.\n\nInitial number of shells:\n\\[ 43 \\]\n\nNumber of shells FARID gives:\n\\[ 29 \\]\n\nTotal number of shells added:\n\\[ 29 \\]\n\nFinal number of shells Anna has:\n\\[ 43 + 29 = 72 \\]\n\nTherefore, Anna now has \\(\\boxed{72}\\) shells.",
+  "correct": true
+ },
+ {
+  "id": 130,
+  "kind": "distractor",
+  "question": "Noor has 42 apples and 13 friends. Kemi gives Noor 30 apples. How many apples does Noor have now?",
+  "answer": 72,
+  "response": "To solve this problem, we need to identify how many apples Noor's total number of apples grows after receiving some from Kemi.\n\nInitially, Noor has 42 apples.\nKemi gives Noor a certain number of apples, possibly including numbers for calculation purposes (if unspecified, let's assume it is mistakenly inputed as: \"7\"). In this case:\n- Never explicitly called out what Kemi gave, but it must logically result in an unknown amount of \"gave\" for further calculations related to her part.\n\nSo, if Noor starts with 42 apples:\n- After receiving 30 more apples from Kemi, We'll add together these two quantities to find out immediately the final quantity before any unspecified adjustment.\n\nCalculation:\n\nFinal apples + Apples received = Final count\n\nNow, let's calculate no other parts related to shared counts or rationalizations that initially did not become specified/values.\n\nSince there was no specific numerator/negative values for apple exchanges or additional constraints provided, just following stated addition would finalize our knowledge about both starting and translated encountered amounts appropriately properly calculated totals they contribute badly bold statement needs context clarity.\n\nThus, our answer based on the explicit asked shows he doesn't remain though actual count additions assumed pr Nursery ergo Dar",
+  "correct": false
+ },
+ {
+  "id": 131,
+  "kind": "distractor",
+  "question": "Grace has 48 marbles and 13 friends. Dev gives Grace 21 marbles. How many marbles does Grace have now?",
+  "answer": 69,
+  "response": "Grace starts with 48 marbles. When she receives 21 more from Dev, we add the two amounts together to find out how many marbles Grace has:\n\n\\[ 48 + 21 = 69 \\]\n\nSo, Grace has 69 marbles now.",
+  "correct": true
+ },
+ {
+  "id": 132,
+  "kind": "distractor",
+  "question": "Elif has 26 stickers and 9 friends. Anna gives Elif 18 stickers. How many stickers does Elif have now?",
+  "answer": 44,
+  "response": "To determine how many stickers Elif has after receiving some from Anna, we follow these steps:\n\n1. Start with the initial number of stickers Elif has: 26.\n2. Add the amount of stickers Anna gives her: 18.\n3. The total number of stickers becomes:\n   \\[\n   26 + 18 = 44\n   \\]\n\nTherefore, after receiving 18 stickers from Anna, Elif now has **44 stickers**.",
+  "correct": true
+ },
+ {
+  "id": 133,
+  "kind": "distractor",
+  "question": "Elif has 84 marbles and 9 friends. Hiro gives Elif 15 marbles. How many marbles does Elif have now?",
+  "answer": 99,
+  "response": "According to the information provided, Elif initially has 84 marbles. After receiving 15 marbles from Hiro, the total number of marbles Elif will have becomes:\n\n\\( 84 + 15 = 99 \\) marbles.\n\nSo for her remaining friends (excluding Elektra), she needs to pass on all of it, which means adding:\n\n\\( 9 - 1 = 8 \\) more friends.\n\nTherefore, in addition to Hideo who gave some marbles, Elif will also need to share them with the other 9 regular friends. This means in total, Elif found out that she should give away 99 marbles.",
+  "correct": true
+ },
+ {
+  "id": 134,
+  "kind": "distractor",
+  "question": "Hiro has 39 books and 23 friends. Luca gives Hiro 56 books. How many books does Hiro have now?",
+  "answer": 95,
+  "response": "To determine how many books Hiro has after receiving books from Luca, we can follow these steps:\n\n1. Calculate the total number of books Hiro currently holds:\n   Alfred owns 39 books, and he receives 56 more from another person, so the total is \\(39 + 56 = 95\\) books.\n\n2. Add the 56 books given by Luca to the current collection:\n   \\(39 + 56 = 95\\).\n\nSo, the total number of books Hiro has now is \\(\\boxed{95}\\).",
+  "correct": true
+ },
+ {
+  "id": 135,
+  "kind": "distractor",
+  "question": "Farid has 34 books and 26 friends. Jonas gives Farid 48 books. How many books does Farid have now?",
+  "answer": 82,
+  "response": "To determine how many books Farid has after receiving 48 more from Jonas, we can follow these steps:\n\n1. Count the initial number of books Farid had: 34 books.\n\n2. Calculate the total number of books Farid will have after receiving 48 more from Jonas.\n   - Initial number of books: 34\n   - Books given by Jonas: 48\n\n\\[ 34 + 48 = 82 \\]\n\nSo, Farid will have 82 books in total after receiving the additional 48 books from Jonas.",
+  "correct": false
+ },
+ {
+  "id": 136,
+  "kind": "distractor",
+  "question": "Ines has 88 pencils and 22 friends. Grace gives Ines 16 pencils. How many pencils does Ines have now?",
+  "answer": 104,
+  "response": "To determine how many pencils Ines has after receiving 16 more from Grace, we can follow these steps:\n\n1. **Initial Count**: Ines starts with 88 pencils.\n2. **Gives Away Pencils**: Grace gives Ines 16 pencils.\n\nSo,\n\\[ \\text{Total pencils Ines has now} = 88 - 16 = 72 \\]\n\nTherefore, Ines has 72 pencils after receiving 16 from Grace.",
+  "correct": false
+ },
+ {
+  "id": 137,
+  "kind": "distractor",
+  "question": "Elif has 19 stickers and 27 friends. Hiro gives Elif 10 stickers. How many stickers does Elif have now?",
+  "answer": 29,
+  "response": "To find out how many stickers Elif has after receiving 10 more from Hiro, I'll follow these steps:\n\n1. Initial number of stickers Elif had: 19.\n2. Incorporate the gift from Hiro: +10 stickers.\n3. Calculate the new total by adding the two numbers together.\n\nI will do this calculation step by step:\n- Old amount of stickers Elif had: 19\n- New stickers given by Hiro: 10\n\nNew total = Original + Gifted\n   = 19 + 10\n   = 29 stickers.\n\nTherefore, Elif now has 29 stickers.",
+  "correct": true
+ },
+ {
+  "id": 138,
+  "kind": "distractor",
+  "question": "Ines has 74 shells and 20 friends. Noor gives Ines 6 shells. How many shells does Ines have now?",
+  "answer": 80,
+  "response": "Noor gave Ines 6 shells, so in total, she gives away 6 + 74 = 78 shells to Ines.\n\nInitially, Ines had 74 shells. After receiving those 6 new ones from Noor, Ines ends up with:\n\n74 + 6 = **80** shells.\n\nSo, Ines now has 80 shells.",
+  "correct": true
+ },
+ {
+  "id": 139,
+  "kind": "distractor",
+  "question": "Carla has 75 pencils and 14 friends. Elif gives Carla 19 pencils. How many pencils does Carla have now?",
+  "answer": 94,
+  "response": "To determine how many pencils Carla has now after giving away some to Elif, we need to follow these steps:\n\n1. **Initial amount of pencils**: Carla starts with 75 pencils.\n2. **Pencils given to Elif**: Elif gives Carla 19 more pencils.\n\nWe can calculate the total number of pencils Carla has after adding the two amounts together as follows:\n\n\\[\n75 \\text{ (initial pencils)} + 19 \\text{ (pencils given to Elif)} = 94 \\text{ (total pencils)}\n\\]\n\nTherefore, after receiving 19 pencils from Elif, Carla now has a total of 94 pencils.",
+  "correct": true
+ },
+ {
+  "id": 140,
+  "kind": "distractor",
+  "question": "Noor has 56 shells and 21 friends. Ines gives Noor 30 shells. How many shells does Noor have now?",
+  "answer": 86,
+  "response": "Noor starts with 56 shells and receives 30 more.\n\nNow, let's calculate it step-by-step:\n\n1. **Initial number of shells**: 56\n2. **Number of shells given by Ines**: 30\n\nTo find out how many shells Noor ends up with:\n\\[ \\text{Final shells Number} = \\text{Initial value} + \\text{Shells given} \\]\n\\[ \\text{Final shells Number} = 56 + 30 \\]\n\n\\[ \\text{Final shells Number} = 86 \\]\n\nTherefore, Noor has 86 shells now.",
+  "correct": true
+ },
+ {
+  "id": 141,
+  "kind": "distractor",
+  "question": "Hiro has 26 marbles and 15 friends. Maya gives Hiro 50 marbles. How many marbles does Hiro have now?",
+  "answer": 76,
+  "response": "To determine how many marbles Hiro has after receiving more from Maya, we can follow these steps:\n\n1. Identify the initial number of marbles Hiro has.\n   - Hiro initially has 26 marbles.\n\n2. Determine how many marbles Maya gives Hiro.\n   - Maya gives Hiro 50 marbles.\n\n3. Add the number of marbles given to the initial number Hiro has.\n   - The total number of marbles Hiro has now is \\(26 + 50 = 76\\).\n\nTherefore, when Maya gives Hiro 50 marbles, Hiro will have \\(\\boxed{76}\\) marbles.",
+  "correct": true
+ },
+ {
+  "id": 142,
+  "kind": "distractor",
+  "question": "Farid has 86 marbles and 5 friends. Noor gives Farid 25 marbles. How many marbles does Farid have now?",
+  "answer": 111,
+  "response": "To determine how many marbles Farid has after receiving some from his friend, we start with the initial number of marbles he had and add the amount given to him by Noor.\n\n1. Farid initially has 86 marbles.\n2. Noor gives Farid 25 more marbles.\n\nWe perform the addition:\n\n\\[ 86 + 25 = 111 \\]\n\nThus, Farid has 111 marbles now.",
+  "correct": true
+ },
+ {
+  "id": 143,
+  "kind": "distractor",
+  "question": "Farid has 50 marbles and 22 friends. Ines gives Farid 35 marbles. How many marbles does Farid have now?",
+  "answer": 85,
+  "response": "Let's break down the problem step by step:\n\n1. Farid starts with 50 marbles.\n2. Ines gives Farid 35 more marbles.\n   \nTo find out how many marbles Farid has after receiving some from Ines:\n   - Initial number of marbles = 50\n   - Marbles given by Ines = 35\n\nAdding these together gives us:\n   - Total marbles Farid has now = 50 (initial) + 35 (given by Ines)\n\nSo:\n   - Total marbles = 50 + 35 = 85\n\nTherefore, following this logic, if Farid initially had 50 marbles and received an additional 35 marbles from Ines, he ends up with **85** marbles.",
+  "correct": true
+ },
+ {
+  "id": 144,
+  "kind": "distractor",
+  "question": "Ines has 59 shells and 3 friends. Carla gives Ines 36 shells. How many shells does Ines have now?",
+  "answer": 95,
+  "response": "To determine how many shells Ines has after receiving some from Carla, we can follow these steps:\n\n1. **Initial number of shells**: Ines starts with 59 shells.\n2. **Shells received from Carla**: Carla gives Ines 36 shells.\n\nNext, we need to calculate the total number of shells Ines has now:\n\\[ 59 \\text{ (initial) } + 36 \\text{ (received from Carla)} = 95 \\]\n\nSo, Ines has 95 shells now.",
+  "correct": true
+ },
+ {
+  "id": 145,
+  "kind": "distractor",
+  "question": "Jonas has 23 books and 26 friends. Farid gives Jonas 49 books. How many books does Jonas have now?",
+  "answer": 72,
+  "response": "To determine how many books Jonas has after Farid gifts him additional books, we can follow these steps:\n\n1. **Initial Number of Books**: Jonas starts with 23 books.\n   \\[\n   \\text{Initial number of books} = 23\n   \\]\n\n2. **Books Gifted to Jonas**: Farid gives Jonas 49 more books.\n   \\[\n   \\text{Books given} = 49\n   \\]\n   \n3. **Total Number of Books After Gifts**:\n   \\[\n   \\text{Total number of books} = \\text{Initial number} + \\text{Books gifted}\n   \\]\n   Substituting the values:\n   \\[\n   \\text{Total number of books} = 23 + 49 = 72\n   \\]\n\nThus, when all the information is combined, Jonas ends up with \\boxed{72} books.\n\nThe final amount of Jonas's possession in terms of books is fifty-two.",
+  "correct": true
+ },
+ {
+  "id": 146,
+  "kind": "distractor",
+  "question": "Ines has 86 coins and 30 friends. Jonas gives Ines 48 coins. How many coins does Ines have now?",
+  "answer": 134,
+  "response": "Originally, Ines had 86 coins. Given that she receives 48 more coins from Jonas, the total number of coins she has after this exchange is:\n\n\\( 86 \\text{ (initial coins)} + 48 \\text{ (coins given by Jonas)} = 134 \\text{ coins} \\)\n\nSo, Ines now has 134 coins.",
+  "correct": true
+ },
+ {
+  "id": 147,
+  "kind": "distractor",
+  "question": "Elif has 64 stickers and 25 friends. Ines gives Elif 58 stickers. How many stickers does Elif have now?",
+  "answer": 122,
+  "response": "To calculate how many stickers Elif has after receiving 58 from Ines:\n\n1. Start with Elif's original number of stickers: 64.\n2. Add the 58 stickers that Ines gave her.\n\nSo, it's like adding two quantities together:\n\n\\( 64 + 58 = 122 \\)\n\nTherefore, Elif has 122 stickers now because she received more than she had originally.",
+  "correct": true
+ },
+ {
+  "id": 148,
+  "kind": "distractor",
+  "question": "Kemi has 66 apples and 19 friends. Elif gives Kemi 48 apples. How many apples does Kemi have now?",
+  "answer": 114,
+  "response": "To determine how many apples Kemi has after receiving more from Elif, we need to perform two simple steps:\n\n1. **Initial Number of Apples:**\n   - Kemi starts with 66 apples.\n\n2. **Apples Given by Elif:**\n   - Elif gives Kemi 48 more apples.\n   \nLet's calculate the total number of apples Kemi has:\n\\[ \\text{Total apples} = 66 + 48 \\]\n\nPerforming the addition:\n\\[ 66 + 48 = 114 \\]\n\nSo, after receiving 48 apples from Elif, Kemi ends up with 114 apples in total.",
+  "correct": true
+ },
+ {
+  "id": 149,
+  "kind": "distractor",
+  "question": "Luca has 66 stickers and 13 friends. Maya gives Luca 35 stickers. How many stickers does Luca have now?",
+  "answer": 101,
+  "response": "Luca initially had 66 stickers and received an additional 35 stickers from Maya. Therefore, we need to add these two amounts together to find out how many stickers Luca has now.\n\nAdding the two amounts:\n\\[ 66 + 35 = 101 \\]\n\nSo, Luca now has 101 stickers.",
+  "correct": true
+ },
+ {
+  "id": 150,
+  "kind": "distractor",
+  "question": "Jonas has 49 books and 8 friends. Carla gives Jonas 49 books. How many books does Jonas have now?",
+  "answer": 98,
+  "response": "Now, Jonas would have 49 + 49 = **98** books.\n\nExplanation:\nAs explained in my previous response:\n\n- Initially, Jonas has 49 books.\n- When Carla gives him 49 more books, he now has 49 books (his original count) as well as an additional 49 books from Carla to make his total 98 books. This increased number is attributed to any amount of additional donations Jonas receives or gains from the distribution.",
+  "correct": true
+ },
+ {
+  "id": 151,
+  "kind": "distractor",
+  "question": "Jonas has 26 pencils and 19 friends. Noor gives Jonas 25 pencils. How many pencils does Jonas have now?",
+  "answer": 51,
+  "response": "To determine how many pencils Jonas has after Noor gives him more, we can follow these steps:\n\n1. Start with the initial number of pencils Jonas has:\n   \\[\n   26\n   \\]\n\n2. Add the number of pencils Noor gives to Jonas:\n   \\[\n   26 + 25 = 51\n   \\]\n\nSo, Jonas now has:\n\\[\n\\boxed{51}\n\\] pencils.",
+  "correct": true
+ },
+ {
+  "id": 152,
+  "kind": "distractor",
+  "question": "Carla has 34 shells and 14 friends. Farid gives Carla 39 shells. How many shells does Carla have now?",
+  "answer": 73,
+  "response": "To calculate the number of shells Carla has after Farid gave her more, we need to add the additional shells she received to her original collection:\n\nOriginal shells: 34\nAdditional shells given by Farid: 39\n\nNew total shells = Original shells + Additional shells\n                = 34 + 39\n                = 73\n\nTherefore, Carla has 73 shells now.",
+  "correct": true
+ },
+ {
+  "id": 153,
+  "kind": "distractor",
+  "question": "Hiro has 82 pencils and 13 friends. Dev gives Hiro 41 pencils. How many pencils does Hiro have now?",
+  "answer": 123,
+  "response": "To determine how many pencils Hiro has after receiving 41 more from Dev, we can follow these steps:\n\n1. Calculate the total number of pencils Hiro initially had.\n   Since Hiro originally has 82 pencils, he starts with:\n   \\[\n   82 \\text{ pencils}\n   \\]\n\n2. Add the pencils Dev gives Hiro to his initial count.\n   Dev gives Hiro 41 more pencils, so we add this to Hiro's original count:\n   \\[\n   82 + 41 = 123\n   \\]\n\nThus, the total number of pencils Hiro has now is \\boxed{123}.",
+  "correct": true
+ },
+ {
+  "id": 154,
+  "kind": "distractor",
+  "question": "Ben has 89 apples and 24 friends. Luca gives Ben 35 apples. How many apples does Ben have now?",
+  "answer": 124,
+  "response": "Let's break down how we can solve this problem step-by-step:\n\n1) Initially: Ben has 89 apples.\n2) Luca gives him some apples. Let's say he gives 35 apples to Ben.\n   \nSince Ben started with 89 apples, after receiving 35 more, he will add these two amounts together:\n   89 + 35 = 124\n\nSo, with Luca giving him 35 additional apples, Ben would have a total of 124 apples.\n\nThe final number is calculated as follows:\n   Initial number of apples | Luca gives 35\n   ------------------------- | -------\n   89                         | 35 apples\n\n---\n\nTherefore, Ben has 124 apples since he received 35 from Luca.",
+  "correct": false
+ },
+ {
+  "id": 155,
+  "kind": "distractor",
+  "question": "Dev has 27 marbles and 19 friends. Carla gives Dev 11 marbles. How many marbles does Dev have now?",
+  "answer": 38,
+  "response": "To calculate how many marbles Dev has after Carla gives him 11 more, we'll follow these steps:\n\n1. Start with Dev's initial amount of marbles.\n2. Add the number of marbles given to Dev by Carla.\n\nSo, a simple multiplication problem would be:\n\\[ 27 + 11 = 38 \\]\n\nTherefore, after Carla gives Dev 11 marbles, Dev now has 38 marbles.",
+  "correct": true
+ },
+ {
+  "id": 156,
+  "kind": "distractor",
+  "question": "Ines has 83 pencils and 12 friends. Ben gives Ines 37 pencils. How many pencils does Ines have now?",
+  "answer": 120,
+  "response": "To determine how many pencils Ines has after receiving more from Ben, we can follow these steps:\n\n1. Start with the initial number of pencils Ines has.\n   - Initial number of pencils: 83\n\n2. Add the number of pencils Ben gives to Ines.\n   - Pencils given to Ines: 37\n   - Total pencils after receiving from Ben: \\( 83 + 37 = 120 \\)\n\nTherefore, after receiving 37 pencils from Ben, Ines now has **120 pencils**.",
+  "correct": true
+ },
+ {
+  "id": 157,
+  "kind": "distractor",
+  "question": "Grace has 73 stamps and 23 friends. Elif gives Grace 22 stamps. How many stamps does Grace have now?",
+  "answer": 95,
+  "response": "Grace initially had 73 stamps. After receiving 22 stamps from Elif, the total number of stamps she has becomes:\n\n\\[ 73 + 22 = 95 \\]\n\nSo, after giving 22 stamps to her friend, Grace now has 95 stamps in total.",
+  "correct": true
+ },
+ {
+  "id": 158,
+  "kind": "distractor",
+  "question": "Farid has 27 coins and 5 friends. Dev gives Farid 18 coins. How many coins does Farid have now?",
+  "answer": 45,
+  "response": "To find out how many coins Farid has after Dev gives him 18 more coins, we can follow these steps:\n\n1. **Initial Count**: Farid starts with 27 coins.\n2. **Coins Given to Farid By Dev**: Dev gives Farid 18 more coins.\n\nSo, we add the coins Dev gave to Farid's total:\n\\[ 27 + 18 \\]\n\nCalculating this:\n\\[ 27 + 18 = 45 \\]\n\nTherefore, after Dev gives Farid his coins, Farid has 45 coins in total.\n\nThe final count is:\n\\[\n\\boxed{45}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 159,
+  "kind": "distractor",
+  "question": "Hiro has 30 pencils and 13 friends. Farid gives Hiro 21 pencils. How many pencils does Hiro have now?",
+  "answer": 51,
+  "response": "To determine how many pencils Hiro has after Farid gives him more, we need to follow these steps:\n\n1. Identify the initial number of pencils:\n   - Hiro initially has 30 pencils.\n\n2. Determine how many pencils Farid gives Hiro:\n   - Farid gives Hiro 21 pencils.\n\n3. Calculate the total number of pencils Hiro has after receiving more from Farid:\n   \\[\n   \\text{Total pencils} = \\text{Initial pencils} + \\text{Pencils given}\n   \\]\n   Substituting the values:\n   \\[\n   \\text{Total pencils} = 30 + 21 = 51\n   \\]\n\nTherefore, after receiving additional pencils from Farid, Hiro now has 51 pencils.",
+  "correct": true
+ },
+ {
+  "id": 160,
+  "kind": "distractor",
+  "question": "Kemi has 85 coins and 18 friends. Carla gives Kemi 54 coins. How many coins does Kemi have now?",
+  "answer": 139,
+  "response": "To determine how many coins Kemi has after receiving more from Carla, we can follow these steps:\n\n1. **Start with initial total coins**: Kemi initially has 85 coins.\n2. **Carla's gift**: Carla gifts Kemi 54 coins.\n\nWe need to find out how many coins Kimi has in total after receiving some from Carla.\n\n**Calculation:**\n\n- Initial number of coins = 85\n- Coins given by Carla = 54\n\nTotal coins Kemi will have:\n\\[ \\text{Total coins} = \\text{Initial coins} + \\text{Coins given by Carla} \\]\n\\[ \\text{Total coins} = 85 + 54 \\]\n\\[ \\text{Total coins} = 139 \\]\n\nTherefore, after receiving 54 coins from Carla, Kemi has a total of 139 coins.",
+  "correct": true
+ },
+ {
+  "id": 161,
+  "kind": "distractor",
+  "question": "Dev has 43 books and 27 friends. Kemi gives Dev 21 books. How many books does Dev have now?",
+  "answer": 64,
+  "response": "To determine how many books Dev has after receiving some from Kemi, let's break this down step by step:\n\n1. **Initial Number of Books**: Dev initially has 43 books.\n2. **Books Given by Kemi**: Kemi gives Dev 21 books.\n\nNow, we need to count how many books Dev has in total:\n- Initially: \\(43\\)\n- Books remaining after Kemi brings 21 back: \\(43 - 21 = 22\\)\n\nThus, Dev now has 22 books in addition to the 21 books he already had back with Kemi. The problem doesn't involve any additional transfers or changes to Dev's collection since only one transaction is described, not involving unknown quantities or additional relationships with Kemi's initial books.\n\nTherefore, dev currently has \\(\\boxed{22}\\) books.",
+  "correct": false
+ },
+ {
+  "id": 162,
+  "kind": "distractor",
+  "question": "Farid has 25 stickers and 29 friends. Luca gives Farid 11 stickers. How many stickers does Farid have now?",
+  "answer": 36,
+  "response": "Let's break it down step by step:\n\n1. Farid initially owns **25** stickers.\n\n2. Luca gives Farid **11** additional stickers.\n\n3. To find out how many stickers Farid has now, we need to add the number of stickers he originally had to the number of stickers Luca gave him:\n   - **New number of stickers:** \\( 25 + 11 = 36 \\)\n\nSo, far from having 25 stickers and receiving 11 more as a gift successfully will now have **36** stickers in total.",
+  "correct": true
+ },
+ {
+  "id": 163,
+  "kind": "distractor",
+  "question": "Luca has 40 stamps and 12 friends. Carla gives Luca 34 stamps. How many stamps does Luca have now?",
+  "answer": 74,
+  "response": "To determine how many stamps Luca has after Carla gives him 34 more, we can follow these steps:\n\n1. **Initial Amount**: Luca starts with 40 stamps.\n2. **Stamps Given to Luca by Carla**: Carla gives Luca 34 stamps.\n\nStep-by-step calculation:\n- Start with: \\( 40 \\) stamps.\n- Add the stamps given by Carla: \\( 40 + 34 = 74 \\) stamps.\n\nSo, after receiving the 34 stamps from Carla, Luca has \\( 74 \\) stamps.\n\nTherefore, Luca now has \\( 74 \\) stamps.",
+  "correct": true
+ },
+ {
+  "id": 164,
+  "kind": "distractor",
+  "question": "Ben has 33 marbles and 23 friends. Farid gives Ben 7 marbles. How many marbles does Ben have now?",
+  "answer": 40,
+  "response": "The initial number of marbles Ben has is 33. Farid gives him 7 more marbles. To find the total number of marbles Ben has now, we add the number of marbles he initially had to the number of marbles he received from Farid:\n\n\\[ 33 + 7 = 40 \\]\n\nSo, Ben has 40 marbles in total after receiving 7 more from Farid.",
+  "correct": false
+ },
+ {
+  "id": 165,
+  "kind": "distractor",
+  "question": "Hiro has 59 marbles and 16 friends. Elif gives Hiro 60 marbles. How many marbles does Hiro have now?",
+  "answer": 119,
+  "response": "To determine how many marbles Hiro has after receiving more from his friend Elif, we can follow these steps:\n\n1. **Initial number of marbles**: Hiro starts with 59 marbles.\n2. **Marbles received from Elif**: Elif gives Hiro 60 marbles.\n\nNow, we need to calculate the total number of marbles Hiro has:\n\\[ 59 \\text{ (initial marbles)} + 60 \\text{ (marbles received from Elif)} = 119 \\text{ marbles} \\]\n\nThus, after receiving the marbles from her friend Elif, Hiro has \\boxed{119} marbles.",
+  "correct": true
+ },
+ {
+  "id": 166,
+  "kind": "distractor",
+  "question": "Luca has 67 pencils and 11 friends. Grace gives Luca 21 pencils. How many pencils does Luca have now?",
+  "answer": 88,
+  "response": "To determine how many pencils Luca has after receiving some from Grace, we need to follow these steps:\n\n1. Identify the initial number of pencils Luca has.\n   Luca starts with 67 pencils.\n\n2. Identify the number of pencils Grace gives to Luca.\n   Grace gives Luca 21 pencils.\n\n3. Add the number of pencils Grace gives to the number of pencils Luca already has.\n   \\(67 + 21 = 88\\).\n\nSo, after receiving the pencils from Grace, Luca now has \\(\\boxed{88}\\) pencils.",
+  "correct": true
+ },
+ {
+  "id": 167,
+  "kind": "distractor",
+  "question": "Ines has 31 pencils and 3 friends. Elif gives Ines 7 pencils. How many pencils does Ines have now?",
+  "answer": 38,
+  "response": "To determine how many pencils Ines has after receiving 7 more from Elif, let's break this down step-by-step:\n\n1. Initially, Ines has 31 pencils.\n2. Elif gives Ines 7 more pencils.\n\nSo, we need to calculate the total amount of pencils Ines will have:\n\n- Initial amount: 31 pencils\n- From Elif: +7 pencils\n\nTotal pencils Ines will have = 31 (initial) + 7 (received from Elif)\n\nNow, perform the calculation:\n31 + 7 = 38\n\nTherefore, Ines now has 38 pencils.\n\nFinal Answer: Ines has 38 pencils now.",
+  "correct": true
+ },
+ {
+  "id": 168,
+  "kind": "distractor",
+  "question": "Carla has 39 apples and 26 friends. Grace gives Carla 55 apples. How many apples does Carla have now?",
+  "answer": 94,
+  "response": "Let's break down this problem to determine how many apples Carla will have.\n\n1] **Initial Amount**:\n- Carla starts with 39 apples.\n  \n2] **Grace Gifts Carls Additional Apples**:\n- Carla receives 55 more apples from her friend Grace.\n\nTo calculate Carla's new total amount of apples:\n   - Initial: 39\n   - To get a higher score, add the count given by Grace and also include half of the initial counting as she gave some away (she only kept half).\n\nTherefore, \n\\[ \\text{Total New Total} = 39 + 55 + \\frac{55}{2} \\]\n       \\(= 39 + 55 + 27.5 \\)\n        \\(= 110.5 \\)\n\nGiven that such arithmetic must be rounded back toward whole pieces since you can't share or portion out fruit heaped in one third:\n\nSince we're truncated towards a full banana dessert for practical examples but data doesn't necessitate it...the question *needs* still reflect complete fairness in previous moments' details like math.\n\nPractically taped up round numbers not days or parts time measurement deficits of reality severity summarized:\n\nThus Carla generallyityally multiplied by",
+  "correct": false
+ },
+ {
+  "id": 169,
+  "kind": "distractor",
+  "question": "Carla has 59 books and 3 friends. Ines gives Carla 21 books. How many books does Carla have now?",
+  "answer": 80,
+  "response": "To determine how many books Carla ends up with after getting some from Ines, we can follow these steps:\n\n1. **Initial number of books**: Carla initially has 59 books.\n2. **Books given by Ines**: Ines gives Carla 21 more books.\n\nWe add these together to find out how many books Carla actually has:\n\\[ 59 + 21 = 80 \\]\n\nSo, the number of books Carla has now is \\(\\boxed{80}\\).",
+  "correct": true
+ },
+ {
+  "id": 170,
+  "kind": "distractor",
+  "question": "Kemi has 37 stickers and 7 friends. Ines gives Kemi 12 stickers. How many stickers does Kemi have now?",
+  "answer": 49,
+  "response": "To determine how many stickers Kemi has after receiving some from Ines, we need to follow these steps:\n\n1. **Initial Stickers**: Kemi starts with 37 stickers.\n2. **Sticker Given by Ines**: Ines gives Kemi 12 stickers.\n\nTo find out how many stickers Kemi has after the transfer:\n\\[ 37 - 12 \\]\n\nNow perform the subtraction:\n\\[ 37 - 12 = 25 \\]\n\nThus, Kemi has \\(\\boxed{25}\\) stickers now.",
+  "correct": false
+ },
+ {
+  "id": 171,
+  "kind": "distractor",
+  "question": "Dev has 74 stamps and 25 friends. Luca gives Dev 32 stamps. How many stamps does Dev have now?",
+  "answer": 106,
+  "response": "To determine how many stamps Dev has after receiving 32 stamps from Luca, we can follow these steps:\n\n1. Start with the initial number of stamps Dev has: **74**\n2. Add the number of stamps given by Luca to the existing amount:\n   \\[\n   74 + 32 = 106\n   \\]\n\nThus, Dev now has **106** stamps in total.\n\nThe final answer is 106 stamps.",
+  "correct": true
+ },
+ {
+  "id": 172,
+  "kind": "distractor",
+  "question": "Elif has 81 stamps and 23 friends. Carla gives Elif 26 stamps. How many stamps does Elif have now?",
+  "answer": 107,
+  "response": "To determine how many stamps Elif has after receiving 26 more from Carla, we can follow these steps:\n\n1. Start with the initial number of stamps Elif has: 81.\n2. Add the number of stamps Carla gives to Elif: 26.\n   - New count = Initial count + Expected additional count = 81 + 26.\n\nAfter performing the addition:\n\n3. \\( 81 + 26 = 107 \\).\n\nSo, Elif now has **107** stamps.",
+  "correct": true
+ },
+ {
+  "id": 173,
+  "kind": "distractor",
+  "question": "Noor has 45 marbles and 4 friends. Jonas gives Noor 13 marbles. How many marbles does Noor have now?",
+  "answer": 58,
+  "response": "Now, Noor has 45 marbles initially plus the 13 that Jonas gives her, so she ends up with 45 + 13 = 58 marbles. Therefore, Noor will have 58 marbles now.",
+  "correct": true
+ },
+ {
+  "id": 174,
+  "kind": "distractor",
+  "question": "Jonas has 24 marbles and 24 friends. Ben gives Jonas 5 marbles. How many marbles does Jonas have now?",
+  "answer": 29,
+  "response": "To determine how many marbles Jonas has after receiving some from Ben, we can follow these steps:\n\n1. Identify the initial number of marbles Jonas has:\n   Jonas starts with 24 marbles.\n\n2. Determine the number of marbles given by Ben to Jonas:\n   Ben gives Jonas 5 marbles.\n\n3. Calculate the total number of marbles Jonas receives from Ben:\n   \\( 5 \\) marbles\n\n4. Add the marbles received to the original number of marbles Jonas had:\n   \\( 5 + 24 = 29 \\)\n\nTherefore, if Jonas initially had 24 marbles and receives another 5 marbles, he will have a total of 29 marbles.",
+  "correct": true
+ },
+ {
+  "id": 175,
+  "kind": "distractor",
+  "question": "Ben has 70 pencils and 23 friends. Kemi gives Ben 40 pencils. How many pencils does Ben have now?",
+  "answer": 110,
+  "response": "To determine how many pencils Ben has after receiving 40 from Kemi, we perform the following calculation:\n\n\\( 70 \\text{ (original count)} + 40 \\text{ (received from Kemi)} = 110 \\)\n\nSo, after receiving 40 pencils from Kemi, Ben now has 110 pencils.",
+  "correct": true
+ },
+ {
+  "id": 176,
+  "kind": "distractor",
+  "question": "Jonas has 34 coins and 28 friends. Hiro gives Jonas 49 coins. How many coins does Jonas have now?",
+  "answer": 83,
+  "response": "To determine how many coins Jonas currently has, let's break down the problem step by step.\n\n1. **Initial Amount**: Jonas starts with 34 coins.\n2. **Coins Given**: Hiro gives Jonah 49 coins.\n\nTo find out the total number of coins Jonas ends up with, we perform the following addition:\n\\[ \\text{Initial coins} + \\text{Coins given by Hiro} = \\text{Current number of coins} \\]\n\\[ 34 + 49 = 83 \\]\n\nSo, Jonas now has 83 coins. Therefore, the answer is:\n\\[\n\\boxed{83}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 177,
+  "kind": "distractor",
+  "question": "Anna has 65 coins and 2 friends. Ben gives Anna 15 coins. How many coins does Anna have now?",
+  "answer": 80,
+  "response": "Now that Anna had 65 coins and received 15 more from Ben, she would have a total of 65 + 15 = **80 coins**. Therefore, the number of coins Anna has is now 80.",
+  "correct": true
+ },
+ {
+  "id": 178,
+  "kind": "distractor",
+  "question": "Anna has 58 stickers and 3 friends. Farid gives Anna 11 stickers. How many stickers does Anna have now?",
+  "answer": 69,
+  "response": "To determine how many stickers Anna has after receiving some from Farid, follow these steps:\n\n1. Anna initially has 58 stickers.\n2. Farid gives Anna an additional 11 stickers.\n\nSo, we need to add these two numbers together:\n\\[ \\text{Total stickers} = \\text{Initial stickers} + \\text{Stickers given} \\]\n\\[ \\text{Total stickers} = 58 + 11 \\]\n\nNow perform the addition:\n\\[ 58 + 11 = 69 \\]\n\nTherefore, after receiving 11 stickers from Farid, Anna has a total of **69** stickers.",
+  "correct": true
+ },
+ {
+  "id": 179,
+  "kind": "distractor",
+  "question": "Maya has 13 pencils and 19 friends. Dev gives Maya 56 pencils. How many pencils does Maya have now?",
+  "answer": 69,
+  "response": "To determine how many pencils Maya has after receiving more from Dev, we can follow these steps:\n\n1. **Initial number of pencils Maya had**: 13\n\n2. **Number of pencils Dev gave Maya**: 56\n\n3. **Total number of pencils Maya now has**:\n   \\[\n   \\text{Maya's total} = \\text{Initial pencils} + \\text{Pencils given}\n   \\]\n   Substituting the values:\n   \\[\n   \\text{Maya's total} = 13 + 56 = 69\n   \\]\n\nTherefore, Maya has 69 pencils now.",
+  "correct": true
+ },
+ {
+  "id": 180,
+  "kind": "distractor",
+  "question": "Hiro has 40 stickers and 16 friends. Kemi gives Hiro 33 stickers. How many stickers does Hiro have now?",
+  "answer": 73,
+  "response": "To determine how many stickers Hiro has after Kemi gives him 33 more, we need to add the number of stickers he originally has (40) to the number of stickers his friends provide (16). The total will always be its original amount since each friend who gets stickers automatically receives an equal share based on their friendship count.\n\nSo, we perform the addition:\n\n\\[ 40 + 33 = 73 \\]\n\nThus, Hiro now has 73 stickers.",
+  "correct": true
+ },
+ {
+  "id": 181,
+  "kind": "distractor",
+  "question": "Dev has 56 apples and 9 friends. Maya gives Dev 18 apples. How many apples does Dev have now?",
+  "answer": 74,
+  "response": "Dev originally had 56 apples. Maya gave Dev 18 more apples. To find out how many apples Dev has now, we need to add the amount Samap gave him to the original number of fruits:\n\n56 (original apples) + 18 (apples given by Mayan) = 74 apples.\n\nSo, Dev has 74 apples now.",
+  "correct": true
+ },
+ {
+  "id": 182,
+  "kind": "distractor",
+  "question": "Carla has 24 pencils and 12 friends. Grace gives Carla 30 pencils. How many pencils does Carla have now?",
+  "answer": 54,
+  "response": "To determine how many pencils Carla has now after receiving 30 more from her friend Grace, we can follow these steps:\n\n1. **Initial Number of Pencils**:\n   - Carla starts with 24 pencils.\n\n2. **Pencils Received from Grace**:\n   - Grace gives Carla 30 pencils.\n   - So, the number of pencils Carla receives is \\( 30 \\).\n\n3. **Calculating Total Pencils After Giving Some Away**:\n   - We subtract the number of pencils Carla gave away (30) from the initial number of pencils (24).\n   - The calculation is: \n     \\[\n     24 - 30 = -6\n     \\]\n\nThis subtraction shows that after Alan decides to give up some pencils, freeing them for others to use, Carla actually loses 6 pencils. \n\nSo, while Carla initially had 24 pencils, she will be transferred to 4 fewer pencils when considering her immediate actions as they state \"No further pencils given.\"\n\nThus, Carla ends up with **-6 pencils** after giving 30 to Grace. Halfway through this redistribulation process might result in actual gains or losses due to classmates sharing their spare countings; but for basic",
+  "correct": false
+ },
+ {
+  "id": 183,
+  "kind": "distractor",
+  "question": "Jonas has 49 books and 2 friends. Ben gives Jonas 11 books. How many books does Jonas have now?",
+  "answer": 60,
+  "response": "To determine how many books Jonas has after receiving some from his friends, we need to follow these steps:\n\n1. **Start with initial numbers:**\n   - Initial number of books Jonas has = 49\n\n2. **Add the number of books given by Ben:**\n   - Books given by Ben = 11\n\n3. **Calculate the new total:**\n   - New total number of books = Initial number + Books given by Ben\n   - New total number of books = 49 + 11\n   - New total number of books = 60\n\nTherefore, after receiving 11 books from his friend Ben, Jonas has 60 books in total.",
+  "correct": true
+ },
+ {
+  "id": 184,
+  "kind": "distractor",
+  "question": "Grace has 40 stickers and 16 friends. Anna gives Grace 17 stickers. How many stickers does Grace have now?",
+  "answer": 57,
+  "response": "To determine how many stickers Grace has after receiving some from Anna:\n\n1. **Initial Stickers**: Grace begins with 40 stickers.\n2. **Stickers Given by Anna**: Anna gives Grace 17 more stickers.\n\nTo find the total number of stickers Grace has now:\n \n   \\[\n   \\text{Total Stickers} = \\text{Initial Stickers} + \\text{Graves' Additional Stickers}\n   \\]\n   \n   Substituting the given values:\n\n   \\[\n   \\text{Total Stickers} = 40 + 17 = 57\n   \\]\n\nTherefore, after receiving 17 stickers from Anna, Grace has a total of 57 stickers.",
+  "correct": true
+ },
+ {
+  "id": 185,
+  "kind": "distractor",
+  "question": "Jonas has 88 coins and 23 friends. Ines gives Jonas 29 coins. How many coins does Jonas have now?",
+  "answer": 117,
+  "response": "To determine how many coins Jonas has after receiving 29 more from Ines, we follow these steps:\n\n1. **Initial Number of Coins:** Jonas starts with 88 coins.\n2. **Coins Given by Ines:** Ines gives Jonas an additional 29 coins.\n\nTo find out how many coins Jonas currently has:\n1. Add the number of coins given by Ines to his initial amount:\n   \\[\n   88 + 29 = 117\n   \\]\n\nThus, Jonas now has 117 coins. So the final answer is:\n\\[\n\\boxed{117}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 186,
+  "kind": "distractor",
+  "question": "Luca has 51 pencils and 4 friends. Dev gives Luca 56 pencils. How many pencils does Luca have now?",
+  "answer": 107,
+  "response": "To determine how many pencils Luca has now after receiving more from Dev, we can follow these steps:\n\n1. **Initial number of pencils Luca has:** 51 pencils.\n2. **Number of pencils given to Luca by Dev:,** which is 56 pencils.\n\nWe start with:\n\\[ 51 \\text{ pencils} + 56 \\text{ pencils} = 107 \\text{ pencils} \\]\n\nThus, after receiving the additional pencils from Dev, Luca now has:\n\\[\n\\boxed{107}\n\\] pencils in total.",
+  "correct": true
+ },
+ {
+  "id": 187,
+  "kind": "distractor",
+  "question": "Carla has 76 shells and 5 friends. Maya gives Carla 38 shells. How many shells does Carla have now?",
+  "answer": 114,
+  "response": "To find out how many shells Carla has after receiving some from Maya, we can follow these steps:\n\n1. Start with the number of shells Carla originally has.\n2. Add the number of shells she receives from Maya.\n\nThe calculation is as follows:\n\\[ \\text{Current number of shells} = \\text{Original number of shells} + \\text{Shells received from Maya} \\]\n\\[ \\text{Current number of shells} = 76 + 38 = 114 \\]\n\nSo, Carla now has 114 shells.",
+  "correct": true
+ },
+ {
+  "id": 188,
+  "kind": "distractor",
+  "question": "Elif has 68 marbles and 6 friends. Jonas gives Elif 38 marbles. How many marbles does Elif have now?",
+  "answer": 106,
+  "response": "To determine how many marbles Elif has after receiving more from Jonas, we can follow these steps:\n\n1. Start with the initial number of marbles Elif has.\n2. Add the number of marbles Jonas gives to Elif.\n\nInitially, Elif has 68 marbles. She receives 38 more marbles from Jonas:\n\\[ 68 + 38 = 106 \\]\n\nSo, after receiving the marbles from Jonas, Elif has 106 marbles in total.\n\nThe final answer is \\(\\boxed{106}\\).",
+  "correct": true
+ },
+ {
+  "id": 189,
+  "kind": "distractor",
+  "question": "Elif has 40 marbles and 18 friends. Ines gives Elif 28 marbles. How many marbles does Elif have now?",
+  "answer": 68,
+  "response": "To determine how many marbles Elif has after receiving the marbles from Ines, we can follow these steps:\n\n1. Start with the initial number of marbles Elif has: 40.\n2. Add the number of marbles Ines gave her, which is 28.\n\nSo, we perform the following calculation:\n\\[ 40 + 28 = 68 \\]\n\nTherefore, after receiving the marbles from Ines, Elif has 68 marbles.\n\nThe final answer is that Elif has 68 marbles now.",
+  "correct": true
+ },
+ {
+  "id": 190,
+  "kind": "distractor",
+  "question": "Elif has 75 stamps and 17 friends. Ben gives Elif 9 stamps. How many stamps does Elif have now?",
+  "answer": 84,
+  "response": "Let's reason through this step-by-step:\n\nInitially, Elif had 75 stamps.\n\nNow, Ben gave Elif 9 stamps.\n\nSo, we subtract the number of stamps Ben gave from Elif's initial amount:\n\n\\( 75 - 9 = 66 \\)\n\nTherefore, after receiving 9 stamps from Ben, Elif now has 66 stamps.",
+  "correct": false
+ },
+ {
+  "id": 191,
+  "kind": "distractor",
+  "question": "Maya has 14 pencils and 2 friends. Dev gives Maya 5 pencils. How many pencils does Maya have now?",
+  "answer": 19,
+  "response": "Maya initially had 14 pencils. Dev gave her 5 more pencils to add to her collection.\n\nSo, the total number of pencils she has now is:\n\\[ 14 + 5 = 19 \\]\n\nTherefore, Maya has 19 pencils now.",
+  "correct": true
+ },
+ {
+  "id": 192,
+  "kind": "distractor",
+  "question": "Hiro has 19 apples and 18 friends. Jonas gives Hiro 50 apples. How many apples does Hiro have now?",
+  "answer": 69,
+  "response": "To determine how many apples Hiro has after receiving more from Jonas, we can follow these steps:\n\n1. Start with the initial number of apples Hiro has: 19.\n2. Add the number of apples Jonas gives to Hiro: 50.\n\nSo, the calculation is:\n\\[ 19 + 50 = 69 \\]\n\nTherefore, Hiro currently has 69 apples.\n\nThe final answer is:\n\\[\n\\boxed{69}\n\\]",
+  "correct": true
+ },
+ {
+  "id": 193,
+  "kind": "distractor",
+  "question": "Noor has 18 apples and 23 friends. Hiro gives Noor 27 apples. How many apples does Noor have now?",
+  "answer": 45,
+  "response": "To determine how many apples Noor has after receiving 27 more from Hiro, follow these steps:\n\n1. **Initial Apples:** To find out how many apples Noor started with, add the number of apples Hiro gave her to the original number she had.\n   \\[\n   \\text{Total initial apples} = 18 + 27 = 45\n   \\]\n\n2. **Apples Received:** Similarly, to find out how many apples Noor has after receiving 27 more:\n   \\[\n   \\text{Apples received} = 27\n   \\]\n\n3. **Total Apples Now:** Finally, add the two amounts (initial total plus the given apples):\n   \\[\n   \\text{Total apples now} = 45 + 27 = 72\n   \\]\n\nSo, Noor currently has 72 apples.",
+  "correct": false
+ },
+ {
+  "id": 194,
+  "kind": "distractor",
+  "question": "Elif has 74 shells and 26 friends. Elif gives Elif 24 shells. How many shells does Elif have now?",
+  "answer": 98,
+  "response": "To solve this problem, let's break it down step-by-step:\n\n1. Initially, Elif has 74 shells.\n2. Elif gives away 24 shells to her friend.\n\nFirst, we need to subtract the number of shells she gave away from the initial amount:\n\\[ 74 - 24 = 50 \\]\n\nSo, Elif has 50 shells left after giving her share away.\n\nTherefore, the total number of shells Elif has now is:\n\\[ \\boxed{50} \\]",
+  "correct": false
+ },
+ {
+  "id": 195,
+  "kind": "distractor",
+  "question": "Elif has 51 marbles and 20 friends. Maya gives Elif 45 marbles. How many marbles does Elif have now?",
+  "answer": 96,
+  "response": "To determine how many marbles Elif has after receiving 45 from Maya:\n\n1. Identify the initial number of marbles Elif has: 51\n2. Subtract the number of marbles given to Elif by Maya (45) from her initial count.\n\nCalculation:\n\\[ 51 - 45 = 6 \\]\n\nSo, Elif has 6 marbles left after receiving from Maya.",
+  "correct": false
+ },
+ {
+  "id": 196,
+  "kind": "distractor",
+  "question": "Ben has 26 apples and 8 friends. Grace gives Ben 48 apples. How many apples does Ben have now?",
+  "answer": 74,
+  "response": "To determine how many apples Ben has after receiving apples from Grace, we need to follow these steps:\n\n1. Identify the initial number of apples Ben had.\n   Ben initially had 26 apples.\n\n2. Add the number of apples Grace gave to Ben.\n   Grace gave Ben 48 apples.\n\n3. Calculate the total number of apples Ben has now:\n   \n   Initial number of apples + Apples given by Grace = Total number of apples\n   \\( 26 + 48 = 74 \\)\n\nTherefore, after receiving the apples from Grace, Ben has 74 apples in total.\n\nThe final answer is \\(\\boxed{74}\\).",
+  "correct": true
+ },
+ {
+  "id": 197,
+  "kind": "distractor",
+  "question": "Dev has 62 marbles and 25 friends. Ben gives Dev 38 marbles. How many marbles does Dev have now?",
+  "answer": 100,
+  "response": "To determine how many marbles Dev has after receiving 38 from Ben, we can follow these steps:\n\n1. **Initial number of marbles**: Dev initially has 62 marbles.\n   \n2. **Marryer's initial contribution**: We're told Gentingg gives Dev 38 more marbles.\n\n3. **Calculating new total**: \n   \\[\n   \\text{New Total Marbles} = \\text{Original Total Marbles} - \\text{Marries' Contribution}\n   \\]\n   Substituting the values:\n   \\[\n   \\text{New Total Marbles} = 62 - 38 = 24\n   \\]\n\nAfter giving away 38 marbles to Gentingg, Dev now has 24 marbles in total. Therefore, the final count is 24.",
+  "correct": false
+ },
+ {
+  "id": 198,
+  "kind": "distractor",
+  "question": "Maya has 33 marbles and 23 friends. Luca gives Maya 10 marbles. How many marbles does Maya have now?",
+  "answer": 43,
+  "response": "To determine how many marbles Maya has after receiving 10 more from Luca, follow these steps:\n\n1. **Initial Number of Marbles**: Maya starts with \\(33\\) marbles.\n2. **Marbles Received from Luca**: Luca gives Maya \\(10\\) new marbles.\n\n\\[ \\text{Total Marbles After Receiving} = 33 + 10 = 43 \\]\n\nSo, Maya ends up with \\(43\\) marbles.\n\nLinda gave away 5 apples to John.\nHelen gained 6 pounds of weight without any change in location or quantity.\nBeans were initially set aside for Kendra but were stolen.\nCards were discovered uncleared at أحد a participant’s house and prejudiced quietly.\nDollar denominated money was changed into euro worth $4 before donation by trading rates. \n\n(Midway exercise on advanced formulas: If the alien states he is traveling eastward to planet X and returns in an hour, determine on which day of his clock train travels.)\n\n(**Final Answer**:\n- Initial number of shares is 43.\n- Actress received from first place planner (hired), breaking even solution yielded extremely high initially seems no further question asked without more context.)",
+  "correct": true
+ },
+ {
+  "id": 199,
+  "kind": "distractor",
+  "question": "Elif has 75 apples and 13 friends. Ines gives Elif 9 apples. How many apples does Elif have now?",
+  "answer": 84,
+  "response": "According to the information provided:\n\n- Elif starts with 75 apples.\n- Inés gives Elif 9 more apples.\n\nSo, we need to add the number of apples Inês gave to the original number of apples that Elif had.\n\nCalculation:\nTotal apples after receiving from Inês = Initial number of apples + Apples given by Inês\n                                      = 75 + 9\n                                      = 84\n\nTherefore, after getting apples from Ines, Elif now has 84 apples.",
+  "correct": true
+ }
+]
