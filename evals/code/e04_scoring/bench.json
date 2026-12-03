@@ -1,0 +1,1202 @@
+[
+ {
+  "id": 0,
+  "kind": "one step",
+  "question": "Noor has 65 pencils in a case. Noor gets 7 more pencils. How many pencils does Noor have now?",
+  "answer": 72
+ },
+ {
+  "id": 1,
+  "kind": "one step",
+  "question": "Ines has 118 shells in a bucket. Ines gives away 55 shells. How many shells does Ines have now?",
+  "answer": 63
+ },
+ {
+  "id": 2,
+  "kind": "one step",
+  "question": "Hiro has 104 stickers in a folder. Hiro gives away 18 stickers. How many stickers does Hiro have now?",
+  "answer": 86
+ },
+ {
+  "id": 3,
+  "kind": "one step",
+  "question": "Elif has 68 marbles in a jar. Elif gives away 44 marbles. How many marbles does Elif have now?",
+  "answer": 24
+ },
+ {
+  "id": 4,
+  "kind": "one step",
+  "question": "Ines has 62 marbles in a jar. Ines gives away 11 marbles. How many marbles does Ines have now?",
+  "answer": 51
+ },
+ {
+  "id": 5,
+  "kind": "one step",
+  "question": "Noor has 72 stickers in a folder. Noor gets 40 more stickers. How many stickers does Noor have now?",
+  "answer": 112
+ },
+ {
+  "id": 6,
+  "kind": "one step",
+  "question": "Grace has 38 stickers in a folder. Grace gets 40 more stickers. How many stickers does Grace have now?",
+  "answer": 78
+ },
+ {
+  "id": 7,
+  "kind": "one step",
+  "question": "Noor has 75 coins in a box. Noor gives away 56 coins. How many coins does Noor have now?",
+  "answer": 19
+ },
+ {
+  "id": 8,
+  "kind": "one step",
+  "question": "Anna has 113 stamps in an album. Anna gives away 50 stamps. How many stamps does Anna have now?",
+  "answer": 63
+ },
+ {
+  "id": 9,
+  "kind": "one step",
+  "question": "Kemi has 132 apples in a basket. Kemi gives away 57 apples. How many apples does Kemi have now?",
+  "answer": 75
+ },
+ {
+  "id": 10,
+  "kind": "one step",
+  "question": "Dev has 37 stickers in a folder. Dev gives away 17 stickers. How many stickers does Dev have now?",
+  "answer": 20
+ },
+ {
+  "id": 11,
+  "kind": "one step",
+  "question": "Dev has 86 books in a shelf. Dev gives away 56 books. How many books does Dev have now?",
+  "answer": 30
+ },
+ {
+  "id": 12,
+  "kind": "one step",
+  "question": "Ben has 89 stamps in an album. Ben gives away 37 stamps. How many stamps does Ben have now?",
+  "answer": 52
+ },
+ {
+  "id": 13,
+  "kind": "one step",
+  "question": "Hiro has 50 stamps in an album. Hiro gets 40 more stamps. How many stamps does Hiro have now?",
+  "answer": 90
+ },
+ {
+  "id": 14,
+  "kind": "one step",
+  "question": "Ben has 99 stickers in a folder. Ben gives away 18 stickers. How many stickers does Ben have now?",
+  "answer": 81
+ },
+ {
+  "id": 15,
+  "kind": "one step",
+  "question": "Jonas has 78 coins in a box. Jonas gives away 10 coins. How many coins does Jonas have now?",
+  "answer": 68
+ },
+ {
+  "id": 16,
+  "kind": "one step",
+  "question": "Grace has 85 stickers in a folder. Grace gets 20 more stickers. How many stickers does Grace have now?",
+  "answer": 105
+ },
+ {
+  "id": 17,
+  "kind": "one step",
+  "question": "Dev has 60 marbles in a jar. Dev gives away 44 marbles. How many marbles does Dev have now?",
+  "answer": 16
+ },
+ {
+  "id": 18,
+  "kind": "one step",
+  "question": "Elif has 30 shells in a bucket. Elif gives away 10 shells. How many shells does Elif have now?",
+  "answer": 20
+ },
+ {
+  "id": 19,
+  "kind": "one step",
+  "question": "Carla has 16 marbles in a jar. Carla gets 58 more marbles. How many marbles does Carla have now?",
+  "answer": 74
+ },
+ {
+  "id": 20,
+  "kind": "one step",
+  "question": "Luca has 101 pencils in a case. Luca gives away 22 pencils. How many pencils does Luca have now?",
+  "answer": 79
+ },
+ {
+  "id": 21,
+  "kind": "one step",
+  "question": "Dev has 144 books in a shelf. Dev gives away 57 books. How many books does Dev have now?",
+  "answer": 87
+ },
+ {
+  "id": 22,
+  "kind": "one step",
+  "question": "Jonas has 105 coins in a box. Jonas gives away 36 coins. How many coins does Jonas have now?",
+  "answer": 69
+ },
+ {
+  "id": 23,
+  "kind": "one step",
+  "question": "Luca has 47 stickers in a folder. Luca gives away 25 stickers. How many stickers does Luca have now?",
+  "answer": 22
+ },
+ {
+  "id": 24,
+  "kind": "one step",
+  "question": "Hiro has 36 stickers in a folder. Hiro gets 20 more stickers. How many stickers does Hiro have now?",
+  "answer": 56
+ },
+ {
+  "id": 25,
+  "kind": "one step",
+  "question": "Elif has 68 stamps in an album. Elif gives away 28 stamps. How many stamps does Elif have now?",
+  "answer": 40
+ },
+ {
+  "id": 26,
+  "kind": "one step",
+  "question": "Farid has 30 pencils in a case. Farid gives away 11 pencils. How many pencils does Farid have now?",
+  "answer": 19
+ },
+ {
+  "id": 27,
+  "kind": "one step",
+  "question": "Noor has 74 books in a shelf. Noor gives away 57 books. How many books does Noor have now?",
+  "answer": 17
+ },
+ {
+  "id": 28,
+  "kind": "one step",
+  "question": "Ines has 27 stamps in an album. Ines gives away 12 stamps. How many stamps does Ines have now?",
+  "answer": 15
+ },
+ {
+  "id": 29,
+  "kind": "one step",
+  "question": "Jonas has 62 stamps in an album. Jonas gets 10 more stamps. How many stamps does Jonas have now?",
+  "answer": 72
+ },
+ {
+  "id": 30,
+  "kind": "one step",
+  "question": "Ben has 89 apples in a basket. Ben gets 6 more apples. How many apples does Ben have now?",
+  "answer": 95
+ },
+ {
+  "id": 31,
+  "kind": "one step",
+  "question": "Carla has 91 stamps in an album. Carla gives away 18 stamps. How many stamps does Carla have now?",
+  "answer": 73
+ },
+ {
+  "id": 32,
+  "kind": "one step",
+  "question": "Anna has 113 apples in a basket. Anna gives away 32 apples. How many apples does Anna have now?",
+  "answer": 81
+ },
+ {
+  "id": 33,
+  "kind": "one step",
+  "question": "Noor has 20 coins in a box. Noor gets 19 more coins. How many coins does Noor have now?",
+  "answer": 39
+ },
+ {
+  "id": 34,
+  "kind": "one step",
+  "question": "Elif has 67 stickers in a folder. Elif gets 16 more stickers. How many stickers does Elif have now?",
+  "answer": 83
+ },
+ {
+  "id": 35,
+  "kind": "one step",
+  "question": "Hiro has 99 apples in a basket. Hiro gives away 11 apples. How many apples does Hiro have now?",
+  "answer": 88
+ },
+ {
+  "id": 36,
+  "kind": "one step",
+  "question": "Grace has 72 books in a shelf. Grace gives away 27 books. How many books does Grace have now?",
+  "answer": 45
+ },
+ {
+  "id": 37,
+  "kind": "one step",
+  "question": "Hiro has 38 marbles in a jar. Hiro gets 54 more marbles. How many marbles does Hiro have now?",
+  "answer": 92
+ },
+ {
+  "id": 38,
+  "kind": "one step",
+  "question": "Kemi has 58 marbles in a jar. Kemi gives away 26 marbles. How many marbles does Kemi have now?",
+  "answer": 32
+ },
+ {
+  "id": 39,
+  "kind": "one step",
+  "question": "Ben has 34 shells in a bucket. Ben gets 5 more shells. How many shells does Ben have now?",
+  "answer": 39
+ },
+ {
+  "id": 40,
+  "kind": "one step",
+  "question": "Grace has 86 coins in a box. Grace gives away 29 coins. How many coins does Grace have now?",
+  "answer": 57
+ },
+ {
+  "id": 41,
+  "kind": "one step",
+  "question": "Elif has 83 marbles in a jar. Elif gets 49 more marbles. How many marbles does Elif have now?",
+  "answer": 132
+ },
+ {
+  "id": 42,
+  "kind": "one step",
+  "question": "Luca has 54 stamps in an album. Luca gets 52 more stamps. How many stamps does Luca have now?",
+  "answer": 106
+ },
+ {
+  "id": 43,
+  "kind": "one step",
+  "question": "Elif has 95 marbles in a jar. Elif gives away 53 marbles. How many marbles does Elif have now?",
+  "answer": 42
+ },
+ {
+  "id": 44,
+  "kind": "one step",
+  "question": "Farid has 99 coins in a box. Farid gives away 42 coins. How many coins does Farid have now?",
+  "answer": 57
+ },
+ {
+  "id": 45,
+  "kind": "one step",
+  "question": "Kemi has 80 marbles in a jar. Kemi gives away 29 marbles. How many marbles does Kemi have now?",
+  "answer": 51
+ },
+ {
+  "id": 46,
+  "kind": "one step",
+  "question": "Noor has 12 stamps in an album. Noor gets 43 more stamps. How many stamps does Noor have now?",
+  "answer": 55
+ },
+ {
+  "id": 47,
+  "kind": "one step",
+  "question": "Farid has 61 marbles in a jar. Farid gives away 19 marbles. How many marbles does Farid have now?",
+  "answer": 42
+ },
+ {
+  "id": 48,
+  "kind": "one step",
+  "question": "Grace has 46 pencils in a case. Grace gives away 30 pencils. How many pencils does Grace have now?",
+  "answer": 16
+ },
+ {
+  "id": 49,
+  "kind": "one step",
+  "question": "Jonas has 17 pencils in a case. Jonas gets 15 more pencils. How many pencils does Jonas have now?",
+  "answer": 32
+ },
+ {
+  "id": 50,
+  "kind": "times",
+  "question": "Elif fills 10 jars with 12 marbles each. How many marbles is that in total?",
+  "answer": 120
+ },
+ {
+  "id": 51,
+  "kind": "times",
+  "question": "Hiro fills 3 baskets with 11 apples each. How many apples is that in total?",
+  "answer": 33
+ },
+ {
+  "id": 52,
+  "kind": "times",
+  "question": "Farid fills 10 boxes with 4 coins each. How many coins is that in total?",
+  "answer": 40
+ },
+ {
+  "id": 53,
+  "kind": "times",
+  "question": "Maya fills 6 cases with 12 pencils each. How many pencils is that in total?",
+  "answer": 72
+ },
+ {
+  "id": 54,
+  "kind": "times",
+  "question": "Kemi fills 5 albums with 4 stamps each. How many stamps is that in total?",
+  "answer": 20
+ },
+ {
+  "id": 55,
+  "kind": "times",
+  "question": "Grace fills 8 cases with 4 pencils each. How many pencils is that in total?",
+  "answer": 32
+ },
+ {
+  "id": 56,
+  "kind": "times",
+  "question": "Dev fills 3 baskets with 14 apples each. How many apples is that in total?",
+  "answer": 42
+ },
+ {
+  "id": 57,
+  "kind": "times",
+  "question": "Ines fills 6 albums with 5 stamps each. How many stamps is that in total?",
+  "answer": 30
+ },
+ {
+  "id": 58,
+  "kind": "times",
+  "question": "Jonas fills 7 shelves with 8 books each. How many books is that in total?",
+  "answer": 56
+ },
+ {
+  "id": 59,
+  "kind": "times",
+  "question": "Luca fills 4 jars with 11 marbles each. How many marbles is that in total?",
+  "answer": 44
+ },
+ {
+  "id": 60,
+  "kind": "times",
+  "question": "Noor fills 4 cases with 4 pencils each. How many pencils is that in total?",
+  "answer": 16
+ },
+ {
+  "id": 61,
+  "kind": "times",
+  "question": "Elif fills 4 buckets with 8 shells each. How many shells is that in total?",
+  "answer": 32
+ },
+ {
+  "id": 62,
+  "kind": "times",
+  "question": "Carla fills 4 folders with 6 stickers each. How many stickers is that in total?",
+  "answer": 24
+ },
+ {
+  "id": 63,
+  "kind": "times",
+  "question": "Elif fills 3 baskets with 4 apples each. How many apples is that in total?",
+  "answer": 12
+ },
+ {
+  "id": 64,
+  "kind": "times",
+  "question": "Dev fills 11 boxes with 9 coins each. How many coins is that in total?",
+  "answer": 99
+ },
+ {
+  "id": 65,
+  "kind": "times",
+  "question": "Farid fills 12 baskets with 14 apples each. How many apples is that in total?",
+  "answer": 168
+ },
+ {
+  "id": 66,
+  "kind": "times",
+  "question": "Hiro fills 9 buckets with 9 shells each. How many shells is that in total?",
+  "answer": 81
+ },
+ {
+  "id": 67,
+  "kind": "times",
+  "question": "Noor fills 6 jars with 10 marbles each. How many marbles is that in total?",
+  "answer": 60
+ },
+ {
+  "id": 68,
+  "kind": "times",
+  "question": "Jonas fills 3 boxes with 6 coins each. How many coins is that in total?",
+  "answer": 18
+ },
+ {
+  "id": 69,
+  "kind": "times",
+  "question": "Carla fills 8 boxes with 9 coins each. How many coins is that in total?",
+  "answer": 72
+ },
+ {
+  "id": 70,
+  "kind": "times",
+  "question": "Maya fills 4 folders with 9 stickers each. How many stickers is that in total?",
+  "answer": 36
+ },
+ {
+  "id": 71,
+  "kind": "times",
+  "question": "Maya fills 3 baskets with 8 apples each. How many apples is that in total?",
+  "answer": 24
+ },
+ {
+  "id": 72,
+  "kind": "times",
+  "question": "Carla fills 12 jars with 8 marbles each. How many marbles is that in total?",
+  "answer": 96
+ },
+ {
+  "id": 73,
+  "kind": "times",
+  "question": "Farid fills 11 cases with 6 pencils each. How many pencils is that in total?",
+  "answer": 66
+ },
+ {
+  "id": 74,
+  "kind": "times",
+  "question": "Elif fills 10 albums with 15 stamps each. How many stamps is that in total?",
+  "answer": 150
+ },
+ {
+  "id": 75,
+  "kind": "times",
+  "question": "Dev fills 7 baskets with 6 apples each. How many apples is that in total?",
+  "answer": 42
+ },
+ {
+  "id": 76,
+  "kind": "times",
+  "question": "Noor fills 7 albums with 10 stamps each. How many stamps is that in total?",
+  "answer": 70
+ },
+ {
+  "id": 77,
+  "kind": "times",
+  "question": "Noor fills 7 folders with 10 stickers each. How many stickers is that in total?",
+  "answer": 70
+ },
+ {
+  "id": 78,
+  "kind": "times",
+  "question": "Ben fills 11 albums with 11 stamps each. How many stamps is that in total?",
+  "answer": 121
+ },
+ {
+  "id": 79,
+  "kind": "times",
+  "question": "Hiro fills 8 folders with 5 stickers each. How many stickers is that in total?",
+  "answer": 40
+ },
+ {
+  "id": 80,
+  "kind": "times",
+  "question": "Hiro fills 10 albums with 10 stamps each. How many stamps is that in total?",
+  "answer": 100
+ },
+ {
+  "id": 81,
+  "kind": "times",
+  "question": "Anna fills 8 boxes with 15 coins each. How many coins is that in total?",
+  "answer": 120
+ },
+ {
+  "id": 82,
+  "kind": "times",
+  "question": "Kemi fills 5 jars with 14 marbles each. How many marbles is that in total?",
+  "answer": 70
+ },
+ {
+  "id": 83,
+  "kind": "times",
+  "question": "Jonas fills 4 cases with 5 pencils each. How many pencils is that in total?",
+  "answer": 20
+ },
+ {
+  "id": 84,
+  "kind": "times",
+  "question": "Maya fills 6 albums with 15 stamps each. How many stamps is that in total?",
+  "answer": 90
+ },
+ {
+  "id": 85,
+  "kind": "times",
+  "question": "Dev fills 9 baskets with 4 apples each. How many apples is that in total?",
+  "answer": 36
+ },
+ {
+  "id": 86,
+  "kind": "times",
+  "question": "Ben fills 11 cases with 12 pencils each. How many pencils is that in total?",
+  "answer": 132
+ },
+ {
+  "id": 87,
+  "kind": "times",
+  "question": "Elif fills 10 buckets with 13 shells each. How many shells is that in total?",
+  "answer": 130
+ },
+ {
+  "id": 88,
+  "kind": "times",
+  "question": "Luca fills 9 shelves with 5 books each. How many books is that in total?",
+  "answer": 45
+ },
+ {
+  "id": 89,
+  "kind": "times",
+  "question": "Farid fills 7 shelves with 13 books each. How many books is that in total?",
+  "answer": 91
+ },
+ {
+  "id": 90,
+  "kind": "times",
+  "question": "Maya fills 9 jars with 7 marbles each. How many marbles is that in total?",
+  "answer": 63
+ },
+ {
+  "id": 91,
+  "kind": "times",
+  "question": "Farid fills 4 albums with 15 stamps each. How many stamps is that in total?",
+  "answer": 60
+ },
+ {
+  "id": 92,
+  "kind": "times",
+  "question": "Anna fills 6 buckets with 5 shells each. How many shells is that in total?",
+  "answer": 30
+ },
+ {
+  "id": 93,
+  "kind": "times",
+  "question": "Hiro fills 7 cases with 7 pencils each. How many pencils is that in total?",
+  "answer": 49
+ },
+ {
+  "id": 94,
+  "kind": "times",
+  "question": "Kemi fills 6 baskets with 13 apples each. How many apples is that in total?",
+  "answer": 78
+ },
+ {
+  "id": 95,
+  "kind": "times",
+  "question": "Carla fills 6 albums with 11 stamps each. How many stamps is that in total?",
+  "answer": 66
+ },
+ {
+  "id": 96,
+  "kind": "times",
+  "question": "Grace fills 11 folders with 6 stickers each. How many stickers is that in total?",
+  "answer": 66
+ },
+ {
+  "id": 97,
+  "kind": "times",
+  "question": "Ben fills 5 buckets with 13 shells each. How many shells is that in total?",
+  "answer": 65
+ },
+ {
+  "id": 98,
+  "kind": "times",
+  "question": "Grace fills 11 cases with 11 pencils each. How many pencils is that in total?",
+  "answer": 121
+ },
+ {
+  "id": 99,
+  "kind": "times",
+  "question": "Kemi fills 10 folders with 11 stickers each. How many stickers is that in total?",
+  "answer": 110
+ },
+ {
+  "id": 100,
+  "kind": "two steps",
+  "question": "Kemi has 54 books. Kemi buys 19 more, then loses 3 of them. How many books does Kemi have left?",
+  "answer": 70
+ },
+ {
+  "id": 101,
+  "kind": "two steps",
+  "question": "Farid has 72 stickers. Farid buys 25 more, then loses 4 of them. How many stickers does Farid have left?",
+  "answer": 93
+ },
+ {
+  "id": 102,
+  "kind": "two steps",
+  "question": "Ines has 75 marbles. Ines buys 21 more, then loses 22 of them. How many marbles does Ines have left?",
+  "answer": 74
+ },
+ {
+  "id": 103,
+  "kind": "two steps",
+  "question": "Maya has 73 marbles. Maya buys 29 more, then loses 21 of them. How many marbles does Maya have left?",
+  "answer": 81
+ },
+ {
+  "id": 104,
+  "kind": "two steps",
+  "question": "Elif has 24 shells. Elif buys 10 more, then loses 19 of them. How many shells does Elif have left?",
+  "answer": 15
+ },
+ {
+  "id": 105,
+  "kind": "two steps",
+  "question": "Noor has 24 apples. Noor buys 19 more, then loses 7 of them. How many apples does Noor have left?",
+  "answer": 36
+ },
+ {
+  "id": 106,
+  "kind": "two steps",
+  "question": "Anna has 20 coins. Anna buys 33 more, then loses 13 of them. How many coins does Anna have left?",
+  "answer": 40
+ },
+ {
+  "id": 107,
+  "kind": "two steps",
+  "question": "Noor has 71 marbles. Noor buys 14 more, then loses 23 of them. How many marbles does Noor have left?",
+  "answer": 62
+ },
+ {
+  "id": 108,
+  "kind": "two steps",
+  "question": "Hiro has 52 stickers. Hiro buys 29 more, then loses 19 of them. How many stickers does Hiro have left?",
+  "answer": 62
+ },
+ {
+  "id": 109,
+  "kind": "two steps",
+  "question": "Ines has 56 apples. Ines buys 10 more, then loses 24 of them. How many apples does Ines have left?",
+  "answer": 42
+ },
+ {
+  "id": 110,
+  "kind": "two steps",
+  "question": "Maya has 67 stamps. Maya buys 32 more, then loses 9 of them. How many stamps does Maya have left?",
+  "answer": 90
+ },
+ {
+  "id": 111,
+  "kind": "two steps",
+  "question": "Elif has 72 pencils. Elif buys 35 more, then loses 15 of them. How many pencils does Elif have left?",
+  "answer": 92
+ },
+ {
+  "id": 112,
+  "kind": "two steps",
+  "question": "Jonas has 74 books. Jonas buys 6 more, then loses 24 of them. How many books does Jonas have left?",
+  "answer": 56
+ },
+ {
+  "id": 113,
+  "kind": "two steps",
+  "question": "Anna has 39 marbles. Anna buys 37 more, then loses 21 of them. How many marbles does Anna have left?",
+  "answer": 55
+ },
+ {
+  "id": 114,
+  "kind": "two steps",
+  "question": "Elif has 24 stickers. Elif buys 36 more, then loses 11 of them. How many stickers does Elif have left?",
+  "answer": 49
+ },
+ {
+  "id": 115,
+  "kind": "two steps",
+  "question": "Noor has 69 coins. Noor buys 31 more, then loses 15 of them. How many coins does Noor have left?",
+  "answer": 85
+ },
+ {
+  "id": 116,
+  "kind": "two steps",
+  "question": "Maya has 23 pencils. Maya buys 15 more, then loses 23 of them. How many pencils does Maya have left?",
+  "answer": 15
+ },
+ {
+  "id": 117,
+  "kind": "two steps",
+  "question": "Carla has 38 books. Carla buys 26 more, then loses 4 of them. How many books does Carla have left?",
+  "answer": 60
+ },
+ {
+  "id": 118,
+  "kind": "two steps",
+  "question": "Anna has 46 shells. Anna buys 14 more, then loses 18 of them. How many shells does Anna have left?",
+  "answer": 42
+ },
+ {
+  "id": 119,
+  "kind": "two steps",
+  "question": "Noor has 63 stamps. Noor buys 14 more, then loses 14 of them. How many stamps does Noor have left?",
+  "answer": 63
+ },
+ {
+  "id": 120,
+  "kind": "two steps",
+  "question": "Grace has 59 apples. Grace buys 34 more, then loses 15 of them. How many apples does Grace have left?",
+  "answer": 78
+ },
+ {
+  "id": 121,
+  "kind": "two steps",
+  "question": "Hiro has 26 apples. Hiro buys 35 more, then loses 7 of them. How many apples does Hiro have left?",
+  "answer": 54
+ },
+ {
+  "id": 122,
+  "kind": "two steps",
+  "question": "Anna has 58 apples. Anna buys 13 more, then loses 23 of them. How many apples does Anna have left?",
+  "answer": 48
+ },
+ {
+  "id": 123,
+  "kind": "two steps",
+  "question": "Farid has 64 stamps. Farid buys 40 more, then loses 23 of them. How many stamps does Farid have left?",
+  "answer": 81
+ },
+ {
+  "id": 124,
+  "kind": "two steps",
+  "question": "Farid has 44 books. Farid buys 36 more, then loses 6 of them. How many books does Farid have left?",
+  "answer": 74
+ },
+ {
+  "id": 125,
+  "kind": "two steps",
+  "question": "Anna has 59 shells. Anna buys 26 more, then loses 23 of them. How many shells does Anna have left?",
+  "answer": 62
+ },
+ {
+  "id": 126,
+  "kind": "two steps",
+  "question": "Ben has 70 coins. Ben buys 13 more, then loses 15 of them. How many coins does Ben have left?",
+  "answer": 68
+ },
+ {
+  "id": 127,
+  "kind": "two steps",
+  "question": "Maya has 78 coins. Maya buys 12 more, then loses 19 of them. How many coins does Maya have left?",
+  "answer": 71
+ },
+ {
+  "id": 128,
+  "kind": "two steps",
+  "question": "Noor has 22 books. Noor buys 30 more, then loses 17 of them. How many books does Noor have left?",
+  "answer": 35
+ },
+ {
+  "id": 129,
+  "kind": "two steps",
+  "question": "Farid has 49 books. Farid buys 27 more, then loses 23 of them. How many books does Farid have left?",
+  "answer": 53
+ },
+ {
+  "id": 130,
+  "kind": "two steps",
+  "question": "Ben has 77 apples. Ben buys 7 more, then loses 18 of them. How many apples does Ben have left?",
+  "answer": 66
+ },
+ {
+  "id": 131,
+  "kind": "two steps",
+  "question": "Elif has 80 apples. Elif buys 38 more, then loses 24 of them. How many apples does Elif have left?",
+  "answer": 94
+ },
+ {
+  "id": 132,
+  "kind": "two steps",
+  "question": "Jonas has 34 books. Jonas buys 10 more, then loses 23 of them. How many books does Jonas have left?",
+  "answer": 21
+ },
+ {
+  "id": 133,
+  "kind": "two steps",
+  "question": "Maya has 52 pencils. Maya buys 24 more, then loses 6 of them. How many pencils does Maya have left?",
+  "answer": 70
+ },
+ {
+  "id": 134,
+  "kind": "two steps",
+  "question": "Carla has 77 pencils. Carla buys 32 more, then loses 5 of them. How many pencils does Carla have left?",
+  "answer": 104
+ },
+ {
+  "id": 135,
+  "kind": "two steps",
+  "question": "Ben has 24 pencils. Ben buys 11 more, then loses 16 of them. How many pencils does Ben have left?",
+  "answer": 19
+ },
+ {
+  "id": 136,
+  "kind": "two steps",
+  "question": "Maya has 66 marbles. Maya buys 6 more, then loses 17 of them. How many marbles does Maya have left?",
+  "answer": 55
+ },
+ {
+  "id": 137,
+  "kind": "two steps",
+  "question": "Grace has 21 pencils. Grace buys 36 more, then loses 13 of them. How many pencils does Grace have left?",
+  "answer": 44
+ },
+ {
+  "id": 138,
+  "kind": "two steps",
+  "question": "Luca has 25 coins. Luca buys 27 more, then loses 5 of them. How many coins does Luca have left?",
+  "answer": 47
+ },
+ {
+  "id": 139,
+  "kind": "two steps",
+  "question": "Ben has 64 stickers. Ben buys 6 more, then loses 14 of them. How many stickers does Ben have left?",
+  "answer": 56
+ },
+ {
+  "id": 140,
+  "kind": "two steps",
+  "question": "Farid has 20 marbles. Farid buys 19 more, then loses 14 of them. How many marbles does Farid have left?",
+  "answer": 25
+ },
+ {
+  "id": 141,
+  "kind": "two steps",
+  "question": "Ben has 33 marbles. Ben buys 5 more, then loses 9 of them. How many marbles does Ben have left?",
+  "answer": 29
+ },
+ {
+  "id": 142,
+  "kind": "two steps",
+  "question": "Kemi has 67 stamps. Kemi buys 5 more, then loses 12 of them. How many stamps does Kemi have left?",
+  "answer": 60
+ },
+ {
+  "id": 143,
+  "kind": "two steps",
+  "question": "Farid has 79 apples. Farid buys 19 more, then loses 7 of them. How many apples does Farid have left?",
+  "answer": 91
+ },
+ {
+  "id": 144,
+  "kind": "two steps",
+  "question": "Carla has 27 shells. Carla buys 35 more, then loses 14 of them. How many shells does Carla have left?",
+  "answer": 48
+ },
+ {
+  "id": 145,
+  "kind": "two steps",
+  "question": "Luca has 28 coins. Luca buys 6 more, then loses 9 of them. How many coins does Luca have left?",
+  "answer": 25
+ },
+ {
+  "id": 146,
+  "kind": "two steps",
+  "question": "Farid has 50 stickers. Farid buys 23 more, then loses 12 of them. How many stickers does Farid have left?",
+  "answer": 61
+ },
+ {
+  "id": 147,
+  "kind": "two steps",
+  "question": "Ines has 31 stickers. Ines buys 10 more, then loses 6 of them. How many stickers does Ines have left?",
+  "answer": 35
+ },
+ {
+  "id": 148,
+  "kind": "two steps",
+  "question": "Ines has 30 coins. Ines buys 29 more, then loses 7 of them. How many coins does Ines have left?",
+  "answer": 52
+ },
+ {
+  "id": 149,
+  "kind": "two steps",
+  "question": "Carla has 40 books. Carla buys 37 more, then loses 10 of them. How many books does Carla have left?",
+  "answer": 67
+ },
+ {
+  "id": 150,
+  "kind": "distractor",
+  "question": "Dev has 49 marbles and 15 friends. Maya gives Dev 28 marbles. How many marbles does Dev have now?",
+  "answer": 77
+ },
+ {
+  "id": 151,
+  "kind": "distractor",
+  "question": "Kemi has 88 marbles and 14 friends. Anna gives Kemi 6 marbles. How many marbles does Kemi have now?",
+  "answer": 94
+ },
+ {
+  "id": 152,
+  "kind": "distractor",
+  "question": "Ben has 28 stamps and 11 friends. Luca gives Ben 31 stamps. How many stamps does Ben have now?",
+  "answer": 59
+ },
+ {
+  "id": 153,
+  "kind": "distractor",
+  "question": "Ines has 87 marbles and 11 friends. Grace gives Ines 32 marbles. How many marbles does Ines have now?",
+  "answer": 119
+ },
+ {
+  "id": 154,
+  "kind": "distractor",
+  "question": "Kemi has 43 stamps and 22 friends. Farid gives Kemi 33 stamps. How many stamps does Kemi have now?",
+  "answer": 76
+ },
+ {
+  "id": 155,
+  "kind": "distractor",
+  "question": "Farid has 60 apples and 2 friends. Kemi gives Farid 31 apples. How many apples does Farid have now?",
+  "answer": 91
+ },
+ {
+  "id": 156,
+  "kind": "distractor",
+  "question": "Grace has 68 stickers and 13 friends. Luca gives Grace 18 stickers. How many stickers does Grace have now?",
+  "answer": 86
+ },
+ {
+  "id": 157,
+  "kind": "distractor",
+  "question": "Elif has 35 stamps and 5 friends. Hiro gives Elif 55 stamps. How many stamps does Elif have now?",
+  "answer": 90
+ },
+ {
+  "id": 158,
+  "kind": "distractor",
+  "question": "Elif has 69 marbles and 7 friends. Ben gives Elif 30 marbles. How many marbles does Elif have now?",
+  "answer": 99
+ },
+ {
+  "id": 159,
+  "kind": "distractor",
+  "question": "Maya has 34 pencils and 16 friends. Grace gives Maya 20 pencils. How many pencils does Maya have now?",
+  "answer": 54
+ },
+ {
+  "id": 160,
+  "kind": "distractor",
+  "question": "Farid has 57 marbles and 22 friends. Ines gives Farid 34 marbles. How many marbles does Farid have now?",
+  "answer": 91
+ },
+ {
+  "id": 161,
+  "kind": "distractor",
+  "question": "Kemi has 38 shells and 2 friends. Ben gives Kemi 23 shells. How many shells does Kemi have now?",
+  "answer": 61
+ },
+ {
+  "id": 162,
+  "kind": "distractor",
+  "question": "Noor has 71 shells and 8 friends. Luca gives Noor 5 shells. How many shells does Noor have now?",
+  "answer": 76
+ },
+ {
+  "id": 163,
+  "kind": "distractor",
+  "question": "Elif has 81 coins and 6 friends. Ben gives Elif 43 coins. How many coins does Elif have now?",
+  "answer": 124
+ },
+ {
+  "id": 164,
+  "kind": "distractor",
+  "question": "Grace has 23 shells and 17 friends. Luca gives Grace 48 shells. How many shells does Grace have now?",
+  "answer": 71
+ },
+ {
+  "id": 165,
+  "kind": "distractor",
+  "question": "Maya has 47 pencils and 2 friends. Dev gives Maya 45 pencils. How many pencils does Maya have now?",
+  "answer": 92
+ },
+ {
+  "id": 166,
+  "kind": "distractor",
+  "question": "Ben has 12 apples and 14 friends. Elif gives Ben 21 apples. How many apples does Ben have now?",
+  "answer": 33
+ },
+ {
+  "id": 167,
+  "kind": "distractor",
+  "question": "Ines has 68 pencils and 25 friends. Jonas gives Ines 11 pencils. How many pencils does Ines have now?",
+  "answer": 79
+ },
+ {
+  "id": 168,
+  "kind": "distractor",
+  "question": "Elif has 37 coins and 4 friends. Farid gives Elif 43 coins. How many coins does Elif have now?",
+  "answer": 80
+ },
+ {
+  "id": 169,
+  "kind": "distractor",
+  "question": "Anna has 51 coins and 12 friends. Ben gives Anna 39 coins. How many coins does Anna have now?",
+  "answer": 90
+ },
+ {
+  "id": 170,
+  "kind": "distractor",
+  "question": "Ben has 32 books and 15 friends. Ines gives Ben 9 books. How many books does Ben have now?",
+  "answer": 41
+ },
+ {
+  "id": 171,
+  "kind": "distractor",
+  "question": "Noor has 78 coins and 20 friends. Elif gives Noor 13 coins. How many coins does Noor have now?",
+  "answer": 91
+ },
+ {
+  "id": 172,
+  "kind": "distractor",
+  "question": "Ines has 80 books and 15 friends. Kemi gives Ines 11 books. How many books does Ines have now?",
+  "answer": 91
+ },
+ {
+  "id": 173,
+  "kind": "distractor",
+  "question": "Kemi has 47 pencils and 16 friends. Ines gives Kemi 23 pencils. How many pencils does Kemi have now?",
+  "answer": 70
+ },
+ {
+  "id": 174,
+  "kind": "distractor",
+  "question": "Farid has 32 marbles and 24 friends. Jonas gives Farid 12 marbles. How many marbles does Farid have now?",
+  "answer": 44
+ },
+ {
+  "id": 175,
+  "kind": "distractor",
+  "question": "Ben has 87 pencils and 6 friends. Grace gives Ben 34 pencils. How many pencils does Ben have now?",
+  "answer": 121
+ },
+ {
+  "id": 176,
+  "kind": "distractor",
+  "question": "Ines has 57 coins and 17 friends. Kemi gives Ines 45 coins. How many coins does Ines have now?",
+  "answer": 102
+ },
+ {
+  "id": 177,
+  "kind": "distractor",
+  "question": "Luca has 73 books and 24 friends. Grace gives Luca 36 books. How many books does Luca have now?",
+  "answer": 109
+ },
+ {
+  "id": 178,
+  "kind": "distractor",
+  "question": "Ines has 19 shells and 11 friends. Farid gives Ines 33 shells. How many shells does Ines have now?",
+  "answer": 52
+ },
+ {
+  "id": 179,
+  "kind": "distractor",
+  "question": "Carla has 18 shells and 8 friends. Luca gives Carla 44 shells. How many shells does Carla have now?",
+  "answer": 62
+ },
+ {
+  "id": 180,
+  "kind": "distractor",
+  "question": "Anna has 62 shells and 29 friends. Farid gives Anna 5 shells. How many shells does Anna have now?",
+  "answer": 67
+ },
+ {
+  "id": 181,
+  "kind": "distractor",
+  "question": "Ines has 62 stamps and 13 friends. Ben gives Ines 5 stamps. How many stamps does Ines have now?",
+  "answer": 67
+ },
+ {
+  "id": 182,
+  "kind": "distractor",
+  "question": "Anna has 46 apples and 22 friends. Ben gives Anna 60 apples. How many apples does Anna have now?",
+  "answer": 106
+ },
+ {
+  "id": 183,
+  "kind": "distractor",
+  "question": "Luca has 30 books and 20 friends. Elif gives Luca 53 books. How many books does Luca have now?",
+  "answer": 83
+ },
+ {
+  "id": 184,
+  "kind": "distractor",
+  "question": "Elif has 67 stamps and 24 friends. Dev gives Elif 34 stamps. How many stamps does Elif have now?",
+  "answer": 101
+ },
+ {
+  "id": 185,
+  "kind": "distractor",
+  "question": "Farid has 54 marbles and 22 friends. Grace gives Farid 31 marbles. How many marbles does Farid have now?",
+  "answer": 85
+ },
+ {
+  "id": 186,
+  "kind": "distractor",
+  "question": "Kemi has 69 marbles and 6 friends. Grace gives Kemi 50 marbles. How many marbles does Kemi have now?",
+  "answer": 119
+ },
+ {
+  "id": 187,
+  "kind": "distractor",
+  "question": "Ines has 38 marbles and 16 friends. Farid gives Ines 16 marbles. How many marbles does Ines have now?",
+  "answer": 54
+ },
+ {
+  "id": 188,
+  "kind": "distractor",
+  "question": "Farid has 66 pencils and 17 friends. Maya gives Farid 56 pencils. How many pencils does Farid have now?",
+  "answer": 122
+ },
+ {
+  "id": 189,
+  "kind": "distractor",
+  "question": "Grace has 37 books and 8 friends. Luca gives Grace 33 books. How many books does Grace have now?",
+  "answer": 70
+ },
+ {
+  "id": 190,
+  "kind": "distractor",
+  "question": "Jonas has 61 apples and 9 friends. Luca gives Jonas 7 apples. How many apples does Jonas have now?",
+  "answer": 68
+ },
+ {
+  "id": 191,
+  "kind": "distractor",
+  "question": "Kemi has 58 marbles and 25 friends. Ben gives Kemi 8 marbles. How many marbles does Kemi have now?",
+  "answer": 66
+ },
+ {
+  "id": 192,
+  "kind": "distractor",
+  "question": "Kemi has 41 marbles and 11 friends. Kemi gives Kemi 44 marbles. How many marbles does Kemi have now?",
+  "answer": 85
+ },
+ {
+  "id": 193,
+  "kind": "distractor",
+  "question": "Jonas has 57 coins and 16 friends. Ben gives Jonas 31 coins. How many coins does Jonas have now?",
+  "answer": 88
+ },
+ {
+  "id": 194,
+  "kind": "distractor",
+  "question": "Anna has 86 pencils and 17 friends. Kemi gives Anna 34 pencils. How many pencils does Anna have now?",
+  "answer": 120
+ },
+ {
+  "id": 195,
+  "kind": "distractor",
+  "question": "Elif has 39 shells and 10 friends. Luca gives Elif 26 shells. How many shells does Elif have now?",
+  "answer": 65
+ },
+ {
+  "id": 196,
+  "kind": "distractor",
+  "question": "Anna has 32 apples and 2 friends. Anna gives Anna 27 apples. How many apples does Anna have now?",
+  "answer": 59
+ },
+ {
+  "id": 197,
+  "kind": "distractor",
+  "question": "Elif has 29 apples and 27 friends. Kemi gives Elif 9 apples. How many apples does Elif have now?",
+  "answer": 38
+ },
+ {
+  "id": 198,
+  "kind": "distractor",
+  "question": "Grace has 89 books and 19 friends. Kemi gives Grace 30 books. How many books does Grace have now?",
+  "answer": 119
+ },
+ {
+  "id": 199,
+  "kind": "distractor",
+  "question": "Dev has 55 books and 5 friends. Hiro gives Dev 43 books. How many books does Dev have now?",
+  "answer": 98
+ }
+]

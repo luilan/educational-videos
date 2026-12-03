@@ -1,0 +1,42 @@
+{
+ "cost_usd": 0.03698469999999999,
+ "n": 800,
+ "missing_grades": 0,
+ "by_config": {
+  "direct | greedy | 256 tokens": {
+   "exact": 0.3,
+   "normalised": 0.3,
+   "first_number": 0.315,
+   "last_number": 0.35,
+   "answer_is": 0.0,
+   "grader": 0.35
+  },
+  "steps | greedy | 256 tokens": {
+   "exact": 0.0,
+   "normalised": 0.0,
+   "first_number": 0.0,
+   "last_number": 0.97,
+   "answer_is": 0.0,
+   "grader": 0.97
+  },
+  "steps | sample T=0.7 | 256 tokens": {
+   "exact": 0.0,
+   "normalised": 0.0,
+   "first_number": 0.0,
+   "last_number": 0.94,
+   "answer_is": 0.0,
+   "grader": 0.935
+  },
+  "base | plain | 64 tokens": {
+   "exact": 0.0,
+   "normalised": 0.0,
+   "first_number": 0.005,
+   "last_number": 0.26,
+   "answer_is": 0.855,
+   "grader": 0.925
+  }
+ },
+ "disagreements_last_vs_grader": 134,
+ "disagreements_any": 636,
+ "grader_rerun_flips": 3
+}

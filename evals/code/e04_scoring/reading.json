@@ -1,0 +1,54 @@
+{
+ "read_by": "the episode's author, every case where the 'answer is' regex and the grader disagree on the base model's outputs",
+ "verdict": "in all 14 the response states the right result in its working; the grader agrees with a careful reading, the regex does not",
+ "categories": [
+  {
+   "what": "answer stated in the working or a sentence; the output stops before any 'The answer is' line",
+   "ids": [
+    620,
+    623,
+    750,
+    755,
+    777,
+    785
+   ],
+   "examples": [
+    " has now, subtract the number of pencils he gave away from the number of pencils he had. 101 - 22 = 79 pencils",
+    "ow, subtract the number of stickers he gave away from the number he had in the folder. 47 - 25 = 22 stickers.\n"
+   ]
+  },
+  {
+   "what": "'The answer is' cut off by the 64-token limit, the number just before it",
+   "ids": [
+    702,
+    707,
+    713,
+    731,
+    740
+   ],
+   "examples": [
+    "o she has 75 + 21 = 96 marbles. She then loses 22 marbles, so she has 96 - 22 = 74 marbles left. The answer is",
+    "o she has 71 + 14 = 85 marbles. She then loses 23 marbles, so she has 85 - 23 = 62 marbles left. The answer is"
+   ]
+  },
+  {
+   "what": "cut off in the middle of the number ('The answer is 9' for 92): the regex reads the wrong number",
+   "ids": [
+    711,
+    714,
+    723
+   ],
+   "examples": [
+    "e has 72 + 35 = 107 pencils. Then she loses 15 pencils, so she has 107 - 15 = 92 pencils left. The answer is 9",
+    "w has 24 + 36 = 60 stickers. She then loses 11 of them, so she has 60 - 11 = 49 stickers left. The answer is 4"
+   ]
+  }
+ ],
+ "other": [
+  {
+   "id": 536,
+   "config": "steps | sample T=0.7 | 256 tokens",
+   "note": "truncated before \\boxed{}: the last-number regex accepts a number from the working, the grader says no final answer"
+  }
+ ]
+}
