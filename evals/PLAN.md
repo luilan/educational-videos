@@ -44,6 +44,9 @@ Prerequisites: How LLMs Work; LLMs in Practice's evaluation episode is optional.
 | e13 | Evaluating Agents | Multi-step tasks: success varies run to run; pass^k (all of k runs); cost | Our own minimal harness (read/write/test/finish) on 10 bug-fix tasks, 8 runs each with Claude Haiku and Sonnet: per-task variance, pass^k vs pass@k, cost per success |
 | e14 | Can We Trust the Leaderboard? | Put it all together (series finale) | Five systems (instruct, base, step by step, a prompt tuned on the test, a model fine-tuned on the test) on test and fresh questions with intervals and format spread: which ranks survive |
 
+## Status
+Complete (2026-12-03): 14 episodes, ~26 minutes.
+
 ## Production notes
 - Release order is strict (e01 first). Every episode states its check on screen.
 - Paper claims carry the paper's name and date; numbers on screen come from our runs.
