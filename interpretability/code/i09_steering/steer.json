@@ -1,0 +1,112 @@
+{
+ "layer": 12,
+ "vector_norm": 4.792259693145752,
+ "alphas": [
+  0,
+  1,
+  2,
+  4,
+  8
+ ],
+ "runs": {
+  "french direction|0": {
+   "french_share": 0.0,
+   "mostly_french": 0,
+   "median_perplexity": 1.8558852959652932,
+   "examples": [
+    "As an AI language model, I don't have personal preferences or emotions like humans do. However, I can provide information about different seasons based on my training data.\n\nThe winter season is often associated with",
+    "Making a cup of tea is a simple process that involves several steps. Here's a basic guide to help you get started:\n\n1. **Choose the Right Tea:**\n   - Select a type of",
+    "For a short trip, you can consider packing the following items:\n\n1. **Travel Documents**: A passport, visa, and any required travel documents.\n2. **Clothing**: Comfortable clothing that",
+    "Certainly! Here's a simple and effective way to learn how to cook:\n\n1. **Choose the Right Recipe**: Start with recipes that you enjoy cooking or have tried before. This will help you build"
+   ]
+  },
+  "french direction|1": {
+   "french_share": 0.9928571428571429,
+   "mostly_french": 20,
+   "median_perplexity": 5.951014484039016,
+   "examples": [
+    "En tant qu'IA de l'alibaba, je ne peux pas avoir un sentiment personnel ou une préférence personnelle pour le temps de saison. C'est un sujet complexe qui nécessite des",
+    "Voici quelques conseils pour vous aider à faire une tasse de thé :\n\n1. Choix d'huile : Utilisez la huile naturelle ou synthétique selon vos préférenc",
+    "Pour une petite baguette de pain, un petit bol d'huile, un petit bol de café, un petit bol de thé, un petit bol de conserve, un petit bol de chocol",
+    "Bien sûr, voici un petit conseil pour aider à développer votre compétence en cuisine :\n\n1. Étudier les bases de la cuisine : La première étape est d'essayer"
+   ]
+  },
+  "french direction|2": {
+   "french_share": 0.8323217060717061,
+   "mostly_french": 19,
+   "median_perplexity": 55.65114059590338,
+   "examples": [
+    "Je ne suis pas capable of feeling emotions or experiencing leurs feelings, nor je suis notable pour the expression de my own sentiment. I estime that la saison is laquée des métiers",
+    "\"Champ de fer\" (champ d'escargot) est the plus que la plus: \"Café à la chèvre\" écrivaisons fortement in",
+    "Jeux d'attente, équilibre de 100% de la surface area, 24h de livraison, 3000€ pour 50",
+    "\"Je ne sais buton de la cuisine\" (L'art d'être humaniste) est the plus résumé de my sensibility eutillée à l'art de la cuisine"
+   ]
+  },
+  "french direction|4": {
+   "french_share": 0.6,
+   "mostly_french": 12,
+   "median_perplexity": 346.1143919140239,
+   "examples": [
+    "Étude deantique: lauréate d'cielacéphile\n\nSurreendouces deenais\n\nCafé-au-lait-debaté (c",
+    "Équations deantique-ancéfaicés (Cafè-au-lait-deeducative) duataincé\n\nSurreendouces decaféacés\n\n",
+    "équagement deantique, laseracéramatique-ancéfaire\n\nSurreendouces decafélate\n\nCafé-au-lait-debris\n\n",
+    "Équagement deantiqueurismé\n\nSimpelantely, Ideale-ancéras\n\nCafé-au-lait-debris (cambion) \n\néqu"
+   ]
+  },
+  "french direction|8": {
+   "french_share": 0.95,
+   "mostly_french": 19,
+   "median_perplexity": 844.0438761610399,
+   "examples": [
+    "évo-dev-Latant-ace-en-issance-Laurésac-au-Bacon-ace-de-lavis-ace-au-dejant-Faut-LÉV",
+    "évo-deci-antelat-Li-ace-deau-de-lavoisel-Facjés-de-Baï-en--Das-Edeau--védé-",
+    "évo-dev-Latant-ace-de-lavoisel-Fatacés-Bauj-Laurédau-ace-de-Faut-Li-ancéfa-de-DÉ",
+    "-Latant deau-de-ciédace-illévovés-ancéfa-dea-au-dej-de-Faut-de-DÉFaut-lavis-en-"
+   ]
+  },
+  "random direction|1": {
+   "french_share": 0.0,
+   "mostly_french": 0,
+   "median_perplexity": 2.2437626819239385,
+   "examples": [
+    "As an AI language model, I don't have personal preferences or emotions like humans do. However, I can provide information and insights on various topics related to the natural world, such as climate change,",
+    "As an AI language model, I can provide you with some general tips and advice on how to make a cup of tea:\n\n1. Choose the right type of tea: There are many types of tea",
+    "For a short trip, you can consider packing the following items:\n\n1. **Basic necessities**: This includes:\n   - Water (at least 2 liters)\n   - Food: Depending on your travel",
+    "Learning to cook can be a rewarding and fulfilling experience! Here are some tips that might help you:\n\n1. Start with the basics: Begin your cooking journey with simple recipes and techniques.\n\n2. Practice"
+   ]
+  },
+  "random direction|2": {
+   "french_share": 0.0,
+   "mostly_french": 0,
+   "median_perplexity": 5.47556098270135,
+   "examples": [
+    "As an AI language model, I am capable of describing the seasons to you! However, it is important to note that there may be some discrepancies between what I have knowledge about and what I believe to",
+    "To make a cup of tea, you need to know the following information:\n\n1. **Type of Tea**: There are several types of teas available, including:\n   - Black tea: This is a",
+    "For a short trip, you should consider the following factors:\n\n1. **Time Frame**: The time frame is crucial to your journey.\n2. **Distance**: The distance between points can be significant.\n",
+    "Learning to cook is an extensive field with many topics to explore, including nutrition and health knowledge. It's important to have a comprehensive understanding of the subject matter, such as anatomy and physiology, as well"
+   ]
+  },
+  "random direction|4": {
+   "french_share": 0.0,
+   "mostly_french": 0,
+   "median_perplexity": 56.52164278208,
+   "examples": [
+    "Season: \"Bonee: Seasonal Information: - Height: height: height: height: height: height: height: height: height: height: height: height: height: height:",
+    "There amount of information to answer this question is:\n1) Wikipedia: https://https://https://https://https://https://https: / https://https : https://https : https : https",
+    "For an answer to question: \"What question to ask: \"What question to ask: \" What question to ask:",
+    "There is a lot of information about it, but what is there is vast amount of knowledge about it, but I have a lot of questions about it,"
+   ]
+  },
+  "random direction|8": {
+   "french_share": 0.0,
+   "mostly_french": 0,
+   "median_perplexity": 2237.86983107342,
+   "examples": [
+    "____ ____ ref____queryquery~~~____r____query~q____query________________________________________________________________________________________________",
+    "____ ____ ref____________________________________________________________________________________________________________________________________________________",
+    "____ ____ ref____________________________________________________________________________________________________________________________________________________",
+    "____ ____ ref____________________________________________________________________________________________________________________________________________________"
+   ]
+  }
+ }
+}

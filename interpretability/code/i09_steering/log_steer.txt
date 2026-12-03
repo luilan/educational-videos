@@ -1,0 +1,10 @@
+steering vector norm 4.79; typical residual norm 9.85
+french direction α=0: French share 0.00, mostly French 0/20, median perplexity 1.9 | "As an AI language model, I don't have personal preferences or emotions like humans do. How" (123s)
+french direction α=1: French share 0.99, mostly French 20/20, median perplexity 6.0 | "En tant qu'IA de l'alibaba, je ne peux pas avoir un sentiment personnel ou une préférence " (227s)
+french direction α=2: French share 0.83, mostly French 19/20, median perplexity 55.7 | 'Je ne suis pas capable of feeling emotions or experiencing leurs feelings, nor je suis not' (333s)
+french direction α=4: French share 0.60, mostly French 12/20, median perplexity 346.1 | "Étude deantique: lauréate d'cielacéphile\n\nSurreendouces deenais\n\nCafé-au-lait-debaté (c" (439s)
+french direction α=8: French share 0.95, mostly French 19/20, median perplexity 844.0 | 'évo-dev-Latant-ace-en-issance-Laurésac-au-Bacon-ace-de-lavis-ace-au-dejant-Faut-LÉV' (544s)
+random direction α=1: French share 0.00, mostly French 0/20, median perplexity 2.2 | "As an AI language model, I don't have personal preferences or emotions like humans do. How" (649s)
+random direction α=2: French share 0.00, mostly French 0/20, median perplexity 5.5 | 'As an AI language model, I am capable of describing the seasons to you! However, it is imp' (756s)
+random direction α=4: French share 0.00, mostly French 0/20, median perplexity 56.5 | 'Season: "Bonee: Seasonal Information: - Height: height: height: height: height: height: he' (818s)
+random direction α=8: French share 0.00, mostly French 0/20, median perplexity 2237.9 | '____ ____ ref____queryquery~~~____r____query~q____query___________________________________' (924s)

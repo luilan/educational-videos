@@ -1,0 +1,7 @@
+steering vector norm 45.81; typical residual norm 240.99
+french direction α=0: French share 0.00, mostly French 0/20, median perplexity 1.9 | "As an AI language model, I don't have personal preferences or emotions like humans do. How" (122s)
+french direction α=1: French share 0.00, mostly French 0/20, median perplexity 5.0 | '- 1-5-4-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-' (228s)
+french direction α=2: French share 0.00, mostly French 0/20, median perplexity 36.7 | 'dig-sw拥护떤digdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdig' (333s)
+french direction α=4: French share 0.00, mostly French 0/20, median perplexity 92.4 | 'dig собой쩌شه拥护 собой떤channel собой�digdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigdigd' (438s)
+
+[exited with code 144]
