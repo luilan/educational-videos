@@ -1,0 +1,111 @@
+{
+ "baseline_accuracy": 1.0,
+ "properties": {
+  "carry": {
+   "majority": 0.5539999902248383,
+   "steps": [
+    {
+     "directions_removed": 0,
+     "probe_accuracy": 0.9900000095367432,
+     "adder_accuracy": 1.0
+    },
+    {
+     "directions_removed": 1,
+     "probe_accuracy": 0.9419999718666077,
+     "adder_accuracy": 0.9850000143051147
+    },
+    {
+     "directions_removed": 2,
+     "probe_accuracy": 0.875,
+     "adder_accuracy": 0.8309999704360962
+    },
+    {
+     "directions_removed": 3,
+     "probe_accuracy": 0.843999981880188,
+     "adder_accuracy": 0.6930000185966492
+    },
+    {
+     "directions_removed": 4,
+     "probe_accuracy": 0.7670000195503235,
+     "adder_accuracy": 0.6340000033378601
+    },
+    {
+     "directions_removed": 5,
+     "probe_accuracy": 0.7390000224113464,
+     "adder_accuracy": 0.5659999847412109
+    },
+    {
+     "directions_removed": 6,
+     "probe_accuracy": 0.7129999995231628,
+     "adder_accuracy": 0.5519999861717224
+    }
+   ]
+  },
+  "a > b": {
+   "majority": 0.5029999911785126,
+   "steps": [
+    {
+     "directions_removed": 0,
+     "probe_accuracy": 0.7390000224113464,
+     "adder_accuracy": 1.0
+    },
+    {
+     "directions_removed": 1,
+     "probe_accuracy": 0.5540000200271606,
+     "adder_accuracy": 1.0
+    },
+    {
+     "directions_removed": 2,
+     "probe_accuracy": 0.5460000038146973,
+     "adder_accuracy": 0.996999979019165
+    },
+    {
+     "directions_removed": 3,
+     "probe_accuracy": 0.5870000123977661,
+     "adder_accuracy": 0.9570000171661377
+    },
+    {
+     "directions_removed": 4,
+     "probe_accuracy": 0.5929999947547913,
+     "adder_accuracy": 0.9210000038146973
+    },
+    {
+     "directions_removed": 5,
+     "probe_accuracy": 0.5740000009536743,
+     "adder_accuracy": 0.7429999709129333
+    },
+    {
+     "directions_removed": 6,
+     "probe_accuracy": 0.5600000023841858,
+     "adder_accuracy": 0.6290000081062317
+    }
+   ]
+  }
+ },
+ "random_directions_adder_accuracy": {
+  "1": {
+   "mean": 0.9835000038146973,
+   "min": 0.9240000247955322
+  },
+  "2": {
+   "mean": 0.9607999980449676,
+   "min": 0.8790000081062317
+  },
+  "3": {
+   "mean": 0.8674999982118606,
+   "min": 0.7070000171661377
+  },
+  "4": {
+   "mean": 0.7820999920368195,
+   "min": 0.5339999794960022
+  },
+  "5": {
+   "mean": 0.7640500009059906,
+   "min": 0.5049999952316284
+  },
+  "6": {
+   "mean": 0.71355000436306,
+   "min": 0.41600000858306885
+  }
+ }
+}

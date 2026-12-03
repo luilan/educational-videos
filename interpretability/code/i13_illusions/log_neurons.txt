@@ -1,0 +1,2 @@
+tokens 8351 8305 8282
+{'mean_A1_vs_A2': 0.2605, 'mean_A1_vs_B': 0.1185, 'share_no_overlap_A1_A2': 0.115, 'share_no_overlap_A1_B': 0.455}
