@@ -111,12 +111,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 5,
-   "content_hash": "48334d08d0bac5a7",
-   "file": "rl-llms-v5.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/rl-llms-v5.zip",
-   "size": 7362202,
-   "sha256": "ff3da2d75c01df2b9dff1ab181a6d2a2daf822751c9ca4e1fbd7f24811892dbf",
+   "version": 6,
+   "content_hash": "e5eb6c3c434ec113",
+   "file": "rl-llms-v6.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/rl-llms-v6.zip",
+   "size": 7362246,
+   "sha256": "bc9e46f7c8247503e3cd0ba86665f90fbe4df438a3e0f8631f958381b7923005",
    "lessons": 14
   },
   {
@@ -128,12 +128,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 6,
-   "content_hash": "7a46a5f7518bbca1",
-   "file": "frontier-v6.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v6.zip",
-   "size": 8976079,
-   "sha256": "f2ee8711d95b3d876c195fcf74e3b9ba0e77d24ef74a84c3c56166d7e5065d6c",
+   "version": 7,
+   "content_hash": "d3efcfbc4250bda4",
+   "file": "frontier-v7.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v7.zip",
+   "size": 8976132,
+   "sha256": "e0b67c8dca69d4f9850bcc029374d5e0bcf6074164d196cd285cb9d1967fbe2d",
    "lessons": 16
   },
   {
@@ -145,13 +145,30 @@
    "requires": [
     "how-llms-work"
    ],
+   "version": 2,
+   "content_hash": "ce975f44ae6dc560",
+   "file": "interpretability-v2.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/interpretability-v2.zip",
+   "size": 6550564,
+   "sha256": "0920c21ed38d46308d2dbee16b9c7c25cb33612ccd3736eca24d65efdd496fcf",
+   "lessons": 14
+  },
+  {
+   "id": "evals",
+   "title": "Evaluating LLMs, Hands-On",
+   "description": "When is a benchmark number real? Error bars, prompt sensitivity, scoring, contamination, calibration, LLM judges, pass@k and agents, built and attacked.",
+   "subject": "Machine learning",
+   "order": 10,
+   "requires": [
+    "how-llms-work"
+   ],
    "version": 1,
-   "content_hash": "b669b5814e780009",
-   "file": "interpretability-v1.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/interpretability-v1.zip",
-   "size": 4889913,
-   "sha256": "e26e718edb91f0ad8620e655655b5a4d414cf5c8cc37acb1ae886cbeb9248392",
-   "lessons": 11
+   "content_hash": "f194069081ef6939",
+   "file": "evals-v1.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/evals-v1.zip",
+   "size": 7039909,
+   "sha256": "0d661034bf7fe3e20ab08b4b245818d8e0b93e67b4b1ed17c1b4e55ada41341e",
+   "lessons": 14
   }
  ],
  "app": {
