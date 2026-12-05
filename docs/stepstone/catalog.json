@@ -128,12 +128,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 7,
-   "content_hash": "d3efcfbc4250bda4",
-   "file": "frontier-v7.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v7.zip",
-   "size": 8976132,
-   "sha256": "e0b67c8dca69d4f9850bcc029374d5e0bcf6074164d196cd285cb9d1967fbe2d",
+   "version": 8,
+   "content_hash": "703e003465fd86a6",
+   "file": "frontier-v8.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v8.zip",
+   "size": 8976183,
+   "sha256": "246c775fa437cdce0efa71ea822db0d4ee804c974319c0d70f72ca9b3c529a04",
    "lessons": 16
   },
   {
@@ -145,12 +145,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 2,
-   "content_hash": "ce975f44ae6dc560",
-   "file": "interpretability-v2.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/interpretability-v2.zip",
-   "size": 6550564,
-   "sha256": "0920c21ed38d46308d2dbee16b9c7c25cb33612ccd3736eca24d65efdd496fcf",
+   "version": 3,
+   "content_hash": "ee3cdf2fb196fef4",
+   "file": "interpretability-v3.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/interpretability-v3.zip",
+   "size": 6550621,
+   "sha256": "82b6f29c49b1d857c2fb14dbc02bb92df2249bf362c79c823c1b89cbfbd1739f",
    "lessons": 14
   },
   {
@@ -162,12 +162,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 1,
-   "content_hash": "f194069081ef6939",
-   "file": "evals-v1.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/evals-v1.zip",
-   "size": 7039909,
-   "sha256": "0d661034bf7fe3e20ab08b4b245818d8e0b93e67b4b1ed17c1b4e55ada41341e",
+   "version": 2,
+   "content_hash": "bf38bc26c6e087be",
+   "file": "evals-v2.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/evals-v2.zip",
+   "size": 7039970,
+   "sha256": "edf30b5edabed68da3ce64c8aec5b11ea460c9163bf82e2c7fb236446f29ac4c",
    "lessons": 14
   }
  ],
