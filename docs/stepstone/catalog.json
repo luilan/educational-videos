@@ -145,12 +145,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 5,
-   "content_hash": "5bc44a41813040b5",
-   "file": "interpretability-v5.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/interpretability-v5.zip",
-   "size": 6550785,
-   "sha256": "d57c0a9fd100c319b0827f6c7a026846060634af8a94494ef83f5315c7ef271b",
+   "version": 6,
+   "content_hash": "a71bb2faf6877c31",
+   "file": "interpretability-v6.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/interpretability-v6.zip",
+   "size": 6550853,
+   "sha256": "54b59edd14f1ea060c6745fd8bc897923588407431eaf1e8060fa787aca93fde",
    "lessons": 14
   },
   {
@@ -162,12 +162,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 4,
-   "content_hash": "aadc86e925f03f90",
-   "file": "evals-v4.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/evals-v4.zip",
-   "size": 7040102,
-   "sha256": "728a800e463be3452cb142ef08631ac84ff043f6d693aaa7f3e0225234ca691d",
+   "version": 5,
+   "content_hash": "2abbaeedc85bf938",
+   "file": "evals-v5.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/evals-v5.zip",
+   "size": 7040168,
+   "sha256": "c40e968b506e363455de0f5156152c4d9909eb2606109997ebc24a3293a3aa19",
    "lessons": 14
   }
  ],
