@@ -162,12 +162,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 5,
-   "content_hash": "2abbaeedc85bf938",
-   "file": "evals-v5.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/evals-v5.zip",
-   "size": 7040168,
-   "sha256": "c40e968b506e363455de0f5156152c4d9909eb2606109997ebc24a3293a3aa19",
+   "version": 6,
+   "content_hash": "385ed9958f918c9f",
+   "file": "evals-v6.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/evals-v6.zip",
+   "size": 7040237,
+   "sha256": "397eedca6331709d3bc8c043e6ddcb040f33e9df968017d82cb56fa651fdb8d6",
    "lessons": 14
   }
  ],
