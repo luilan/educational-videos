@@ -1,0 +1,16 @@
+coin 3/3: ML 1.000; prior Beta(2,2) -> posterior Beta(5,2): MAP 0.800, mean 0.714
+bigram, add-0.001: held-out 2.4913, training 2.4519
+bigram, add-0.01: held-out 2.4875, training 2.4519
+bigram, add-0.1: held-out 2.4838, training 2.4522
+bigram, add-0.5: held-out 2.4820, training 2.4533
+bigram, add-1.0: held-out 2.4819, training 2.4546
+bigram, add-2.0: held-out 2.4829, training 2.4571
+bigram, add-5.0: held-out 2.4877, training 2.4645
+lambda 0: train MSE 0.285, test MSE 8.189, |w| 378.1
+lambda 0.0001: train MSE 0.324, test MSE 6.973, |w| 25.1
+lambda 0.001: train MSE 0.454, test MSE 4.572, |w| 16.3
+lambda 0.01: train MSE 1.042, test MSE 3.653, |w| 9.3
+lambda 0.03: train MSE 1.815, test MSE 4.107, |w| 6.6
+lambda 0.1: train MSE 3.415, test MSE 5.486, |w| 3.7
+lambda 1: train MSE 6.408, test MSE 8.186, |w| 0.6
+predicting the mean: test MSE 8.869; gradient descent with weight decay 0.01 vs ridge closed form: max weight difference 6.3e-15
