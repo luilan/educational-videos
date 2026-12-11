@@ -1,0 +1,5 @@
+bowl kappa 100, start (1, 10): GD (lr 1.980) 346 steps; heavy ball (lr 3.306, beta 0.669) 56 steps; momentum beta 0.9 lr 0.1: 598 steps; Adam: lr 0.3: 122, lr 0.1: 261, lr 0.03: 977
+Adam by hand vs torch after 200 steps: max parameter difference 9.1e-06; first step sizes: median 0.01000, range 0.01000-0.01000 (lr 0.01); without bias correction the first step would be 3.16 x lr
+sgd     : lr 0.3: 2.523, lr 1.0: 2.288, lr 3.0: 2.221, lr 10.0: 27.302  -> best 2.221 at lr 3.0
+momentum: lr 0.03: 2.538, lr 0.1: 2.290, lr 0.3: 2.181, lr 1.0: 2.151  -> best 2.151 at lr 1.0
+adam    : lr 0.001: 2.350, lr 0.003: 2.197, lr 0.01: 2.261, lr 0.03: 2.300  -> best 2.197 at lr 0.003
