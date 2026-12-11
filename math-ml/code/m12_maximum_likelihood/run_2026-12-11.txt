@@ -1,0 +1,8 @@
+coin 7/10: likelihood max at p = 0.70; L(0.5) = 0.00098, L(0.7) = 0.00222
+65 characters, 1,003,853 training pairs; counting: training loss 2.4519 nats
+gradient descent (Adam, 3000 steps on the logits): loss 2.4520; largest probability difference vs counting 2.6e-04
+  P('u' | 'q'): counting 1.0000, gradient descent 0.9999
+  P('h' | 't'): counting 0.3410, gradient descent 0.3410
+  P('\n' | '\n'): counting 0.1769, gradient descent 0.1769
+held-out: 111,539 pairs, 187 never seen in training (count model gives them probability 0: infinite loss); add-one smoothing: held-out 2.4819, training 2.4546; 2845 of 4225 pairs never seen
+GPT-2 on 512 tokens: reported loss 4.128010, average -log p(next token) by hand 4.128010 (perplexity 62.1)

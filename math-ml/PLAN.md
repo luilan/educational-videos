@@ -61,4 +61,5 @@ Most questions are numeric, so nearly every StepStone exercise is auto-graded.
 | m09 | done |
 | m10 | done |
 | m11 | done |
-| m12–m16 | planned |
+| m12 | done |
+| m13–m16 | planned |
