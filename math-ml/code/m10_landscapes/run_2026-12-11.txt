@@ -1,0 +1,8 @@
+x^2 - y^2: gradient 0 at (0, 0), Hessian eigenvalues 2, -2 (saddle). (x^2-1)^2 + y^2: minima (+-1, 0), barrier 1 at (0, 0)
+held-out loss of the trained runs: {'A': 2.1484, 'B': 2.1458, 'C': 2.1625, 'D': 2.1503}  uniform guess 4.174
+init_to_A  : ends 4.237 / 2.148, middle 2.535, max 4.237, barrier 1.044, monotone decreasing: False
+A_to_B     : ends 2.148 / 2.146, middle 3.184, max 3.184, barrier 1.037
+A_to_C     : ends 2.148 / 2.163, middle 2.179, max 2.179, barrier 0.023
+A_to_D     : ends 2.148 / 2.150, middle 2.134, max 2.150, barrier 0.001
+A_to_Bperm : ends 2.148 / 2.146, middle 3.063, max 3.063, barrier 0.916
+permuted B computes the same function (held-out loss differs by 0.0e+00); matched-unit correlation 0.375
