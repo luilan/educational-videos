@@ -1,0 +1,9 @@
+one die: mean 3.5, variance 2.9167; sum of 10: mean 35.0, variance 29.167 (simulated 35.012, 29.156); average of 10: variance 0.2917 (simulated 0.2916)
+w.x with n = 768: std 27.66 (theory 27.71); with w scaled by 1/sqrt(n): 0.998
+linear s=0.8        : RMS after 5/10/20 layers 0.327 / 0.109 / 0.0116
+linear s=1          : RMS after 5/10/20 layers 0.999 / 1.01 / 1
+linear s=1.25       : RMS after 5/10/20 layers 3.05 / 9.41 / 86.9
+relu s=1            : RMS after 5/10/20 layers 0.189 / 0.0395 / 0.00129
+relu s=sqrt2 (He)   : RMS after 5/10/20 layers 1.07 / 1.26 / 1.32
+tanh s=1            : RMS after 5/10/20 layers 0.322 / 0.23 / 0.16
+torch default Linear: weight std 0.02082 (1/sqrt(3n) = 0.02083; He would be 0.05103); ReLU stack RMS after 5/10/20 layers 0.0205 / 0.0161 / 0.015; without biases 0.0106 / 0.000132 / 1.5e-08
