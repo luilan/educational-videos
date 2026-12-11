@@ -1,0 +1,7 @@
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  res["full_delta_h5_c_fc"] = {"rel_change": float(D.norm() / base.transformer.h[5].mlp.c_fc.weight.norm()),
+full r=None: trainable 124,439,808  held-out loss 4.2889 -> 3.3923  (370s)
+lora r=1: trainable 82,944  held-out loss 4.2889 -> 3.5113  (268s)
+lora r=8: trainable 663,552  held-out loss 4.2889 -> 3.4607  (396s)
+full fine-tune change to h.5.mlp.c_fc: {'rel_change': 0.0105, 'top1': 0.0842, 'top8': 0.2355, 'top64': 0.5469, 'weight_top1': 0.0276, 'weight_top8': 0.0796, 'weight_top64': 0.2959}

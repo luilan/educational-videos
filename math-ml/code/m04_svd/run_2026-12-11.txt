@@ -1,0 +1,26 @@
+Token indices sequence length is longer than the specified maximum sequence length for this model (3708 > 1024). Running this sequence through the model will result in indexing errors
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+M = U S V^T: singular values [6.7082 2.2361]  U [[-0.3162, -0.9487], [-0.9487, 0.3162]]  V^T [[-0.7071, -0.7071], [-0.7071, 0.7071]]
+rank   8: SVD error 0.9594 (formula 0.9594), random 8 directions 0.9949, params 0.01
+rank  32: SVD error 0.8994 (formula 0.8994), random 32 directions 0.9790, params 0.05
+rank  64: SVD error 0.8391 (formula 0.8391), random 64 directions 0.9572, params 0.10
+rank 128: SVD error 0.7403 (formula 0.7403), random 128 directions 0.9125, params 0.21
+rank 256: SVD error 0.5768 (formula 0.5768), random 256 directions 0.8158, params 0.42
+rank 384: SVD error 0.4363 (formula 0.4363), random 384 directions 0.7076, params 0.62
+rank 512: SVD error 0.3079 (formula 0.3079), random 512 directions 0.5779, params 0.83
+rank 768: SVD error 0.0000 (formula 0.0000), random 768 directions 0.0000, params 1.25
+tokens 3708; full model loss 4.0997 (perplexity 60.3)
+all MLP weights at rank  32 (0.05 of the parameters): loss 8.9064  ppl 7379.1
+all MLP weights at rank  64 (0.10 of the parameters): loss 8.2082  ppl 3671.0
+all MLP weights at rank 128 (0.21 of the parameters): loss 8.2138  ppl 3691.4
+all MLP weights at rank 256 (0.42 of the parameters): loss 7.7144  ppl 2240.5
+all MLP weights at rank 384 (0.62 of the parameters): loss 6.9395  ppl 1032.2
+all MLP weights at rank 512 (0.83 of the parameters): loss 5.9944  ppl 401.2
+all MLP weights at rank 640 (1.04 of the parameters): loss 4.3211  ppl 75.3
+model.layers.4.self_attn.q_proj.weight (896, 896) change 0.0869 of the weight; top 8 / 64 directions hold 0.051 / 0.298 of the change vs 0.090 / 0.442 of the weight
+model.layers.4.mlp.up_proj.weight      (4864, 896) change 0.0779 of the weight; top 8 / 64 directions hold 0.019 / 0.139 of the change vs 0.023 / 0.141 of the weight
+model.layers.12.self_attn.q_proj.weight (896, 896) change 0.0880 of the weight; top 8 / 64 directions hold 0.055 / 0.313 of the change vs 0.101 / 0.467 of the weight
+model.layers.12.mlp.up_proj.weight     (4864, 896) change 0.0858 of the weight; top 8 / 64 directions hold 0.024 / 0.162 of the change vs 0.027 / 0.169 of the weight
+model.layers.20.self_attn.q_proj.weight (896, 896) change 0.0956 of the weight; top 8 / 64 directions hold 0.063 / 0.328 of the change vs 0.129 / 0.533 of the weight
+model.layers.20.mlp.up_proj.weight     (4864, 896) change 0.0785 of the weight; top 8 / 64 directions hold 0.023 / 0.150 of the change vs 0.028 / 0.164 of the weight
+{'mean_delta_top8': 0.039, 'mean_delta_top64': 0.232, 'mean_weight_top8': 0.066, 'mean_weight_top64': 0.319}

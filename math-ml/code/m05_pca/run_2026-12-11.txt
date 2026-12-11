@@ -1,0 +1,6 @@
+2-D cloud: covariance [[2.914, 1.535], [1.535, 1.288]], eigenvalues [3.837 0.364], PC1 at 31.0°, shares [0.913 0.087]
+embeddings: eigenvalues [0.21092 0.09588 0.0835 ]  sigma^2/n [0.21092 0.09588 0.0835 ]  max difference 3.82e-16; top 2 directions hold 0.026
+40 words: top 2 directions hold 0.335 of their variation; nearest-group-centre in 2-D: 40/40 right
+layer-6 activations (3584 tokens): PC1 0.896, top 10 0.925; without position 0: PC1 0.063, top 10 0.300; mean length first token 3053 vs rest 87
+PC1 low end: [' senators', ' misery', ' malice', ' wives', ' territories', ' friendly', ' starve', ' tribe', ' revenge', ' adversaries', 'ateful', 'ges']
+PC1 high end: ['\n', '\n', '\n', '\n', '\n', '\n', '\n', '\n', '\n', '\n', '\n', '\n']
