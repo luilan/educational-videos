@@ -1,0 +1,14 @@
+p = (0.5, 0.5), q = (0.9, 0.1): KL(p||q) = 0.7370 bits, KL(q||p) = 0.5310 bits; H(p) = 1.0 + KL = 1.7370 = cross-entropy 1.7370
+two peaks at -2 and 2 (std 0.5): forward KL(p||q) fit mean 0.00 std 2.06 (moments: 0, 2.06); reverse KL(q||p) fit mean 2.00 std 0.50
+shakespeare: 1023 tokens; mean KL(fine-tuned||base) 1.430 bits, KL(base||fine-tuned) 0.884 bits; median 0.379; loss base 3.393 -> fine-tuned 2.702 nats
+   21.50 bits after ' I will not burden thee;\n'
+   21.03 bits after 'ain as you to catch;\n'
+   20.71 bits after ' not where a wasp does\n'
+   20.60 bits after 'PETRUCHIO:\n'
+   20.51 bits after ' nay, come again,\n'
+modern: 1023 tokens; mean KL(fine-tuned||base) 0.989 bits, KL(base||fine-tuned) 1.024 bits; median 0.816; loss base 3.684 -> fine-tuned 4.262 nats
+   6.93 bits after ' repeated multiplication explodes or fades.\n'
+   6.18 bits after ' much they keep. Next: e'
+   5.83 bits after ' as maps. What a matrix does'
+   5.40 bits after ' keep. Next: eigenve'
+   5.27 bits after ' most sixty-four. In G'
