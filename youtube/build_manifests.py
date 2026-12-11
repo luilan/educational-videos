@@ -232,6 +232,16 @@ BATCHED = {
                      "(PDF) and runnable code."),
         "where": "Episode {n} of Evaluating LLMs, Hands-On. Background: the How LLMs Work playlist.",
     },
+    "math-ml": {
+        "prefix": "m", "label": "Math for Machine Learning, Properly",
+        "playlist": ("Math for Machine Learning, Properly",
+                     "The math behind language models, one level deeper than Foundations: bases and rank, matrices as "
+                     "maps, eigenvectors, the SVD and PCA, Jacobians, gradient descent, Adam, curvature, expectation and "
+                     "variance, maximum likelihood, Bayes, high dimensions, entropy and KL divergence. Every idea is "
+                     "measured on a real model you can run on a CPU. Every episode has a study guide (PDF) and "
+                     "runnable code."),
+        "where": "Episode {n} of Math for Machine Learning, Properly. Background: the How LLMs Work: Foundations playlist.",
+    },
 }
 PRACTICE = "llms-in-practice"
 

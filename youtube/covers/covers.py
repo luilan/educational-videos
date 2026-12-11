@@ -236,3 +236,21 @@ class EvalsCover(Scene):
                     Text("Hands-On", font_size=48, weight=BOLD),
                     Text("When is a benchmark number real?", font_size=30, color=GREY_B)).arrange(DOWN, buff=0.25)
         self.add(fit(tb, art, Text("error bars · prompts · contamination · judges · runnable code", font_size=22, color=GREY_C)))
+
+
+class MathCover(Scene):
+    def construct(self):
+        # a unit circle mapped by a matrix: the ellipse and its two eigenvector axes (the course's central picture)
+        plane = NumberPlane(x_range=[-3, 3], y_range=[-2, 2], x_length=4.8, y_length=3.2,
+                            background_line_style={"stroke_opacity": 0.3})
+        circle = Circle(radius=0.8 * plane.x_length / 6 * 1.0, color=GREY_B, stroke_width=3).move_to(plane.c2p(0, 0))
+        ellipse = Ellipse(width=plane.x_length / 6 * 4.4, height=plane.x_length / 6 * 1.3, color=YELLOW,
+                          stroke_width=5).rotate(30 * DEGREES).move_to(plane.c2p(0, 0))
+        u1 = Arrow(plane.c2p(0, 0), plane.c2p(2.2 * np.cos(PI / 6), 2.2 * np.sin(PI / 6)), buff=0, color=TOKEN_COLOR)
+        u2 = Arrow(plane.c2p(0, 0), plane.c2p(-0.65 * np.sin(PI / 6), 0.65 * np.cos(PI / 6)), buff=0, color=MODEL_COLOR)
+        art = VGroup(plane, circle, ellipse, u1, u2)
+        tb = VGroup(Text("Math for", font_size=56, weight=BOLD),
+                    Text("Machine Learning", font_size=60, weight=BOLD, color=YELLOW),
+                    Text("Properly", font_size=40, weight=BOLD),
+                    Text("The math behind LLMs, measured on real models", font_size=28, color=GREY_B)).arrange(DOWN, buff=0.2)
+        self.add(fit(tb, art, Text("eigenvectors · SVD · gradients · likelihood · entropy · KL", font_size=22, color=GREY_C)))

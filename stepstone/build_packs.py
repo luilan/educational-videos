@@ -85,7 +85,12 @@ SERIES = {
               "requires": ["how-llms-work"], "subject": "Machine learning",
               "cover": "youtube/covers/EvalsCover.jpg",
               "description": "When is a benchmark number real? Error bars, prompt sensitivity, scoring, "
-                             "contamination, calibration, LLM judges, pass@k and agents, built and attacked."}
+                             "contamination, calibration, LLM judges, pass@k and agents, built and attacked."},
+    "math-ml": {"prefix": "m", "title": "Math for Machine Learning, Properly", "order": 11,
+                "requires": ["foundations"], "subject": "Mathematics",
+                "cover": "youtube/covers/MathCover.jpg",
+                "description": "Bases, eigenvectors, the SVD and PCA, Jacobians, optimisation, curvature, likelihood, "
+                               "Bayes, high dimensions, entropy and KL divergence, each measured on a real model."}
 }
 
 
