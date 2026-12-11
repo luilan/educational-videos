@@ -53,7 +53,7 @@ edit, and every line it copies is a chance to copy it wrong.</div>""",
              "key": {"value": False}},
             {"kind": "number", "q": "The whole file is 3,755 characters; the changed line is 77. About how many times "
                                     "more must a rewrite write?",
-             "answer": "About 49.", "why": "3,755 / 77 ≈ 48.8.",
+             "answer": "About 49 (48.8).", "why": "3,755 / 77 ≈ 48.8.",
              "key": {"parts": [{"label": None, "value": 48.8, "tol": 1, "unit": None}]}},
         ],
     },

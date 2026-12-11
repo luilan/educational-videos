@@ -137,7 +137,7 @@ than REINFORCE, and the clip made it reliable; with a large step, nothing saved 
         "exercises": [
             {"kind": "number", "q": "How many percentage points did PPO gain over REINFORCE after 400 batches (means "
                                     "of 3 runs)?",
-             "answer": "About 4 (27.3% vs 22.9%).", "why": "Read from the table in the README.",
+             "answer": "About 4.4 (27.3% vs 22.9%).", "why": "Read from the table in the README.",
              "key": {"parts": [{"label": None, "value": 4.4, "tol": 0.6, "unit": None}]}},
             {"kind": "tf", "q": "“The clip makes the learning rate irrelevant.”",
              "answer": "False.", "why": "At 0.0003, PPO with the clip ended at 9%, far below REINFORCE's 23%.",

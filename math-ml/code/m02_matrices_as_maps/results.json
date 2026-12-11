@@ -1,0 +1,191 @@
+{
+ "hand": {
+  "shear": {
+   "matrix": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "det": 1.0,
+   "rank": 2
+  },
+  "rotate 90\u00b0": {
+   "matrix": [
+    [
+     0.0,
+     -1.0
+    ],
+    [
+     1.0,
+     0.0
+    ]
+   ],
+   "det": 1.0,
+   "rank": 2
+  },
+  "stretch": {
+   "matrix": [
+    [
+     2.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.5
+    ]
+   ],
+   "det": 3.0,
+   "rank": 2
+  },
+  "squash (rank 1)": {
+   "matrix": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "det": 0.0,
+   "rank": 1
+  }
+ },
+ "compose": {
+  "x": [
+   1.0,
+   2.0
+  ],
+  "B_x": [
+   -2.0,
+   1.0
+  ],
+  "A_B_x": [
+   -1.0,
+   1.0
+  ],
+  "AB_x": [
+   -1.0,
+   1.0
+  ],
+  "AB": [
+   [
+    1.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "BA": [
+   [
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    1.0
+   ]
+  ]
+ },
+ "heads": [
+  {
+   "head": 0,
+   "rank": 64,
+   "share_seen": 0.1015,
+   "share_seen_random": 0.0837,
+   "top_singular_share": 0.0322
+  },
+  {
+   "head": 1,
+   "rank": 64,
+   "share_seen": 0.1527,
+   "share_seen_random": 0.0832,
+   "top_singular_share": 0.0313
+  },
+  {
+   "head": 2,
+   "rank": 64,
+   "share_seen": 0.1175,
+   "share_seen_random": 0.0836,
+   "top_singular_share": 0.0315
+  },
+  {
+   "head": 3,
+   "rank": 64,
+   "share_seen": 0.1147,
+   "share_seen_random": 0.0831,
+   "top_singular_share": 0.1518
+  },
+  {
+   "head": 4,
+   "rank": 64,
+   "share_seen": 0.1131,
+   "share_seen_random": 0.083,
+   "top_singular_share": 0.1183
+  },
+  {
+   "head": 5,
+   "rank": 64,
+   "share_seen": 0.1526,
+   "share_seen_random": 0.0833,
+   "top_singular_share": 0.0308
+  },
+  {
+   "head": 6,
+   "rank": 64,
+   "share_seen": 0.0954,
+   "share_seen_random": 0.0826,
+   "top_singular_share": 0.0677
+  },
+  {
+   "head": 7,
+   "rank": 64,
+   "share_seen": 0.1013,
+   "share_seen_random": 0.083,
+   "top_singular_share": 0.1536
+  },
+  {
+   "head": 8,
+   "rank": 64,
+   "share_seen": 0.1188,
+   "share_seen_random": 0.0824,
+   "top_singular_share": 0.0329
+  },
+  {
+   "head": 9,
+   "rank": 64,
+   "share_seen": 0.121,
+   "share_seen_random": 0.0843,
+   "top_singular_share": 0.0717
+  },
+  {
+   "head": 10,
+   "rank": 64,
+   "share_seen": 0.1457,
+   "share_seen_random": 0.0832,
+   "top_singular_share": 0.0834
+  },
+  {
+   "head": 11,
+   "rank": 64,
+   "share_seen": 0.105,
+   "share_seen_random": 0.0833,
+   "top_singular_share": 0.1415
+  }
+ ],
+ "mean_share_seen": 0.1199,
+ "min_max_share_seen": [
+  0.0954,
+  0.1527
+ ],
+ "all_heads_rank": 766,
+ "all_heads_smallest_over_largest": 1.4973049816553687e-06
+}

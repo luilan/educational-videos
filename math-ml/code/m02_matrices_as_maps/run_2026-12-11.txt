@@ -1,0 +1,19 @@
+shear            det   1.00  rank 2
+rotate 90°       det   1.00  rank 2
+stretch          det   3.00  rank 2
+squash (rank 1)  det   0.00  rank 1
+A(Bx) = [-1.  1.]  (AB)x = [-1.  1.]  but BA != AB: [[0.0, -1.0], [1.0, 1.0]] [[1.0, -1.0], [1.0, 0.0]]
+head  0: rank 64, key directions hold  10.2% of the embeddings' variation (random 64 directions:  8.4%)
+head  1: rank 64, key directions hold  15.3% of the embeddings' variation (random 64 directions:  8.3%)
+head  2: rank 64, key directions hold  11.8% of the embeddings' variation (random 64 directions:  8.4%)
+head  3: rank 64, key directions hold  11.5% of the embeddings' variation (random 64 directions:  8.3%)
+head  4: rank 64, key directions hold  11.3% of the embeddings' variation (random 64 directions:  8.3%)
+head  5: rank 64, key directions hold  15.3% of the embeddings' variation (random 64 directions:  8.3%)
+head  6: rank 64, key directions hold   9.5% of the embeddings' variation (random 64 directions:  8.3%)
+head  7: rank 64, key directions hold  10.1% of the embeddings' variation (random 64 directions:  8.3%)
+head  8: rank 64, key directions hold  11.9% of the embeddings' variation (random 64 directions:  8.2%)
+head  9: rank 64, key directions hold  12.1% of the embeddings' variation (random 64 directions:  8.4%)
+head 10: rank 64, key directions hold  14.6% of the embeddings' variation (random 64 directions:  8.3%)
+head 11: rank 64, key directions hold  10.5% of the embeddings' variation (random 64 directions:  8.3%)
+average share seen: 0.1199 range [0.0954, 0.1527]
+all 12 heads together: rank 766 of 768; smallest/largest singular value 1.5e-06

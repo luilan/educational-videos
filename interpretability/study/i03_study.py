@@ -68,7 +68,7 @@ raw output layer cannot read.</div>""",
         ],
         "exercises": [
             {"kind": "number", "q": "A lens ranks the answer with 35 tokens scored above it. In what place is the answer?",
-             "answer": "36th.", "why": "Place = tokens above + 1.",
+             "answer": "36th (place 36).", "why": "Place = tokens above + 1.",
              "key": {"parts": [{"label": None, "value": 36, "tol": 0, "unit": None}]}},
         ],
     },
