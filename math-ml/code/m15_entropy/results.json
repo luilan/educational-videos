@@ -1,0 +1,23 @@
+{
+ "hand": {
+  "fair_coin": 1.0,
+  "coin_90_10": 0.4689955935892812,
+  "die": 2.584962500721156
+ },
+ "bits_per_char": {
+  "uniform": 6.022367813028454,
+  "unigram": 4.829176877807437,
+  "unigram_entropy_train": 4.7742076849146144,
+  "bigram": 3.5806095757482237,
+  "trigram": 2.9841000451143698,
+  "gpt2_bits_per_token": 5.772950190066083,
+  "gpt2_chars_per_token": 3.093263817632214,
+  "gpt2": 1.864434146465398,
+  "gpt2_note": "first token of each 1024-token window has no context; bits counted over predicted tokens, divided by all characters",
+  "gzip": 3.1906759906759907,
+  "bz2": 2.635323650708266,
+  "xz": 2.9426573426573426
+ },
+ "heldout_chars": 111540,
+ "heldout_tokens": 36059
+}
