@@ -1,0 +1,6 @@
+hand example: rank 2 singular values [3. 1. 0.]
+GPT-2 embeddings: (50257, 768)
+' cat' is token 3797 ; its first four numbers: [0.01, 0.037, 0.164, -0.219]
+gpt2    rank 768, directions for 50/90/99%: 182/558/712, effective dimension 427.7, top direction 1.8%
+random  rank 768, directions for 50/90/99%: 344/674/759, effective dimension 756.4, top direction 0.2%
+length of the average embedding / average length: 0.518

@@ -50,4 +50,5 @@ Most questions are numeric, so nearly every StepStone exercise is auto-graded.
 ## Status
 | Id | Status |
 |---|---|
-| m01–m16 | planned |
+| m01 | done |
+| m02–m16 | planned |
