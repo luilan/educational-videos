@@ -1,0 +1,15 @@
+d     2: cosine spread 0.7052 (1/sqrt(d) = 0.7071), |cos| < 0.1 for   6.3% of pairs; length/sqrt(d) 0.888 +- 0.464
+d    10: cosine spread 0.3161 (1/sqrt(d) = 0.3162), |cos| < 0.1 for  22.8% of pairs; length/sqrt(d) 0.977 +- 0.220
+d   100: cosine spread 0.1004 (1/sqrt(d) = 0.1000), |cos| < 0.1 for  67.9% of pairs; length/sqrt(d) 0.997 +- 0.070
+d   768: cosine spread 0.0360 (1/sqrt(d) = 0.0361), |cos| < 0.1 for  99.5% of pairs; length/sqrt(d) 0.999 +- 0.026
+d 10000: cosine spread 0.0100 (1/sqrt(d) = 0.0100), |cos| < 0.1 for 100.0% of pairs; length/sqrt(d) 1.000 +- 0.007
+share of a ball's volume in its outer 1% shell: {'2': 0.0199, '10': 0.0956, '100': 0.634, '768': 0.9996}
+GPT-2 random token pairs: raw cosine 0.268 +- 0.053; centred 0.000 +- 0.049 (random 768-d vectors: 0 +- 0.036)
+  ' cat' vs ' dog': raw 0.550, centred 0.489
+  ' king' vs ' queen': raw 0.657, centred 0.569
+  ' Monday' vs ' Tuesday': raw 0.890, centred 0.864
+  ' cat' vs ' Tuesday': raw 0.195, centred 0.059
+  ' the' vs ' The': raw 0.676, centred 0.745
+   768 random directions in 768-d: largest |cosine| between any two 0.162 (all angles at least 80.7 degrees)
+ 10000 random directions in 768-d: largest |cosine| between any two 0.195 (all angles at least 78.7 degrees)
+ 50257 random directions in 768-d: largest |cosine| between any two 0.216 (all angles at least 77.5 degrees)
