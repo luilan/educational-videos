@@ -77,12 +77,12 @@
    "requires": [
     "llms-in-practice"
    ],
-   "version": 5,
-   "content_hash": "17368d991ccfb923",
-   "file": "agents-v5.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/agents-v5.zip",
-   "size": 7489567,
-   "sha256": "7bf3ad0ba0942417d936a9489ebcf14c0614f27b5d8c16fa4f80d7efb3c31659",
+   "version": 6,
+   "content_hash": "4c4be933d30fc8ca",
+   "file": "agents-v6.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/agents-v6.zip",
+   "size": 7489573,
+   "sha256": "426dce88f7ccf37d0e6931cd95a490b735789def995017353a67dc7b6224c977",
    "lessons": 14
   },
   {
@@ -111,12 +111,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 6,
-   "content_hash": "e5eb6c3c434ec113",
-   "file": "rl-llms-v6.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/rl-llms-v6.zip",
-   "size": 7362246,
-   "sha256": "bc9e46f7c8247503e3cd0ba86665f90fbe4df438a3e0f8631f958381b7923005",
+   "version": 7,
+   "content_hash": "ddc813d8734c1d34",
+   "file": "rl-llms-v7.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/rl-llms-v7.zip",
+   "size": 7362247,
+   "sha256": "74c523be1837dbcb0db5fc2f245d51b4d0c5289c517690387451bc14b8fb0c8d",
    "lessons": 14
   },
   {
@@ -145,12 +145,12 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 6,
-   "content_hash": "a71bb2faf6877c31",
-   "file": "interpretability-v6.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/interpretability-v6.zip",
-   "size": 6550853,
-   "sha256": "54b59edd14f1ea060c6745fd8bc897923588407431eaf1e8060fa787aca93fde",
+   "version": 7,
+   "content_hash": "96116f8c10a568c5",
+   "file": "interpretability-v7.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/interpretability-v7.zip",
+   "size": 6550859,
+   "sha256": "2252556abbb9b4fd82ff418cc1875b2b1c88ec32b0c96e80609a0664802a9bb5",
    "lessons": 14
   },
   {
@@ -169,6 +169,23 @@
    "size": 7040237,
    "sha256": "397eedca6331709d3bc8c043e6ddcb040f33e9df968017d82cb56fa651fdb8d6",
    "lessons": 14
+  },
+  {
+   "id": "math-ml",
+   "title": "Math for Machine Learning, Properly",
+   "description": "Bases, eigenvectors, the SVD and PCA, Jacobians, optimisation, curvature, likelihood, Bayes, high dimensions, entropy and KL divergence, each measured on a real model.",
+   "subject": "Mathematics",
+   "order": 11,
+   "requires": [
+    "foundations"
+   ],
+   "version": 1,
+   "content_hash": "c8310d3e4a2c24a9",
+   "file": "math-ml-v1.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/math-ml-v1.zip",
+   "size": 6326351,
+   "sha256": "ae0e752aeffada84e89f65dbed938e856e091a5b2e903f05bcabc4399eb55f68",
+   "lessons": 16
   }
  ],
  "app": {
