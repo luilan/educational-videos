@@ -179,12 +179,12 @@
    "requires": [
     "foundations"
    ],
-   "version": 1,
-   "content_hash": "c8310d3e4a2c24a9",
-   "file": "math-ml-v1.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/math-ml-v1.zip",
-   "size": 6326351,
-   "sha256": "ae0e752aeffada84e89f65dbed938e856e091a5b2e903f05bcabc4399eb55f68",
+   "version": 2,
+   "content_hash": "056a5e4791b8b8d4",
+   "file": "math-ml-v2.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/math-ml-v2.zip",
+   "size": 6326513,
+   "sha256": "35678563389a2008ca5e0f5842e91bc926cc61d8630f7c135f4c2b338fd58899",
    "lessons": 16
   }
  ],
