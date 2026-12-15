@@ -1,0 +1,960 @@
+{"problem": 0, "out": "(9 * 8) - (45) = 72, Answer: 72\nAnswer: 72", "correct": false}
+{"problem": 0, "out": "45 - (9 * 8) = 63\nAnswer: 63 card(s).", "correct": false}
+{"problem": 0, "out": "45 (initial cards) + (9 packs * 8 cards per pack) = 54 cards\nAnswer: 54", "correct": false}
+{"problem": 0, "out": "9 * 8 + 45 = 72 + 45 = 117\nAnswer: 117", "correct": true}
+{"problem": 1, "out": "(5 * 86) - 37 = 413 - 37 = 376\nAnswer: 376", "correct": false}
+{"problem": 1, "out": "5 * 86 - 37 = 395 - 37 = 358\nAnswer: 358", "correct": false}
+{"problem": 1, "out": "5 * 86 - 37 = \n<Number> = 419 - 37 = 382", "correct": false}
+{"problem": 1, "out": "5 * 86 - 37 = 451, Answer: 451", "correct": false}
+{"problem": 2, "out": "Leo has 19 marbles left (because 23 - 6 * 23 = 0). Therefore, Leo has 19 marbles now.\n\nAnswer: 19", "correct": false}
+{"problem": 2, "out": "First, Leo's marbles decrease from 24 to 24 - 23 = 1. \nThen he gains 6 times his initial marbles, so he gains 6 x 1 = 6.\n\nTotal number of marbles after this action is 1 (remaining) + 6 (gained) = 7 marbles.\n\nAnswer: 7", "correct": false}
+{"problem": 2, "out": "Initially, Leo had 24 - 23 = 1 marble left. He found 6 * 23 = 138 marbles. Adding these to his remaining marble leaves him with 1 + 138 = 139 marbles.\nAnswer: 139", "correct": true}
+{"problem": 2, "out": "Initial number of marbles: 24.\nAmount given away: 23.\nMarbles found by giving away: 23 * 6 = 138.\n\nTotal marbles after finding: 24 - 23 + 138.\nAnswer: 149", "correct": false}
+{"problem": 3, "out": "7 * 9 = 63, 21 + 63 = 84\nAnswer: 84", "correct": true}
+{"problem": 3, "out": "7 * 9 = 63, 21 + 63 = 84\nAnswer: 84", "correct": true}
+{"problem": 3, "out": "(7 * 9) + 21 = 84 + 21\nAnswer: 84", "correct": true}
+{"problem": 3, "out": "7 * 9 = 63, 21 + 63 = 84\nAnswer: 84", "correct": true}
+{"problem": 4, "out": "To determine how many pencils each friend has initially, divide 260 by 5: 260 / 5 = 52\nBut we need to add 40 more pencils to each friend, so divide this number by 5 again: 52 + 40 = 92\nTherefore, each friend has 92 pencils.\n\nAnswer: 92", "correct": true}
+{"problem": 4, "out": "10 * 5 = 50\nAnswer: 50", "correct": false}
+{"problem": 4, "out": "Each friend gets 40 pencils.\n\nAnswer: 40", "correct": false}
+{"problem": 4, "out": "First, distribute the pencils to 5 friends. Each friend gets \\( \\frac{260}{5} = 52 \\) pencils.\nThen, each friend receives an additional 40 pencils. So, each friend ends up with \\( 52 + 40 = 92 \\) pencils.\n\nAnswer: 92", "correct": true}
+{"problem": 5, "out": "2 * 19 - 10 = 28\n\nAnswer: 28", "correct": true}
+{"problem": 5, "out": "2*19 - 10 = 38\nAnswer: 38", "correct": false}
+{"problem": 5, "out": "19 (initial shells) - 10 (lost shells) = 9 (shells remaining)\nAnswer: 9", "correct": false}
+{"problem": 5, "out": "(2 * 19) - 10 = 38\nAnswer: 38", "correct": false}
+{"problem": 6, "out": "270 / 5 = 54 + (270 - 54) / 5 = 54 Answer: 54", "correct": false}
+{"problem": 6, "out": "Each friend initially gets 51 apples, making it 51 less than Ben's total; hence, :270 - 51 = 219 total to be distributed among the friends.\nAnswer: 219", "correct": false}
+{"problem": 6, "out": "First share: 270 / 5 = 54 apples\nThen each friend receives: 54 - 51 = 3 apples\n\nAnswer: 3", "correct": false}
+{"problem": 6, "out": "51 x 5 = 255, 270 - 255 = 135\nAnswer: 135", "correct": false}
+{"problem": 7, "out": "84 - 20 = 64\n64 * 5 = 320\nAnswer: 320", "correct": false}
+{"problem": 7, "out": "10 * Zoe's initial amount - Zoe's remaining amount = Zoe's new total.\nAnswer: 70", "correct": false}
+{"problem": 7, "out": "First give away: 84 - 20 = 64\nThen find out how many she found: 64 * 5 = 320\n\nAnswer: 320", "correct": false}
+{"problem": 7, "out": "84 - 20 = 64, 64 * 5 = 320\nAnswer: 320", "correct": false}
+{"problem": 8, "out": "First, calculate the total number of shells he bought initially: \n7 packs * 9 shells/pack = 63 shells.\nThen add this to the original amount:\n22 + 63 = 85\nAnswer: 85", "correct": true}
+{"problem": 8, "out": "(7 * 9) - 22 = 61, Answer: 61", "correct": false}
+{"problem": 8, "out": "First, calculate the total number of shells in the 7 packs: 7 * 9 = 63 shells.\nThen add these to his original 22 shells: 63 + 22 = 85\nAnswer: 85", "correct": true}
+{"problem": 8, "out": "6 * 9 + 22 = 84\nAnswer: 84", "correct": false}
+{"problem": 9, "out": "To find out how many stickers Ivy has left after losing 50 stickers:\n\n1. Calculate total number of stickers: \\(6 \\text{ boxes} \\times 82 \\text{ stickers/box} = 492 \\text{ stickers}\\).\n\n2. Subtract the lost stickers from the initial sum: \\(492 - 50\\).\n\n3. Perform the subtraction:\n\\(492 - 50 = 442\\).\n\nAnswer: There are 442 stickers left.", "correct": false}
+{"problem": 9, "out": "6 * 82 - 50 = 478 - 50 = 428\nAnswer: 428", "correct": false}
+{"problem": 9, "out": "Initial number of stickers = 6 * 82 = 492\nStickers lost = 50\nRemaining stickers = 492 - 50 = 442 Answer: 442.", "correct": true}
+{"problem": 9, "out": "6 * 82 - 50 = 472\nAnswer: 472", "correct": false}
+{"problem": 10, "out": "To solve this problem:\n\n1. Start with the initial number of pencils: 89.\n2. Subtract the 33 pencils given away: \\(89 - 33 = 56\\).\n3. Calculate the additional pencils found: \\(6 \\times 33 = 198\\).\n4. Add these to the remaining pencils after giving some away: \\(56 + 198 = 254\\).\n\nFinal Answer: Ana has 254 pencils.", "correct": false}
+{"problem": 10, "out": "Let's break it down:\n1. Ana initially had 89 pencils.\n2. She gave away 33 pencils.\n3. After giving away 33, she had \\(89 - 33\\) pencils left.\nNow let's calculate that:\n\\(89 - 33 = 56\\)\nSo, Ana had 56 pencils after the transactions.\n\nAnswer: 56", "correct": false}
+{"problem": 10, "out": "Initial pencils: 89 - 33 = 56, Finding new pencils: 56 * 6 = 336, Total pencils: 56 + 336 = 392", "correct": false}
+{"problem": 10, "out": "89 - 33 * 6 = 8\nAnswer: 8", "correct": false}
+{"problem": 11, "out": "Total number of cards initially = 5 * 85 = 425\nCards after losing = 425 - 23 = 402\nAnswer: 402", "correct": true}
+{"problem": 11, "out": "Calculation:\n85 - 23 = 62\n\nAnswer: 62", "correct": false}
+{"problem": 11, "out": "Original number of cards: 5 * 85 = 425\nCards lost: 23\nRemaining: 425 - 23 = 402\nAnswer: 402", "correct": true}
+{"problem": 11, "out": "5 * 85 - 23 = 410 - 23 = 387\nAnswer: 387", "correct": false}
+{"problem": 12, "out": "Let's break it down:\n\nInitial coins: 16\nCoins given away: 15\nCoins found: 6 * 15 = 90\n\nNow, calculate the total:\nInitial coins - Coins given away + Coins found  \n= 16 - 15 + 90  \n= 16 - 15 + 60  \n= 1 + 60  \n= 61\n   \nFinal answer: 61", "correct": false}
+{"problem": 12, "out": "15 (given) + 6*15 = 90 (found)\nAnswer: 90", "correct": false}
+{"problem": 12, "out": "16 - 15 = 1, 1 * 6 = 6, adding: \n1 + 6 = 7\nAnswer: 7", "correct": false}
+{"problem": 12, "out": "Let \\( x \\) be the number of coins Leo has left after giving some away and finding more. The initial number of coins is 16. After giving away 15 coins, Leo has \\( 16 - 15 = 1 \\) coin left.\n\nNext, Leo finds out how many more coins he has than before:\n\\[ 15 \\times 6 = 90 \\]\n\nSo, Leo has found 90 additional coins, adding to his total:\n\n\\[\n1 + 90 = 91\n\\]\n\nTherefore, Leo has 91 coins at the end. \n\n", "correct": false}
+{"problem": 13, "out": "Initial amount - 30 = 1\n1 * 2 = 2\n\nAnswer: 2", "correct": false}
+{"problem": 13, "out": "Anita starts with 31 stickers. She gives away 30, which is 30 * 2 = 60 more stickers. Therefore, Anita ends up with 31 - 30 + 60 = 51 stickers.\n\nAnswer: 51", "correct": false}
+{"problem": 13, "out": "Let's break it down:\n\n1. Ana starts with 31 stickers.\n2. She gives away 30 stickers:\n   \\[\n   31 - 30 = 1\n   \\]\n3. Ana then finds twice as many as she gave away:\n   \\[\n   2 \\times 30 = 60\n   \\]\n\nAdding these together:\n\\[\n1 + 60 = 61\n\\]\n\nTherefore, Ana currently has **61** stickers.", "correct": false}
+{"problem": 13, "out": "Initial number of stickers - 30 = (initial number - 30) * 2\nCalculation: \n((31 - 30) * 2 = 2 * 2 = 4\n\nAnswer: 4", "correct": false}
+{"problem": 14, "out": "5 * 78 - 59 = 341 - 59 = 282\nAnswer: 282", "correct": false}
+{"problem": 14, "out": "First, calculate the total number of cards Ana originally had: 5 boxes * 78 cards/box = 390 cards.\nThen, subtract the number of cards she lost: 390 - 59 = 331\nAnswer: 331", "correct": true}
+{"problem": 14, "out": "5 * 78 - 59 = 391 - 59 = 332\nAnswer: 332", "correct": false}
+{"problem": 14, "out": "(5 boxes * 78 cards) - 59 cards = 518 - 59 = 459 cards\nAnswer: 459", "correct": false}
+{"problem": 15, "out": "9 * 69 - 47 = 582\nAnswer: 582", "correct": false}
+{"problem": 15, "out": "Calculation: 9 * 69 - 47 = 581 - 47 = 534\nAnswer: 534", "correct": false}
+{"problem": 15, "out": "9 * 69 - 47 = 603 - 47 = 556\nAnswer: 556", "correct": false}
+{"problem": 15, "out": "9 * 69 - 47 = 582 - 47 = 535\nAnswer: 535 card(s)", "correct": false}
+{"problem": 16, "out": "3 * 90 - 36 = 270 - 36 = 234\nAnswer: 234", "correct": true}
+{"problem": 16, "out": "3 * 90 - 36 = 270 - 36 = 234\nAnswer: 234", "correct": true}
+{"problem": 16, "out": "3 * 90 - 36 = 270 - 36 = 234\nAnswer: 234", "correct": true}
+{"problem": 16, "out": "3 * 90 - 36 = 270 - 36 = 234\nAnswer: 234", "correct": true}
+{"problem": 17, "out": "Let's break this down step-by-step:\n\n1. **Initial amount**: Zoe starts with 14 coins.\n2. **Coins given away**: She gives away 12 coins. So, she has \\(14 - 12 = 2\\) coins left.\n3. **Coins found**: After giving some away and finding more, Zoe finds 6 times as many coins as she gave away. Since she gave away 12, she finds \\(6 \\times 12 = 72\\) coins.\n\nNow we add all the (found) coins to her remaining coins:\n\\(2 + 72 =", "correct": false}
+{"problem": 17, "out": "Let's break it down:\n\n1. Initial Count: 14 coins\n2. Gives Away: -12 coins (which is equivalent to having Zoe give away 12)\n   Remaining: 14 - 12 = 2\n\n3. Finds Coins: 6 times what she gave away\n   Findings: 6 * 12 = 72\n\nNow we add these together:\nInitial positives: 2\nThen giving away more: 12\nAnd finding again: 72\n\nTotal Coins: 2 + 12 + 72 = 86\n\nAnswer", "correct": false}
+{"problem": 17, "out": "Zoe has 14 - 12 = 2 more coins after giving 12 away.\nThen she gets 6 * 12 = 72 coins from finding.\nSo she will have 2 + 72 = 74 coins now.\n\nAnswer: 74", "correct": true}
+{"problem": 17, "out": "Starting points:\n- Zoe's original coins: 14\n- Coins given away: 12\n- Total coins after giving away: 14 - 12 = 2\n\nShe finds 6 times as many as she gave away. Findings:\n- Finding amount = 6 * 12 = 72\n\nTotal coins Zoe has: 2 (given away) + 72 (found) = 74\n\nAnswer: 74", "correct": true}
+{"problem": 18, "out": "54 - 53 = 1\n1 * 8 = 8\n1 + 8 = 9\nAnswer: 9", "correct": false}
+{"problem": 18, "out": "- Initial number of pencils: 54\n- Number of pencils given away: 53\n- Number of pencils found: \\(53 \\times 8\\)\n- Total number of pencils after finding more: \\(54 - 53 + 53 \\times 8\\)\n\nCalculation:\n\\(54 - 53 + (53 \\times 8) = (54 - 53) + (53 \\times 8)\\)\n\\(= 1 + 424\\)\n\\(= 425\\)\nAnswer: 425", "correct": true}
+{"problem": 18, "out": "Let's break it down:\n1. Start with 54 pencils.\n2. Gives away 53 - 8(what she gave away) = 8 pencils found.\n\nNow, add this to her original total:\n\n54 (initial) + 8 (found) = 62\n\nSo, Mia has 62 pencils. Answer: 62", "correct": false}
+{"problem": 18, "out": "Initially, Mia had \\( 54 - 53 = 1 \\) pencil. After finding more pencils, she would have \\( 54 + 8 \\times (53 - 54) = 54 + 8(-1) = 4 \\) pencils.\nAnswer: 4", "correct": false}
+{"problem": 19, "out": "18 x 2 = 36, 40 - 39 + 36 = 47\nAnswer: 47", "correct": false}
+{"problem": 19, "out": "138 (Answer: 138)", "correct": false}
+{"problem": 19, "out": "Tom started with 40 stickers and then gave away 39, so he has:\n\n40 - 39 = 1 sticker left.\n\nThen, he finds twice the amount he gave away, which is 2 * 39 = 78.\n\nTherefore, Tom has:\n\n1 + 78 = 79 stickers.", "correct": false}
+{"problem": 19, "out": "Starting points:\n- Tom's original stickers: 40\n- He gives away 39: \n  - Remaining: 40 - 39 = 1\n- Finds twice that amount: \n  - 2 * 39 = 78\n\nAdding both amounts together:\n1 (remaining) + 78 = 79\nAnswer: 79", "correct": true}
+{"problem": 20, "out": "93 (initial) - (10 x 5) = 93 - 50 = 43\nAnswer: 43", "correct": false}
+{"problem": 20, "out": "Since 93 divided by 10 is 9 and 3/10, she gets 9 full packs which gives her 90 apples. Therefore, to get the total number of apples, we add this to 93 giving us 90 + 93 = 183\nAnswer: 183", "correct": false}
+{"problem": 20, "out": "First, calculate the total number of apples Ana bought:\n5 packs * 10 apples/pack = 50 apples\nAdd this to the initial amount:\n93 apples + 50 apples = 143 apples\n\nAnswer: 143", "correct": true}
+{"problem": 20, "out": "93 + (5 * 10) = 143\nAnswer: 143", "correct": true}
+{"problem": 21, "out": "1 * 3 = 3, 59 - 3 = 56\nAnswer: 56", "correct": false}
+{"problem": 21, "out": "59 - (3 * 3) = 22\nAnswer: 22", "correct": false}
+{"problem": 21, "out": "59 + 3 * 3 = 59 + 9 = 68\nAnswer: 68", "correct": true}
+{"problem": 21, "out": "59 - (3 * 3) = \nAnswer: 51", "correct": false}
+{"problem": 22, "out": "27 - 18 = 9 (coins given away)\n9 * 9 = 81 (found coins)\n27 - 81 = -54\nAnswer: -54", "correct": false}
+{"problem": 22, "out": "Tom starts with 27 - 18 = 9 coins left. He finds 9 * 18 = 162 coins.\nThus, Answer: 162.", "correct": false}
+{"problem": 22, "out": "Let's break down the problem step-by-step:\n\n1. Initially, Tom had 27 coins.\n2. He gave away 18 coins.\n3. After giving away 18 coins, he found out that he had 9 times as many coins as he gave away.\n\nTo find out how many coins Tom has after finding more, we need to add the number of coins he initially had (27) plus the number of coins he gave away (18), and multiply by the factor of 9.\n\nCalculation:\n(27 + 18) \u00d7 9 = 45 \u00d7 9\n\n", "correct": false}
+{"problem": 22, "out": "Tom starts with 27 - 18 = 9 coins. Then he gives away 9*18 = 162 coins. Therefore, Tom has 9+162=171 coins.\nAnswer: 171", "correct": true}
+{"problem": 23, "out": "1st round 273 \u00f7 3 = 91, remainder 1, 91 + 58 = 150\nAnswer: 150", "correct": false}
+{"problem": 23, "out": "Each friend initially receives \\( \\frac{273}{3} \\) apples and then adds an additional 58 to get \\( \\frac{273+58}{3} \\). \n\nCalculation:\n\\[ \\frac{273}{3} + 58 = 91 + 58 = 149 \\]\n\nAnswer: Each friend has 149 apples.", "correct": false}
+{"problem": 23, "out": "Each friend initially gets 58 more apples, which totals to 273 + 58 = 331 apples.\nAnswer: 331", "correct": false}
+{"problem": 23, "out": "To find out how many apples each friend gets after Tom gives them an additional 58 apples, we first need to subtract those 58 from the initial sum of 273 apples:\n\n`273 - 58 = 215`\n\nSo each friend originally has 215 apples, and then they receive an additional 58 apples:\n\n`215 + 58 = 273`\n\nThus, each friend ends up with:\n\nAnswer: 273/3 = 91", "correct": false}
+{"problem": 24, "out": "Initially, Sam had 21 stickers. After giving away 20, he has:\n\\( 21 - 20 = 1 \\)\n\nThen he finds 6 times the number of stickers given away, which is \\( 6 \\times 20 = 120 \\).\n\nAdded to the remaining stickers:\n\\( 1 + 120 = 121 \\)\n\nAnswer: 121", "correct": true}
+{"problem": 24, "out": "Starting from initially:\n21 - 20 = 1\nThen if he gets 6 times as many:\n6 * 20 = 120\nAdding these up:\n1 + 120 = 121\nThus, the answer is 121.\n\nAnswer: 121", "correct": true}
+{"problem": 24, "out": "<span>\n20 (given) \n6 (gave away) \n6*20=120</span> \n21-20=1\nAnswer: 1", "correct": false}
+{"problem": 24, "out": "Let's break it down:\n- Sam starts with 21 stickers.\n- He gives away 20 stickers so that becomes 21 - 20 = 1 sticker less.\n- Then he finds 6 times as many as he gave away, which is 6*20 = 120 more stickers.\nSo his total would be : 21 - 20 + 120 = 111\nAnswer: 111", "correct": false}
+{"problem": 25, "out": "9 * 3 = 27, 76 + 27 = 103\nAnswer: 103", "correct": true}
+{"problem": 25, "out": "76 * 3 - (76 / 3) = 181, Answer: 181", "correct": false}
+{"problem": 25, "out": "76 - (9 * 3) = \nAnswer: 53", "correct": false}
+{"problem": 25, "out": "76 + (9 * 3) = 87\nAnswer: 87", "correct": false}
+{"problem": 26, "out": "Starting with 45 cards, after giving away 44:\n45 - 44 = 1 card remaining.\nThen finding 7 times that amount:\n7 * 44 = 308 cards found.\nAdding those to the original remaining card count gives:\n1 + 308 = 309 cards.\n\nAnswer: 309", "correct": true}
+{"problem": 26, "out": "Ana initially had 45 - 44 = 1 card left.\nThen she found 7 * 44 = 308 more cards.\nSo now she has 1 + 308 = 309 cards.\n\nAnswer: 309", "correct": true}
+{"problem": 26, "out": "Ana's initial cards - 44. She gives away 44 more \u2192 Cards after giving away = 88.\n\nThen she finds 7*44 = 208 more cards.\nWe can calculate this quickly:\n\n45 - 44 + 7*44 = 55\n\nAnswer: 55", "correct": false}
+{"problem": 26, "out": "Start: 45 - 44 = 1, First give away: 44, Second give away: 44 * 7 = 308, Third after finding: 1 + 308 = 309, Answer: 309", "correct": true}
+{"problem": 27, "out": "19 - 18 = 1, 1 * 4 = 4, 1 + 4 = 5\nAnswer: 5", "correct": false}
+{"problem": 27, "out": "Initial number of books: 19 - 18 = 1\nNumber of new books found: 4 * 1 = 4\nFinal number of books: 1 + 4 = 5", "correct": false}
+{"problem": 27, "out": "19 - 18 = 1\n1 * 4 = 4\n\nAnswer:\n4\n\nI'm sorry, but I initially misunderstood your request. Let me clarify:\n\nIf Ivy initially has 19 books and gives away 18 books, she will have 19 - 18 = 1 book remaining. Since she finds 4 times as many as she gave away (which is 18), she will find 18 \\* 4 = 72 new books.\n\nSo, after finding those 72 books, Ivy will have 1 + 72 = 73", "correct": false}
+{"problem": 27, "out": "Initial number of books: 19 - 18 = 1, After giving away 18, remaining: 1 - 18 = -17, But we need to add back what she found - 4*18 = -72, So, answering: -72", "correct": false}
+{"problem": 28, "out": "9 * 27 - 47 = 243 - 47 = 196\nAnswer: 196", "correct": true}
+{"problem": 28, "out": "47 * (9 - 4) = 128, 27 - 128 = -101\nAnswer: -101", "correct": false}
+{"problem": 28, "out": "18, Answer: 18", "correct": false}
+{"problem": 28, "out": "9 * 27 - 47 = 183 - 47 = 136\nAnswer: 136", "correct": false}
+{"problem": 29, "out": "First, find how many apples Leo gave away:\n\\( \\frac{792}{8} = 99 \\)\nNow calculate how many apples each friend gets after sharing:\n\\( \\frac{792 - 99}{8} = 87 \\)\nEach friend gets 41 more apples than they originally had before, so we can verify this directly:\n\\( 41 = 41 \\)\n\nAnswer: \\( 87 \\)", "correct": false}
+{"problem": 29, "out": "Calculation:\nEach friend initially received \\( \\frac{792}{8} = 99 \\) apples.\nAfter receiving an additional 41 apples, each friend gets \\( 99 + 41 = 140 \\) apples.\n\nAnswer: 140", "correct": true}
+{"problem": 29, "out": "First, divide 792 by 8 to find out how many apples Leo originally had: \\( \\frac{792}{8} = 99 \\) apples.\nThen, if each friend gets 41 more apples, we subtract these from the original 792 apples: \\( 792 - (41 \\times 8) = 792 - 328 = 464 \\) apples for 8 friends.\n\nAnswer: 464", "correct": false}
+{"problem": 29, "out": "First, share into groups of 8 and count fruits for each group:\n- First group: \\( 792 \\div 8 = 99 \\)\n- Second group: After adding 41 more to each, this group will be:\n- Third group (remaining from first): \\( 99 - 41 = 58 \\) (2 apples per friend)\n\nSince there are three groups after initial sharing:\n- Each friend initially got \\( 58 \\times 1 = 58 \\) each.\n- Adding the additional 41 apples gives us a total of \\( 58 +", "correct": false}
+{"problem": 30, "out": "576 / 6 = 96, 96 - 14 = 82\nAnswer: 82", "correct": false}
+{"problem": 30, "out": "First, divide 576 pencils by 6 friends.\nThen add 14 to get the total number of pencils for each friend.  \nCalculation:\n\\( \\frac{576}{6} + 14 = 96 + 14 = 110 \\)\n\nAnswer: Each friend has 110 pencils.", "correct": false}
+{"problem": 30, "out": "576 / 6 = 96, 96 - 14 = 82\nAnswer: 82", "correct": false}
+{"problem": 30, "out": "576 / 6 = 96, 96 - 14 = 82\nAnswer: 82", "correct": false}
+{"problem": 31, "out": "9 * 2 = 18, 54 + 18 = 72\nAnswer: 72", "correct": true}
+{"problem": 31, "out": "8 * 9 = 72, 54 + 72 = 126\nAnswer: 126", "correct": false}
+{"problem": 31, "out": "54 + (2 * 9) = 63\nAnswer: 63", "correct": false}
+{"problem": 31, "out": "2 * 9 = 18, 54 + 18 = 72\nAnswer: 72", "correct": true}
+{"problem": 32, "out": "148 (since 7 times what he gave away is 7*44 = 308, giving away 44 means he got 308 more, totaling 73+44=117, adding to the new total of 117+308=425)", "correct": false}
+{"problem": 32, "out": "Initial quantity - given away - found = new quantity\n73 - 44 + 7 * 44 = 99", "correct": false}
+{"problem": 32, "out": "Let's break it down:\n\n1. Starting point: 73 books\n2. Gives away 44 books:\n   73 - 44 = 29\n3. Finds 7 times as many:\n   7 * 44 = 308\n\nAddition of these results together:\n\n29 + 308 = 337\n\nSo, after giving away and finding more books than he originally had, Sam ends up with 337 books.", "correct": false}
+{"problem": 32, "out": "44 + (7 * 44) = 312\nAnswer: 312", "correct": false}
+{"problem": 33, "out": "He gives away 50 pencils and finds 8 * 50 = 400 more pencils.\nSo he ends up with 51 - 50 + 400 = 401 pencils.\n\nAnswer: 401", "correct": true}
+{"problem": 33, "out": "Let's break this down step by step:\n- Initially, Sam had 51 pencils.\n- He gave away 50 pencils, so he had \\( 51 - 50 = 1 \\) pencil left.\n- Then, he found out that he found 8 times the amount he previously gave away, which is \\( 8 \\times 50 = 400 \\) pencils.\n\nSo, the total number of pencils Sam has after these transactions is \\( 1 + 400 = 401 \\).\n\nAnswer: 401", "correct": true}
+{"problem": 33, "out": "20 by 50 + 8*50 = 2440\nAnswer: 2440", "correct": false}
+{"problem": 33, "out": "Sam gets back 50 * 8 = 400 pencils, so he has 51 - 400 = -349 pencils.\nAnswer: -349", "correct": false}
+{"problem": 34, "out": "5 * 11 = 55, 88 + 55 = 143\nAnswer: 143", "correct": true}
+{"problem": 34, "out": "(5 packs * 11 stickers/pack) + 88 stickers = 77 + 88 = 165", "correct": false}
+{"problem": 34, "out": "88 + (5 * 11) = 97\nAnswer: 97", "correct": false}
+{"problem": 34, "out": "5 * 11 = 55, 88 + 55 = 143\nAnswer: 143", "correct": true}
+{"problem": 35, "out": "Let's break it down step-by-step:\n\n1. Zoe originally had 40 books.\n2. She gave away 29 books to her friend.\n3. Zoe found 9 times as many books as she gave away.\n\nSo we need to calculate: \n- If she gave away 29 books, she would still keep 29.\n- Zoe thus keeps 29 books from what was given away (as did not receive any new ones).\n\nAdding these up:\n\\[ 40 - 29 = 11 \\]\n\nHence, Zoe currently has 11 books remaining. \n\nAnswer: ", "correct": false}
+{"problem": 35, "out": "Let's break it down:\n\n- Initially, Zoe had 40 books.\n- She gave away 29 books:\n  - Remaining books = 40 - 29 = 11\n- Then she found 9 times more than she gave away:\n  - Found books = 11 * 9 = 99\n- New total books after finding:\n  - Total books = 11 (remaining) + 99 (found) = 110\n\nAnswer: 110", "correct": false}
+{"problem": 35, "out": "She has 78 books now.\n\nAnswer: 78", "correct": false}
+{"problem": 35, "out": "Initial number of books: 40 - 29 = 11\nAfter finding more books, total: 11 + 9*29 = 280\nAnswer: 280", "correct": false}
+{"problem": 36, "out": "Each friend initially received \\( \\frac{672}{8} = 84 \\) apples.\nThen, each friend receives an additional 54 apples, making them have \\( 84 + 54 = 138 \\) apples.\n\nAnswer: 138", "correct": true}
+{"problem": 36, "out": "1 apple for each friend:\n(672 / 8) - (1 * 54) = 88 - 54 = 34\nAnswer: 34", "correct": false}
+{"problem": 36, "out": "Each friend initially gets 54 apples, so we divide the total number of apples: 672 / 8 = 84\nAdding the extra 54 to the initial count gives us the answer: 84 + 54 = 138\nAnswer: 138", "correct": true}
+{"problem": 36, "out": "To determine how many apples each friend receives after Ben's additional sharing, follow these steps:\n\n1. **Initial Distribution:** Ben shares 672 apples among 8 friends equally.\n   - Number of apples per person initially: \\( \\frac{672}{8} = 84 \\)\n   \n2. **Additional Apples:** Each friend gets 54 more apples.\n   - New number of apples per person: \\( 84 + 54 = 138 \\)\n\nSo, each friend now gets 138 apples. The final answer is 138.", "correct": false}
+{"problem": 37, "out": "Let's start with the initial number of books: 120. After sharing them exactly among 6 friends, we know they ended up with an additional 49 books. So the total shared is:\n\n\\[ 120 + 49 = 169 \\]\nEach friend initially had:\n\\[ 169 / 6 = 28 \\text{ and } \\frac{7}{6} \\]\n\nSince he can't split a book, let's assume the division was exact for this context. Therefore, each friend has 28 books plus 7 extra books.\n\n**Answer:** Each", "correct": false}
+{"problem": 37, "out": "120 - (6 * 49) = 42, Answer: Each friend has 42 books.", "correct": false}
+{"problem": 37, "out": "First, Tom gives away 6*4=24 books, so each friend initially had 120-24=96 books. After receiving an additional 49 books from Tom, each now has 96+49=145 books.\nAnswer: 145", "correct": false}
+{"problem": 37, "out": "The total number of books is 120, and after adding 49 more books to each of the 6 friends, there are \\(120 + (6 \\times 49) = 120\\) books. Thus, each friend initially had \\(120 / 6 = 20\\) books.\nAnswer: 20", "correct": false}
+{"problem": 38, "out": "Each friend initially has \\( \\frac{166}{2} = 83 \\) shells.\nAfter getting 7 more shells each, each friend gets \\( 7 + 7 = 14 \\) shells.\n\nAnswer: 14", "correct": false}
+{"problem": 38, "out": "Total shells = 166 * 2 = 332, Each friend gets 7 shells = 332 / 2 = 166, Answer: 166.", "correct": false}
+{"problem": 38, "out": "Each friend initially gets 166 / 2 = 83 shells.\nThen each friend gets 166 / 2 + 7 = 83 + 7 = 90 shells.\nAnswer: 90", "correct": true}
+{"problem": 38, "out": "Number of friends initially is 2 plus 1 additional friend who got 7 more, so there are 3 friends in total. Each gets 7 shells, so the number of shells per friend is 7/3.\nAnswer: 7", "correct": false}
+{"problem": 39, "out": "71 - 56 = 15\nAnswer: 15", "correct": false}
+{"problem": 39, "out": "To calculate, subtract 56 from (2 * 71) to find out how many pencils are left.\nAnswer: 149", "correct": false}
+{"problem": 39, "out": "2 * 71 - 56 = 88 - 56 = 32\nAnswer: 32", "correct": false}
+{"problem": 39, "out": "2 boxes * 71 pencils/box - 56 pencils = 82 - 56 = 26 pencils\nAnswer: 26 pencils", "correct": false}
+{"problem": 40, "out": "2 * 8 + 28 = 40\nAnswer: 40", "correct": false}
+{"problem": 40, "out": "2 * 8 + 28 = 32  \nAnswer: 32", "correct": false}
+{"problem": 40, "out": "2 * (2 * 8) = 32, 28 + 32 = 60\nAnswer: 60", "correct": false}
+{"problem": 40, "out": "2 * 8 + 28 = 40\nAnswer: 40", "correct": false}
+{"problem": 41, "out": "39 + (2 * 12) = 71\nAnswer: 71", "correct": false}
+{"problem": 41, "out": "2 * (12) = 24, 39 + 24 = 63\nAnswer: 63", "correct": true}
+{"problem": 41, "out": "(2 * 12) + 39 = 76\nAnswer: 76", "correct": false}
+{"problem": 41, "out": "First buy: 2 * 12 = 24 Second buy: 24 + 24 = 48 Answer: 48", "correct": false}
+{"problem": 42, "out": "13 * 2 = 56 Answer: 56", "correct": false}
+{"problem": 42, "out": "Initial number of stickers: 27. After giving away 26, he has 1 sticker left.\nAfter finding 5 times more than given away: 5 * 26 = 130.\n\nTotal stickers after both operations: 27 (left once) + 1 + 130.\n\nAnswer: 158", "correct": false}
+{"problem": 42, "out": "26 - 26 = 0. \n0.5 * 26 = 13.\n27 + 13 = 40\nAnswer: 40", "correct": false}
+{"problem": 42, "out": "Initially, Tom had 27 stickers. After giving away 26:\n27 - 26 = 1\n\nThen he finds 5 times the amount, which is:\n5 * 26 = 130\n\nNow, adding the found stickers to the remaining stickers:\n1 + 130 = 131\n    \nSo, Tom has 131 stickers in total.", "correct": false}
+{"problem": 43, "out": "Start: No. of marbles = 24 Given away = 23 Found = 9*23 = 207 Total = 24+23+207 = 254 Answer: 254", "correct": false}
+{"problem": 43, "out": "First, subtract the given away marbles from his total:\n24 - 23 = 1\n\nThen multiply that number by 9 to find how many he found:\n1 * 9 = 9\n\nFinally, add that to his original amount:\n1 + 9 = 10\n\nAnswer: Sam has 10 marbles remaining.", "correct": false}
+{"problem": 43, "out": "First, Sam gives away 23 marbles, so he has \\( 24 - 23 = 1 \\) marble left. Then, since he finds 9 times as many marbles as he gave away, he finds \\( 9 \\times 23 = 207 \\) marbles. So, Sam ends up with \\( 1 + 207 = 208 \\) marbles. Answer: 208.", "correct": true}
+{"problem": 43, "out": "<marbles given away = 23, >marbles found = 23 * 9 = 207, Answer: 1105", "correct": false}
+{"problem": 44, "out": "9 * 13 = 117, 47 + 117 = 164\nAnswer: 164", "correct": true}
+{"problem": 44, "out": "Number of packs bought = 9 * 13 = 117, Total number of stickers now = Number of packs * Each pack stickers = 117 * 13 = 1521\nAnswer: 1521", "correct": false}
+{"problem": 44, "out": "13 * 9 + 47 = 152\nAnswer: 152", "correct": false}
+{"problem": 44, "out": "47 - (9 * 13) = 34\nAnswer: 34", "correct": false}
+{"problem": 45, "out": "95 - 12 = 83\n83 x 7 = 581\nAnswer: 581", "correct": false}
+{"problem": 45, "out": "Initial amount - Given away = Remaining after giving away\nRemaining after giving away - Given away = Found Amount\nFinal Answer: 84", "correct": false}
+{"problem": 45, "out": "First, calculate the number of marbles Ana gives away: 12 x (7+1) = 84.\nThen add these to her initial count: 95 - 84 = 11.\nAnswer: 11", "correct": false}
+{"problem": 45, "out": "Ana had 95 - 12 = 83 marbles at first.\nThen she found 7 * 12 = 84 more marbles.\nTherefore, Ana now has 83 + 84 = 167 marbles.\n\nAnswer: 167", "correct": true}
+{"problem": 46, "out": "17 + 2 * 5 = 27", "correct": false}
+{"problem": 46, "out": "2 * 5 = 10, 17 + 10 = 27\nAnswer: 27", "correct": true}
+{"problem": 46, "out": "Solution:\nLeo initially had 17 marbles, and he bought 2 packs of 5 marbles each.\n17 (initial marbles) + 2 * 5 (bought marbles per pack) = 29\nAnswer: 29\n\nSince the question asks \"How many marbles does Leo have now?\", it's important to note that the addition operation is used here because 29 represents the total number of marbles after buying more.\n\nThe provided answer was incorrect based on the provided options, as it requires elements like pairs, which were not part of the initial problem statement. The correct", "correct": false}
+{"problem": 46, "out": "He bought 2 * 5 = 10 more, so he now has 17 + 10 = 27 marbles.\nAnswer: 27", "correct": true}
+{"problem": 47, "out": "2 * 84 - 59 = 124 - 59 = 65\nAnswer: 65", "correct": false}
+{"problem": 47, "out": "(2 * 84) - 59 = 170\nAnswer: 170", "correct": false}
+{"problem": 47, "out": "2 * 84 - 59 = 176\nAnswer: 176", "correct": false}
+{"problem": 47, "out": "135\nAnswer: 135", "correct": false}
+{"problem": 48, "out": "Calculation: 236 \u00f7 4 = 59, then 59 + 18 = 77.\nAnswer: Each friend has 77 shells.", "correct": false}
+{"problem": 48, "out": "First: (236 \u00f7 4) \u00d7 18 = 79 \u00d7 18 = 1402\nAnswer: Each friend gets 1402 shells.", "correct": false}
+{"problem": 48, "out": "To find out how many shells each friend has after sharing:\n1. Divide 236 by 4 to get the initial number of shared shells per friend.\n   236 \u00f7 4 = 59\n2. Add 18 to this result for the additional amount each friend receives.\n   59 + 18 = 77\n3. The final answer is 77 shells.", "correct": false}
+{"problem": 48, "out": "236 \u00f7 4 = 59\n59 \u00d7 (1) = 59\n\nAnswer: Each friend has 59 shells.", "correct": false}
+{"problem": 49, "out": "4 * 6 = 24, 29 + 24 = 53\nAnswer: 53", "correct": true}
+{"problem": 49, "out": "Ben's total is 4 * 6 = 24, 29 + 24 = 53. Answer: 53", "correct": true}
+{"problem": 49, "out": "4 * 6 = 24, 29 + 24 = 53\nAnswer: 53", "correct": true}
+{"problem": 49, "out": "29 + (4 * 6) = 33\nAnswer: 33", "correct": false}
+{"problem": 50, "out": "4*7 - 54 = 18 - 54 = -36\nAnswer: -36", "correct": false}
+{"problem": 50, "out": "180\nAnswer: 180", "correct": false}
+{"problem": 50, "out": "Total pencils Zoe initially had: \\( 7 \\times 23 = 161 \\).\nAfter losing 54 pencils, she has: \\( 161 - 54 = 107 \\).\n\nAnswer: 107", "correct": true}
+{"problem": 50, "out": "Total pinyins initially: 7 * 23 = 161  \nPencils lost: 54  \nPencils left: 161 - 54 = 107  \nAnswer: 107", "correct": true}
+{"problem": 51, "out": "4 * 32 - 42 = 128 - 42 = 86\nAnswer: 86", "correct": true}
+{"problem": 51, "out": "4 * 32 - 42 = 136\nAnswer: 136", "correct": false}
+{"problem": 51, "out": "4 * 32 - 42 = 19\nAnswer: 19", "correct": false}
+{"problem": 51, "out": "4 x 32 - 42 = 128 - 42 = 86\nAnswer: 86", "correct": true}
+{"problem": 52, "out": "168 pencils : (4 - 1) = 168 pencils / 3 = 56 pencils", "correct": false}
+{"problem": 52, "out": "First, Sam distributes 328 pencils to 4 friends and finds out how many pencils were left unequally (in this case, 0). Then, he gives each friend 23 more pencils.\n\nAnswer: 9\n\nExplanation:\n- Initially, Sam distributed 328 pencils.\n- After giving away 23 additional pencils to each friend, each friend ends up with 23 pencils as well. Since there are 4 friends, that's \\(328 \\text{ pencils} / 4 \\text{ friends} = 82\\) pencils per friend.\n\nHowever, based on the problem", "correct": false}
+{"problem": 52, "out": "The answer is 23.", "correct": false}
+{"problem": 52, "out": "First, divide the total number of pencils into 4 groups (328 \u00f7 4 = 82), and then add 23 to each group to get the final count per friend (82 + 23 = 105).\n\nAnswer: 105", "correct": true}
+{"problem": 53, "out": "Number of shells given away initially: 16, Number of shells found: 16*6=96, Total number of shells Ana has now: 18-16+96=144\nAnswer: 144", "correct": false}
+{"problem": 53, "out": "96\nAnswer: 96", "correct": false}
+{"problem": 53, "out": "Ana has 18 - 16 = 2 more shells. Then she gets 6 * 2 = 12 new shells. So, Ana has 2 + 12 = 14 shells.\nAnswer: 14", "correct": false}
+{"problem": 53, "out": "First, subtract the given away shells from her initial count to get 18 - 16.\n\nThen, find out how many she found:\n(16 * 6) = 96\n\nAdd these new counts to her original total to find the final amount:\n\nFinal Amount = Initial Total + (Given Away + Found): 18 + 96\n\nThis simplifies to:\n\nFinal Amount = 114\n\nTherefore, Ana has **114** shells.", "correct": false}
+{"problem": 54, "out": "First group total: 324 / 6 = 54, Each group member gets: 54 - 31 = 23.\n\nAnswer: 23", "correct": false}
+{"problem": 54, "out": "To solve this, we need to divide the total marbles (324) by the number of friends (6), and then add the extra 31 marbles to the result.\n\nCalculation:\n324 \u00f7 6 + 31 = 54 + 31 = 85\n\nAnswer: Each friend has 85 marbles.", "correct": false}
+{"problem": 54, "out": "31 x 6 = 186, Add to total: 324 + 186 = 510\nAnswer: 510 margaritas", "correct": false}
+{"problem": 54, "out": "To find out how many marbles each friend gets initially and how many after receiving more:\n\n1. Calculate initial share for all friends:\n   \\( \\frac{324}{6} = 54 \\) marbles per friend.\n\n2. Determine the additional marbles given to each friend:\n   Each friend gets an extra 31 marbles,\n   \nSo, total marbles per friend is:\n   \\( 54 - 31 = 23 \\)\n\nFinal answer: Each friend has 23 marbles.", "correct": false}
+{"problem": 55, "out": "504 / 7 = 72, 72 + 58 = 130\nAnswer: 130", "correct": true}
+{"problem": 55, "out": "106 stickers Each friend gets 106.", "correct": false}
+{"problem": 55, "out": "504 / 7 = 72, So each friend initially got 72 stickers. Each friend then received an additional 58 stickers, making it 130 total stickers per friend.\n\nAnswer: 130", "correct": true}
+{"problem": 55, "out": "Each friend starts with \\( \\frac{504}{7} = 72 \\) stickers and gives an extra $58 to each friend, so each friend ends up with \\( 72 - 58 = 14 \\). Answer: 14", "correct": false}
+{"problem": 56, "out": "First, divide 234 stickers among 9 friends:\n\\( \\frac{234}{9} = 26 \\) \nEach friend starts with 26 stickers.\nThen each friend gains an additional 32 stickers:\n\\( 26 + 32 = 58 \\)\nSo, each friend ends up with:\n\nAnswer: 58", "correct": true}
+{"problem": 56, "out": "To find out how many stickers each friend has, follow these steps:\n\n1. Zoe starts with 234 stickers.\n2. She distributes them equally to 9 friends:\n   234 \u00f7 9 = 26\n   \n3. Each friend then receives:\n   32 more stickers\n\nThe calculation is as follows:\nEach friend initially had 26 stickers, and received an additional 32 stickers. Therefore, each friend has:\n26 + 32 = 58 stickers.\n\nAnswer: 58", "correct": true}
+{"problem": 56, "out": "First step: Zoe gives away 234 / 9 = 26 stickers to each friend. Then each friend receives 26 + 32 = 68 stickers. Each friend gets 68 stickers. Answer: 68 stickers per friend", "correct": false}
+{"problem": 56, "out": "Let's denote the number of stickers Zoe originally had as \\(x\\). After sharing them equally among 9 friends, each friend would get \\( \\frac{x}{9} \\) stickers. According to the problem, after receiving this amount of stickers plus 32 stickers for each friend (totaling \\(32 + x\\), since \"more\" means adding more stickers), she ends up with 234 stickers:\n\n\\[ \\frac{x}{9} + 32 + x = 234 \\]\n\nNow we need to solve this equation. Let's add and subtract 32 from both sides:\n\\[", "correct": false}
+{"problem": 57, "out": "Step 1: Calculate initial number of marbles.\n4 boxes * 99 marbles per box = 396 marbles\n\nStep 2: Subtract the lost marbles.\n396 - 15 = 381 marbles\n\nAnswer: 381 marbles remaining", "correct": true}
+{"problem": 57, "out": "(4 * 99) - 15 = 381 - 15 = 366", "correct": false}
+{"problem": 57, "out": "To calculate:\n4 boxes * 99 marbles/box - 15 marbles\n\nCalculation:\n<Step-by-step Calculation>\n(4 * 99) - 15\n= 396 - 15\n= 381\n\nAnswer: Tom has 381 marbles left.", "correct": false}
+{"problem": 57, "out": "4 * 99 - 15 = 371 - 15 = 356\nAnswer: 356", "correct": false}
+{"problem": 58, "out": "5 * 12 = 60, 22 + 60 = 82\nAnswer: 82", "correct": true}
+{"problem": 58, "out": "5 * 12 = 60, 22 + 60 = 82\nAnswer: 82", "correct": true}
+{"problem": 58, "out": "22 + (5 * 12) = 78\nAnswer: 78", "correct": false}
+{"problem": 58, "out": "(22 / 12) * 5 = 9.167, Adding this to his initial number gives 22 + 9.167 = 31.167\nAnswer: 31.167", "correct": false}
+{"problem": 59, "out": "First, Mia distributes her 39 apples to 3 friends (39 / 3 = 13), so each friend initially got 13 apples. After receiving 30 more apples from Mia herself, each friend will have 13 + 30 = 43 apples.\nAnswer: 43", "correct": true}
+{"problem": 59, "out": "Each friend initially gets \\( \\frac{39}{3} = 13 \\) apples.\nThen each friend receives \\( 13 - 30 = -17 \\), so each friend actually has \\( 13 - 30 = -17 \\) apples after receiving the extra.\n\nAnswer: Answer: -17", "correct": false}
+{"problem": 59, "out": "39 / 3 = 13, 13 + 30 = 43\nAnswer: 43", "correct": true}
+{"problem": 59, "out": "- Mia gives away 39/3 = 13 apples.\n- Each friend gets 30 divided by 3 = 10 apples.\nAnswer: 10", "correct": false}
+{"problem": 60, "out": "430 \u00f7 5 = 86, 32 \u00d7 5 = 160, Answer: 160", "correct": false}
+{"problem": 60, "out": "140\n\nAnswer: 140", "correct": false}
+{"problem": 60, "out": "Let's break it down:\n\n1. Sam initially gave away \\( \\frac{430}{5} = 86 \\) shells.\n2. Each friend received an additional 32 shells.\n3. So, each friend got \\( 86 + 32 = 118 \\) shells.\n\nThe total number of shells each friend ends up with is therefore **118**.", "correct": false}
+{"problem": 60, "out": "First, Sam shared 430 shells among 5 friends, which is 86 shells per person (since 430 / 5 = 86). Each friend then received an additional 32 shells, making their total 128 shells. So each friend ends up with:\n\n(430 shells - 86 shells) / 5 friends = 344 shells / 5 friends = 68.8 shells per friend.\n\nAnswer: 68.8", "correct": false}
+{"problem": 61, "out": "Initial number of pencils: 45 - 32 = 13\n\nAdditional pencils found: 4 * 32 = 128\n\nTotal remaining pencils: 13 + 128 = 141\n\nAnswer: 141", "correct": true}
+{"problem": 61, "out": "Let's calculate step-by-step:\n- Initially, Ana has 45 pencils.\n- She gives away 32 pencils: \\( 45 - 32 = 13 \\) pencils left.\n- She finds 4 times as many as she gave away: \\( 13 \\times 4 = 52 \\) pencils.\n\nSo, Ana has a total of 52 pencils at this point.\n\nAnswer: 52", "correct": false}
+{"problem": 61, "out": "32 + (32 * 4) = 128\nAnswer: 128", "correct": false}
+{"problem": 61, "out": "Initial number of pencils: 45  \nGiven: reduces to 45 - 32 = 13  \nCalculation for finding new amount after getting: 13 * 4 = 52  \nNew total pencil count: 13 + 52 = 65  \nAnswer: 65", "correct": false}
+{"problem": 62, "out": "2 * 18 = 36, 36 - 20 = 16\nAnswer: 16", "correct": false}
+{"problem": 62, "out": "2 * 9 + 20 = 38\nAnswer: 38", "correct": true}
+{"problem": 62, "out": "Mia had 20 pencils and bought 2 packs (18 pencils) at $/pack, which is twice the cost per pack. Therefore, she spends 2 * ($1 / pack) = $2 on packs. Thus, her total expenditure so far is $2 + $9 = $11. Add this amount to her initial number of pencils to get the current total number of pencils she has: 20 + 11 = 31\n\nAnswer: 31", "correct": false}
+{"problem": 62, "out": "18 * 2 + 20 = 40\nAnswer: 40", "correct": false}
+{"problem": 63, "out": "75 * 8 - (8 * 6) = 600 - 48 = 552\nAnswer: 552", "correct": false}
+{"problem": 63, "out": "Calculation:\n(8 * 6) - (75) = 48 - 75 = -27\nIt's not possible to have negative number of coins. Please check the problem again.\nAnswer: Cannot be determined", "correct": false}
+{"problem": 63, "out": "75 - (8 * 6) = 15 coins\nAnswer: 15", "correct": false}
+{"problem": 63, "out": "90, Answer: 90", "correct": false}
+{"problem": 64, "out": "91 - 11 = 80  \n80 * 4 = 320\nAnswer: 320", "correct": false}
+{"problem": 64, "out": "91 - 11 = 80\n80 * 4 = 320\n320 + 11 = 331\nAnswer: 331", "correct": false}
+{"problem": 64, "out": "Mia loses 11 apples, so she keeps \\( 91 - 11 = 80 \\). Now she has twice this amount plus her original 11 apples, which totals \\( 80 + 11 = 91 \\).\n\nAnswer: 91", "correct": false}
+{"problem": 64, "out": "91 - 11 + (11 * 4) = 76\n\nAnswer: 76", "correct": false}
+{"problem": 65, "out": "First, divide the total number of shells by the number of friends: \n232 \u00f7 4 = 58  \nThen, add 11 to the total to find out how many shells each friend now has:\n58 + 11 = 69\n\nAnswer: 69", "correct": true}
+{"problem": 65, "out": "First, Mia's total shells given to friends is (232 - 4*11). So each friend gets (232 - 4*11) / 4 shells.\nAnswer: a number of shells is (289/4).", "correct": false}
+{"problem": 65, "out": "First, calculate for Mia's 232 shells as 232 / 4 = 58 shells.\nThen, add the additional 11 shells to get 58 + 11 = 69 shells per friend.\nAnswer: 69", "correct": true}
+{"problem": 65, "out": "11 * 4 = 44, 232 - 44 = 188, 188 / 4 = 47\nAnswer: 47", "correct": false}
+{"problem": 66, "out": "First calculate for total number of books each friend received initially: 744 / 8 = 93 books per group, then add those receiving an extra book: 93 + 38 = 131\nAnswer: 131", "correct": true}
+{"problem": 66, "out": "To find out how many books each friend receives after receiving additional books, we first need to calculate the total number of books Ivy shared initially.\n\n744 \u00f7 8 = 93\n\nEach friend initially got 93 books. Since Ivy added 38 additional books, the new number of books received per friend is:\n\n93 + 38 = 131 books\n\nSo, each friend receives 131 books.", "correct": false}
+{"problem": 66, "out": "14 characters:\n38 + 38 = 76, 744 - 76 = 728, 728 / 8 = 91\nAnswer: 91", "correct": false}
+{"problem": 66, "out": "First part:  \nBooks per friend initially = 744 / 8 = 93\n\nSecond part:  \nAdditional books per friend = 38\n\nTotal number of books after adding extra books to each friend = 93 + 38 = 131\n\nAnswer: Each friend has 131 books.", "correct": false}
+{"problem": 67, "out": "Each friend initially had 375 / 5 = 75 pencils.\nSo, after receiving an extra 39 pencils each, they end up with 75 + 39 = 114 pencils.", "correct": false}
+{"problem": 67, "out": "Let P be the total number of pencils Ivy initially had and let F be the number of friends she shared them with. According to the problem:\n\nP / F = 375 (total) - 39 (additional)\n\nCombining the equations:\n\nP = (375 - 39) * F\n\nTherefore, the answer is 18.\n\nAnswer: 18", "correct": false}
+{"problem": 67, "out": "To solve this problem, we first divide the total number of pencils by the number of friends:\n375 \u00f7 5 = 75\n\nThen we add the extra 39 pencils to the initial number:\n75 + 39 = 114\n\nTherefore, each friend gets 114 pencils.\nThe answer is 114.", "correct": false}
+{"problem": 67, "out": "First, divide the total pencils by 5: 395/5=79\n\nEach friend gets 39 more pencils, so they get an additional 39 pencils. \n\nTherefore, add these to the initial amount given:\n\nFinal answer: 375+39*5=790", "correct": false}
+{"problem": 68, "out": "7 * 52 - 7 = 351\nAnswer: 351", "correct": false}
+{"problem": 68, "out": "7 * 52 - 7 = 353\nAnswer: 353", "correct": false}
+{"problem": 68, "out": "Mia initially had 7 * 52 = 364 apples. After losing 7 apples, she has 364 - 7 = 357 apples remaining.\nAnswer: 357", "correct": true}
+{"problem": 68, "out": "First, calculate total number of apples:\n\\( 7 \\text{ boxes} \\times 52 \\text{ apples/box} = 364 \\text{ apples} \\)\nThen subtract the lost apples:\n\\( 364 \\text{ apples} - 7 \\text{ apples} = 357 \\text{ apples} \\)\nAnswer: 357", "correct": true}
+{"problem": 69, "out": "70 (initial given-away) - 50 (given) = 20, 20 * 6 = 120, Answer: 120", "correct": false}
+{"problem": 69, "out": "Leo initially had 60 - 50 = 10 more marbles to give away. With this additional given away, he ends up having 10 + 50 = 60 marbles when finding some for himself.\n\nAnswer: 60", "correct": false}
+{"problem": 69, "out": "Initially, Leo had 60 - 50 = 10 marbles. Then he found 6 * 50 = 300 marbles. So, after finding, Leo got a total of 10 + 300 = 310 marbles. Answer: 310", "correct": true}
+{"problem": 69, "out": "Leo started with 60 marbles, gave away 50, so he had:\n50 - 50 = 0 marbles left after giving away.\nThen he found 6 times as many marbles as he gave away, which is:\n6 * 5 = <<6*5=30>>30 marbles.\nSo Leo would now have:\n-0 + 30 = 30 marbles.\nAnswer: 30", "correct": false}
+{"problem": 70, "out": "1 * (2 * 3) = 6 + 6 = 12\nAnswer: 12", "correct": false}
+{"problem": 70, "out": "Let's break it down:\n2 packs * 3 stickers per pack = 6 stickers\nSo Ivy had 78 - 6 = 72 stickers remaining.\n\nAnswer: 72", "correct": false}
+{"problem": 70, "out": "78 * 3 = 234, 234 - (2 * 3) = 234\nAnswer: 234", "correct": false}
+{"problem": 70, "out": "2 * 3 = 6, 78 - 6 = 72\nAnswer: 72", "correct": false}
+{"problem": 71, "out": "2 * 12 = 24, 50 + 24 = 74\nAnswer: 74", "correct": true}
+{"problem": 71, "out": "50 (initial books) + (2 * 12) (purchased books) = 50 + 24 = 74\nAnswer: 74", "correct": true}
+{"problem": 71, "out": "First buy 2 packs of 12 books each, which is 2 * 12 = 24 books.\nNow, Mia has 50 books - 24 books bought = 26 books.\n\nAnswer: 26", "correct": false}
+{"problem": 71, "out": "2 * 12 = 24, 50 + 24 = 74\nAnswer: 74", "correct": true}
+{"problem": 72, "out": "Initial number of pencils: 31 - 28 = 3\nNumber of pencils found: 3 * 9 = 27\nTotal number of pencils after finding: 31 + 27 = 58\nAnswer: 58", "correct": false}
+{"problem": 72, "out": "First, give away 28 pencils:\n31 - 28 = 3\n\nThen, find 9 times her given gifts (which is the same as finding 9 + 4):\n3 * (1 + 4) = 3 * 5 = 15\n\nNow we add this to her current number of pencils:\n31 + 15 = 46\n\nAnswer: 46", "correct": false}
+{"problem": 72, "out": "31 - 28 = 3, 3 * 9 = 27, so Ivy now has 3 + 27 = 30 pencils.\n\nAnswer: 30", "correct": false}
+{"problem": 72, "out": "First, we subtract the given from total:\n31 - 28 = 3\n\nThen, multiply the result by 9 to get the missing amount:\n3 * (9) = 27\n\nFinally, add this to the original number of pencils:\n3 + 27 = 30\n\nTherefore, answer is 30.", "correct": false}
+{"problem": 73, "out": "First convert 3 packs to total number of packs: 3 * 12 = 36; Then add this number to original amount: 98 + 36 = 134. Answer: 134", "correct": true}
+{"problem": 73, "out": "74 * 3 = 222, 98 + 222 = 320\nAnswer: 320", "correct": false}
+{"problem": 73, "out": "98 + (3 * 12) = 108\nAnswer: 108", "correct": false}
+{"problem": 73, "out": "98 - (3 * 12) = 54\nAnswer: 54", "correct": false}
+{"problem": 74, "out": "He lost 80 - 57 = 23 coins. Therefore, he has 80 - 23 = 57 coins left.\nAnswer: 57", "correct": false}
+{"problem": 74, "out": "\\(80 \\times 8 - 57 = 640 - 57 = 583\\)\nAnswer: 583", "correct": true}
+{"problem": 74, "out": "13\nAnswer: 13", "correct": false}
+{"problem": 74, "out": "8 boxes * 80 coins/box - 57 coins = 629 coins left\nAnswer: 629", "correct": false}
+{"problem": 75, "out": "First, subtract 13 from 14 to get 1; then find 1 * 2 to get 2; add these new totals (1 + 2) back to the original number (14) to see if they equal 16. If not, it means she gave away 13 more before finding out twice as many as she did. Therefore, her answer is 16.", "correct": false}
+{"problem": 75, "out": "Initial number of cards = 14, Cards given away = 13, Remaining after giving away = 14 - 13 = 1, Finding twice the amount = 1 * 2 = 2, Final number of cards = 1 + 2 = 3\nAnswer: 3", "correct": false}
+{"problem": 75, "out": "First, Ivy gives away 13 cards: 14 - 13 = 1 card.\nThen, she finds 2 * 13 = 26 cards.\n\nAnswer: 26", "correct": false}
+{"problem": 75, "out": "9, 2 * 13 = 26, 14 - 26 = -12, but this cannot be negative. In this case, the problem seems to misinterpret. Ivy should find 26 instead of twice what she already had.\n\nLet's restate the correct arithmetic: \nStarting from 14 cards:\n- She initially gives away 13 cards.\n- Then finds 2 * (13) = 26 more cards.\nTotal cards = 14 starting + 13 given away + 26 found = 53.\n\nAnswer: 53", "correct": false}
+{"problem": 76, "out": "First, calculate total marbles initially: 3 * 54 = 162\nThen subtract lost marbles: 162 - 36 = 126\nAnswer: 126", "correct": true}
+{"problem": 76, "out": "3 * 54 - 36 = 126\nAnswer: 126", "correct": true}
+{"problem": 76, "out": "(3 boxes * 54 marbles/box) - 36 marbles = 142 - 36 = 106\nAnswer: 106", "correct": false}
+{"problem": 76, "out": "3 * 54 - 36 = <number>\nAnswer: 108", "correct": false}
+{"problem": 77, "out": "Each friend initially gets \\( \\frac{488}{8} = 61 \\) marbles.\nAfter sharing an additional \\( \\frac{488}{8} = 61 \\), each friend gets 61 + 8 = 69 marbles.\nAnswer: 69", "correct": true}
+{"problem": 77, "out": "It's not clear what you mean by \"each friend gets 8 more marbles.\" If there is more information about how the marbles were divided, such as how to divide them back into equal groups again, please provide it.\nLet's assume you're asking how many marbles each friend would get if they shared all 488 marbles without needing the additional 8 marbles:\n488 \u00f7 8 = 61\nEach friend would get 61 marbles.\n\nAnswer: 61", "correct": false}
+{"problem": 77, "out": "First, divide the total number of marbles by the number of friends: 488 \u00f7 8 = 61 \nThen multiply the result by 8 to find out how many additional marbles each friend got: 61 \u00d7 8 = 488\nAnswer: Each friend now has 488 marbles.", "correct": false}
+{"problem": 77, "out": "488 \u00f7 8 = 61. 61\n\nAnswer: 61. 61\n\nExplanation:\nEach friend initially gets 61 marbles (since 488 \u00f7 8 = 61). After receiving an additional 8 marbles each, they get a total of 79 people (61 + 8), so each person ends up getting 79 / 8 = 9.875 marbles, but since marbles must be whole units, we take this as 9, representing their next whole group without fractional parts from sharing.", "correct": false}
+{"problem": 78, "out": "Initial amount - number given away = remaining book count\nTotal books after finding = remaining books - new discovery\n\nAnswer: 41", "correct": false}
+{"problem": 78, "out": "14 * 7 = 98, <I>(8 + 98) - 7 = 98 = 98 books. Answer: 98", "correct": false}
+{"problem": 78, "out": "Leo initially had 48 - 8 = 40 books. Then he found 7 * 8 = 56 new books. So Leo has 40 + 56 = 96 books.\n\nAnswer: 96", "correct": true}
+{"problem": 78, "out": "Leo gives away 8 books, so he has 48 - 8 = 40 books left. He then finds 7 times as many as he gave away, which is 7 * 8 = 56 books. So Leo has 40 + 56 = 96 books.\n\nAnswer: 96", "correct": true}
+{"problem": 79, "out": "To find out how many shells each friend gets initially and how much is added after sharing, we can use fractions.\n\nGiven:\n- Total number of shells: 270\n- Number of friends initially: 9\n\nInitial distribution (total): \n\\[ \\frac{270}{9} = 30 \\text{ shells per friend initially} \\]\n\nAfter sharing:\n- Each person gets an additional amount: \\( 30 + 60=90 \\) shells per person.\n\nSo, there are now:\n\\[ 9 \\times 90 = 810 \\text{ shells} \\", "correct": false}
+{"problem": 79, "out": "180 shells (initially shared) / 9 friends = 20 shells per person\n\nAnswer: 20", "correct": false}
+{"problem": 79, "out": "To determine how many shells each friend gets initially and after sharing, we can break down the problem step by step.\n\n1. **Calculate initial distribution:**\n   Tom has 270 shells to be shared equally among 9 friends.\n   \\[\n   \\frac{270}{9} = 30\n   \\]\n   So, each friend initially receives 30 shells.\n\n2. **Determine additional shells given:**\n   Each friend gets 60 more shells after the initial share.\n\n3. **Calculate total number of shells after additional addition:**\n   Add the additional 60 shells to the", "correct": false}
+{"problem": 79, "out": "270 / 9 = 30, 30 + 60 = 90\nAnswer: 90", "correct": true}
+{"problem": 80, "out": "2 * 64 - 44 = 128 - 44 = 84\nAnswer: 84", "correct": true}
+{"problem": 80, "out": "2 * 64 - 44 = 112 - 44 = 68 Answer: 68", "correct": false}
+{"problem": 80, "out": "16 * 4 = 64 - 44 = 20\nAnswer: 20", "correct": false}
+{"problem": 80, "out": "2 * 64 - 44 = 118\nAnswer: 118", "correct": false}
+{"problem": 81, "out": "Each friend initially receives 35 cards, so they originally had 54 - 35 = 19 cards. After receiving the additional 35 cards, each friend has 19 + 35 = 54 cards. Answer: 54.", "correct": false}
+{"problem": 81, "out": "54 / 3 * 19 = Answer: 76", "correct": false}
+{"problem": 81, "out": "Let's break it down:\n\n- Initially, Ivy shared 54 cards among 3 friends.\n- Each friend initially received \\( \\frac{54}{3} = 18 \\) cards.\n\nThen, each friend gets an additional **35** cards after sharing.\n\nSo, we add those extra cards to each initial card:\n\\[ 18 + 35 = 53 \\]\n\nThus, each friend now has **53 cards**.", "correct": false}
+{"problem": 81, "out": "Each friend initially receives 35 cards, and after sharing remaining cards equally among 3 friends, there are also 35 cards extra. These sum up to 70 cards to be evenly distributed. With 54 initial cards divided into 3 groups, 1 group will receive an additional 28 cards (54 - 30), adding to another 35 cards total.\n\nTherefore, each of the three friends ends with 35 cards.\nAnswer: 35", "correct": false}
+{"problem": 82, "out": "4 * (11 + 11) = 92, 88 + 92 = 180", "correct": false}
+{"problem": 82, "out": "11 * 4 = 44, 88 + 44 = 132\nAnswer: 132", "correct": true}
+{"problem": 82, "out": "4 * 11 = 44, 88 + 44 = 132\nAnswer: 132", "correct": true}
+{"problem": 82, "out": "4 * 11 = 44, 88 + 44 = 132\nAnswer: 132", "correct": true}
+{"problem": 83, "out": "8 * 36 - 55 = 178\nAnswer: 178", "correct": false}
+{"problem": 83, "out": "8 boxes * 36 stickers/box = 288 stickers total, 288 - 55 = 233\nAnswer: 233", "correct": true}
+{"problem": 83, "out": "8 * 36 - 55 = 174 - 55 = 119\nAnswer: 119", "correct": false}
+{"problem": 83, "out": "Initial number of stickers: 36 * 8 = 288, Loss: 55, Answer: 288 - 55 = 233", "correct": false}
+{"problem": 84, "out": "9 * 10 = 90, Answer: 90", "correct": false}
+{"problem": 84, "out": "9 * 10 = 90, 90 + 90 = 180\nAnswer: 180", "correct": true}
+{"problem": 84, "out": "9 * 10 = 90, 90 - (9 * 10) = Answer: 90 - 90 = 0", "correct": false}
+{"problem": 84, "out": "9 * 10 = 90, 90 - 90 = 0\nAnswer: 0", "correct": false}
+{"problem": 85, "out": "8 boxes * 28 stickers/box - 56 stickers = 176 - 56 = 120\nAnswer: 120", "correct": false}
+{"problem": 85, "out": "8 * 28 - 56 = 160\nAnswer: 160", "correct": false}
+{"problem": 85, "out": "Initial number of stickers: 8*28 = 224, Loss: -56, Remaining: 224-56 = 168\nAnswer: 168", "correct": true}
+{"problem": 85, "out": "8 * 28 - 56 = 112 - 56 = 56\nAnswer: 56", "correct": false}
+{"problem": 86, "out": "Initially, Sam had 16 stickers.\nAfter giving away 15, he has \\(16 - 15\\) stickers left.\nThen, after finding 8 times times as many as he gave away, he has (\\( \\frac{8}{1} \\times (15) \\)) stickers more.\n\nLet's solve this step-by-step:\n1. Calculate how many stickers Sam found: \\( \\frac{8}{1} \\times 15 = 120 \\)\n2. Add the 120 stickers to the initial count of 16 stickers, resulting in \\( 16", "correct": false}
+{"problem": 86, "out": "Sam starts with 16 stickers. He gives away 15, so he still has 16 - 15 = 1 sticker left. He then finds out 8 times as many as he gave away from that amount.\n\nLet's calculate it step-by-step:\n\n1. Initial stickers: 16\n\n2. Stickers given away: 15\n\n3. Remaining stickers after giving away: 16 - 15 = 1\n\n4. Number of stickers found: This is 8 times the number of stickers given away (since he found 8 times as many as he gave away).\n\n", "correct": false}
+{"problem": 86, "out": "16 - 15 = 1, 1 * 8 = 8, 1 + 8 = 9, Answer: 9", "correct": false}
+{"problem": 86, "out": "- Sam starts with 16 stickers.\n- He gives away 15 stickers, so he is left with \\( 16 - 15 = 1 \\) sticker.\n- After that, he finds 8 times as many as he gave away, which means he finds \\( 8 \\times 15 = 120 \\) stickers.\n\nAfter finding these new ones, adding them to his initial total:\n\\[ 1 \\text{ (left after giving)} + 120 \\text{ found} = 121 \\]\n\nAnswer: 121", "correct": true}
+{"problem": 87, "out": "First, calculate how much each friend initially receives: 171 / 3 = 57. Each friend gets another 7 coins for a total: 57 + 7 = 64.\n\nAnswer: 64", "correct": true}
+{"problem": 87, "out": "Let's solve this step-by-step:\n\n1. Zoe initially has 171 coins.\n2. She divides these into 3 equal parts:\n   171 \u00f7 3 = 57\n\nSo, Zoe has 57 coins per person.\n\nNow, each friend receives:\n- Coins from Zoe: 57\n- Additional coins from her friends (since there were 4 parts and 4 of them are to Zoe):\n  (57 - 7) \u00d7 4 = 49 \u00d7 4 = 196\n\nThus, each friend ends up with 196 coins", "correct": false}
+{"problem": 87, "out": "Each friend initially had 171 / 3 = 57 coins. After receiving 7 more, they had 57 + 7 = 64 coins per friend.\n\nAnswer: 64", "correct": true}
+{"problem": 87, "out": "Each friend initially has \\( \\frac{171}{3} = 57 \\) coins.\nThen each friend gets an additional 7 coins, so each friend ends up with \\( 57 + 7 = 64 \\) coins.\n\nAnswer: 64", "correct": true}
+{"problem": 88, "out": "5 * 15 - 19 = 78\nAnswer: 78", "correct": false}
+{"problem": 88, "out": "Total shells initially = (Number of boxes * Number of shells per box) - Lost shells\n         = (5 * 15) - 19\n         = 75 - 19\n         = 56\nAnswer: 56", "correct": true}
+{"problem": 88, "out": "(5 * 15) - 19 = 70 - 19 = 51  \nAnswer: 51", "correct": false}
+{"problem": 88, "out": "Total shells = 5 * 15 = 75, Shells lost = 19, Remaining = 75 - 19 = 56\nAnswer: 56", "correct": true}
+{"problem": 89, "out": "Calculation: \n(4 boxes * 26 cards/box) - 32 cards lost = 112 - 32 = 80 cards remaining.\nAnswer: 80", "correct": false}
+{"problem": 89, "out": "4 x 26 - 32 = 68\nAnswer: 68", "correct": false}
+{"problem": 89, "out": "4 * 26 - 32 = 80 - 32 = 48\nAnswer: 48 cards remaining", "correct": false}
+{"problem": 89, "out": "Total cards: 4 * 26 = 104, Cards lost: 32, Answer: 104 - 32 = 72", "correct": false}
+{"problem": 90, "out": "65 * 4 - (4 * 3) = 198, Answer: 198", "correct": false}
+{"problem": 90, "out": "First, calculate the number of stickers Ben gets from the packs:\n(3 packs * 4 stickers/pack) = 12 stickers\nThen add this to his original amount:\n65 (original) + 12 (from packs) = 77\nAnswer: 77", "correct": true}
+{"problem": 90, "out": "65 + (3 * 4) = 78\nAnswer: 78", "correct": false}
+{"problem": 90, "out": "Ben buys 3 * 4 = 12 more stickers. So he now has 65 + 12 = 77 stickers.\nAnswer: 77", "correct": true}
+{"problem": 91, "out": "69 + (8 packs * 11 books/pack) = 779\nAnswer: 779", "correct": false}
+{"problem": 91, "out": "69 + (8 * 11) = 79\nAnswer: 79", "correct": false}
+{"problem": 91, "out": "(8 * 11) - 69 = 61\nAnswer: 61", "correct": false}
+{"problem": 91, "out": "(8 * 11) - 69 = 77\nAnswer: 77", "correct": false}
+{"problem": 92, "out": "Calculate total apples first: (No. of friends \u00d7 10) + 318 = Total apples.\nTo find each friend's share:\nTotal apples \u00f7 No. of friends = Each friend's share.\n\nAnswer: Each friend has Answer:\n\n(318 + 318 \u00d7 10) \u00f7 6 = 578 / 6 = 96.33 - decimal.", "correct": false}
+{"problem": 92, "out": "318 / 6 = 53, then answer is 53+10=63", "correct": false}
+{"problem": 92, "out": "First, divide the total number of apples (318) by the number of friends (6). Each person gets \\( \\frac{318}{6} = 53 \\) apples. After receiving 10 more apples from Ben, each friend ends up with \\( 53 + 10 = 63 \\) apples.\nAnswer: 63", "correct": true}
+{"problem": 92, "out": "10 / 6 = 1.67 (approx), so each friend gets 1 apple and there will be 1 apple left over, but we only count how much they get.\nBecause Ben shared 318 apples equally among 6 friends, each should get approx 56 apples to give them extra.\n\nAnswer: 56", "correct": false}
+{"problem": 93, "out": "First, calculate for the first purchase: 2 * 7 = 14. Then add this to the original amount: 57 + 14 = 71.\nAnswer: 71", "correct": true}
+{"problem": 93, "out": "57 - (2 * 7) = 41\nAnswer: 41", "correct": false}
+{"problem": 93, "out": "2 * 7 = 14, 57 + 14 = 71\nAnswer: 71", "correct": true}
+{"problem": 93, "out": "First, calculate the number of stickers in the first set of packs: 2 * 7 = 14. Add this to Zoe's initial amount: 57 + 14 = 71.\nAnswer: 71", "correct": true}
+{"problem": 94, "out": "First purchase: 41 - (7 x 3) => 14 left\nSecond purchase: 14 x 3 => 42 remaining\nAnswer: 42", "correct": false}
+{"problem": 94, "out": "41 + (7 * 3) = 52\nAnswer: 52", "correct": false}
+{"problem": 94, "out": "41 + (7 * 3) = 41 + 21 = 62\nAnswer: 62", "correct": true}
+{"problem": 94, "out": "41 + (7 * 3) = 52\nAnswer: 52", "correct": false}
+{"problem": 95, "out": "3 * 12 = 36, 38 - 36 = 2\n    \nAnswer: 2", "correct": false}
+{"problem": 95, "out": "3 * 12 = 36, 38 - 36 = 2\nAnswer: 2", "correct": false}
+{"problem": 95, "out": "3 * 12 = 36, 38 - 36 = 2\nAnswer: 2", "correct": false}
+{"problem": 95, "out": "Formula: total = number of packs * number of coins per pack.\nCalculation: 3 * 12 = 36\nAnswer: 36", "correct": false}
+{"problem": 96, "out": "First, calculate the total number of marbles before losing any:\n5 boxes * 15 marbles/box = 75 marbles.\nThen subtract the lost marbles:\n75 - 59 = 16 marbles remain.\nAnswer: 16", "correct": true}
+{"problem": 96, "out": "5 \\* 15 - 59 = 75 - 59 = 16\nAnswer: 16", "correct": true}
+{"problem": 96, "out": "Total marbles initially = 5 boxes * 15 marbles/box = 75 marbles.\nMarbles lost = 59 - 75 = Answer: -76", "correct": false}
+{"problem": 96, "out": "(5 * 15) - 59 = 75 - 59 = 16\nAnswer: 16", "correct": true}
+{"problem": 97, "out": "There were 234 \u00f7 9 = 26 groups.\nEach group had 26 \u00d7 27 = 682 books.\n\nAnswer: 682", "correct": false}
+{"problem": 97, "out": "First, calculate Leo's total number of books shared: 234 / 9 = 26. Each friend initially receives 27 more books than they did before (26+27=53). So, each friend ends up receiving 53 - 27 = 26 books.\n\nAnswer: 26", "correct": false}
+{"problem": 97, "out": "1. First, we find out how many books each of Leo's 9 friends initially receive: \\( \\frac{234}{9} \\).\n    \n    Since 234 divided by 9 equals 26 remainder 0, it means each friend receives exactly 26 books.\n   \n   2. However, this doesn't account for any additional 27 books given to each friend.\n   \n   Adding these extra 27 books:\n   \n       That makes it 26 + 27 = 53 books per friend.\n\nSo, each of Leo's friends has 53 books.", "correct": false}
+{"problem": 97, "out": "First, we divide 234 books by 9 friends to find out how many Leo kept for himself. \nAnswer: \\( \\frac{234}{9} = 26 \\) books  \nThen, since each of those 9 friends received an additional 27 books, we add these to the total kept by Leo.\nAnswer: \\( 26 + 27 = 53 \\) books  \nTotal number of books each friend got is therefore:\nAnswer: 53", "correct": true}
+{"problem": 98, "out": "38 * 7 = 266, 266 - 7 = 269\nAnswer: 269", "correct": false}
+{"problem": 98, "out": "38 * 7 = 266, 266 + 266 = 532\nAnswer: 532", "correct": false}
+{"problem": 98, "out": "Total buying is 7 * 7 = 49. Now, add it to his initial count: 38 + 49 = 87\nAnswer: 87", "correct": true}
+{"problem": 98, "out": "38 + (7 * 7) = 49\nAnswer: 49", "correct": false}
+{"problem": 99, "out": "7 * 82 - 16 = Answer: 576 - 16 = 550", "correct": false}
+{"problem": 99, "out": "7 * 82 - 16 = 596\nAnswer: 596", "correct": false}
+{"problem": 99, "out": "Calculation:\n82 * 7 - 16 = 596 - 16 = 580\nAnswer: 580", "correct": false}
+{"problem": 99, "out": "The total number of marbles originally is 7 * 82 = 574. After losing 16 marbles, the remaining number of marbles is 574 - 16 = 558.\nAnswer: 558", "correct": true}
+{"problem": 100, "out": "8 * 32 - 14 = 228\nAnswer: 228", "correct": false}
+{"problem": 100, "out": "8 * 32 - 14  \n= 256 - 14  \n= 242\nAnswer: 242.", "correct": true}
+{"problem": 100, "out": "\\'(8 * 32) - 14 = 248 - 14 = 234\nAnswer: 234", "correct": false}
+{"problem": 100, "out": "First calculate total number of stickers Ana had initially:\nTotal stickers = 8 boxes * 32 stickers/box = 256 stickers\n\nThen subtract the number of stickers lost:\nStickers left = 256 - 14 = 242 stickers\nAnswer: 242", "correct": true}
+{"problem": 101, "out": "5 * 77 - 20 = 385 - 20 = 365\nAnswer: 365", "correct": true}
+{"problem": 101, "out": "(5 * 77) - 20 = 385 - 20 = 365\nAnswer: 365", "correct": true}
+{"problem": 101, "out": "Initial coins: 5 * 77 = 385 Coins, after losing 20 coins: 385 - 20 = 365 Coins Answer: 365", "correct": true}
+{"problem": 101, "out": "5 * 77 - 20 = 390 - 20 = 370\nAnswer: 370", "correct": false}
+{"problem": 102, "out": "Calculate: (2 * 65) - 60 = 190 - 60 = 130\nAnswer: 130", "correct": false}
+{"problem": 102, "out": "2 * 65 - 60 = 70\nAnswer: 70", "correct": true}
+{"problem": 102, "out": "(2 * 65) - 60 = 80\nAnswer: 80", "correct": false}
+{"problem": 102, "out": "(2 * 65) - 60 = 95\nAnswer: 95", "correct": false}
+{"problem": 103, "out": "63 apples divided by 3 friends gives: \\( \\frac{63}{3} = 21 \\) apples per friend. Each friend gets 13 more apples, making it \\( 21 + 13 = 34 \\) total apples.\nAnswer: 34", "correct": true}
+{"problem": 103, "out": "To solve this problem, we use simple arithmetic:\n\n- Initially, there were 63 apples.\n- After Leo gave away 63/3 = 21 apples (equal proportion).\n- Each friend should get an additional 21/3 = 7 apples after the division.\n- Therefore, each friend originally had 21+7=28 apples.\n\nThus, each friend ends up with **28** apples.", "correct": false}
+{"problem": 103, "out": "To calculate how many apples each friend gets:\n\n1. First, find out how many apples each friend originally got:\n   \\[\n   63 \\div 3 = 21\n   \\]\n   \n2. Each friend then gets an additional 13 apples:\n   \\[\n   21 + 13 = 34\n   \\]\n\nSo, each friend gets 34 apples.\n\nAnswer: 34", "correct": true}
+{"problem": 103, "out": "To find out how many apples each friend gets after Leo divides his apples among them, we first calculate the total number of children who received apples: \\( \\frac{3}{4} \\) (since he originally had 30 and gave 63 to 3 friends). After giving away all the apples, each child would normally receive \\( \\frac{63}{3} = 21 \\) apples plus an additional \\( \\frac{13}{4} = 3.25 \\), but since the question implies whole apples can't be divided into fractions, it's clear that each original thing (the", "correct": false}
+{"problem": 104, "out": "Let's solve it step-by-step:\n\n1. Initially, Ben shares 240 marbles among 8 friends.\n   Calculation: \\( \\frac{240}{8} = 30 \\) marbles per friend.\n\n2. After sharing further, each friend receives an additional 24 marbles.\n   Calculation for \"additional\" marbles:\n   - Total given to friends: 30 friends \\(\\times\\) 24 marbles/friend = 720 marbles.\n   - Remaining total marbles: 240 marbles initial + 720 marbles additional =", "correct": false}
+{"problem": 104, "out": "Let's break it down:\n\n1. Ben starts with 240 marbles and gives them to 8 friends.\n   - Number of marbles given away = 240 / 8 = 30\n\n2. Each of the original 8 friends receives 24 additional marbles.\n   - Additional marbles received each friend = 24\n\n3. Total new marbles for all 8 friends is \\(30 \\times 24 = 720\\)\n\n4. The total number of marbles given to all 8 friends minus the initial marbles (30) equals the", "correct": false}
+{"problem": 104, "out": "240 / 8 - (24 * 1) = 30 - 24 = 6\nAnswer: Each friend has 6 marbles.", "correct": false}
+{"problem": 104, "out": "To solve this problem, we start by determining how many marbles each original friend gets when Ben divides the marbles: 240 marbles / 8 friends = 30 marbles per friend.\n\nThen, given that he gives each friend an additional 24 marbles, we calculate:\nFinal amount: 30 marbles per friend x (1 + 24) friends = 30 marbles per friend (original initial + extra).\n\nThus, the final answer is 30.", "correct": false}
+{"problem": 105, "out": "First, subtract 45 from 68 to get the number of stickers Zoe had before finding more.\nThen multiply the result by 7 to find out how many stickers Zoe found.\nFinally, add these two amounts together to get the total number of stickers Zoe has.\n\nAnswer: 129", "correct": false}
+{"problem": 105, "out": "Zoe initially had 68 - 45 = 23 more stickers after giving some away.\nAfter finding an additional 7 times what she gave away, she got 7 * 45 = 315 more.\nSo Zoe\u2019s total number of stickers is 68 + 315 = 383.\nAnswer: 383", "correct": false}
+{"problem": 105, "out": "Zoe's remaining stickers after giving away some is 68 - 45 = 23. The number of new stickers Zoe found is 7 * 45 = 315. Therefore, Zoe has 23 + 315 = 338 stickers now.\nAnswer: 338", "correct": true}
+{"problem": 105, "out": "Initial amount - Amount given away = Remaining (7*Amount given away)\nRemaining (11*Amount given away) + Given Away\nAnswer: 288", "correct": false}
+{"problem": 106, "out": "104 / 8 = 13, 104 - (13 * 51) = 5\nAnswer: 5", "correct": false}
+{"problem": 106, "out": "To find out how many cards each friend receives, first calculate the total number of cards Tom initially shared and then divide by the number of friends.\n\nTotal initial cards: \n\\( \\frac{104}{8} = 13 \\)\n\nEach friend receives:\n\\( \\frac{13}{8} = 1 \\text{ card and } 5 \\text{ cards (since we cannot split partial cards)} \\)\n\nSo, each friend receives 13 cards in total, but because 51 is given as an additional amount for each friend, they actually have:\n\n\\( 13 cards - 51", "correct": false}
+{"problem": 106, "out": "104 / 8 = 13\n13 + (13 * 5) = 13 + 65 = 78\nAnswer: 78", "correct": false}
+{"problem": 106, "out": "Each friend initially has \\( \\frac{104}{8} = 13 \\) cards.\nAfter receiving 51 more cards each, they have \\( 13 + 51 = 64 \\) cards per friend.\n\nAnswer: 64", "correct": true}
+{"problem": 107, "out": "Initial amount - given value = remaining amount  \n35 - 35 = 0  \nremaining amount * 6 = final amount  \n480 = final amount  \nAnswer: 480", "correct": false}
+{"problem": 107, "out": "Zoe originally had 59 - 35 = 24 shells left.\nZoe found 6*35 = 210 shells.\n\nAnswer: 24 + 210 = 234", "correct": false}
+{"problem": 107, "out": "59 - 35 = 24, 24 * 6 = 144\nAnswer: 144", "correct": false}
+{"problem": 107, "out": "Initially, 59 - 35 = 24. Then later, 24 x 6 = 144.\n\nAnswer: 144", "correct": false}
+{"problem": 108, "out": "3 * 10 = 30, 47 + 30 = 77\nAnswer: 77", "correct": true}
+{"problem": 108, "out": "3 * 10 = 30, 47 + 30 = 77\nAnswer: 77", "correct": true}
+{"problem": 108, "out": "3 * 10 = 30, 47 + 30 = 77\nAnswer: 77", "correct": true}
+{"problem": 108, "out": "47 + (3 * 10) = 77\nAnswer: 77", "correct": true}
+{"problem": 109, "out": "First, divide the total number of shells by the number of friends: 280 \u00f7 8 = 35. Each friend receives 32 more shells. Answer: 35 shells.\nAnswer: 35", "correct": false}
+{"problem": 109, "out": "Each friend starts with \\( \\frac{280}{8} - 2 \\times 32 = 35 \\) shells.\nAnswer: 35", "correct": false}
+{"problem": 109, "out": "First, calculate how many shells Leo gave to each friend initially:\n\\( \\frac{280}{8} = 35 \\)\n\nThen, calculate how many additional shells each friend received from the second part:\n\\( 35 \\times 32 = 1120 \\)\n\nNow, add these together for the total number of shells each friend received:\n\\( 35 + 1120 = 1155 \\)\n\nAnswer: 1155", "correct": false}
+{"problem": 109, "out": "First, calculate the total number of shells: \\(280 \\div 8 = 35\\). Then, add the additional 32 shells to the initial 35 shells: \\(35 + 32 = 67\\).\n\nAnswer: 67", "correct": true}
+{"problem": 110, "out": "First, we calculate the total number of coins Leo gave to his friends:\n220 / 4 = 55\n\nNow, looking at how these coins are distributed to the friends:\nGiven that each friend receives 27 coins after sharing, we can find out how many friends there were initially:\n55 - (55 * 27) = 18 kids\n\nThus, each kid receives an equal share of the remaining coins:\n55 / 18 = 3..17...approx. 3\n\nSo the final answer is each friend gets 3 coins.", "correct": false}
+{"problem": 110, "out": "Total number of coins is 220 / 4 = 55, and after getting 27 more coins, each friend has 55 + 27 = 82 coins. Answer: 82.", "correct": true}
+{"problem": 110, "out": "Let's denote the number of coins each friend initially got as \\( x \\). After sharing them equally among 4 friends, each received an additional 27 coins as 220 - 157 = 63 coins were left. Therefore, each friend originally had \\( x + (x + 27) \\) coins. Since there are 4 friends, we can set up the equation:\n\n\\[ 4(x + x + 27) = 220 \\]\n\nThis simplifies to:\n\n\\[ 8x + 108 = 220 \\]\n\nand further to:\n\n", "correct": false}
+{"problem": 110, "out": "18 * 27 = 486\nAnswer: 486", "correct": false}
+{"problem": 111, "out": "First, divide 228 by 6 to find out how many stickers each friend initially got: 228 / 6 = 38 stickers per friend.\nThen, multiply this number by 5 to get the final amount each friend receives: 38 * 5 = 190 stickers.\n\n```\nCalculation:\n(Initial total stickers) / (Number of friends)\n= 228 / 6\n= 38 stickers per friend\n\nCalculation after giving 5 extra stickers:\n(Initial total stickers) - 5 stickers\n= 228 - 5\n=", "correct": false}
+{"problem": 111, "out": "To find out how many stickers each friend has after Ivy gives them extra, start by dividing 228 by 6:\n228 / 6 = 38\nNow you need to add 5 to this total:\n38 + 5 = 43\n\nAnswer: Each friend has 43 stickers.", "correct": false}
+{"problem": 111, "out": "228 divided by 6 equals 38, and if you add those up it's 38*6=228. If each got 5 additional sticker this means 228+228=456. This is equal to what they got after the extra stickers. Therefore, each friend ends up with 456/6=76. Answer: 76", "correct": false}
+{"problem": 111, "out": "228 / 6 + 5 = 58\nAnswer: 58", "correct": false}
+{"problem": 112, "out": "6 * 4 = 24, 39 - 24 = 15\nAnswer: 15", "correct": false}
+{"problem": 112, "out": "39 packs * 4 shells/pack = 156 shells, so 156 + 39 = 195\nAnswer: 195", "correct": false}
+{"problem": 112, "out": "39 - (4 * 6) = 15\nAnswer: 15", "correct": false}
+{"problem": 112, "out": "6 * 4 = 24, 39 + 24 = 63\nAnswer: 63", "correct": true}
+{"problem": 113, "out": "144 books per friend (216 - 48 total received) / 3 friends = 72 books per friend\n\nAnswer: 72", "correct": false}
+{"problem": 113, "out": "First, divide the total number of books by the number of friends:\n\n216 books \u00f7 3 friends = 72 books per friend\n\nThen, add the extra 48 books to the original amount to get the final answer:\n\n72 books + 48 books = 120 books\n\nSo, each friend has 120 books. Answer: 120.", "correct": true}
+{"problem": 113, "out": "Total books after sharing: (216 + 48) / 3 = 96 Books, Each friend has: 96 / 3 = 32 Books Answer: 32", "correct": false}
+{"problem": 113, "out": "First, divide 216 books by 3 friends to get 72 books per person initially. Then, add 48 more books each person results in 120 books per person who got the additional book. Thus, each person ends up having 120 books.\nAnswer: 120", "correct": true}
+{"problem": 114, "out": "Let's break down the problem step-by-step:\n\n1. Ivy shares 94 coins equally among 2 friends.\n   \\[\n   94 \\div 2 = 47\n   \\]\n   Each friend initially receives 47 coins.\n\n2. After sharing, each friend receives an additional 12 coins.\n   \\[\n   47 + 12 = 59\n   \\]\n\nTherefore, each friend has 59 coins.\n\nAnswer: 59", "correct": true}
+{"problem": 114, "out": "Total amount of coins = 94, After sharing with 2 friends, each gets 12 coins. So, there are 2 friends - 1 for sharing plus 1 friend who got the extra coins should result in \n\nEach person getting 12 more coins means there were 8 people initially. Therefore, we can use this information to find out how many coins each person received:\n\n94 total - (2 * 12) friends = 94 - 24 = 70\n\nSo each friend received 12 additional coins.\n\nAnswer: Each friend has 12 coins.", "correct": false}
+{"problem": 114, "out": "First get the total amount:\n94 \u00f7 2 = 47\n\nThen find the additional amount for each person:\n47 - 12 = 35\n\nHence, it is clear that each friend ends up having 35 coins.\nAnswer: 35", "correct": false}
+{"problem": 114, "out": "94 / 2 = 47, 47 + 12 = 59\nAnswer: 59", "correct": true}
+{"problem": 115, "out": "9 * 8 + 44 = 72 + 44 = 116\nAnswer: 116", "correct": true}
+{"problem": 115, "out": "44 + (8 * 9) = 44 + 72 = 116\nAnswer: 116", "correct": true}
+{"problem": 115, "out": "First step: Calculate how many apples Sam gets from buying 8 packs.\n\\[ 8 \\times 9 = 72 \\]\nSecond step: Add this to the number of apples he originally had.\n\\[ 72 + 44 = 116 \\]\nAnswer: 116", "correct": true}
+{"problem": 115, "out": "44 + (8 * 9) = 44 + 72 = 116\nAnswer: 116", "correct": true}
+{"problem": 116, "out": "14 * 7 = 98, 44 + 98 = 142\nAnswer: 142", "correct": false}
+{"problem": 116, "out": "7 * 6 = 42, 44 + 42 = 86\nAnswer: 86", "correct": true}
+{"problem": 116, "out": "4 * 6 + 7*6= 18 + 42 = 60\nAnswer: 60", "correct": false}
+{"problem": 116, "out": "7 * 6 = 42, 44 + 42 = 86\nAnswer: 86", "correct": true}
+{"problem": 117, "out": "6 packs * 6 stickers/pack = 36 stickers, 36 + 21 = 57\nAnswer: 57", "correct": true}
+{"problem": 117, "out": "21 (initial number) + (6 * 6) = 39\nAnswer: 39", "correct": false}
+{"problem": 117, "out": "6 * 6 = 36, 21 + 36 = 57\nAnswer: 57", "correct": true}
+{"problem": 117, "out": "21 + (6 packs * 6 stickers/pack) = Answer: 78", "correct": false}
+{"problem": 118, "out": "Starting point is given: Zoe's initial amount: 32 and Zoe's leftover: 31.\n\nAfter giving away 31 and receiving 9 times the amount (which is 27), her new total becomes: 32 - 31 + 27.\nAnswer: The answer is 28", "correct": false}
+{"problem": 118, "out": "3 * 31 = 93\n32 - 31 + 93 = 84\nAnswer: 84", "correct": false}
+{"problem": 118, "out": "- Initial number of stickers: 32\n- Stickers given away initially (31):\n- Stickers found twice as many as given away:\n- Final total = Initial stickers + Stickers given away + Stickers found\n\nCalculation:\nInitial stickers - Given away for initial period = Remaining stickers after initial period\nStickers found times remaining copies = Final total\n\nSteps to calculate:\n31 stickers - 31 stickers (given) = 0 stickers left initially.\nFor the remaining period, she finds 3 times as many as was given away (3*31=93).\nSo, final statement is:\n", "correct": false}
+{"problem": 118, "out": "Zoe starts with 32 stickers and gives away 3 * 31 = 93. So she has 32 - 93 = -61 stickers left.\n\nAnswer: -61", "correct": false}
+{"problem": 119, "out": "Starting with 85, he gave away 39, making it 85 - 39 = 46. Now he found 5 times more, so 5 * 39 = 195. Adding this to what he had left means he ends up with 46 + 195 = 241 total marbles. Answer: 241", "correct": true}
+{"problem": 119, "out": "1 * 5 = 5,\n54 - 39 = 15,\n54 + 15 = 69\nAnswer: 69", "correct": false}
+{"problem": 119, "out": "First, subtract the marbles given away from his initial count: 85 - 39 = 46 marbles remaining. Then, calculate the marbles he finds: 46 * 5 = 230. Add these to the remaining marbles: 46 + 230 = 276.\n\nAnswer: 276", "correct": false}
+{"problem": 119, "out": "First, calculate the number of marbles given away: 39 * 5 = 195. Then add this to the original amount: 85 - 39 + 195 = 241.\nAnswer: 241", "correct": true}
+{"problem": 120, "out": "To determine how many cards each friend gets initially and after Ana gives them more, we can follow these steps:\n\n1. **Calculate initial cards per friend**: Divide the total number of cards by the number of friends.\n   \\[\n   \\frac{282}{6} = 47\n   \\]\n   So, each friend initially receives 47 cards.\n\n2. **Calculate final cards per friend**: Each friend also gets an additional 33 cards.\n   \\[\n   47 + 33 = 80\n   \\]\n   Therefore, each friend finally has 80 cards.\n\nThe", "correct": false}
+{"problem": 120, "out": "282 cards \u00f7 6 friends \u00d7 33 cards/friend = 1127/2 cards per friend Answer: 1127/2 cards per friend", "correct": false}
+{"problem": 120, "out": "Let's calculate it step-by-step:\n\n1. Ana gives away 282/6 = 47 groups of 33 cards to her friends.\n2. Each group of 33 cards led to giving away 47*33 = 1551 cards in total.\n3. Therefore, each friend now has 282 - 1551 = -1269 cards.\n\nIt seems there was an error in understanding the question itself. If we assume they meant to share these equally and not give away any cards, the correct solution would be to divide 282 by", "correct": false}
+{"problem": 120, "out": "First find out how many cards Ana gave away: 6 x 33 = 198. Add that to the original amount: 282 + 198 = 480.\n\nAnswer: 480", "correct": false}
+{"problem": 121, "out": "Initially, Zoe had 27 - 26 = 1 book left. Then she found 26 * 3 = 78 more books. So, Zoe now has 1 + 78 = 79 books. Answer: 79", "correct": true}
+{"problem": 121, "out": "Initial number of books = 27\nBooks given away = 26\nBooks found = 3 * 26 = 78\nFinal number of books = initial - give away + find = 27 - 26 + 78 = 91\nAnswer: 91", "correct": false}
+{"problem": 121, "out": "- Initial number of books: 27\n- Books given away: 26\n- Books found: 26 * 3 = 78\n\nTotal number of books after giving away:\n27 - 26 + 78 = 89\nAnswer: 89", "correct": false}
+{"problem": 121, "out": "Let's calculate step-by-step:\n\n1. Initially, Zoe had 27 books.\n2. She gave away 26 books.\n   - Remaining books after giving away: \\(27 - 26 = 1\\)\n3. Next, she found out how many books she received (which is 2 times the amount given away).\n   - Books found: \\(26 \\times 2 = 52\\)\n4. Adding these to her remaining books:\n   - Final total books: \\(1 + 52 = 53\\)\n\nSo, Zoe has **53** books at the end", "correct": false}
+{"problem": 122, "out": "Ben originally had 83 - 27 = 56 shells. Then he found 6 * 27 = 162 more shells. Adding these together, Ben now has 56 + 162 = 218 shells.\n\nAnswer: 218", "correct": true}
+{"problem": 122, "out": "- Initial number of shells: 83\n- Shell given away: 27\n- Shell found: 6 * 27 = 162\n- Total shells after finding: 83 - 27 + 162 = 228\nAnswer: 228", "correct": false}
+{"problem": 122, "out": "Initial number of shells - given away + found = final number of shells Answer: 60", "correct": false}
+{"problem": 122, "out": "Ben originally had 83 - 27 = 56 shells left.\nBen found 6 * 27 = 162 new shells.\n\nAnswer: 162", "correct": false}
+{"problem": 123, "out": "Let's break it down:\n\n1. Initially, Ivy has 73 cards.\n2. She gives away 49 cards, so now she has 73 - 49 = 24 cards left.\n3. Next, she finds 9 times as many as she gave away, which is 9 * 49 = 441 cards.\n4. Adding this to what she had before (24) gives us 24 + 441 = 465 cards.\n\nTherefore, Ivy now has 465 cards. I'll put that in my final answer box for you", "correct": false}
+{"problem": 123, "out": "Initially, Ivy had 73 - 49 = 24 cards left.\nThen she found 9 * 49 = 441 new cards.\nTherefore, the total number of cards Ivy has is 24 + 441 = 465.\n\nAnswer: 465", "correct": true}
+{"problem": 123, "out": "49 + (9*49) = 583\nAnswer: 583", "correct": false}
+{"problem": 123, "out": "73 - 49 = 24 then 24 * 9 = 216, so the answer is 216", "correct": false}
+{"problem": 124, "out": "6 * 4 = 24, 68 + 24 = 92\nAnswer: 92", "correct": true}
+{"problem": 124, "out": "First, calculate the total number of shells bought from 6 packs of 4: 6 * 4 = 24. Then add this to the initial amount: 68 + 24 = 92\nAnswer: 92", "correct": true}
+{"problem": 124, "out": "Total from packs = 6 * 4 = 24, Answer: 92", "correct": true}
+{"problem": 124, "out": "1 pack * 4 shells/box = 4 shells per box, so 68 / 4 = 17 boxes.\nTotal number of shells = 17 boxes * 4 shells/box = 68 shells\nAnswer: 68", "correct": false}
+{"problem": 125, "out": "35\n\nAnswer: 35", "correct": false}
+{"problem": 125, "out": "15 - 14 = 1, 1 * 7 = 7\n\nAnswer: 7", "correct": false}
+{"problem": 125, "out": "Let x be the number of apples Ivy receives.\nx - 14 + 7(x - 14) = 15\n38x = answer and Answer: 9.2", "correct": false}
+{"problem": 125, "out": "Let's break it down:\n1. Start with 15 apples.\n2. Give away 14 apples (which is 1/7 of what she originally had), so after giving away 14, she still has 15 - 14 = 1 apple left.\n3. Then find out how many she found (which was 7 times what she given away). So she found 7*14 = 98 apples.\n\nAdding up all the changes:\n- Originally 15 apples.\n- After giving away 14, she has 15 - 14 = 1 apple", "correct": false}
+{"problem": 126, "out": "99 - (3 * 11) = 78\nAnswer: 78", "correct": false}
+{"problem": 126, "out": "99 + (3 * 11) = 138\nAnswer: 138", "correct": false}
+{"problem": 126, "out": "(3 packs * 11 apples/pack) - 30 = 27\nAnswer: 27", "correct": false}
+{"problem": 126, "out": "3 * 11 = 33, 99 - 33 = 66\nAnswer: 66", "correct": false}
+{"problem": 127, "out": "(17 * 3) - 44 = 51  \nAnswer: 51", "correct": false}
+{"problem": 127, "out": "3 * 17 - 44 = 8\nAnswer: 8", "correct": false}
+{"problem": 127, "out": "3 * 17 - 44 = 39\nAnswer: 39", "correct": false}
+{"problem": 127, "out": "(3 * 17) - 44 = 69\nAnswer: 69", "correct": false}
+{"problem": 128, "out": "Total marbles initially = 4 x 41 = 164.\nMarbles lost = 53.\nMarbles remaining = 164 - 53 = 111\nAnswer: 111", "correct": true}
+{"problem": 128, "out": "41 * 4 - 53 = 129 - 53 = 76  \nAnswer: 76", "correct": false}
+{"problem": 128, "out": "Original number of marbles: 4 * 41 = 164,\nLose marbles: -53\nAnswer: 164 - 53 = 111", "correct": false}
+{"problem": 128, "out": "4 * 41 - 53 = 136\nAnswer: 136", "correct": false}
+{"problem": 129, "out": "67 - (9 * 12) = 85\nAnswer: 85", "correct": false}
+{"problem": 129, "out": "67 - (9 * 12) = 15 Answer: 15", "correct": false}
+{"problem": 129, "out": "108, Answer: 108", "correct": false}
+{"problem": 129, "out": "(9 * 12) - 67 = 9\nAnswer: 9", "correct": false}
+{"problem": 130, "out": "Zoe initially had 54 - 46 = 8 more cards. She found 8 * 46 = 368 cards. Therefore, Zoe has 8 + 368 = 376 cards.\n\nAnswer: 376", "correct": true}
+{"problem": 130, "out": "Zoe initially has 54 - 46 = 8 more cards.\nThen she finds 8*8 = 64 cards.\n\nAnswer: 64\n\nThis logic assumes that she finds enough to double the amount she lost.\n\nNote:\n- It's possible for her to lose more than needed, so it is important to add or deduct any losses to get accurate results.", "correct": false}
+{"problem": 130, "out": "Let's break it down:\n1. Zoe starts with 54 cards.\n2. She gives away 46 cards.\n3. Then she finds 46 x 8 = 368 more cards.\n\nNow we add these together to find out how many cards Zoe has left after all transactions:\n54 - 46 + 368 = 366\n\nAnswer: 366", "correct": false}
+{"problem": 130, "out": "46 - 8 * 46 = 46 - 368 = -324\nAnswer: -324", "correct": false}
+{"problem": 131, "out": "First, divide 210 by 7 to get 30 books per friend initially. Then add 13 for each additional book:\n30 + 13 = 43\nAnswer: Each friend gets 43 books.\nBrief explanation on how to derive this answer from the given problem statement and solution process confirms that it involves calculating total initial books distributed, adjusting for added books, and finding the new distribution ratio among friends, which is exactly what we did to arrive at 43 books per friend.", "correct": false}
+{"problem": 131, "out": "To find out how many books each friend gets after receiving an additional 13 books, divide the total number of books (210) by the number of friends (7). \n\nCalculation:\n210 / 7 = 30\n\nI divided 210 by 7 because you're distributing the total number of books evenly among seven friends, including the additional 13 books each person receives.\n\nAnswer: Each friend gets 30 books.", "correct": false}
+{"problem": 131, "out": "Firstly, we distribute the total number of books (210) evenly among 7 friends:\n210 \u00f7 7 = 30\n\nNext, since they get an additional 13 books each from the previous step,\nWe need to calculate how many books each friend receives before adding:\n13 books\n\nNow, add both totals together to find out:\n30 + 13 = 43\n\nTherefore, each friend gets 43 books.\nAnswer: 43", "correct": true}
+{"problem": 131, "out": "First step: Distribute 210 books equally among 7 friends: \\( 210 \\div 7 = 30 \\) books per friend.\nSecond step: Each of these friends receives an additional 13 books too: \\( 30 + 13 = 43 \\) books each.\n\nAnswer: 43 books", "correct": true}
+{"problem": 132, "out": "Each friend gets \\( \\frac{448}{8} \\times 32 = 112 \\) books.\nAnswer: 112", "correct": false}
+{"problem": 132, "out": "448 / 8 = 56\n56 - 32 = 24\n\nAnswer: 24", "correct": false}
+{"problem": 132, "out": "Calculation:\nTotal number of books Mia shared = 448 / 8 = 56 books.\n\nBooks per person = 56 + 32 = 98 books.\nAnswer: Each friend has 98 books.", "correct": false}
+{"problem": 132, "out": "Mia's total number of books is 448, divided by 8 friends results in 56, and after getting additional 32 books from Mia means each friend now has 32 books. To find out how many books each friend got initially, take the total number of books (448) and divide it by the number of friends+1 (8), which gives 56 initial books per friend. Answer: 56.", "correct": false}
+{"problem": 133, "out": "Initial amount: 37.\nGiven: - Gives away: 18.\n- Finds: 9 * 18 = 162.\n\nCalculation:\n37 - 18 + 162 = 221\n\nAnswer: 221", "correct": false}
+{"problem": 133, "out": "37 - 18 = 19, 19 * 9 = 171\nAnswer: 171", "correct": false}
+{"problem": 133, "out": "First give away 18 cards, still 17 is left.\nThen find 9 times as many as 18 given away, which equals to 18*9 = 162.\nSo after finding 162 more, total card is left should be 17+162=179.\n\nAnswer: 179", "correct": false}
+{"problem": 133, "out": "First, calculate the number of cards given away: 18. Calculate the number of cards found: 9*18=162. Add to original amount: 37+18=55\nAnswer: 55", "correct": false}
+{"problem": 134, "out": "41 - (3 * 14) = 3\n\nAnswer: 3", "correct": false}
+{"problem": 134, "out": "3 * 14 = 42, 41 + 42 = 83\nAnswer: 83", "correct": true}
+{"problem": 134, "out": "Let's break it down:\n- Initial number of cards: 41\n- Each pack contains 14 cards.\n- Number of packs bought: 3\n\nSo we need to calculate the total number of cards after adding \\(3 \\times 14\\):\n\n\\(3 \\times 14 = 42\\) Which leaves us with:\n\n\\(41 - 42 = -1\\)\n\nThis means that since you can't buy more cards than you currently own in this case, the result is negative. Therefore, Tom loses 1 card.\n\nAnswer: -1", "correct": false}
+{"problem": 134, "out": "(41 - (3*14)) + 14 = 31\n\nAnswer: 31", "correct": false}
+{"problem": 135, "out": "5 * 4 = 20, 93 + 20 = 113\nAnswer: 113", "correct": true}
+{"problem": 135, "out": "93 (initial pencils) - (4 * 5) = 38\nAnswer: 38", "correct": false}
+{"problem": 135, "out": "4 * 5 = 20, 93 + 20 = 113\n\nAnswer: 113", "correct": true}
+{"problem": 135, "out": "93 * 4 = 372, 372 - 5 = 367\nAnswer: 367", "correct": false}
+{"problem": 136, "out": "First, calculate total number of stickers: 8*57=456; then subtract loss: 456-34=422\nAnswer: 422", "correct": true}
+{"problem": 136, "out": "8 x 57 - 34 = 424\nAnswer: 424", "correct": false}
+{"problem": 136, "out": "8 * 57 - 34 = 456 - 34 = 422\nAnswer: 422", "correct": true}
+{"problem": 136, "out": "105\nAnswer: 105", "correct": false}
+{"problem": 137, "out": "First add the extra cards to get 944;  \nthen divide by 6 to get 157.  \nAnswer: Each friend has 157 cards.", "correct": false}
+{"problem": 137, "out": "444 / 6 = 74, and 74 + 50 = 124\nAnswer: 124", "correct": true}
+{"problem": 137, "out": "First, calculate how many cards each friend initially received: 444 / 6 = 74 cards per friend. Then, add the extra cards each friend receives to find out how many cards they get in total: 74 + 50 = 124 cards.\nAnswer: 124.", "correct": true}
+{"problem": 137, "out": "First, divide 444 cards by 6 friends initially to get an average division of 74 cards per friend. Then reduce this average by 50 to find out how many actual cards each friend got after sharing more:\n\n74 - 50 = 24\nAnswer: Each friend gets 24 cards.", "correct": false}
+{"problem": 138, "out": "2 * 46 - 7 = 88\nAnswer: 88", "correct": false}
+{"problem": 138, "out": "2 * 46 - 7 = 86 - 7 = 80\nAnswer: 80", "correct": false}
+{"problem": 138, "out": "2 boxes * 46 coins/box - 7 coins = 84 - 7 = 77\nAnswer: 77", "correct": false}
+{"problem": 138, "out": "Initial coins minus lost coins = final coins\n2 * 46 - 7 = 86\nAnswer: 86", "correct": false}
+{"problem": 139, "out": "6 * 12 - 46 = 72 - 46 = 26\nAnswer: 26 books remaining", "correct": true}
+{"problem": 139, "out": "6 * 12 - 46 = 78\nAnswer: 78", "correct": false}
+{"problem": 139, "out": "6 * 12 - 46 = 36 - 46 = -10 (Note: Loss is not possible for number less than zero)\nAnswer: 0", "correct": false}
+{"problem": 139, "out": "To calculate, first find the total number of books before losing any:\n\nTotal number of books = 6 boxes * 12 books/box = 72\n\nThen subtract the lost books:\n\nBooks left = 72 - 46 = 26\nAnswer: 26", "correct": true}
+{"problem": 140, "out": "66 - (5 packs * 10 books/pack) = 26\nAnswer: 26", "correct": false}
+{"problem": 140, "out": "5 * 10 = 50, 66 + 50 = 116\nAnswer: 116", "correct": true}
+{"problem": 140, "out": "(9 * 5) - 66 = 27\nAnswer: 27", "correct": false}
+{"problem": 140, "out": "5 * 10 = 50, 66 + 50 = 116\nAnswer: 116", "correct": true}
+{"problem": 141, "out": "Let 1/7x = total number of coins - 252. Each friend (x/7) gets 43 each. Answer: 43.", "correct": false}
+{"problem": 141, "out": "1st step: Calculate total number of coins shared:\n\n\\( \\frac{252}{7} = 36 \\)\n\n2nd step: Divide this total number by the number of friends:\n\n\\( \\frac{36}{7} = 5.14 \\) (rounded to nearest whole number)\n\nSo, each friend gets 5 and a half coins. Answer: Each friend has 5 and a half coins.", "correct": false}
+{"problem": 141, "out": "Let's denote the total number of coins as \\( C \\) and the number of friends as \\( F \\). Initially, each friend receives 43 more coins than initially, so the initial amount is:\n\\[ C - 43 \\]\n\nWe know that Ben shares 252 coins equally among 7 friends, meaning \\( C = 7 \\times 43 \\).\n\nSo, we can calculate \\( C \\):\n\\[ C = 7 \\times 43 \\]\n\nUsing this, we find that the initial number of coins is:\n\\[ C = 291 \\]\n\nNow, we need to account", "correct": false}
+{"problem": 141, "out": "To find out how many coins each friend has after Ben distributes them further:\n1. Divide the total number of coins (252) by 7 (the number of friends):\n   - \\( \\frac{252}{7} = 36 \\)\n2. Since there is an additional 43 coins given to each friend, we add these to the initial distribution:\n   - \\( 36 + 43 = 80 \\)\n\nTherefore, **each friend has 80 coins**.", "correct": false}
+{"problem": 142, "out": "9 * 53 - 25 = 471 - 25 = 446\nAnswer: 446", "correct": false}
+{"problem": 142, "out": "9 * 53 - 25 = 478 - 25 = 453\nAnswer: 453", "correct": false}
+{"problem": 142, "out": "First find total number of stickers: 9*53=477, Then subtract lost ones: 477-25=452 Answer: 452", "correct": true}
+{"problem": 142, "out": "53 * 9 - 25 = Answer: 451", "correct": false}
+{"problem": 143, "out": "7 * 4 = 28, 36 + 28 = 64\nAnswer: 64", "correct": true}
+{"problem": 143, "out": "\\( 7 \\times 4 = 28 \\) total apples, \\( 36 - 28 = 8 \\) remaining apples.\nAnswer: 8", "correct": false}
+{"problem": 143, "out": "36 + (7 * 4) = 52\nAnswer: 52", "correct": false}
+{"problem": 143, "out": "7 * 4 = 28, 36 + 28 = 64\nAnswer: 64", "correct": true}
+{"problem": 144, "out": "Mia gave away 36 pencils, so she found \\(6 \\times 36 = 216\\) pencils. Thus, Mia now has \\(37 - 36 + 216 = 207\\). Answer: 207.", "correct": false}
+{"problem": 144, "out": "After giving away 36 pencils, Mia has: 37 - 36 = 1 pencil left.\nThen finding 6 times more than 36 pencils is: 6 * 36 = 216 pencils.\nFinally, adding these to the remaining pencil leaves her with: 1 + 216 = 217 pencils.\n\nAnswer: 217", "correct": true}
+{"problem": 144, "out": "36 * 6 = 216, 37 - 36 + 216 = 225\n\nAnswer: 225", "correct": false}
+{"problem": 144, "out": "37 - 36 = 1, 1 * (36 + 6) = 48\nAnswer: 48", "correct": false}
+{"problem": 145, "out": "Let's break it down:\n\n1. First step: Sam shares marbles into 9 equal groups.\n   Marbles per group = Total marbles / Number of friends\n\n2. Second step:\n   Each group gets an additional 27 marbles.\n\nIn both steps, 396 marbles were shared and there were 9 friends who received them. After sharing, each friend ends up receiving 27 marbles more than before because they already had 27 more than they originally got from previous ones.\n\nTo find out how many marbles each friend initially obtained,\n- We divide 396 marbles by", "correct": false}
+{"problem": 145, "out": "To find out how many marbles each friend has, we first divide the total number of marbles by the number of friends:\n\n\\[ \\text{Number of marbles per friend} = \\frac{\\text{Total marbles}}{\\text{Number of friends}} \\]\n\nSince there are 9 friends and they share 396 marbles, the division will give us the average amount for each friend.\n\nCalculation:\n\\[ \\text{Number of marbles per friend} = \\frac{396}{9} = 44 \\]\n\nSo, each friend gets 44 marbles.", "correct": false}
+{"problem": 145, "out": "396 / 9 = 44, 44 + 27 = 71\nAnswer: 71", "correct": true}
+{"problem": 145, "out": "Number of friends \u00d7 Number per friend (after increase) = Total marbles initially = Initial number \u2212 Increase\n18 = 396 \u2212 (27+27)\nCurrent answer: 18", "correct": false}
+{"problem": 146, "out": "3 * 82 - 5 = 241 - 5 = 236\nAnswer: 236", "correct": false}
+{"problem": 146, "out": "71 * 4 = 284, 30 - 5 = 29\nAnswer: 29", "correct": false}
+{"problem": 146, "out": "3 * 82 - 5 = 241\nAnswer: 241", "correct": true}
+{"problem": 146, "out": "Change 30 to 3 * 9 because 30 = 1 * 9, 1 box is 82 / 9 = 0...2 leftovers, lost 5, 74 - 5 = 69 \n\nAnswer: 69", "correct": false}
+{"problem": 147, "out": "Ivy divides 144 shells equally among 8 friends:\n144 / 8 = 18\nEach friend initially got 36 more shells, so we add these to the initial amount:\n18 + 36 = 54\nTherefore, each friend now has 54 shells.\nAnswer: 54", "correct": true}
+{"problem": 147, "out": "Let's calculate this step-by-step:\n\n1. Ivy initially shared 144 shells.\n2. She splits these into 8 equal parts.\n\nEach part would thus be:\n\\[ \\frac{144}{8} = 18 \\text{ shells per part} \\]\n\nHowever, they got an additional 50 shells (36 extra) from sharing.\n\nSo, each friend after receiving the extra shells is supposed to share those:\n\nNow dividing the total 144 shells by 9 (since 8 + 1 extra):\n\\[ \\frac{144}{9} = 16 \\", "correct": false}
+{"problem": 147, "out": "To determine how many shells each friend receives:\n\n1. Ivy starts with 144 shells and divides them into 8 equal parts.\n   \\[\n   \\text{Shells per part} = \\frac{144}{8} = 18\n   \\]\n\n2. Each of the 8 friends gets an additional 36 shells.\n   \\[\n   \\text{Total shells per friend} = \\left(18 + 36\\right) = 54 \n   \\]\n\nThus, each friend receives 54 shells.\n\nAnswer: 54", "correct": true}
+{"problem": 147, "out": "To solve this problem, you need to divide the total number of shells (144) by the number of friends (8), and then add 36 to that result since each friend gets an additional 36 shells.\nCalculation:\n(144 / 8) + 36 = 18 + 36 = 54\n\nAnswer: 54", "correct": true}
+{"problem": 148, "out": "3 * 6 = 18, 22 + 18 = 40\nAnswer: 40", "correct": true}
+{"problem": 148, "out": "3 * 6 = 18, 22 + 18 = 40\nAnswer: 40", "correct": true}
+{"problem": 148, "out": "3 * 6 * 4 = 72\nAnswer: 72", "correct": false}
+{"problem": 148, "out": "18 * 3 = 18, 22 + 18 = 40\nAnswer: 40", "correct": true}
+{"problem": 149, "out": "To find out how many books each friend has:\nFirst, calculate the number of friends: 9.\nThen, divide the total number of books by this number to get the amount each person receives initially: 351 / 9 = 39.\nNext, multiply this initial amount by 44 to find out how many additional books each friend can receive after the increase: 39 * 44 = 1716.\nFinally, subtract the additional books from the total amount to get the final number of books each friend has: 351 - 1716 = -136", "correct": false}
+{"problem": 149, "out": "Each friend initially receives \\( \\frac{351}{9} = 39 \\) books.\nThen each friend receives an additional \\( 44 \\times 9 = 396 \\) books.\nThus, after receiving these extra books, each friend finally has \\( 39 + 396 = 435 \\) books.\n\nAnswer: 435", "correct": false}
+{"problem": 149, "out": "First, divide 351 by 9 to get 38.777... which means each friend gets approximately 44 books. However, since you can't give a fractional book, it's better to say 38 books per friend plus an additional 1 book (since even a small extra book is still counted as a separate book). Answer: Each friend has 44 books, and there's an additional book so they might owe a bit.", "correct": false}
+{"problem": 149, "out": "351 - (44*9) = 48, so you have 48 left to share.\nAnswer: 48", "correct": false}
+{"problem": 150, "out": "Each friend initially had \\(68 \\div 4 = 17\\) cards.\nAfter receiving additional cards, each friend now has \\(17 + 20 = 37\\) cards.\nThe answer is 37.\n\nSince the question asks how many cards each friend has and not every friend would receive an equal number due to the nature of sharing them, it's important to note that while technically the total count remains the same (still equals 68), the breakdown into parts shows clear division, implying only some share would likely happen proportionally if all shared 37 out of 68 cards were given to", "correct": false}
+{"problem": 150, "out": "First, Ana shared 68 cards equally among 4 friends, which means 17 cards per friend initially, because 68 / 4 = 17.\nThen, each friend received an additional 20 cards, so they got a total of 20 cards per friend, including the initial 17 cards.\n\nAnswer: 20", "correct": false}
+{"problem": 150, "out": "Each friend initially has (68 / 4) - 20 = 19 cards remaining.\nSo each friend has 19 cards.\n\nAnswer: 19", "correct": false}
+{"problem": 150, "out": "First circle \u2192 68 / 14 = 4 extra cards per friend.\nEach friend then has 4 - 20 = -16 extra cards.\n\nAnswer: ANSWER: -16", "correct": false}
+{"problem": 151, "out": "47 - 25 = 22, 22 * 7 = 154\nAnswer: 154", "correct": false}
+{"problem": 151, "out": "140\n\nExplanation:\n\n- Initial amount: 47\n- Gives away first: 25\n- Finds twice the given (7 * 25)\n- Total after giving and finding: 47 - 25 + (25*2) = 77 + 50 = 127\n- Includes both gifts and findings.\n\nThus, Ivy has **127** coins.", "correct": false}
+{"problem": 151, "out": "Let's break it down:\n- Initial amount: 47\n- Given away: -25\n\nNow calculate what happened to the remaining amount:\n\nAfter giving away: \n\\[ 47 - 25 \\]\n\nThen find out how much she found:\n\n\\[ 47 - 25 \\times 7 \\]\n\nCalculate the multiplication first:\n\\[ 25 \\times 7 = 175 \\]\n\nSubtract the given away from the total initially:\n\\[ 47 - 175 = -128 \\]\n\nThis negative result indicates Ivy lost an extra coin during her transaction.\n\nTherefore", "correct": false}
+{"problem": 151, "out": "Let's break it down step-by-step:\n\n1. Ivy starts with 47 coins.\n2. She gives away 25 coins:\n   \\( 47 - 25 = 22 \\)\n\n3. Now she finds 7 times as many as she gave away:\n   \\( 7 \\times 25 = 175 \\)\n\n4. Add this to her current total:\n   \\( 22 + 175 = 207 \\)\n\nSo, Ivy ends up with 207 coins. Answer: 207.", "correct": false}
+{"problem": 152, "out": "(5 * 90) - 50 = 450 - 50 = 400\nAnswer: 400", "correct": true}
+{"problem": 152, "out": "Stickers per box: 90 - 50 = 40, Total stickers: 5 * 40 = 200 Answer: 200", "correct": false}
+{"problem": 152, "out": "Total stickers initially = 5*90 = 450\nStickers lost = 50\nRemaining stickers = 450 - 50 = 400\nAnswer: 400", "correct": true}
+{"problem": 152, "out": "5 * 90 - 50 = Answer: 400", "correct": true}
+{"problem": 153, "out": "To find out how many shells each friend gets initially after getting an additional 22 shells each, we can break down the problem step-by-step.\n\n1. **Initial Sharing**: Sam distributes 480 shells equally among 6 friends.\n   \\[\n   \\text{Each initial friend's share} = \\frac{480}{6}\n   \\]\n\n2. **Additional Shells per Friend**: Each of the 6 friends receives 22 more shells.\n   \\[\n   \\text{Total additional shells} = 22\n   \\]\n\n3. **Calculating Initial Total Shells**:\n  ", "correct": false}
+{"problem": 153, "out": "First, divide 480 by 6 to get 80 shells per friend initially. Since each gets an additional 22 shells from the initial amount, that means each friend ends up getting 80 - 22 = 58 shells.\n\nAnswer: 58", "correct": false}
+{"problem": 153, "out": "Let's calculate it step-by-step:\n\n1. Total number of shells Sam started with is 480.\n2. He divided these into 6 equal groups, so each group would have \\( \\frac{480}{6} = 80 \\) shells.\n3. Each of those 80 shell groups received 22 extra shells.\n\nTherefore:\n- The first 6 groups had 80 shells each and got an additional 22 each, totaling \\( 6 \\times (80 + 22) = 6 \\times 102 = 612 \\) shells", "correct": false}
+{"problem": 153, "out": "Initially, Sam had 480/6 = 80 shells for each friend. After sharing 22 more shells per friend, each friend gets 80 - 22 = 58 shells.\nAnswer: 58", "correct": false}
+{"problem": 154, "out": "90 - (3 * 5) = 87\nAnswer: 87", "correct": false}
+{"problem": 154, "out": "3 * 5 = 15, 90 - 15 = 75\nAnswer: 75", "correct": false}
+{"problem": 154, "out": "Mia has 3 * 5 = 15 apples initially, so total is 90 + 15 = 105\nAnswer: 105", "correct": true}
+{"problem": 154, "out": "3 * 5 = 15, 90 - 15 = 75\nAnswer: 75", "correct": false}
+{"problem": 155, "out": "Ben has 48 - 47 = 1 coin left.\nThen after finding twice as many, he gets 1*2=2 coins.\n\nTherefore, the answer is 2.", "correct": false}
+{"problem": 155, "out": "Ben initially had 48 coins and gave away 47, so he owes 1 coin more. After receiving 2 times that (which is 2*47), he would actually owe 49 coins because he already owed an extra 1.\n\nSo, he will need to get 48 - 47 = 1 more coin from someone or get another 49 + 1 = 50 coins\n\nAnswer: 50", "correct": false}
+{"problem": 155, "out": "Initial -47, Remaining after giving away -47, After finding 2*47 coins, Remaining coins = -47+2*47 = 129\nAnswer: 129", "correct": false}
+{"problem": 155, "out": "Calculate first. After giving away 47, he has:\n48 - 47 = 1 coin remaining\n\nFind out how many he got. Since he found twice as many as he gave away, that is:\n1 * 2 = 2 coins\n\nAdd both together to get his final count.\nFinal Count = 1 (left after giving) + 2 (found) = 3 coins.\n\nAnswer: 3", "correct": false}
+{"problem": 156, "out": "Ben initially had 61 apples and bought 6 packs of 4 apples each, which is 6*4=24 apples. After buying the new apples, he would now have 61+24=85 apples.\nAnswer: 85", "correct": true}
+{"problem": 156, "out": "6 packs * 4 apples/pack = 24 apples, 61 + 24 = 85\nAnswer: 85", "correct": true}
+{"problem": 156, "out": "6 packs * 4 apples/pack = 24 apples, 61 + 24 = 85\nAnswer: 85", "correct": true}
+{"problem": 156, "out": "6 * 4 = 24, 61 - 24 = 37\nAnswer: 37", "correct": false}
+{"problem": 157, "out": "5 * 40 - 9 = 185\nAnswer: 185", "correct": false}
+{"problem": 157, "out": "5 * 40 - 9 = 181\nAnswer: 181\nExplanation: Zoe starts with 5 boxes of 40 coins each, so she initially has 5 * 40 = 200 coins. After losing 9 coins, she has 200 - 9 = 191 coins remaining.", "correct": false}
+{"problem": 157, "out": "5 * 40 - 9 = 185 - 9 = 176\nAnswer: 176", "correct": false}
+{"problem": 157, "out": "5 * 40 - 9 = 185\nAnswer: 185", "correct": false}
+{"problem": 158, "out": "59 - 23 = 36\n36 * 9 = 324\nAnswer: 324", "correct": false}
+{"problem": 158, "out": "Initial number of pencils: 59 - 23 = 36\n\nNew number of pencils found when given away: 9 * 23 = 207\n\nTotal pencils after finding more: 36 + 207 = 243\n\nAnswer: 243", "correct": true}
+{"problem": 158, "out": "First, calculate the number of pencils given away, which is 23 * 9 = 207.\nThen subtract this from the original amount to find out how many are left, which is 59 - 207 = -148, but since that's negative, it means Sam ended up with less than he started with.\n\nAnswer: No answer needed (math problem for posting)", "correct": false}
+{"problem": 158, "out": "Initial number of pencils: 59 - 23 = 36\nPencils found: 9 * 23 = 207\nTotal pencils after finding: 36 + 207 = 243\nAnswer: 243", "correct": true}
+{"problem": 159, "out": "7 * 7 = 49, 82 + 49 = 131\nAnswer: 131", "correct": true}
+{"problem": 159, "out": "7 * 7 = 49, 82 + 49 = 131\nAnswer: 131", "correct": true}
+{"problem": 159, "out": "(7 * 7) + 82 = 63 + 82 = 145\nAnswer: 145", "correct": false}
+{"problem": 159, "out": "7 * 7 = 49, 82 + 49 = 131\nAnswer: 131", "correct": true}
+{"problem": 160, "out": "Let's break it down:\n\n1. Initially, Tom shares 124 books equally among 4 friends.\n   Calculation: \\( \\frac{124}{4} = 31 \\) books per friend.\n\n2. Later, each friend gets an additional 37 books.\n   Calculation: \\( 31 + 37 = 68 \\) books per friend.\n\nThe answer is: \n\\[ \\boxed{68} \\]", "correct": false}
+{"problem": 160, "out": "124 \u00f7 4 - 37 = 32 Books per friend", "correct": false}
+{"problem": 160, "out": "Each person gets \\( \\frac{124}{4} - 37 = 89 \\) books.\nAnswer: 89", "correct": false}
+{"problem": 160, "out": "Let's denote the total number of books as \\( B \\). Initially, Tom has 124 books and distributes them equally among 4 friends plus himself (so collectively 5 people). Therefore, \\( B = 5 \\times 124 \\).\n\nEach person initially receives these books without any additional distribution being mentioned. Now, considering that each friend now gets an extra 37 books:\n\nFinal total for the group is \\( B + 5 \\times 37 = 5B + 185 \\).\n\nSince we know \\( B = 5 \\times 124 \\), we substitute this", "correct": false}
+{"problem": 161, "out": "Initially, Ana had 75 - 20 = 55 books.\nShe found 5 * 20 = 100 more books.\nTherefore, Ana has 55 + 100 = 155 books.\n\nAnswer: 155", "correct": true}
+{"problem": 161, "out": "75 - 20 = 55, 5 * 55 = 275, Answer: 275", "correct": false}
+{"problem": 161, "out": "20 * 5 = 100, \n- 100 + 75 = 50\n\nAnswer: 50", "correct": false}
+{"problem": 161, "out": "Let x be the number of books Ana gives away. She finds 5x, so:\nx + 5x = 20\n6x = 20\nx = 10/3 (approximately)\nNow subtract from her original amount to get how many she ends up with:\n75 - 20 = 55\nAnswer: 55", "correct": false}
+{"problem": 162, "out": "228 / 4 = 57, then each friend gets 57 + 45 = 102 coins.\n\nAnswer: 102", "correct": true}
+{"problem": 162, "out": "First, calculate the total number of coins per person before an additional 45 were added:\n228 / 4 = 57 coins per person\n\nThen divide this amount by the number of friends to find out how many coins each person initially had:\n57 coins / 4 people = 14.25 coins/person\n\nSince we cannot split half a coin, round down to the nearest whole number:\nAnswer: 14\n\nExtra explanation: In this scenario, Leo is giving stickers to his friends not adding them to his count since some parties might already have enough and not needing any extra for their own group", "correct": false}
+{"problem": 162, "out": "First step: Divide the total number of coins (228) by the number of friends (4).\n\nSecond step: Calculate each friend's share after receiving an extra 45 coins.\n\nFinal answer: Each friend has 64 coins.", "correct": false}
+{"problem": 162, "out": "Since each friend initially got 45 more coins and there are 4 friends:\n(45 * 4) / 4 = 135 coins\n\nEach friend ends up with 135 coins.", "correct": false}
+{"problem": 163, "out": "7 * 9 = 63, 79 + 63 = 142\nAnswer: 142", "correct": true}
+{"problem": 163, "out": "7 packs * 9 stickers/pack = 63 stickers, 79 + 63 = 142\nAnswer: 142", "correct": true}
+{"problem": 163, "out": "7 * 9 + 79 = 108 + 79 = 187\nAnswer: 187", "correct": false}
+{"problem": 163, "out": "7 * 9 = 63, 79 - 63 = 16\nAnswer: 16", "correct": false}
+{"problem": 164, "out": "4 * 11 = 44, 44 + 40 = 84\nAnswer: 84", "correct": true}
+{"problem": 164, "out": "4 * 11 = 44, 40 + 44 = 84\nAnswer: 84", "correct": true}
+{"problem": 164, "out": "4 packs * 11 marbles/pack = 44, 40 + 44 = 84\nAnswer: 84", "correct": true}
+{"problem": 164, "out": "40 - (4 * 11) = 8\nAnswer: 8", "correct": false}
+{"problem": 165, "out": "6*22 - 13 = 128\nAnswer: 128", "correct": false}
+{"problem": 165, "out": "First, calculate the total number of shells Ivy initially had:\n6 boxes * 22 shells/box = 132 shells\nThen subtract the lost shells:\n132 - 13 = 119 shells\n\nAnswer: 119", "correct": true}
+{"problem": 165, "out": "6 boxes * 22 shells/box - 13 shells = 98 - 13 = 85\nAnswer: 85 shells", "correct": false}
+{"problem": 165, "out": "Calculation:\n6 boxes * 22 shells/box = 132 shells initially.\nLosing 13 shells leaves 132 - 13 = 119 shells.\n\nAnswer: 119", "correct": true}
+{"problem": 166, "out": "Left = 8 * 49 - 8 = 376 - 8 = 368\nAnswer: 368", "correct": false}
+{"problem": 166, "out": "8 * 49 - 8 = Answer: 392", "correct": false}
+{"problem": 166, "out": "He lost 8*49= 392 coins.\nThere are 1+7-8= 0 coins left.\n\nAnswer: 0", "correct": false}
+{"problem": 166, "out": "8 * 49 - 8 = 392\nAnswer: 392", "correct": false}
+{"problem": 167, "out": "7 boxes * 43 apples/box - 60 apples = 183 - 60 = 123\nAnswer: 123", "correct": false}
+{"problem": 167, "out": "(7 * 43) - 60 = 281 - 60 = 221\nAnswer: 221", "correct": false}
+{"problem": 167, "out": "7 boxes * 43 apples/box = 2,91 apples lost.\n2,91 - 60 = 231 apples left.\nAnswer: 231", "correct": false}
+{"problem": 167, "out": "7 * 43 - 60 = 191 - 60 = 131\nAnswer: 131", "correct": false}
+{"problem": 168, "out": "Initial coins: 4 * 56 = 224. After losing: 224 - 24 = 200\nAnswer: 200", "correct": true}
+{"problem": 168, "out": "4 * 56 - 24 = 216 - 24 = 192\nAnswer: 192", "correct": false}
+{"problem": 168, "out": "4 * 56 - 24 = \n1,92 - 24 = 1,68\nAnswer: 1,68", "correct": false}
+{"problem": 168, "out": "4 * 56 - 24 = 192 - 24 = 172\nAnswer: 172", "correct": false}
+{"problem": 169, "out": "92 - (4 * 7) = 18\nAnswer: 18", "correct": false}
+{"problem": 169, "out": "92 - (4 * 7) = 26\nAnswer: 26", "correct": false}
+{"problem": 169, "out": "92 - (4 * 7) = Answer: 40anken", "correct": false}
+{"problem": 169, "out": "4 * 7 = 28, 92 + 28 = 120\nAnswer: 120", "correct": true}
+{"problem": 170, "out": "15 * 3 + 5 * 3 = 45 + 15 = 60\nAnswer: 60", "correct": false}
+{"problem": 170, "out": "5 * 3 = 15, 15 + 15 = 30\nAnswer: 30", "correct": true}
+{"problem": 170, "out": "5 * 3 = 15, 15 + 15 = 30\nAnswer: 30", "correct": true}
+{"problem": 170, "out": "(5 * 3) - 15 = 15\nAnswer: 15", "correct": false}
+{"problem": 171, "out": "10 (since he lost 27 coins, he had 27 coins to start with, so we calculate it as 20 - 27)\nAnswer: 10", "correct": false}
+{"problem": 171, "out": "20 (total coins) - 27 (lost coins) = 7\nAnswer: 7", "correct": false}
+{"problem": 171, "out": "2*20 - 27 = 12\nAnswer: 12", "correct": false}
+{"problem": 171, "out": "2 * 20 - 27 = 14\nAnswer: 14", "correct": false}
+{"problem": 172, "out": "We start with 69 books and give away 14, which leaves us with \\(69 - 14 = 55\\) books. Then, Ben finds 8 times as many books as he received, which is \\(8 \\times 14 = 112\\). Adding these to the remaining books gives us \\(55 + 112 = 167\\) books.\n\nAnswer: 167", "correct": true}
+{"problem": 172, "out": "Initially Ben had 69 books - 14 = 55 books left.\nBen then found 8 * 14 = 112 more books.\nSo Final total: 55 + 112 = 167 books.\n\nAnswer: 167", "correct": true}
+{"problem": 172, "out": "Originally: 69 - 14 = 55  \nLater: 55 * 8 = 440  \nAnswer: 440", "correct": false}
+{"problem": 172, "out": "Ben initially had 69 books - 14 he gave away = 55 books\nThen Ben found out he had 55 + 8*14 = 55 + 112 = 167 books\nAnswer: 167", "correct": true}
+{"problem": 173, "out": "First, 95 - 51 = 44 marbles lost. Then 7 * 44 = 308 new marbles found. Zoe now has 95 - 44 + 308 = 359 marbles.\n\nAnswer: 359", "correct": false}
+{"problem": 173, "out": "First, calculate how many marbles were given away: 51 marbles. Then, calculate how many more marbles she found: \\( 51 \\times 7 = 357 \\). Add these to her original marbles: \\( 95 + 51 + 357 = 503 \\)\nAnswer: 503", "correct": false}
+{"problem": 173, "out": "Initial number of marbles: 95  \nMarbles given away initially: 51  \nMarbles found by Zoe: 51 * 7 = 357  \n\nTotal after finding new marbles: 95 - 51 + 357 = 481\n\nAnswer: 481", "correct": false}
+{"problem": 173, "out": "Initial number of marbles = 95\nMarbles given away = 51 - No. of marbles found = 51 - 7 * 51/5 (percentage)\nMarbles found = Initial number of marbles / 2 * 5  \nMarbles found = 13 -> total\nFinal no. of marbles = Initial number of marbles - Marbles found - Marbles given away = 95 - (51 + 13) = 27\n\nAnswer: 27", "correct": false}
+{"problem": 174, "out": "6 * 9 = ? \n16 * 9 = 144\n58 - 9 = 49\nAnswer: 49", "correct": false}
+{"problem": 174, "out": "6 * 9 = 54, 64 + 54 = 118\nAnswer: 118", "correct": true}
+{"problem": 174, "out": "(6 packs * 9 cards pack) + 64 = 71 + 64 = 135\nAnswer: 135", "correct": false}
+{"problem": 174, "out": "(6 * 9) + 64 = 114\nAnswer: 114", "correct": false}
+{"problem": 175, "out": "(8 * 5) - 64 = \nAnswer: 12", "correct": false}
+{"problem": 175, "out": "8 * 5 = 40, 64 - 40 = 24\nAnswer: 24", "correct": false}
+{"problem": 175, "out": "64 - (8 * 5) = 56\nAnswer: 56", "correct": false}
+{"problem": 175, "out": "Calculation: 8 * 5 = 40, 64 - 40 = 24, Answer: 24", "correct": false}
+{"problem": 176, "out": "Initial number of books - given away = 22 - 20 = 2\n2 * 7 = 14 found\nTotal books = 22 - 2 + 14 = 34\n\nAnswer: 34", "correct": false}
+{"problem": 176, "out": "Initial number of books : 22  \nBooks given away : 20  \nBooks found : 20 * 7 = 140  \n\nTotal remaining books after finding more : 22 - 20 + 140\n\nAnswer: 142", "correct": true}
+{"problem": 176, "out": "Initial number of books = 22\nBooks given away = 20\nBooks left = 22 - 20 = 2\n1. Find out how many more books found = 2 * 7 = 14\n2. Books after finding additional books = 2 + 14 = 16\nAnswer: 16", "correct": false}
+{"problem": 176, "out": "Initial amount - amount given away = remaining amount when finding 7 times.\n\nGiven:\n22 books - 20 = 12 books,\nTotal after finding 7 times (remaining amount) = 12 + 7*12 = 96\n\nAnswer: 96", "correct": false}
+{"problem": 177, "out": "4 * 12 = 48, 33 + 48 = 81\nAnswer: 81", "correct": true}
+{"problem": 177, "out": "4 * 12 = 48, 33 - 48 = -15\n\nAnswer: -15", "correct": false}
+{"problem": 177, "out": "4 * 12 = 48, 33 - 48 = -5\nAnswer: -5", "correct": false}
+{"problem": 177, "out": "12 * 4 + 33 = 78\nAnswer: 78", "correct": false}
+{"problem": 178, "out": "(9 * 12) + 91 = 189\n\nAnswer: 189", "correct": false}
+{"problem": 178, "out": "9 * 12 = 108, 91 + 108 = 199\nAnswer: 199", "correct": true}
+{"problem": 178, "out": "9 * 12 = 108, 91 + 108 = 199\nAnswer: 199", "correct": true}
+{"problem": 178, "out": "9 * 12 = 108, 91 + 108 = 199\nAnswer: 199", "correct": true}
+{"problem": 179, "out": "8 * 55 - 6 = 440 - 6 = 434\nAnswer: 434", "correct": true}
+{"problem": 179, "out": "8 * 55 - 6 = 440 - 6 = 434\nAnswer: 434", "correct": true}
+{"problem": 179, "out": "First, calculate the total number of apples Leo originally had:\n8 boxes * 55 apples/box = 440 apples\n\nThen, subtract the number of apples lost:\n440 - 6 = 434\n\nAnswer: 434", "correct": true}
+{"problem": 179, "out": "8 * 55 - 6 = 444\nAnswer: 444", "correct": false}
+{"problem": 180, "out": "57 - (6 * 11) = 1 Answer: 10", "correct": false}
+{"problem": 180, "out": "6 * 11 = 66, 57 + 66 = 123\nAnswer: 123", "correct": true}
+{"problem": 180, "out": "(6 * 11) + 57 = 87 Answer: 87", "correct": false}
+{"problem": 180, "out": "(6 * 11) + 57 = 93\nAnswer: 93", "correct": false}
+{"problem": 181, "out": "Before giving away, Leo had 76 - 15 = 61 shells left.\nThen he found 7 * 15 = 105 more shells.\n\nAnswer: 61 + 105 = 166\n\nLeo currently has 166 shells.", "correct": false}
+{"problem": 181, "out": "Leo gives away 15 x (1+7) = 105 shells, so he has 76 - 105 = 29 shells remaining.\nTherefore, Leo still has 29 shells.\nAnswer: 29", "correct": false}
+{"problem": 181, "out": "- Initial shells: 76\n- Given away: -15 (given)\n- Found: 7 * (-15) = -105 (found)\n\nNow we calculate:\nTotal shells: 76 - 15 + (-105) = 61 - 105 = -44\n\nThere seems to be an error; let's verify this step-by-step:\n\n76 - 15 = 61\n61 * 7 = 427\n\nNow we add back:\n61 - 427 = -366\n\nIt appears there", "correct": false}
+{"problem": 181, "out": "First, he gives away 15 shells, so he's left with \\( 76 - 15 = 61 \\) shells. Then he finds 7 times as many as he gave away, which is \\( 7 \\times 15 = 105 \\) shells. So he now has \\( 61 + 105 = 166 \\) shells.\n\nAnswer: 166", "correct": true}
+{"problem": 182, "out": "8 * 75 - 5 = 615\nAnswer: 615", "correct": false}
+{"problem": 182, "out": "First calculate the total number of pencils initially: 8 * 75 = 600. Then subtract the lost pencils: 600 - 5 = 595.\nAnswer: 595", "correct": true}
+{"problem": 182, "out": "5 * 8 = 40, 75 - 5 = 70\nAnswer: 70", "correct": false}
+{"problem": 182, "out": "8 * 75 - 5 = 615\nAnswer: 615", "correct": false}
+{"problem": 183, "out": "Number of friends \u00d7 Each friend's share = Total marbles Sam shared, therefore 6 \u00d7 48 = 288.\nAnswer: 288", "correct": false}
+{"problem": 183, "out": "First, divide 96 by 6 to find out how many marbles each person initially gets: 96 / 6 = 16 marbles per person.\nThen, since there are 48 more marbles left for each friend, we divide this number by the number of friends: 48 / 6 = 8 marbles per friend.\nAdding them together gives us 16 + 8 = 24 marbles per person.\n\nAnswer: 24", "correct": false}
+{"problem": 183, "out": "First step: Sam's total marbles are 96.\n\nSecond step: They share these marbles equally among 6 friends. Therefore each friend initially gets:\n\n$ \\frac{96}{6} = 16 $\n\nThen they add these to get the remaining marbles after sharing:\n\n$ 96 - (16 \\times 6) = 96 - 96 = 0$\n\nHowever, since we know that each friend got 48 more marbles as a result, there must be an additional 32 marbles received:\n\n$ 16 + 32 = 48", "correct": false}
+{"problem": 183, "out": "Given that Sam divides 96 marbles equally among 6 friends and then each receives an additional 48 marbles, we need to determine how many marbles each friend ends up with.\n\n1. Start with 96 marbles being divided into 6 parts.\n   \\[\n   96 \\div 6 = 16\n   \\]\n2. Each of the original 6 friends receives 48 more marbles.\n   - First initial group is 6 \u00d7 48 = 288 marbles.\n   - Subsequent group counts as given, so this shelfed further:\n    ", "correct": false}
+{"problem": 184, "out": "27 * 8 = 216 + 216 = 432\nAnswer: 6", "correct": false}
+{"problem": 184, "out": "216 / 8 = 27\nAnswer: Each friend has 27 shells.", "correct": false}
+{"problem": 184, "out": "144 shells / 8 friends = 18 shells per friend.\nAnswer: 18", "correct": false}
+{"problem": 184, "out": "To find out how many shells each friend has, we divide the total number of shells (216) by the number of friends (8). This can be done easily with division.\n\nCalculation:\n\\[ \\frac{216}{8} = 27 \\]\n\nEach friend initially got 27 shells, and then they all get an additional 27 shells when sharing equally between them. So, to find out how many shells each person ends up with:\n\n\\[ 27 \\text{ initial shells} + 27 \\text{ additional shells per friend} = 54 \\text{ shells per", "correct": false}
+{"problem": 185, "out": "- 2 * 6 = 12\n   \n+ 46 = 58\n  \nAnswer: 58", "correct": true}
+{"problem": 185, "out": "Calculation: 2 packs * 6 apples/pack = 12 apples\nTotal: 46 - 12 = 34\nAnswer: 34", "correct": false}
+{"problem": 185, "out": "2 * 6 = 12, 46 + 12 = 58\nAnswer: 58", "correct": true}
+{"problem": 185, "out": "4 * 6 = 24, 24 + 24 = 48\nAnswer: 48", "correct": false}
+{"problem": 186, "out": "6 * 61 - 18 = 358 - 18 = 340\nAnswer: 340", "correct": false}
+{"problem": 186, "out": "61 * 6 - 18 = 366 - 18 = 348 Answer: 348", "correct": true}
+{"problem": 186, "out": "6 * 61 - 18 = 378 - 18 = 360\nAnswer: 360", "correct": false}
+{"problem": 186, "out": "(61 - 18) * 6 = 270\nAnswer: 270", "correct": false}
+{"problem": 187, "out": "15 lost pencils * 7 = 105 found pencils\n\nFinal Answer: 87 - 15 + 105 = 183 pencils", "correct": false}
+{"problem": 187, "out": "First give away 15, so after that, 87 - 15 = 72. Then find 7 times as many as she gave away, which is 7*15 = 105. So 72 + 105 = 177.\n\nAnswer: 177", "correct": true}
+{"problem": 187, "out": "First, subtracting 15 from 87: 87 - 15 = 72\nThen, multiplying the result by 7 because she found 7 times as many: 72 * 7 = 504\nAnswer: 504", "correct": false}
+{"problem": 187, "out": "Ana has 87 - 15 = 72 pencils before finding more.\nThen, 7*72 = 504 pencils.\n\nAnswer: 504", "correct": false}
+{"problem": 188, "out": "2 * 10 = 20, 86 + 20 = 106\nAnswer: 106", "correct": true}
+{"problem": 188, "out": "2 * 10 + 86 = 98\nAnswer: 98", "correct": false}
+{"problem": 188, "out": "First, calculate the number of pencils bought:\n2 packs * 10 pencils/pack = 20 pencils\n\nThen add to the initial amount:\n86 + 20 = 106\nAnswer: 106", "correct": true}
+{"problem": 188, "out": "4 * 10 = 40\n86 + 40 = 126\nAnswer: 126", "correct": false}
+{"problem": 189, "out": "6 * 49 - 25 = 278 - 25 = 253\nAnswer: 253", "correct": false}
+{"problem": 189, "out": "6 * 49 - 25 = 314 - 25 = 289\nAnswer: 289", "correct": false}
+{"problem": 189, "out": "6 * 49 - 25 = 297 - 25 = 272\nAnswer: 272", "correct": false}
+{"problem": 189, "out": "74 \n74 - (6 * 49) = 1 Answer: 1", "correct": false}
+{"problem": 190, "out": "66 - (1*55) / 2 = 37\n\nAnswer: 37", "correct": false}
+{"problem": 190, "out": "To find out how many cards each friend has:\n\n1. Ivy initially shares 66 cards.\n2. She divides these equally among 2 friends:\n   Each friend gets \\( \\frac{66}{2} = 33 \\) cards.\n\nThen she adds 55 more cards to each friend's share:\n- New total per friend: \\( 33 + 55 = 88 \\).\n\nSo, each friend now has 88 cards.", "correct": false}
+{"problem": 190, "out": "66 / 2 = 33, 33 + 55 = 88\n\nAnswer: 88", "correct": true}
+{"problem": 190, "out": "To solve this problem, first subtract the additional cards: 55 = (66 - 55) / 2. Then divide that result by 2 to find each friend's share.\n\nCalculation:\n1. Subtracting 55 from 66 gives us 7.\n   7 - 55 = 18\n\n2. Dividing 18 by 2 gives us 9.\n\nSo each friend gets 9 cards.\nAnswer: 9", "correct": false}
+{"problem": 191, "out": "Each friend initially received 196 / 7 = 28 apples. After receiving 5 more, they receive 28 + 5 = 33 apples per friend.\n\nAnswer: 33", "correct": true}
+{"problem": 191, "out": "Each friend gets:\n(196 / 7) + (5) = 28 + 5 = 33 (apples)\n\nAnswer: Each friend has 33 apples.", "correct": false}
+{"problem": 191, "out": "First step: Divide 196 apples among 7 friends, giving away 5 more.\n\n\\[ \\text{Total before adding extra} = 196 - 5 = 191 \\]\n\nNext step: Divide 191 apples among the same 7 friends.\n\n\\[ \\text{Apples per friend} = \\frac{191}{7} \\]\n\nAnswer: Each friend gets \\( \\frac{191}{7} = 27 \\) additional apples. However, no further division is needed since we already know how to proceed from the initial problem statement.", "correct": false}
+{"problem": 191, "out": "Let the number of apples each old friend got be x. The total number of young friends is 7 - 1 since Leo shared among 7 friends including himself. Therefore,\n\n\\[ 7 \\times x + 5 \\times (7 - x) = 196 \\]\n\\[ 7x + 35 - 5x = 196 \\]\n\\[ 2x = 196 - 35 \\]\n\\[ 2x = 161 \\]\n\\[ x = \\frac{161}{2} \\]\n\nSo, each old friend received \\( \\frac{", "correct": false}
+{"problem": 192, "out": "Initial count: 20\n\nGave away: 19 marbles\nFindings: 8 times 19 = 152 marbles\n\nTotal before addition: 20 - 19 (given) + 152 (found)\nAnswer: 173", "correct": false}
+{"problem": 192, "out": "Initial number of marbles left: 20 - 19 = 1\nMarbles found: 1 * 8 = 8\nFinal number of marbles: 20 - 1 + 8 = 27\nAnswer: 27", "correct": false}
+{"problem": 192, "out": "19 + (19 * 8) = 55\n\nAnswer: 55", "correct": false}
+{"problem": 192, "out": "Ivy starts with 20 marbles. She gives away 19 marbles, leaving her with 20 - 19 = 1 marble. She finds 8 times this number, which is 8 * 1 = 8 marbles. Adding these to what she had before, Ivy now has 1 + 8 = 9 marbles.\n\nAnswer: 9", "correct": false}
+{"problem": 193, "out": "96 + (4 * 10) = 136\nAnswer: 136", "correct": true}
+{"problem": 193, "out": "80\n\nExplanation:\nAfter buying 4 packs of 10 books each,\n(4 packs * 10 books/pack) = 80 books\nSo, Leo now has 80 books.\n\nAnswer: 80", "correct": false}
+{"problem": 193, "out": "96 + 4 * 10 = 144\nAnswer: 144", "correct": false}
+{"problem": 193, "out": "4 * 10 + 96 = 134\nAnswer: 134", "correct": false}
+{"problem": 194, "out": "First, calculate the initial distribution: \\( \\frac{276}{6} = 46 \\) cards per friend.\nThen, add the extra 23 cards to make it an additional 69 cards per friend.\n\nAnswer: 86", "correct": false}
+{"problem": 194, "out": "51 + (23*6) / 6 = 51+198/6 = Answer: 51 cards per friend.", "correct": false}
+{"problem": 194, "out": "276 / 6 = 46, 46 + 23 = 69\nAnswer: 69", "correct": true}
+{"problem": 194, "out": "To find out how many cards each friend received, we start with the total number of cards Ana shared and divide this number by the number of friends.\n\nCalculation:\n276 \u00f7 6 = 46\n\nTherefore, each friend received 46 cards.\nAnswer: Each friend has 46 cards.", "correct": false}
+{"problem": 195, "out": "7 * 45 - 26 = 319\nAnswer: 319", "correct": false}
+{"problem": 195, "out": "7 * 45 - 26 = 319\nAnswer: 319", "correct": false}
+{"problem": 195, "out": "Tom's total: 7 * 45 = 315 cards lost, thus remaining: 315 - 26 = 289 cards", "correct": false}
+{"problem": 195, "out": "7 * 45 - 26 = 318 - 26 = 292\nAnswer: 292", "correct": false}
+{"problem": 196, "out": "Mia initially had 12 cards and gave away 11, so she has \\( 12 - 11 = 1 \\) card left.\n\nThen, she found 4 times as many as she gave away, which is \\( 4 \\times 11 = 44 \\).\n\nAdding this to what she originally had leaves her with \\( 1 + 44 = 45 \\) cards.\n\nAnswer: 45", "correct": true}
+{"problem": 196, "out": "First, Mia gives away 11 cards, so she has \\(12 - 11 = 1\\) card left. Next, she finds 4 times as many as she gave away, which is \\(4 \\times 11 = 44\\). Adding these together, Mia finally has \\(1 + 44 = 45\\) cards.\nAnswer: 45", "correct": true}
+{"problem": 196, "out": "12 - 11 = 1, 1 * 4 = 4, 1 + 4 = 5\nAnswer: 5", "correct": false}
+{"problem": 196, "out": "Mia initially had 12 - 11 = 1 card left. Then she found 1 * 4 = 4 cards. So now Mia has 1 + 4 = 5 cards.\n\nAnswer: 5", "correct": false}
+{"problem": 197, "out": "Total pencils: 128 / 8 = 16 pencils, Pencils per friend initially: 16 - 45 = -29\n\nAnswer: -29", "correct": false}
+{"problem": 197, "out": "Number of pencils per friend = (Total pencils / Number of friends) - 45\nNumber of pencils per friend = (128 / 8) - 45\nNumber of pencils per friend = 16 - 45\nAnswer: 49", "correct": false}
+{"problem": 197, "out": "Let's solve it:\nEach friend initially gets \\( \\frac{128}{8} = 16 \\) pencils.\nThen they get an additional \\( \\frac{128}{8} - 16 = 48 - 16 = 32 \\) pencils each.\n\nEach friend has **32 pencils**. \n\nAnswer: 32", "correct": false}
+{"problem": 197, "out": "<Step 1> Calculate total pencils Ben shared: 128 pencils / 8 friends = 16 pencils\n\n<Step 2> Each friend received an additional 45 pencils, but since they already received 16, we need to subtract these from their previous count:\n\n- First class: 16 - 45 pencils (not possible, so rounded down)\n- Second class: 16 - 7 pencils (possible because they still fit)\n\nTherefore, each friend receives 9 pencils.\n\nAnswer: 9", "correct": false}
+{"problem": 198, "out": "Number of apples initially = 4 * 79 = 316 Initial loss = 48 Initial remaining = 316 - 48 = 268", "correct": false}
+{"problem": 198, "out": "4 * 79 - 48 = \n= 316 - 48\n= 268\nAnswer: 268", "correct": true}
+{"problem": 198, "out": "Total apples initially = 4 * 79 = 316\nApples lost = 48\nSo, remaining apples = 316 - 48 = 268\nAnswer: 268", "correct": true}
+{"problem": 198, "out": "4 * 79 - 48 = 288\nAnswer: 288", "correct": false}
+{"problem": 199, "out": "To find out how many pencils each friend has initially,\nDivide total pencils (70) by number of friends (5).\nSo each friend starts with \\( \\frac{70}{5} = 14 \\) pencils.\nThen add the additional 41 pencils to get:\n\\( 14 + 41 = 55 \\)\nEach friend has 55 pencils. Answer: 55.", "correct": true}
+{"problem": 199, "out": "First, divide 70 pencils by 5 friends to find out how many Mia gives to each friend initially. Each friend gets an additional 41 pencils. So, we calculate:\n\n\\[ \\text{Initial amount given to each friend} = \\frac{70}{5} = 14 \\]\n\nAdding these extra pencils to the initial ones gives us the total number:\n\n\\[ 14 + 41 = 55 \\]\n\nSo, Mia's $55 is divided evenly among her 5 friends, giving each friend:\n\n\\[ \\frac{55}{5} = 11 \\]\n\nAnswer", "correct": false}
+{"problem": 199, "out": "Each friend initially had \\( \\frac{70}{5} = 14 \\) pencils.\nThen adding the extra 41 pencils each friend received, they got \\( 14 + 41 = 55 \\) pencils each.\n\nAnswer: 55\n\nThe calculations done in the one-line answer is:\n- Each friend initially gets 14 pencils.\n- After receiving the additional 41 pencils, they get 55 pencils in total per friend.", "correct": true}
+{"problem": 199, "out": "Let x be the number of pencils Mia originally had. She shared them into 5 groups as problem states that they were divided equally and there were divisions, so it's logically equivalent to:\nx / 5 - 14 (since each group got 41 more) gives x / 5 = 70.\nTherefore Mia originally had 70*5=350 pencils. Each friend started with 70/5=14 pencils.\n\nAnswer: 14", "correct": false}
+{"problem": 200, "out": "Initial marbles -41 + (3*41) = 4 marbles.\nAnswer: 4", "correct": false}
+{"problem": 200, "out": "41 * 3 = 123, Total = 65 - 41 + 123 = **147**. Answer: 147.", "correct": true}
+{"problem": 200, "out": "Mia had initially 65 - 41 = 24 marbles left. Then she found 3*41=123 marbles (which is double what she took from him). Therefore, Mia has 24+123 = answer: 147 marbles.", "correct": false}
+{"problem": 200, "out": "First, calculate the number of marbles given away (65 - 41 = 24); then find out how many were found (3 * 24 = 72). Subtract from original amount to find final remaining marbles (65 - 24 - 72 = 5). Answer: 5", "correct": false}
+{"problem": 201, "out": "First, each friend would get \\( \\frac{231}{3} = 77 \\) coins.\nThen, each friend would receive an additional \\( 17 \\) coins, making it \\( 77 + 17 = 94 \\) total coins for each friend.\n\nAnswer: 94", "correct": true}
+{"problem": 201, "out": "Total coins = 231\nCoins each friend initially gets = 17 (before additional)\nCoins each friend gets = 17 + 17 = 34\nAnswer: 34", "correct": false}
+{"problem": 201, "out": "First share: \\( \\frac{231}{3} = 77 \\) coins per friend.\nThen each friend (77 + 17) gets 17 coins.", "correct": false}
+{"problem": 201, "out": "Let's denote the original 231 coins as \\( x \\). After sharing them equally among 3 friends, each friend would receive \\( \\frac{x}{3} \\) coins.\n\nNext, each friend receives 17 more coins, making their total amount:\n\\[ \\frac{x}{3} + 17 \\]\n\nWe know that after these adjustments, they have 231 coins in total, so we can set up the equation:\n\\[ \\frac{x}{3} + 17 = 231 \\]\n\nTo solve for \\( x \\), first subtract 17 from both sides:\n\\[", "correct": false}
+{"problem": 202, "out": "6 * 8 = 48, 48 + 66 = 114\nAnswer: 114", "correct": true}
+{"problem": 202, "out": "66 + (8 * 6) = 90\nAnswer: 90", "correct": false}
+{"problem": 202, "out": "66 + (8 * 6) = 72\nAnswer: 72", "correct": false}
+{"problem": 202, "out": "8 * 6 = 48, 66 + 48 = 114\nAnswer: 114", "correct": true}
+{"problem": 203, "out": "(7 * 90) - 10 = 630 - 10 = 620\n\nAnswer: 620", "correct": true}
+{"problem": 203, "out": "7 * 90 - 10 = Answer: 630-10=620", "correct": false}
+{"problem": 203, "out": "Total number of cards = 7 * 90 = 630; Cards lost to Sam = 10; Cards left = 630 - 10 = 620.\nAnswer: 620", "correct": true}
+{"problem": 203, "out": "7 * 90 - 10 = 630 - 10 = 620\nAnswer: 620", "correct": true}
+{"problem": 204, "out": "Each friend starts with 78 apples \u00f7 6 = 13 apples.\n\nThey get an additional 17 \u00d7 6 = 102 apples.\n\nTherefore, after adding this, each friend has 13 + 102 = 115 apples each.\nAnswer: 115", "correct": false}
+{"problem": 204, "out": "There are 78 / 6 = 13 apples per friend.\nThe calculation in one line and answer is:\n13\nAnswer: 13", "correct": false}
+{"problem": 204, "out": "First, divide 78 apples by 6 friends to get 13 apples per friend. Then, you can also calculate it directly as 17 remaining apples divided by 6 friends, which equals 13 with remainder.\n\nAnswer: 13", "correct": false}
+{"problem": 204, "out": "78/6 = 13, each friend gets 13 apples.\nAnswer: 13", "correct": false}
+{"problem": 205, "out": "To determine how many cards each friend has after sharing, we start with the total number of cards and divide that number by the number of friends.\n\nTotal cards shared = 744\nNumber of friends = 8\n\nCards per friend before additional cards = Total cards shared / Number of friends\nCards per friend before additional cards = 744 / 8\nCards per friend before additional cards = 93\n\nThen, we add the extra cards to get final amount:\nAdditional cards = Cards per friend before additional - 49\nAdditional cards = 93 - 49\n\nNow we calculate:\n\nFinal cards", "correct": false}
+{"problem": 205, "out": "First, we find out how many cards each friend initially got, which is 744 / (8 - 1) = 128 cards.\nThen, each friend receives an additional 49 cards, so they get a total of 128 + 49 = 177 cards each. Therefore, the answer is:\n\nEach friend has 177 cards.", "correct": false}
+{"problem": 205, "out": "First, divide 744 by 8 to find out how many cards each friend gets initially:\n744 \u00f7 8 = 93\nThen, add 49 to each initial group to find the new total for all friends after sharing:\n93 + 49 = 142\nSo, you would need to calculate how many cards each of those 8 friends actually received:\n\nEach friend bought or shared leaves equal to 744/8 = 93 leaves.\nThen, on top of that they also got an additional 49 leaves.\n\nThe final answer is:\nEach friend", "correct": false}
+{"problem": 205, "out": "First, divide the total number of cards (744) by 8 to find out how many Ben had initially. Then, find out how many additional cards each friend got by multiplying that integer part by 49. Since there are only integers for the number of friends, we should take the floor value of the result. So, if you follow this process:\n\n1. 744 \u00f7 8 = 93 with remainder,\n2. Therefore, 744 \u00f7 8 = 93,049 extra cards (since 93 is an integer),\n3. Each friend would", "correct": false}
+{"problem": 206, "out": "Total shells initially: 4 * 84 = 336 shells\nShells lost: 41\nShell left: 336 - 41 = 295\nAnswer: 295", "correct": true}
+{"problem": 206, "out": "Calculation: 4 * 84 - 41 = 296 - 41 = 255\nAnswer: 255", "correct": false}
+{"problem": 206, "out": "4 boxes * 84 shells/box - 41 shells = 89 shells\n\nAnswer: 89", "correct": false}
+{"problem": 206, "out": "First, calculate total shells originally: 4 boxes * 84 shells/box = 336 shells.\nThen subtract lost shells: 336 - 41 = 295 shells.\n\nAnswer: 295", "correct": true}
+{"problem": 207, "out": "9 * 9 = 81, 62 + 81 = 143\nAnswer: 143", "correct": true}
+{"problem": 207, "out": "62 pack * 9 pencils/pack = 558 pencils\nAnswer: 558", "correct": false}
+{"problem": 207, "out": "9 * 9 = 81, 62 + 81 = 143\nAnswer: 143", "correct": true}
+{"problem": 207, "out": "62 + (9 * 9) = Answer: 101", "correct": false}
+{"problem": 208, "out": "7 packs * 7 apples/pack = 49 apples, then add to his initial 84 apples, so 84 + 49 = 133\nAnswer: 133", "correct": true}
+{"problem": 208, "out": "To calculate, first find how many apples he gets from 7 packs:\n7 packs * 7 apples/pack = 49 apples\nThen add this to his original 84 apples:\n84 + 49 = 133\nAnswer: 133", "correct": true}
+{"problem": 208, "out": "98, Answer: 98", "correct": false}
+{"problem": 208, "out": "14 * 7 = 98, 84 + 98 = 182\nAnswer: 182", "correct": false}
+{"problem": 209, "out": "Initial number of stickers - given away + found = Final number of stickers.\nFinal number of stickers = (26 - 7) + 9(7) = 19 + 63 = 82\nAnswer: 82", "correct": true}
+{"problem": 209, "out": "6 * 7 = 42, 26 - 42 = -16 (negative means Tom doesn't have enough) \nAnswer: -16", "correct": false}
+{"problem": 209, "out": "Let's break it down:\n\n1. Initial number of stickers: 26\n2. Tom gives away 7:\n   \\( 26 - 7 = 20 \\)\n3. Tom finds 9 times as many as he gave away:\n   \\( 9 \\times 7 = 63 \\)\n\nNow we add these together to find the total number of stickers Tom has after all transactions:\n\n\\( 20 + 63 = 83 \\)\n\nAnswer: 83", "correct": false}
+{"problem": 209, "out": "First, Tom gives away 7 stickers, leaving him with:\n26 - 7 = 19 stickers\n\nThen finds out how many he got (9 times what he gave away):\n19 * 9 = 171\n\nAdding this to what he had left after giving some away:\n19 + 171 = 190\n\nTherefore, Answer: 190", "correct": false}
+{"problem": 210, "out": "Number of apples Zoe initially had: 4 boxes * 62 apples/box = 248 apples.\nCalculations:\n- Zoe loses 53 apples, so she has 248 - 53 = 195 apples left.\nAnswer: 195", "correct": true}
+{"problem": 210, "out": "(4 boxes * 62 apples/box) - 53 apples = 248 - 53 = 195\nAnswer: 195", "correct": true}
+{"problem": 210, "out": "4 * 62 - 53 = Answer: (138 - 53) = 85", "correct": false}
+{"problem": 210, "out": "4 * 62 - 53 = 192 - 53 = 139\nAnswer: 139", "correct": false}
+{"problem": 211, "out": "Initial cards: 88 - 30 = 58\nCards found: 30 * 4 = 120\nTotal cards after finding: 58 + 120 = 178\nAnswer: 178", "correct": true}
+{"problem": 211, "out": "10 * 4 = 40, 88 - 30 + 40 = 98\nAnswer: 98", "correct": false}
+{"problem": 211, "out": "Initial cards - 88 left after giving away = 48 cards remaining after finding.\n4 times what he gave away is 30*4 = 120 so\n70 cards found.\nAfter adding those to the card left over: 120 (found) + 70 (cards given away) + 88 (initial) = 308 Total\nAnswer: 308", "correct": false}
+{"problem": 211, "out": "Initially, 88 - 30 = 58 cards were given away and found.\nSo, finally, 58 + 58 * 4 = 764 cards.\n\nAnswer: 764", "correct": false}
+{"problem": 212, "out": "To determine how many apples Sam has after giving some away and finding new ones:\n\n1. Start with initial number of apples: 28\n2. Subtract the number given away: \\( 28 - 27 \\)\n3. Multiply the remaining number by 4 to find the additional apples found:\n   \\[ (28 - 27) \\times 4 = 1 \\times 4 = 4 \\]\n\nNow add the found apples to the remaining apples:\n\\[\n28 \\text{ (remaining)} + 4 \\text{ (found)} = 32\n\\]\n\nSo,", "correct": false}
+{"problem": 212, "out": "1/5 * 27 - 27 = 9 (Sam found 9 more)\n28 - 9 = 19\n\nAnswer: 19", "correct": false}
+{"problem": 212, "out": "After giving away 27 and finding 4 times more, he gets: 4*27 = 108. So, Sam ends up with: 28-27+108 = 109.\nAnswer: 109", "correct": true}
+{"problem": 212, "out": "27 (given away) + (27*4) = 129\nAnswer: 129", "correct": false}
+{"problem": 213, "out": "First round: Each friend receives 56 apples.\nSecond round: To find out how many apples remain, we subtract the total number of apples given to everyone from the initial count: 245 - 56 = 189 apples.\n\nTotal number of friends: No change here as initially shared.\nTherefore, the answer is \\( 189 \\).\n\nAnswer: 189", "correct": false}
+{"problem": 213, "out": "1) Tom's total apples are shared among 7 friends, and he gives out an additional 56 apples.\n2) Therefore, 7 (total friends) + 8 (extra apples) = 15 friends initially share the 245 apples.\n3) Each of these 15 friends receives 245 / 15 = 16 apples.\n\nAnswer: 16.", "correct": false}
+{"problem": 213, "out": "First share: 245 / 7 = 35 Apples\nThen there were 35 - 56 = 19 Apples left.\nEach friend gets 19 / 7 = 2.7 Apples.\n\nAnswer: 2.7", "correct": false}
+{"problem": 213, "out": "1 (initial) * 7 (friends) + 56 (additional) = 89 total received.\nAnswer: 89", "correct": false}
+{"problem": 214, "out": "Ana originally had 45 - 44 = 1 sticker. She found 44 * 5 = 220 more stickers. So she has 1 + 220 = 221 stickers.\n\nAnswer: 221", "correct": true}
+{"problem": 214, "out": "Ana originally had 45 - 44 = 1 sticker left.\nThen she found 5 * 44 = 220 stickers.\nSo, Ana has 1 + 220 = 221 stickers.\n\nAnswer: 221", "correct": true}
+{"problem": 214, "out": "Ana originally had 45 - 44 = 1 sticker left.\nAna then found 5 * 44 = 220 stickers.\nTotal, Ana now has 1 + 220 = 221 stickers.\n\nAnswer: 221", "correct": true}
+{"problem": 214, "out": "After giving away 44 stickers, Ana has 45 - 44 = 1 sticker left.\nThen she finds 5 * 44 = 220 more stickers.\nSo, Ana has 1 + 220 = 221 stickers.\n\nAnswer: 221", "correct": true}
+{"problem": 215, "out": "9 * 45 - 14 = 381\nAnswer: 381", "correct": false}
+{"problem": 215, "out": "9 * 45 - 14 = 371 - 14 = 357", "correct": false}
+{"problem": 215, "out": "9 * 45 - 14 = 417\nAnswer: 417", "correct": false}
+{"problem": 215, "out": "9 * 45 - 14 = 381 - 14 = 367\nAnswer: 367", "correct": false}
+{"problem": 216, "out": "(4 * 11) + 92 = 78 + 92 = 170\nAnswer: 170", "correct": false}
+{"problem": 216, "out": "4 * 11 = 44, 92 + 44 = 136\nAnswer: 136", "correct": true}
+{"problem": 216, "out": "4 * 11 = 44\n92 + 44 = 136\nAnswer: 136", "correct": true}
+{"problem": 216, "out": "92 - (4 * 11) = 50\nAnswer: 50", "correct": false}
+{"problem": 217, "out": "9 * 10 = 90, 36 + 90 = 126\nAnswer: 126", "correct": true}
+{"problem": 217, "out": "30 + (9 * 10) = 50\nAnswer: 50", "correct": false}
+{"problem": 217, "out": "3 * 10 + 9 * 10 = 200\n\nAnswer: 200", "correct": false}
+{"problem": 217, "out": "9 * 10 = 90, 36 + 90 = 126\nAnswer: 126", "correct": true}
+{"problem": 218, "out": "Money found = 35 * 4 = 140, Total found = Money found + Shell left = 140 + 54 = 204\nAnswer: 204", "correct": false}
+{"problem": 218, "out": "Given that Mia starts with 54 shells and loses 35, she has:\n\n- 54 - 35 = 19 shells left.\n\nThen she finds 4 times as many as she lost, which is:\n\n- 4 * 35 = 140 shells.\n\nSo, the total number of shells Mia has now is:\n\n- 19 + 140 = 159\n\nAnswer: 159", "correct": true}
+{"problem": 218, "out": "Mia initially had 54 - 35 = 19 shells. Later, she found 4 * 35 = 140 shells. Adding these to her remaining ones, Mia now has 19 + 140 = 159 shells.\n\nAnswer: 159", "correct": true}
+{"problem": 218, "out": "35 * 4 = 140, 54 - 35 + 140 = 169\nAnswer: 169", "correct": false}
+{"problem": 219, "out": "(3 * 12) - 11 = 30\nAnswer: 30", "correct": false}
+{"problem": 219, "out": "(3 * 12) - 11 = 33 - 11 = 22\nAnswer: 22", "correct": false}
+{"problem": 219, "out": "3 * 12 - 11 = 27\nAnswer: 27", "correct": false}
+{"problem": 219, "out": "3 * 12 - 11 = 27\nAnswer: 27", "correct": false}
+{"problem": 220, "out": "432 / 8 = 54 Answer: 54", "correct": false}
+{"problem": 220, "out": "12 * 37 = 444\nAnswer: 444", "correct": false}
+{"problem": 220, "out": "To find out how many pencils each friend gets initially, we divide 432 pencils by 8:\n\n\\( \\frac{432}{8} = 54 \\)\n\nSince Ben keeps giving out 37 extra pencils to each friend and they all receive the same number of extra pencils from him, each friend ends up getting \\( 54 + 37 \\) pencils.\n\n\\( 54 + 37 = 91 \\)\n\nSo, each friend receives 91 pencils.\n\nAnswer: 91", "correct": true}
+{"problem": 220, "out": "Step-by-step solution:\n1. Total number of pencils Ben has initially is 432.\n2. He wants to share these pencils equally among 8 friends.\n3. To find out how many pencils each friend gets directly, we divide the total number of pencils by the number of friends.\n\nCalculation:\n432 / 8 = 54\n\nEach friend gets 54 pencils.\n\nAnswer: 54", "correct": false}
+{"problem": 221, "out": "Initially, Zoe has 52 - 16 = 36 stickers left after giving away 16. Then she finds out how many more she got by calculating 36 * 2 = 72. So Zoe has 36 + 72 = 108 stickers. Answer: 108", "correct": false}
+{"problem": 221, "out": "16 - 16 = 16, 16 * 2 = 32, 52 - 16 + 32 = <<52-16+32=52>>52\nAnswer: 52", "correct": false}
+{"problem": 221, "out": "52 - 16 = 36, 36 * 2 = 72, 36 + 72 = 108\n\nAnswer: 108", "correct": false}
+{"problem": 221, "out": "2 * 16 = 32\n\n52 - 16 + 32 = 58\nAnswer: 58", "correct": false}
+{"problem": 222, "out": "5 * 89 - 7 = 438\nAnswer: 438", "correct": true}
+{"problem": 222, "out": "Total apples initially: 5 * 89 = 445. After losing 7, remaining: 445 - 7 = 438\nAnswer: 438", "correct": true}
+{"problem": 222, "out": "5 boxes * 89 apples/box = 445 apples, but loss of 7 apples leaves 445 - 7 = 438\nAnswer: 438", "correct": true}
+{"problem": 222, "out": "5 * 89 - 7 = 432 Answer: 432", "correct": false}
+{"problem": 223, "out": "Total before loss = 2 * 61 = 122, After losing = 122 - 43 = 79\nAnswer: 79", "correct": true}
+{"problem": 223, "out": "(2 * 61) - 43 = 97\nAnswer: 97", "correct": false}
+{"problem": 223, "out": "(2) * (61 - 43) = 58  \nAnswer: 58", "correct": false}
+{"problem": 223, "out": "2 * 61 - 43 = 89\nAnswer: 89", "correct": false}
+{"problem": 224, "out": "64 - (2 packs * 8 pencils/pack) = 56\nAnswer: 56", "correct": false}
+{"problem": 224, "out": "64 (initial pencils) + (2 * 8) = 64 + 16 = 80\nAnswer: 80", "correct": true}
+{"problem": 224, "out": "7 * 8 = 56, 64 + 56 = 120\nAnswer: 120", "correct": false}
+{"problem": 224, "out": "2 * 8 = 16, 64 + 16 = 80\nAnswer: 80", "correct": true}
+{"problem": 225, "out": "9 * 84 - 31 = \n= 756 - 31\n= 725", "correct": false}
+{"problem": 225, "out": "(9 boxes * 84 marbles/box) - 31 marbles lost = 762 - 31 = 731\nAnswer: 731", "correct": false}
+{"problem": 225, "out": "Answer: (9*84) - 31 = 739 - 31 = 708", "correct": false}
+{"problem": 225, "out": "84 - 31 = 53\nAnswer: 53", "correct": false}
+{"problem": 226, "out": "5 \u00d7 29 = 145, 29 + 145 = 174, 225 \u00f7 5 = 45\nAnswer: Each friend has 45 apples.", "correct": false}
+{"problem": 226, "out": "15, Answer: 15", "correct": false}
+{"problem": 226, "out": "13, Answer: 13", "correct": false}
+{"problem": 226, "out": "225 - (29 * 5) / 5 = 18 Answer: 18", "correct": false}
+{"problem": 227, "out": "Number of pencils bought: 2 packs * 7 pencils/pack = 14 pencils, Total pencils now: 27 + 14 = 41\nAnswer: 41", "correct": true}
+{"problem": 227, "out": "2 * 7 + 27 = 38\nAnswer: 38", "correct": false}
+{"problem": 227, "out": "7 * 2+27 = 34\nAnswer: 34", "correct": false}
+{"problem": 227, "out": "(2 * 7) - (2 * 7) = 14\nAnswer: 14", "correct": false}
+{"problem": 228, "out": "To find out how many books each friend has after Tom's share, you need to divide the total number by the number of people sharing and also add the extra books given to each friend.\n\nTotal books shared: 180\nNumber of friends: 2\nExtra books for each friend: 25\n\nFirst, calculate the total books per person:\n\\[ \\frac{180}{2} = 90 \\text{ books per person} \\]\n\nThen, add the extra books:\n\\[ 90 + 25 = 115 \\text{ books} \\]\n\nSo, each friend has", "correct": false}
+{"problem": 228, "out": "First, Tom's first group consists of 270 books (since \\(180 \\div 2 = 90\\)). After giving away 25 more books to his friends, he has 145 books remaining for himself. Therefore, each friend initially gets:\n\n\\[90 - 25 = 65\\]\n\nAfter sharing with his friends, each friend receives an additional 25 books, making their total number 80.\n\nAnswer: 80", "correct": false}
+{"problem": 228, "out": "<Explanation/Calculation> Total books Tom gave away: 180 / 2 = <<180/2=90>>90. Each friend initially had 90 - 25 = 65 books.\nAnswer: 65", "correct": false}
+{"problem": 228, "out": "180 / 2 * 25 = Answer: 300", "correct": false}
+{"problem": 229, "out": "44 \u00f7 2 = 22, 39 \u00d7 2 = 78\nAnswer: 78", "correct": false}
+{"problem": 229, "out": "Let's solve this step-by-step:\n\n1. Ivy initially shares 44 shell.\n2. She gives away 39 shells to her first friend.\n\nSo the total number of shells given away is:\n\\[ 44 - 39 = 5 \\]\n\nNow, we need to divide the total received shells (5) by the two friends:\n\\[ \\frac{5}{2} = 2.5 \\]\n\nTherefore, each friend receives 2 and a half shells.", "correct": false}
+{"problem": 229, "out": "Each friend initially has 39 shells. After sharing with Ivy (who had fewer), they each get 39 shells plus what Ivy shared before 39 minus that amount to find out how much she already had and then subtract it from 44, which gives how many shells each friend ends up with.\n39 - 1 = 38\nSo, each friend starts with 38 shells and after the swap receives an additional 1 shell, thus having 37 shells.\nAnswer: 37", "correct": false}
+{"problem": 229, "out": "1 shell per friend * 2 friends total shells = 2 shells, 39 more shells * 2 friends = 78 shells, therefore, answer is 78 / 2 friends.\nAnswer: 78", "correct": false}
+{"problem": 230, "out": "3 * 13 = 39, 94 + 39 = 133\nAnswer: 133", "correct": true}
+{"problem": 230, "out": "3 * 13 + 94 = 179\nAnswer: 179", "correct": false}
+{"problem": 230, "out": "94 + (3 * 13) = 94 + 39 = 133\nAnswer: 133", "correct": true}
+{"problem": 230, "out": "First, calculate the total number of marbles Ben bought: 3 * 13 = 39\nThen add this to the original amount: 94 + 39 = 133\nSo, Ben has 133 marbles now.\n\nAnswer: 133", "correct": true}
+{"problem": 231, "out": "9 * 24 - 7 = 216 - 7 = 209\nAnswer: 209", "correct": true}
+{"problem": 231, "out": "To find out how many pencils Ana has left after losing some, we can use the following method:\n\n1. **Calculate total number of pencils before loss**:\n   \\[\n   9 \\text{ boxes} \\times 24 \\text{ pencils per box} = 216 \\text{ pencils}\n   \\]\n\n2. **Subtract pencils lost from total pencils**:\n   \\[\n   216 \\text{ pencils (total)} - 7 \\text{ pencils (lost)} = 209 \\text{ pencils (remaining)}\n   \\]\n\nThus, Ana has 209", "correct": false}
+{"problem": 231, "out": "9 * 24 - 7 = 216 - 7 = 219\nAnswer: 219", "correct": false}
+{"problem": 231, "out": "9 boxes * 24 pencils/box = 216 pencils, subtract 7 lost pencils: 216 - 7 = 219 pencils.\nAnswer: 219", "correct": false}
+{"problem": 232, "out": "12 * 8 = 96, 96 - 7 = 99\nAnswer: 99", "correct": false}
+{"problem": 232, "out": "8 * 7 = 56, 12 + 56 = 68\nAnswer: 68", "correct": true}
+{"problem": 232, "out": "8 * (7+7) = 96\nAnswer: 96", "correct": false}
+{"problem": 232, "out": "12 (initial) + (8 \u00d7 7) = 12 + 56 = 68\nAnswer: 68", "correct": true}
+{"problem": 233, "out": "33 + (33 * 4) = 175\nAnswer: 175", "correct": false}
+{"problem": 233, "out": "Let's break it down step-by-step:\n\n1. Leo starts with 34 books.\n2. He gives away 33 books.\n\nSo, after giving away 33 books:\n- Books left = Initial - Given away = 34 - 33 = 1 book\n\nNext, Leo finds 4 times more books than he originally had given away:\n- Findings for 33 books = 4 \u00d7 Original books given to give away = 4 \u00d7 33 = 132\n\nNow, let\u2019s add these together:\n- Total books now = Initial books + Found books = 1", "correct": false}
+{"problem": 233, "out": "Leo has 77 books (34 original - 33 given) and finds 156 when given away twice (4 * 33), so he has 87 total (77 original + 156 found). Answer: 87", "correct": false}
+{"problem": 233, "out": "Calculate before giving away: 34 - 33 = 1. Calculate after finding: 1 * 4 = 4. Answer: 4", "correct": false}
+{"problem": 234, "out": "1 pack * 3 pencils/pack = 3 pencils\n\nTotal after purchase: 73 - 3 = 69 pencils\n\nAnswer: 69", "correct": false}
+{"problem": 234, "out": "1 pack * 3 = 3\n3 packs * 8 = 24\n24 + 73 = 97\nAnswer: 97", "correct": true}
+{"problem": 234, "out": "Number of packs purchased: 8 * 3 = 24, Total number of pencils after purchase: 73 + 24 = 97\nAnswer: 97", "correct": true}
+{"problem": 234, "out": "8 packs * 3 pencils/ pack = 24 pencils, 73 + 24 = 97\nAnswer: 97", "correct": true}
+{"problem": 235, "out": "Initial coins total: 96 (4 boxes * 54 coins/box), after losing 20, coins left: 76", "correct": false}
+{"problem": 235, "out": "4 * 54 - 20 = 196, Answer: 196", "correct": true}
+{"problem": 235, "out": "120 - 20 = 100\nAnswer: 100", "correct": false}
+{"problem": 235, "out": "4 * 54 - 20 = 198 - 20 = 178\nAnswer: 178", "correct": false}
+{"problem": 236, "out": "10 \u00d7 28 = 280, 65 - 28 = 37, 37 + 280 = 317\nAnswer: 317", "correct": false}
+{"problem": 236, "out": "Initial number of coins Zoe had: 65 - 28 = 37\nNumber of coins found: 9 * 28 = 252\nFinal number of coins Zoe has: 37 + 252 = 299\nAnswer: 299", "correct": false}
+{"problem": 236, "out": "10 * 9 = 90, \n65 - 28 = 37,\n37 + 90 = 127\n\nAnswer: 127", "correct": false}
+{"problem": 236, "out": "Zoe originally had 65 - 28 = 37 coins.\nThen she found 37 * 9 = 333 more coins.\nSo Zoe now has 37 + 333 = 360 coins.\n\nAnswer: 360", "correct": false}
+{"problem": 237, "out": "32 (initial cards) + (2 packs * 11 cards/pack) = 54\nAnswer: 54", "correct": true}
+{"problem": 237, "out": "2 * 11 = 22, 32 + 22 = 54\nAnswer: 54", "correct": true}
+{"problem": 237, "out": "First, calculate the total number of packs he bought: \n2 packs * 11 cards/pack = 22 cards.\nThen add this to his initial 32 cards:\n22 + 32 = 54\nAnswer: 54", "correct": true}
+{"problem": 237, "out": "32 - (2 * 11) = 8\nAnswer: 8", "correct": false}
+{"problem": 238, "out": "Ben's original books - 13 = (original number of books - found books)\n= 14 - 34 = -20\n\nAnswer: -Answer: 50", "correct": false}
+{"problem": 238, "out": "Ben originally had 14 - 13 = 1 book left. He found 2 * 1 = 2 more books from giving away. So, he ended up having 1 + 2 = 3 books.\n\nAnswer: 3", "correct": false}
+{"problem": 238, "out": "Initial books - given away + found = Final books \n14 - 13 + (14 * 2) = 28\nAnswer: 28", "correct": false}
+{"problem": 238, "out": "First, he gives away 13 books.\nThen, he finds out to find out how many books he found, which is 2 * 13 = 26.\n\nStep 1: Calculate the remaining number of books after giving away some.\n24\n\nStep 2: Add the new books he discovered.\n24 + 26 = 50\n\nAnswer: 50", "correct": false}
+{"problem": 239, "out": "(3 * 10) + 18 = 42\nAnswer: 42", "correct": false}
+{"problem": 239, "out": "3 * 10 = 30, 18 + 30 = 48\nAnswer: 48", "correct": true}
+{"problem": 239, "out": "2 * 10 = 20, 18 + 20 = 38\nAnswer: 38", "correct": false}
+{"problem": 239, "out": "3 * 10 = 30, 18 + 30 = 48\nAnswer: 48", "correct": true}

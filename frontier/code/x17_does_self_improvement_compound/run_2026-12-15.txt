@@ -1,0 +1,5 @@
+round 0 (base): held-out accuracy 53.3%  (287s)
+round 1: samples correct 29.5% (problems solved at least once 68.8%), 283 training answers, held-out accuracy 81.3%  (3260s)
+round 2: samples correct 57.6% (problems solved at least once 93.3%), 836 training answers, held-out accuracy 90.0%  (7673s)
+round 3: samples correct 71.0% (problems solved at least once 98.8%), 1518 training answers, held-out accuracy 87.3%  (14074s)
+per-round gains (points): [28.0, 8.7, -2.7]

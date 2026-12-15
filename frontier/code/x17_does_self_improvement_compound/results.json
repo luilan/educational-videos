@@ -1,0 +1,66 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "rounds": [
+  {
+   "round": 0,
+   "test_acc": 0.5333333333333333,
+   "mean_chars": 91.52,
+   "with_equation": 0.9
+  },
+  {
+   "round": 1,
+   "test_acc": 0.8133333333333334,
+   "sample_acc": 0.2947916666666667,
+   "train_solved": 0.6875,
+   "new_examples": 283,
+   "total_examples": 283,
+   "steps": 72,
+   "mean_chars": 166.38666666666666,
+   "with_equation": 0.7866666666666666
+  },
+  {
+   "round": 2,
+   "test_acc": 0.9,
+   "sample_acc": 0.5760416666666667,
+   "train_solved": 0.9333333333333333,
+   "new_examples": 553,
+   "total_examples": 836,
+   "steps": 210,
+   "mean_chars": 197.72,
+   "with_equation": 0.7933333333333333
+  },
+  {
+   "round": 3,
+   "test_acc": 0.8733333333333333,
+   "sample_acc": 0.7104166666666667,
+   "train_solved": 0.9875,
+   "new_examples": 682,
+   "total_examples": 1518,
+   "steps": 380,
+   "mean_chars": 206.24666666666667,
+   "with_equation": 0.8466666666666667
+  }
+ ],
+ "n_train": 240,
+ "n_test": 150,
+ "k": 4,
+ "examples": [
+  {
+   "q": "Ben has 45 cards. Ben buys 9 packs of 8 cards each. How many cards does Ben have now?",
+   "a": 117
+  },
+  {
+   "q": "Sam has 5 boxes with 86 shells in each and loses 37 shells. How many shells are left?",
+   "a": 393
+  },
+  {
+   "q": "Leo has 24 marbles and gives away 23. Then Leo finds 6 times as many as Leo gave away. How many marbles does Leo have?",
+   "a": 139
+  }
+ ],
+ "gains_pp": [
+  28.0,
+  8.7,
+  -2.7
+ ]
+}

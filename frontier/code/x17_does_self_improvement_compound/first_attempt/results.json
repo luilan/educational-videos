@@ -1,0 +1,50 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "rounds": [
+  {
+   "round": 0,
+   "test_acc": 0.0,
+   "mean_chars": 362.53,
+   "with_equation": 0.04
+  },
+  {
+   "round": 1,
+   "test_acc": 0.595,
+   "sample_acc": 0.09916666666666667,
+   "train_solved": 0.2866666666666667,
+   "new_examples": 119,
+   "total_examples": 119,
+   "steps": 30,
+   "mean_chars": 230.37,
+   "with_equation": 0.915
+  },
+  {
+   "round": 2,
+   "test_acc": 0.885,
+   "sample_acc": 0.41833333333333333,
+   "train_solved": 0.7333333333333333,
+   "new_examples": 502,
+   "total_examples": 621,
+   "steps": 156,
+   "mean_chars": 210.71,
+   "with_equation": 0.965
+  }
+ ],
+ "n_train": 300,
+ "n_test": 200,
+ "k": 4,
+ "examples": [
+  {
+   "q": "Ben has 45 cards. Ben buys 9 packs of 8 cards each. How many cards does Ben have now?",
+   "a": 117
+  },
+  {
+   "q": "Sam has 5 boxes with 86 shells in each and loses 37 shells. How many shells are left?",
+   "a": 393
+  },
+  {
+   "q": "Leo has 24 marbles and gives away 23. Then Leo finds 6 times as many as Leo gave away. How many marbles does Leo have?",
+   "a": 139
+  }
+ ]
+}
