@@ -128,13 +128,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 9,
-   "content_hash": "b03dde27991bc1af",
-   "file": "frontier-v9.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v9.zip",
-   "size": 8976204,
-   "sha256": "fd2d8e3c89e439b8b5ea150f216f175ce17a1e6c658d63c9ba8b667d7cfe64bb",
-   "lessons": 16
+   "version": 10,
+   "content_hash": "f41729d41488e92c",
+   "file": "frontier-v10.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v10.zip",
+   "size": 9440496,
+   "sha256": "3844e352537645d57bd395068aa623199964a1e722fccf6f46d3cf09df0c46a1",
+   "lessons": 17
   },
   {
    "id": "interpretability",
