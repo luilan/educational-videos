@@ -1,0 +1,6 @@
+train: 2,228 MB, 2,717,495 stories, 2,185M characters, 436.7M words; story length median 144 words (5-95%: 103-294, max 963)
+valid: 23 MB, 27,630 stories, 22M characters, 4.4M words; story length median 144 words (5-95%: 103-288, max 818)
+vocabulary 45,778 distinct words; top 10 cover 27.8%, top 1000 92.3%; 3,360 words cover 99%; 12,631 words appear once
+top words: [('the', 26757735), ('and', 19916475), ('a', 15319794), ('to', 14926026), ('was', 10593658), ('they', 8596934), ('he', 8192386), ('it', 6781659), ('she', 6048033), ('said', 4370525), ('with', 4243883), ('day', 4217189)]
+'Once upon a time' opens 59.7% of stories; top openings: [('Once upon a time', 1622508), ('One day a little', 251727), ('One day a boy', 84074), ('Once there was a', 78681), ('One day a big', 46473), ('One day a girl', 27982)]
+non-ASCII characters: 454,231 (0.021%), most common: [('”', 163456), ('“', 163276), ('’', 115565), ('–', 6174), ('—', 2487), ('‘', 1793), ('…', 663), ('é', 271)]
