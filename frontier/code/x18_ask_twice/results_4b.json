@@ -1,0 +1,22 @@
+{
+ "model": "Qwen/Qwen3-4B",
+ "n_test": 300,
+ "acc_once": 0.33666666666666667,
+ "acc_twice": 0.88,
+ "sample_once": [
+  "Elena is the 14th name in the list.  \n\nAnswer: 14",
+  "Wen is in position 19 in the list.  \n\nAnswer: 19",
+  "Rosa is the 9th name in the list.  \nAnswer: 9"
+ ],
+ "sample_twice": [
+  "Elena is in position 14 in the list.  \nAnswer: 14",
+  "Wen is in position 16 in the list.  \nAnswer: 16",
+  "Rosa is in position 8 in the list.  \nAnswer: 8"
+ ],
+ "acc_question_first": 0.7533333333333333,
+ "sample_question_first": [
+  "Elena is the 13th name in the list.  \n\nAnswer: 13",
+  "Wen is the 17th name in the list.  \n\nAnswer: 17",
+  "Rosa is the 8th name in the list.  \nAnswer: 8"
+ ]
+}

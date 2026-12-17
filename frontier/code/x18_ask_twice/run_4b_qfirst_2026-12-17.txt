@@ -1,0 +1,21 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.24s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.06s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.37it/s]
+question_first: 16/300
+question_first: 32/300
+question_first: 48/300
+question_first: 64/300
+question_first: 80/300
+question_first: 96/300
+question_first: 112/300
+question_first: 128/300
+question_first: 144/300
+question_first: 160/300
+question_first: 176/300
+question_first: 192/300
+question_first: 208/300
+question_first: 224/300
+question_first: 240/300
+question_first: 256/300
+question_first: 272/300
+question_first: 288/300
+question_first: 300/300
+Qwen3-4B, question first: 75.3%

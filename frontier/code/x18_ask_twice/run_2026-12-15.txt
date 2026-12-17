@@ -1,0 +1,5 @@
+frozen model, question once: 12.7%   written twice: 9.7%
+teacher answers on the training lists: once 11.0%, twice 7.7% (not used for filtering)
+student trained on the teacher's single-prompt answers, tested with one copy: 13.3%
+student trained on the teacher's doubled-prompt answers, tested with one copy: 2.7%
+Echo - Control: -10.7 points

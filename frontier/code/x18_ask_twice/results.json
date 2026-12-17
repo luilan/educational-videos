@@ -1,0 +1,14 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "n_train": 1000,
+ "n_test": 300,
+ "list_len": 20,
+ "example": "Names: Farid, Karim, Mateo, Ivan, Felix, Emma, Ines, Umar, Grace, Gita, Alba, Julia, Elena, Hana, Samir, Ben, Wen, Diego, Marco, Hugo.\nAt which position (1-20) is Elena in the list? End with 'Answer: <number>'.",
+ "base_once": 0.12666666666666668,
+ "base_twice": 0.09666666666666666,
+ "teacher_train_acc_once": 0.11,
+ "teacher_train_acc_twice": 0.077,
+ "student_control": 0.13333333333333333,
+ "student_echo": 0.02666666666666667,
+ "echo_minus_control_pp": -10.666666666666666
+}
