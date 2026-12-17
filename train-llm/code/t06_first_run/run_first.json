@@ -1,0 +1,645 @@
+{
+ "args": {
+  "train": "/data/videos/datasets/tinystories/tok4096/train.bin",
+  "valid": "/data/videos/datasets/tinystories/tok4096/valid.bin",
+  "dtype": "uint16",
+  "vocab": 4096,
+  "d": 384,
+  "layers": 6,
+  "heads": 6,
+  "ctx": 256,
+  "batch": 16,
+  "steps": 3000,
+  "lr": 0.0006,
+  "warmup": 100,
+  "eval_every": 100,
+  "seed": 0,
+  "threads": 8,
+  "out": "run_first.json",
+  "save": "model_first.pt",
+  "tokenizer": "../t04_tokenizer/tok_4096.json",
+  "sample_every": 250,
+  "prompt": "Once upon a time",
+  "overfit_one_batch": false,
+  "init_std": null,
+  "bug": null,
+  "clip": 1.0
+ },
+ "config": {
+  "vocab": 4096,
+  "ctx": 256,
+  "d": 384,
+  "layers": 6,
+  "heads": 6,
+  "mlp": 4,
+  "dropout": 0.0
+ },
+ "params": 12318720,
+ "params_non_embedding": 10647552,
+ "train_tokens_available": 546039036,
+ "curve": [
+  {
+   "step": 0,
+   "tokens": 0,
+   "valid_loss": 8.400212287902832,
+   "time_s": 1.243849277496338
+  },
+  {
+   "step": 100,
+   "tokens": 409600,
+   "valid_loss": 4.29140567779541,
+   "time_s": 90.76488399505615
+  },
+  {
+   "step": 200,
+   "tokens": 819200,
+   "valid_loss": 3.809516429901123,
+   "time_s": 179.56716871261597
+  },
+  {
+   "step": 300,
+   "tokens": 1228800,
+   "valid_loss": 3.5111727714538574,
+   "time_s": 268.98818135261536
+  },
+  {
+   "step": 400,
+   "tokens": 1638400,
+   "valid_loss": 3.2969067096710205,
+   "time_s": 357.54868936538696
+  },
+  {
+   "step": 500,
+   "tokens": 2048000,
+   "valid_loss": 3.1241331100463867,
+   "time_s": 446.91008138656616
+  },
+  {
+   "step": 600,
+   "tokens": 2457600,
+   "valid_loss": 2.9891061782836914,
+   "time_s": 535.7404599189758
+  },
+  {
+   "step": 700,
+   "tokens": 2867200,
+   "valid_loss": 2.885540246963501,
+   "time_s": 624.5041337013245
+  },
+  {
+   "step": 800,
+   "tokens": 3276800,
+   "valid_loss": 2.8125417232513428,
+   "time_s": 713.9762296676636
+  },
+  {
+   "step": 900,
+   "tokens": 3686400,
+   "valid_loss": 2.7376492023468018,
+   "time_s": 800.7005753517151
+  },
+  {
+   "step": 1000,
+   "tokens": 4096000,
+   "valid_loss": 2.6765859127044678,
+   "time_s": 888.7559623718262
+  },
+  {
+   "step": 1100,
+   "tokens": 4505600,
+   "valid_loss": 2.613647937774658,
+   "time_s": 978.7349781990051
+  },
+  {
+   "step": 1200,
+   "tokens": 4915200,
+   "valid_loss": 2.5589089393615723,
+   "time_s": 1066.479055404663
+  },
+  {
+   "step": 1300,
+   "tokens": 5324800,
+   "valid_loss": 2.5166797637939453,
+   "time_s": 1156.8415138721466
+  },
+  {
+   "step": 1400,
+   "tokens": 5734400,
+   "valid_loss": 2.4646823406219482,
+   "time_s": 1244.9828085899353
+  },
+  {
+   "step": 1500,
+   "tokens": 6144000,
+   "valid_loss": 2.417747735977173,
+   "time_s": 1332.9902720451355
+  },
+  {
+   "step": 1600,
+   "tokens": 6553600,
+   "valid_loss": 2.381727457046509,
+   "time_s": 1422.5160007476807
+  },
+  {
+   "step": 1700,
+   "tokens": 6963200,
+   "valid_loss": 2.355262279510498,
+   "time_s": 1511.6577911376953
+  },
+  {
+   "step": 1800,
+   "tokens": 7372800,
+   "valid_loss": 2.3178892135620117,
+   "time_s": 1598.9950349330902
+  },
+  {
+   "step": 1900,
+   "tokens": 7782400,
+   "valid_loss": 2.2858786582946777,
+   "time_s": 1688.3989033699036
+  },
+  {
+   "step": 2000,
+   "tokens": 8192000,
+   "valid_loss": 2.2597992420196533,
+   "time_s": 1776.803160905838
+  },
+  {
+   "step": 2100,
+   "tokens": 8601600,
+   "valid_loss": 2.2352311611175537,
+   "time_s": 1865.3364298343658
+  },
+  {
+   "step": 2200,
+   "tokens": 9011200,
+   "valid_loss": 2.2066845893859863,
+   "time_s": 1953.525007724762
+  },
+  {
+   "step": 2300,
+   "tokens": 9420800,
+   "valid_loss": 2.189697027206421,
+   "time_s": 2042.3948347568512
+  },
+  {
+   "step": 2400,
+   "tokens": 9830400,
+   "valid_loss": 2.168306589126587,
+   "time_s": 2131.256636619568
+  },
+  {
+   "step": 2500,
+   "tokens": 10240000,
+   "valid_loss": 2.1526215076446533,
+   "time_s": 2219.9412925243378
+  },
+  {
+   "step": 2600,
+   "tokens": 10649600,
+   "valid_loss": 2.135406494140625,
+   "time_s": 2308.3261551856995
+  },
+  {
+   "step": 2700,
+   "tokens": 11059200,
+   "valid_loss": 2.1259021759033203,
+   "time_s": 2395.049113512039
+  },
+  {
+   "step": 2800,
+   "tokens": 11468800,
+   "valid_loss": 2.117396116256714,
+   "time_s": 2483.8737711906433
+  },
+  {
+   "step": 2900,
+   "tokens": 11878400,
+   "valid_loss": 2.105597734451294,
+   "time_s": 2572.019033432007
+  },
+  {
+   "step": 3000,
+   "tokens": 12288000,
+   "valid_loss": 2.106044054031372,
+   "time_s": 2660.720505952835
+  }
+ ],
+ "samples": [
+  {
+   "step": 0,
+   "text": "Once upon a time Everyone miserable music Brownuallyually Suddenly wheat now foreJohn\ufffdStopcil af exc\ufffd\ufffd green stor circle enthusiastic gathered suc\ufffd pony feather feather featherurpr loopabatoomesque for down people people car Momo branch bitila liked pet dove dove te ruined ruined anx deaf Bunny drove yourselfuddyles pet]"
+  },
+  {
+   "step": 250,
+   "text": "Once upon a time, little boy named Tim. Tim and went to go outside.\nIn the toy car started to sing. Tim said, \"Thank you, I know what!\" Tim was very high and his friend. Tim was happy. He did not know that he kept sad. Tim had to a big,"
+  },
+  {
+   "step": 500,
+   "text": "Once upon a time, there was a little boy named Sam. Sam loved to play. One day, he saw a big pond. He was very pretty and loved to fly. He picked it up all the big, but he was ready. He did not want to play in the big house.\nAs he saw"
+  },
+  {
+   "step": 750,
+   "text": "Once upon a time, in a little dog was a little girl who loved to play. All the little girl loved to sing. One day, Lily went to the little dress and saw a small cat all the dog with a friend. The magic cat did not know what to do. Lily was curious and wanted to help"
+  },
+  {
+   "step": 1000,
+   "text": "Once upon a time, there was a little bunny. He loved to walk in the forest. He was very busy in the pond. One day, he saw a little bird sitting on a branch. The bird said, \"Blid you need my home.\" The bird said, \"I want to help you,"
+  },
+  {
+   "step": 1250,
+   "text": "Once upon a time, there was a little bunny. He lived in a big tree. The bunny was very adventurous.\nOne day, the bunny found a big tree. The bunny wanted to go down the tree and talk. The bunny got a big leaf and wanted to play with the leaf. But a big leaf"
+  },
+  {
+   "step": 1500,
+   "text": "Once upon a time, there was a little bunny. He was very happy. He didn't want to play with others. One day, the bunny found a big, red ball. He thought it was very pretty and wanted to meet them.\nThe bunny and the bunny played with the ball all day long. They"
+  },
+  {
+   "step": 1750,
+   "text": "Once upon a time, in a nice little house, there lived a little girl named Sue. Sue was very adventurous. One day, she found a big bottle of dough. The cup was full of yummy treats.\nSue wanted to play the bottle, so she played with her friends. She had a lot of fun"
+  },
+  {
+   "step": 2000,
+   "text": "Once upon a time, in a nice little town, there lived a kind girl named Sue. Sue was very adventurous and loved to help her mom. They would make yummy cookies with their toys. They all had a lot of fun.\nOne day, Sue and her mom gave the big smiles to each a big smile"
+  },
+  {
+   "step": 2250,
+   "text": "Once upon a time, there was a little bunny. He lived in a big tree. The bunny was very adventurous.\nOne day, the bunny found a big tree. The bunny wanted to climb the tree. So, he took his red red bunny and started to play. The bunny was very happy with his shiny"
+  },
+  {
+   "step": 2500,
+   "text": "Once upon a time, in a nice little house, there lived a kind girl named Sue. Sue was very adventurous girl. She loved to play with her toy car.\nOne day, Sue asked her mom to come to the park. Her mom said it was time for Sue's car to take her car. Sue"
+  },
+  {
+   "step": 2750,
+   "text": "Once upon a time, in a nice little town, there lived a kind lady who loved to help. One day, she went to the park to find some fun things.\nAt the park, she saw a big tree with a swing. The tree had a great time and the swing was cold. All the kids"
+  },
+  {
+   "step": 3000,
+   "text": "Once upon a time, in a nice little house, there lived a kind girl named Sue. Sue was very adventurous girl. She loved to play with her toy car.\nOne day, Sue saw a big, red ball. She wanted the red ball very much. Sue wanted to play with it, so she said"
+  }
+ ],
+ "train": [
+  {
+   "step": 0,
+   "loss": 8.40172290802002,
+   "grad_norm": 8.162202835083008,
+   "lr": 5.999999999999999e-06
+  },
+  {
+   "step": 50,
+   "loss": 5.012918472290039,
+   "grad_norm": 1.1885066032409668,
+   "lr": 0.000306
+  },
+  {
+   "step": 100,
+   "loss": 4.3006367683410645,
+   "grad_norm": 1.3721202611923218,
+   "lr": 0.0006
+  },
+  {
+   "step": 150,
+   "loss": 4.10748815536499,
+   "grad_norm": 0.9900726079940796,
+   "lr": 0.0005996040217398034
+  },
+  {
+   "step": 200,
+   "loss": 3.9568564891815186,
+   "grad_norm": 0.8888083696365356,
+   "lr": 0.0005984172484316771
+  },
+  {
+   "step": 250,
+   "loss": 3.617445707321167,
+   "grad_norm": 0.8863325119018555,
+   "lr": 0.0005964431610862121
+  },
+  {
+   "step": 300,
+   "loss": 3.519704580307007,
+   "grad_norm": 0.9982123374938965,
+   "lr": 0.0005936875500417233
+  },
+  {
+   "step": 350,
+   "loss": 3.2977118492126465,
+   "grad_norm": 0.9658191204071045,
+   "lr": 0.0005901584979801901
+  },
+  {
+   "step": 400,
+   "loss": 3.2813057899475098,
+   "grad_norm": 1.0305248498916626,
+   "lr": 0.0005858663562193566
+  },
+  {
+   "step": 450,
+   "loss": 3.275343179702759,
+   "grad_norm": 1.0371394157409668,
+   "lr": 0.0005808237143505336
+  },
+  {
+   "step": 500,
+   "loss": 3.198539972305298,
+   "grad_norm": 0.999184787273407,
+   "lr": 0.0005750453633111583
+  },
+  {
+   "step": 550,
+   "loss": 2.9420149326324463,
+   "grad_norm": 1.010771632194519,
+   "lr": 0.0005685482520004262
+  },
+  {
+   "step": 600,
+   "loss": 3.065155506134033,
+   "grad_norm": 0.9573091268539429,
+   "lr": 0.0005613514375652491
+  },
+  {
+   "step": 650,
+   "loss": 2.8171420097351074,
+   "grad_norm": 1.0486338138580322,
+   "lr": 0.0005534760295023604
+  },
+  {
+   "step": 700,
+   "loss": 3.023892402648926,
+   "grad_norm": 0.9978452324867249,
+   "lr": 0.0005449451277405237
+  },
+  {
+   "step": 750,
+   "loss": 2.6818387508392334,
+   "grad_norm": 1.092079520225525,
+   "lr": 0.0005357837548844618
+  },
+  {
+   "step": 800,
+   "loss": 2.681187391281128,
+   "grad_norm": 1.1237268447875977,
+   "lr": 0.0005260187828192452
+  },
+  {
+   "step": 850,
+   "loss": 2.6721608638763428,
+   "grad_norm": 1.0503957271575928,
+   "lr": 0.0005156788538904243
+  },
+  {
+   "step": 900,
+   "loss": 2.704395055770874,
+   "grad_norm": 1.0985636711120605,
+   "lr": 0.0005047942968910934
+  },
+  {
+   "step": 950,
+   "loss": 2.8392701148986816,
+   "grad_norm": 1.0610631704330444,
+   "lr": 0.0004933970381023166
+  },
+  {
+   "step": 1000,
+   "loss": 2.590986490249634,
+   "grad_norm": 1.0106406211853027,
+   "lr": 0.00048152050764784323
+  },
+  {
+   "step": 1050,
+   "loss": 2.802441358566284,
+   "grad_norm": 1.0593125820159912,
+   "lr": 0.0004691995414377958
+  },
+  {
+   "step": 1100,
+   "loss": 2.6505565643310547,
+   "grad_norm": 1.0903432369232178,
+   "lr": 0.00045647027898894333
+  },
+  {
+   "step": 1150,
+   "loss": 2.5538928508758545,
+   "grad_norm": 1.1274592876434326,
+   "lr": 0.0004433700574212714
+  },
+  {
+   "step": 1200,
+   "loss": 2.609414577484131,
+   "grad_norm": 1.0281258821487427,
+   "lr": 0.0004299373019417769
+  },
+  {
+   "step": 1250,
+   "loss": 2.3816566467285156,
+   "grad_norm": 1.0441330671310425,
+   "lr": 0.00041621141313671455
+  },
+  {
+   "step": 1300,
+   "loss": 2.3959641456604004,
+   "grad_norm": 1.0389442443847656,
+   "lr": 0.00040223265140288967
+  },
+  {
+   "step": 1350,
+   "loss": 2.524829149246216,
+   "grad_norm": 1.0855793952941895,
+   "lr": 0.00038804201885697654
+  },
+  {
+   "step": 1400,
+   "loss": 2.4150137901306152,
+   "grad_norm": 1.0374027490615845,
+   "lr": 0.0003736811390692465
+  },
+  {
+   "step": 1450,
+   "loss": 2.2928621768951416,
+   "grad_norm": 1.053256630897522,
+   "lr": 0.00035919213497446426
+  },
+  {
+   "step": 1500,
+   "loss": 2.436937093734741,
+   "grad_norm": 1.0760833024978638,
+   "lr": 0.00034461750531806275
+  },
+  {
+   "step": 1550,
+   "loss": 2.4130117893218994,
+   "grad_norm": 1.1027106046676636,
+   "lr": 0.00033
+  },
+  {
+   "step": 1600,
+   "loss": 2.35861873626709,
+   "grad_norm": 1.0583648681640625,
+   "lr": 0.00031538249468193724
+  },
+  {
+   "step": 1650,
+   "loss": 2.34615421295166,
+   "grad_norm": 1.054228663444519,
+   "lr": 0.00030080786502553573
+  },
+  {
+   "step": 1700,
+   "loss": 2.491154432296753,
+   "grad_norm": 1.1045331954956055,
+   "lr": 0.0002863188609307535
+  },
+  {
+   "step": 1750,
+   "loss": 2.373683214187622,
+   "grad_norm": 1.0958690643310547,
+   "lr": 0.00027195798114302346
+  },
+  {
+   "step": 1800,
+   "loss": 2.2291462421417236,
+   "grad_norm": 1.0616334676742554,
+   "lr": 0.0002577673485971104
+  },
+  {
+   "step": 1850,
+   "loss": 2.274371385574341,
+   "grad_norm": 1.084006905555725,
+   "lr": 0.00024378858686328547
+  },
+  {
+   "step": 1900,
+   "loss": 2.3800241947174072,
+   "grad_norm": 1.133683681488037,
+   "lr": 0.00023006269805822305
+  },
+  {
+   "step": 1950,
+   "loss": 2.217087507247925,
+   "grad_norm": 1.056641936302185,
+   "lr": 0.00021662994257872856
+  },
+  {
+   "step": 2000,
+   "loss": 2.498959541320801,
+   "grad_norm": 1.2156122922897339,
+   "lr": 0.00020352972101105667
+  },
+  {
+   "step": 2050,
+   "loss": 2.1719021797180176,
+   "grad_norm": 1.0555027723312378,
+   "lr": 0.0001908004585622041
+  },
+  {
+   "step": 2100,
+   "loss": 2.3645501136779785,
+   "grad_norm": 1.1612980365753174,
+   "lr": 0.0001784794923521568
+  },
+  {
+   "step": 2150,
+   "loss": 2.1854915618896484,
+   "grad_norm": 1.1357929706573486,
+   "lr": 0.00016660296189768348
+  },
+  {
+   "step": 2200,
+   "loss": 2.4233624935150146,
+   "grad_norm": 1.1384426355361938,
+   "lr": 0.00015520570310890655
+  },
+  {
+   "step": 2250,
+   "loss": 2.339020013809204,
+   "grad_norm": 1.225650429725647,
+   "lr": 0.00014432114610957568
+  },
+  {
+   "step": 2300,
+   "loss": 2.0818538665771484,
+   "grad_norm": 1.1017260551452637,
+   "lr": 0.00013398121718075472
+  },
+  {
+   "step": 2350,
+   "loss": 2.1032378673553467,
+   "grad_norm": 1.1135543584823608,
+   "lr": 0.00012421624511553818
+  },
+  {
+   "step": 2400,
+   "loss": 2.116396188735962,
+   "grad_norm": 1.1844273805618286,
+   "lr": 0.00011505487225947618
+  },
+  {
+   "step": 2450,
+   "loss": 2.0717170238494873,
+   "grad_norm": 1.092755913734436,
+   "lr": 0.00010652397049763958
+  },
+  {
+   "step": 2500,
+   "loss": 2.2047343254089355,
+   "grad_norm": 1.0727869272232056,
+   "lr": 9.864856243475095e-05
+  },
+  {
+   "step": 2550,
+   "loss": 2.1607844829559326,
+   "grad_norm": 1.133745551109314,
+   "lr": 9.145174799957384e-05
+  },
+  {
+   "step": 2600,
+   "loss": 2.044827938079834,
+   "grad_norm": 1.0589419603347778,
+   "lr": 8.495463668884164e-05
+  },
+  {
+   "step": 2650,
+   "loss": 2.211845874786377,
+   "grad_norm": 1.174141526222229,
+   "lr": 7.917628564946632e-05
+  },
+  {
+   "step": 2700,
+   "loss": 1.9195853471755981,
+   "grad_norm": 1.0882070064544678,
+   "lr": 7.413364378064337e-05
+  },
+  {
+   "step": 2750,
+   "loss": 2.1724839210510254,
+   "grad_norm": 1.1292277574539185,
+   "lr": 6.984150201980981e-05
+  },
+  {
+   "step": 2800,
+   "loss": 2.0708553791046143,
+   "grad_norm": 1.1128233671188354,
+   "lr": 6.631244995827661e-05
+  },
+  {
+   "step": 2850,
+   "loss": 2.1383655071258545,
+   "grad_norm": 1.1392079591751099,
+   "lr": 6.355683891378794e-05
+  },
+  {
+   "step": 2900,
+   "loss": 2.3192362785339355,
+   "grad_norm": 1.1655808687210083,
+   "lr": 6.158275156832291e-05
+  },
+  {
+   "step": 2950,
+   "loss": 2.1315596103668213,
+   "grad_norm": 1.15032958984375,
+   "lr": 6.039597826019657e-05
+  }
+ ],
+ "seconds": 2661.1064496040344
+}
