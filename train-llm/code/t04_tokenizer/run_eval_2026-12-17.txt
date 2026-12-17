@@ -1,0 +1,5 @@
+256 (bytes) : loss/token 0.853, 1.00 chars/token, loss/char 0.8537 (1.232 bits), 92 ms/step
+1024        : loss/token 1.936, 3.21 chars/token, loss/char 0.6033 (0.870 bits), 107 ms/step
+4096        : loss/token 2.169, 4.02 chars/token, loss/char 0.5396 (0.778 bits), 190 ms/step
+8192        : loss/token 2.221, 4.14 chars/token, loss/char 0.5366 (0.774 bits), 291 ms/step
+16384       : loss/token 2.182, 4.16 chars/token, loss/char 0.5242 (0.756 bits), 535 ms/step

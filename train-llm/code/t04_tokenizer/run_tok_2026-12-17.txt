@@ -1,0 +1,16 @@
+
+
+
+V  1024: 3.17 characters per token; test set 6,984,246 tokens; embedding 131,072 parameters at width 128; sample in 25 tokens: ['Once', ' upon', ' a', ' time', ',', ' there', ' was', ' a', ' little', ' girl', ' named', ' Lily', '.', ' She', ' loved', ' to', ' play', ' outside', ' in', ' the', ' sun', 's', 'h', 'ine', '.']
+
+
+
+V  4096: 3.97 characters per token; test set 5,577,587 tokens; embedding 524,288 parameters at width 128; sample in 22 tokens: ['Once', ' upon', ' a', ' time', ',', ' there', ' was', ' a', ' little', ' girl', ' named', ' Lily', '.', ' She', ' loved', ' to', ' play', ' outside', ' in', ' the', ' sunshine', '.']
+
+
+
+V  8192: 4.09 characters per token; test set 5,414,770 tokens; embedding 1,048,576 parameters at width 128; sample in 22 tokens: ['Once', ' upon', ' a', ' time', ',', ' there', ' was', ' a', ' little', ' girl', ' named', ' Lily', '.', ' She', ' loved', ' to', ' play', ' outside', ' in', ' the', ' sunshine', '.']
+
+
+
+V 16384: 4.10 characters per token; test set 5,390,273 tokens; embedding 2,097,152 parameters at width 128; sample in 22 tokens: ['Once', ' upon', ' a', ' time', ',', ' there', ' was', ' a', ' little', ' girl', ' named', ' Lily', '.', ' She', ' loved', ' to', ' play', ' outside', ' in', ' the', ' sunshine', '.']
