@@ -1,0 +1,4 @@
+tiny  :   1.4M params ( 0.8M non-embedding),   21162 tokens/s, 171.5 GFLOP/s; one day =   1828M tokens =   1354 tokens per parameter; 20 tokens/param needs 0.4 h
+small :   5.9M params ( 4.7M non-embedding),    8031 tokens/s, 282.0 GFLOP/s; one day =    694M tokens =    119 tokens per parameter; 20 tokens/param needs 4.0 h
+medium:  15.9M params (14.2M non-embedding),    4027 tokens/s, 383.4 GFLOP/s; one day =    348M tokens =     22 tokens per parameter; 20 tokens/param needs 21.9 h
+large :  33.8M params (31.5M non-embedding),    1964 tokens/s, 397.8 GFLOP/s; one day =    170M tokens =      5 tokens per parameter; 20 tokens/param needs 95.5 h

@@ -1,0 +1,87 @@
+{
+ "batch": 16,
+ "ctx": 256,
+ "threads": 8,
+ "sizes": {
+  "tiny": {
+   "config": {
+    "vocab": 4096,
+    "ctx": 256,
+    "d": 128,
+    "layers": 4,
+    "heads": 4,
+    "mlp": 4,
+    "dropout": 0.0
+   },
+   "params_non_embedding": 793344,
+   "params_total": 1350400,
+   "step_s": 0.19355687041346345,
+   "tokens_per_s": 21161.73913770353,
+   "achieved_gflops": 171.4608751893291,
+   "tokens_per_day": 1828374261.497585,
+   "tokens_per_param_per_day": 1353.9501344028326,
+   "chinchilla_tokens": 27008000,
+   "hours_to_chinchilla": 0.3545182261913262
+  },
+  "small": {
+   "config": {
+    "vocab": 4096,
+    "ctx": 256,
+    "d": 256,
+    "layers": 6,
+    "heads": 8,
+    "mlp": 4,
+    "dropout": 0.0
+   },
+   "params_non_embedding": 4739072,
+   "params_total": 5853184,
+   "step_s": 0.5100420203328259,
+   "tokens_per_s": 8030.710876188537,
+   "achieved_gflops": 282.0313704547964,
+   "tokens_per_day": 693853419.7026896,
+   "tokens_per_param_per_day": 118.54290241049823,
+   "chinchilla_tokens": 117063680,
+   "hours_to_chinchilla": 4.049166928086712
+  },
+  "medium": {
+   "config": {
+    "vocab": 4096,
+    "ctx": 256,
+    "d": 384,
+    "layers": 8,
+    "heads": 6,
+    "mlp": 4,
+    "dropout": 0.0
+   },
+   "params_non_embedding": 14196480,
+   "params_total": 15867648,
+   "step_s": 1.017064558673587,
+   "tokens_per_s": 4027.276307161693,
+   "achieved_gflops": 383.4204170446897,
+   "tokens_per_day": 347956672.93877023,
+   "tokens_per_param_per_day": 21.92868615051016,
+   "chinchilla_tokens": 317352960,
+   "hours_to_chinchilla": 21.889136298703104
+  },
+  "large": {
+   "config": {
+    "vocab": 4096,
+    "ctx": 256,
+    "d": 512,
+    "layers": 10,
+    "heads": 8,
+    "mlp": 4,
+    "dropout": 0.0
+   },
+   "params_non_embedding": 31524864,
+   "params_total": 33753088,
+   "step_s": 2.0854154824889424,
+   "tokens_per_s": 1964.1169994151123,
+   "achieved_gflops": 397.77008354132545,
+   "tokens_per_day": 169699708.7494657,
+   "tokens_per_param_per_day": 5.027679504449066,
+   "chinchilla_tokens": 675061760,
+   "hours_to_chinchilla": 95.47147935250071
+  }
+ }
+}

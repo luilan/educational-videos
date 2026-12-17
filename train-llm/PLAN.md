@@ -53,6 +53,12 @@ piece; episodes link to them instead of re-explaining.
 | t13 | Preference Tuning | Rank answers and push towards the better ones (DPO) | Pairs scored by simple checks (uses the required words, stays on topic); DPO; win rate before vs after |
 | t14 | Shipping It | Quantise, speed up, package | int8 vs float32: size, speed, quality; KV cache on vs off; publish the weights and a tiny chat script anyone can run on a laptop (series finale) |
 
+## Status
+| Id | Status |
+|---|---|
+| t01 | done |
+| t02–t14 | planned |
+
 ## Production notes
 - One shared codebase (`code/tinyllm/`: tokenizer, model, data loader, trainer) so viewers can follow the whole build;
   each episode's folder holds only its experiment and results.
