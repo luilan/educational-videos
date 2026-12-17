@@ -1,0 +1,3 @@
+round 1 (samples by the round-0 model): correct 29.5%, mean 118 chars; compact 49.2%, latex 11.1%, steps 9.3%, bold 1.8%; same problems (142): compact 19.5% vs long 38.4%
+round 2 (samples by the round-1 model): correct 57.6%, mean 191 chars; compact 18.6%, latex 35.1%, steps 27.1%, bold 4.2%; same problems (86): compact 59.3% vs long 67.8%
+round 3 (samples by the round-2 model): correct 71.0%, mean 214 chars; compact 8.0%, latex 43.6%, steps 22.4%, bold 18.6%; same problems (49): compact 85.7% vs long 71.1%

@@ -78,7 +78,7 @@ Prerequisites: How LLMs Work; Agents (the harness) for Part 3; LLMs in Practice 
 |---|---|---|---|
 | x17 | Does Self-Improvement Compound? | Recursive Self-Improvement of LLMs: A Meta-Analysis (2612.14864, 9 Dec 2026): 55 studies, 720 series; pooled +6.2 points, but per-round gains shrink (cumulative log OR 0.23, 0.30, 0.33 after rounds 1–3); 13% of series end worse | Three rounds of rejection-sampling self-training of Qwen2.5-0.5B-Instruct on generated arithmetic word problems; held-out gain per round |
 | x18 | Ask Twice | Echo Distillation (2612.10980, 7 Dec 2026): a model answers better when the question is written twice; train a student that sees it once on the answers it gave to the doubled prompt | A list-lookup task (NameIndex-style) on Qwen2.5-0.5B-Instruct: one copy vs two; LoRA student on doubled-prompt answers vs a control student |
-| x19 | Strategies That Rise and Fall | Minimalist RSI (2612.07676, 4/9 Dec 2026): plain RL self-training of a 1.5B math model; writing code rises to ~87% of answers then falls while accuracy still rises; a late collapse in one run | Track which strategy our x17 model's answers use round by round (to be confirmed once x17 runs) |
+| x19 | Strategies That Rise and Fall | Minimalist RSI (2612.07676, 4/9 Dec 2026): plain RL self-training of a 1.5B math model; writing code rises to ~87% of answers then falls while accuracy still rises; a late collapse in one run | The answer styles of our x17 run, round by round (short, LaTeX, bold, length) and their accuracy on the same problems |
 
 ## Production notes
 - Release order is strict (x01 first), interleaved with Reinforcement Learning for LLMs (`rl-llms/PLAN.md`).
