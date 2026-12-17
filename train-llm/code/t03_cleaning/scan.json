@@ -1,0 +1,24 @@
+{
+ "stories": 2717495,
+ "exact_dups": 1,
+ "norm_dups": 1,
+ "near_dups": 1,
+ "test_overlap": 0,
+ "flags": {
+  "unfinished": 10463,
+  "repeats": 5359,
+  "odd_chars": 339,
+  "short": 58
+ },
+ "flagged_any": 15937,
+ "kept": 2701558,
+ "removed": 15937,
+ "near_examples": [
+  [
+   1626547,
+   1922097,
+   0.8
+  ]
+ ],
+ "candidate_pairs": 12126
+}

@@ -1,0 +1,16 @@
+0 stories scanned
+500,000 stories scanned
+1,000,000 stories scanned
+1,500,000 stories scanned
+2,000,000 stories scanned
+2,500,000 stories scanned
+2,717,495 stories; exact duplicates 1; normalised duplicates 1; in the test set 0
+quality flags: {'unfinished': 10463, 'repeats': 5359, 'odd_chars': 339, 'short': 58} (any: 15,937)
+minhash 0
+minhash 500,000
+minhash 1,000,000
+minhash 1,500,000
+minhash 2,000,000
+minhash 2,500,000
+near duplicates (Jaccard >= 0.8 on 5-word shingles): 1 from 12,126 candidate pairs
+kept 2,701,558 of 2,717,495 (99.41%)
