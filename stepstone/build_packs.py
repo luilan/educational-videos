@@ -90,7 +90,12 @@ SERIES = {
                 "requires": ["foundations"], "subject": "Mathematics",
                 "cover": "youtube/covers/MathCover.jpg",
                 "description": "Bases, eigenvectors, the SVD and PCA, Jacobians, optimisation, curvature, likelihood, "
-                               "Bayes, high dimensions, entropy and KL divergence, each measured on a real model."}
+                               "Bayes, high dimensions, entropy and KL divergence, each measured on a real model."},
+    "train-llm": {"prefix": "t", "title": "Train Your Own LLM", "order": 12,
+                  "requires": ["how-llms-work"], "subject": "Language models",
+                  "cover": "youtube/covers/TrainCover.jpg",
+                  "description": "One project: data, tokenizer, pretraining, scaling, evaluation, instruction and "
+                                 "preference tuning of our own small LLM on a CPU."}
 }
 
 

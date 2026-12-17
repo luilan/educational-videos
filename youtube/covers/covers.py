@@ -254,3 +254,21 @@ class MathCover(Scene):
                     Text("Properly", font_size=40, weight=BOLD),
                     Text("The math behind LLMs, measured on real models", font_size=28, color=GREY_B)).arrange(DOWN, buff=0.2)
         self.add(fit(tb, art, Text("eigenvectors · SVD · gradients · likelihood · entropy · KL", font_size=22, color=GREY_C)))
+
+
+class TrainCover(Scene):
+    def construct(self):
+        # a training loss curve falling from noise to stories (the series' one project)
+        ax = Axes(x_range=[0, 10, 1], y_range=[0, 10, 1], x_length=4.8, y_length=3.0, tips=False,
+                  axis_config={"color": GREY_B, "include_ticks": False})
+        xs = np.linspace(0, 10, 120)
+        rng = np.random.default_rng(3)
+        ys = 1.6 + 7.4 * np.exp(-xs / 1.6) + 0.25 * rng.standard_normal(len(xs)) * np.exp(-xs / 5)
+        curve = VMobject(color=YELLOW, stroke_width=5).set_points_as_corners([ax.c2p(x, y) for x, y in zip(xs, ys)])
+        a = Text("xq#t vb", font="Monospace", font_size=20, color=GREY_C).move_to(ax.c2p(2.2, 8.7))
+        b = Text("Once upon a time…", font_size=22, color=TOKEN_COLOR).move_to(ax.c2p(6.8, 3.6))
+        art = VGroup(ax, curve, a, b)
+        tb = VGroup(Text("Train Your Own", font_size=56, weight=BOLD),
+                    Text("LLM", font_size=84, weight=BOLD, color=YELLOW),
+                    Text("From raw text to a chatbot, on one CPU", font_size=28, color=GREY_B)).arrange(DOWN, buff=0.2)
+        self.add(fit(tb, art, Text("data · tokenizer · pretraining · scaling · evals · fine-tuning", font_size=22, color=GREY_C)))

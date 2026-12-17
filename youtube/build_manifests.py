@@ -242,6 +242,15 @@ BATCHED = {
                      "runnable code."),
         "where": "Episode {n} of Math for Machine Learning, Properly. Background: the How LLMs Work: Foundations playlist.",
     },
+    "train-llm": {
+        "prefix": "t", "label": "Train Your Own LLM",
+        "playlist": ("Train Your Own LLM",
+                     "One project, start to finish: we train our own small language model on a single CPU server. Get "
+                     "and clean the data, train a tokenizer, size the model to the budget, pretrain it, debug and scale "
+                     "the training, evaluate it honestly, then fine-tune it into a chatbot and ship it. Every episode "
+                     "has a study guide (PDF) and runnable code."),
+        "where": "Episode {n} of Train Your Own LLM. Background: the How LLMs Work playlist.",
+    },
 }
 PRACTICE = "llms-in-practice"
 
