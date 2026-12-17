@@ -1,0 +1,59 @@
+{
+ "wide-shallow": {
+  "params": 14838784,
+  "parts": {
+   "vocabulary table": 2097152,
+   "positions": 131072,
+   "attention": 4202496,
+   "MLP": 8398848,
+   "norms": 9216
+  },
+  "peak_mb": 1198.74609375,
+  "tokens_per_s": 4041.91315685114,
+  "config": {
+   "d": 512,
+   "layers": 4,
+   "heads": 8
+  },
+  "weights_grads_adam_mb": 237.420544,
+  "steps_15min": 888
+ },
+ "balanced": {
+  "params": 15867648,
+  "parts": {
+   "vocabulary table": 1572864,
+   "positions": 98304,
+   "attention": 4730880,
+   "MLP": 9452544,
+   "norms": 13056
+  },
+  "peak_mb": 1481.63671875,
+  "tokens_per_s": 3712.423373193868,
+  "config": {
+   "d": 384,
+   "layers": 8,
+   "heads": 6
+  },
+  "weights_grads_adam_mb": 253.882368,
+  "steps_15min": 815
+ },
+ "narrow-deep": {
+  "params": 13750784,
+  "parts": {
+   "vocabulary table": 1048576,
+   "positions": 65536,
+   "attention": 4210688,
+   "MLP": 8409088,
+   "norms": 16896
+  },
+  "peak_mb": 1740.56640625,
+  "tokens_per_s": 3379.6921127414935,
+  "config": {
+   "d": 256,
+   "layers": 16,
+   "heads": 4
+  },
+  "weights_grads_adam_mb": 220.012544,
+  "steps_15min": 742
+ }
+}

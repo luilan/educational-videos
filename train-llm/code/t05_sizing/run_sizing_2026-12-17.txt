@@ -1,0 +1,3 @@
+wide-shallow : 14.8M params (vocabulary table 2.10M, positions 0.13M, attention 4.20M, MLP 8.40M, norms 0.01M); weights+grads+Adam 237 MB; peak training memory 1199 MB; 4,042 tokens/s -> 888 steps in 15 min
+balanced     : 15.9M params (vocabulary table 1.57M, positions 0.10M, attention 4.73M, MLP 9.45M, norms 0.01M); weights+grads+Adam 254 MB; peak training memory 1482 MB; 3,712 tokens/s -> 815 steps in 15 min
+narrow-deep  : 13.8M params (vocabulary table 1.05M, positions 0.07M, attention 4.21M, MLP 8.41M, norms 0.02M); weights+grads+Adam 220 MB; peak training memory 1741 MB; 3,380 tokens/s -> 742 steps in 15 min

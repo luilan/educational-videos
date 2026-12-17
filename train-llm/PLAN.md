@@ -60,7 +60,8 @@ piece; episodes link to them instead of re-explaining.
 | t02 | done |
 | t03 | done |
 | t04 | done |
-| t05–t14 | planned |
+| t05 | done |
+| t06–t14 | planned |
 
 ## Production notes
 - One shared codebase (`code/tinyllm/`: tokenizer, model, data loader, trainer) so viewers can follow the whole build;
