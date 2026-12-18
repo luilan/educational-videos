@@ -38,6 +38,9 @@ def get_args(argv=None):
     p.add_argument("--init-std", type=float, default=None, help="episode 7: override the initial weight scale (default 0.02)")
     p.add_argument("--bug", default=None, choices=[None, "no-shift"], help="episode 7: reproduce a data-loader bug")
     p.add_argument("--clip", type=float, default=1.0, help="gradient clipping threshold (0 = off)")
+    p.add_argument("--ckpt", default=None, help="episode 9: checkpoint file, written every --ckpt-every steps")
+    p.add_argument("--ckpt-every", type=int, default=1000)
+    p.add_argument("--resume", action="store_true", help="continue from --ckpt if it exists")
     return p.parse_args(argv)
 
 
@@ -98,14 +101,29 @@ def main(argv=None):
     log = {"args": vars(a), "config": c.dict(), "params": m.n_params(False), "params_non_embedding": m.n_params(),
            "train_tokens_available": int(len(tr)), "curve": []}
     t0 = time.time()
-    for step in range(a.steps + 1):
-        if step % a.eval_every == 0 or step == a.steps:
+    start = 0
+    if a.resume and a.ckpt and Path(a.ckpt).exists():
+        ck = torch.load(a.ckpt, weights_only=False)
+        m.load_state_dict(ck["model"]); opt.load_state_dict(ck["opt"])
+        g.bit_generator.state = ck["rng"]
+        log = ck["log"]
+        start = ck["step"]
+        t0 = time.time() - ck["elapsed"]
+        log.setdefault("resumes", []).append({"step": start, "time_s": ck["elapsed"]})
+        print(f"resumed from step {start}", flush=True)
+    for step in range(start, a.steps + 1):
+        if (step % a.eval_every == 0 or step == a.steps) and (step > start or start == 0):
             vl = evaluate()
             log["curve"].append({"step": step, "tokens": step * a.batch * a.ctx, "valid_loss": vl, "time_s": time.time() - t0})
             print(f"step {step:6d}  tokens {step * a.batch * a.ctx / 1e6:7.2f}M  valid loss {vl:.4f}  ({time.time() - t0:.0f}s)", flush=True)
             Path(a.out).write_text(json.dumps(log, indent=1))
-        if a.sample_every and (step % a.sample_every == 0 or step == a.steps):
+        if a.sample_every and (step % a.sample_every == 0 or step == a.steps) and (step > start or start == 0):
             sample(step)
+        if a.ckpt and step > start and step % a.ckpt_every == 0:
+            tmp = a.ckpt + ".tmp"
+            torch.save({"model": m.state_dict(), "opt": opt.state_dict(), "rng": g.bit_generator.state, "log": log,
+                        "step": step, "elapsed": time.time() - t0, "config": c.dict()}, tmp)
+            Path(tmp).replace(a.ckpt)
         if step == a.steps:
             break
         if a.overfit_one_batch:

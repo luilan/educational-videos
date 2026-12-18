@@ -1,0 +1,22 @@
+d256_s1000   N   4.3M  D   4.1M  C 1.05e+14  loss 2.996 (fit 2.960)  10,838 tokens/s
+d256_s2000   N   4.3M  D   8.2M  C 2.10e+14  loss 2.543 (fit 2.539)  10,872 tokens/s
+d256_s4000   N   4.3M  D  16.4M  C 4.20e+14  loss 2.170 (fit 2.210)  10,832 tokens/s
+d384_s1000   N   8.8M  D   4.1M  C 2.16e+14  loss 2.746 (fit 2.750)  6,797 tokens/s
+d384_s2000   N   8.8M  D   8.2M  C 4.31e+14  loss 2.331 (fit 2.330)  6,689 tokens/s
+d384_s4000   N   8.8M  D  16.4M  C 8.62e+14  loss 2.003 (fit 2.000)  6,630 tokens/s
+d512_s1000   N  14.8M  D   4.1M  C 3.65e+14  loss 2.597 (fit 2.629)  4,024 tokens/s
+d512_s2000   N  14.8M  D   8.2M  C 7.29e+14  loss 2.203 (fit 2.208)  4,038 tokens/s
+d512_s4000   N  14.8M  D  16.4M  C 1.46e+15  loss 1.914 (fit 1.878)  3,964 tokens/s
+fit: L = 0.113 + 247/N^0.368 + 412/D^0.352; rms error 0.0241
+speed: tokens/s = 1.99e+09 x N^-0.792
+  one day at   2.0M params:   1755M tokens (  878/param), predicted loss 1.537
+  one day at   2.8M params:   1329M tokens (  467/param), predicted loss 1.416
+  one day at   4.0M params:   1005M tokens (  249/param), predicted loss 1.315
+  one day at   5.7M params:    761M tokens (  132/param), predicted loss 1.232
+  one day at   8.2M params:    576M tokens (   70/param), predicted loss 1.165
+  one day at  11.6M params:    436M tokens (   38/param), predicted loss 1.114
+  one day at  16.5M params:    330M tokens (   20/param), predicted loss 1.077
+  one day at  23.5M params:    250M tokens (   11/param), predicted loss 1.054
+  one day at  33.4M params:    189M tokens (    6/param), predicted loss 1.042
+  one day at  47.5M params:    143M tokens (    3/param), predicted loss 1.043
+best for one day: 37.5M parameters, 172M tokens (5 per parameter), predicted loss 1.041

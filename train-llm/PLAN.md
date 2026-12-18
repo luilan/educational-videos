@@ -63,7 +63,9 @@ piece; episodes link to them instead of re-explaining.
 | t05 | done |
 | t06 | done |
 | t07 | done |
-| t08–t14 | planned |
+| t08 | done |
+| t09 | big run training (started 18 Dec ~02:30 UTC) |
+| t10–t14 | planned |
 
 ## Production notes
 - One shared codebase (`code/tinyllm/`: tokenizer, model, data loader, trainer) so viewers can follow the whole build;
