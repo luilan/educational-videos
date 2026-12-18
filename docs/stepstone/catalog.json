@@ -128,13 +128,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 10,
-   "content_hash": "f41729d41488e92c",
-   "file": "frontier-v10.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v10.zip",
-   "size": 9440496,
-   "sha256": "3844e352537645d57bd395068aa623199964a1e722fccf6f46d3cf09df0c46a1",
-   "lessons": 17
+   "version": 11,
+   "content_hash": "0f1c65059a522d24",
+   "file": "frontier-v11.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v11.zip",
+   "size": 10348502,
+   "sha256": "9c9ed5b6ed9f6de0a071508ad1b956a9264001230a9824738f730514e83168bb",
+   "lessons": 19
   },
   {
    "id": "interpretability",
@@ -186,6 +186,23 @@
    "size": 6326606,
    "sha256": "a9cd1c949c8c5424fd1f8913972a7e3b3080b192e357e8822358aa99dcac60c6",
    "lessons": 16
+  },
+  {
+   "id": "train-llm",
+   "title": "Train Your Own LLM",
+   "description": "One project: data, tokenizer, pretraining, scaling, evaluation, instruction and preference tuning of our own small LLM on a CPU.",
+   "subject": "Language models",
+   "order": 12,
+   "requires": [
+    "how-llms-work"
+   ],
+   "version": 1,
+   "content_hash": "b01400078a494804",
+   "file": "train-llm-v1.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/train-llm-v1.zip",
+   "size": 3060551,
+   "sha256": "f8585681b23b27268bc9e6b80b974afb237fb24202cb04a05b0bcc835490bde2",
+   "lessons": 7
   }
  ],
  "app": {
