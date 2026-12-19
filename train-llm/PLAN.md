@@ -64,7 +64,7 @@ piece; episodes link to them instead of re-explaining.
 | t06 | done |
 | t07 | done |
 | t08 | done |
-| t09 | big run training (started 18 Dec ~02:30 UTC) |
+| t09 | done (run 18–19 Dec: 25 h, test loss 1.36 vs predicted 1.06) |
 | t10–t14 | planned |
 
 ## Production notes

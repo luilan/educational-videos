@@ -1,0 +1,77 @@
+step      0  tokens    0.00M  valid loss 8.4399  (2s)
+--- sample at step 0: 'Once upon a time cow her gold snee snee snee wo famous path b song cocoa bott One val scared rug Pe� shake hard still smelly now path puddpt puddlL imag wo hard gold pen colorWherebox/ hard wants Lettedted starzyine gener.” hidden tw numberurp cocoa copoMum jog boring ar'
+step   1000  tokens    4.10M  valid loss 2.8073  (2173s)
+step   2000  tokens    8.19M  valid loss 2.2712  (4463s)
+step   3000  tokens   12.29M  valid loss 2.0915  (6054s)
+step   4000  tokens   16.38M  valid loss 1.9848  (7447s)
+step   5000  tokens   20.48M  valid loss 1.9246  (8847s)
+--- sample at step 5000: 'Once upon a time, in a small house, there was a mysterious cat named Tom. Tom liked to play outside with his friends. They would play catch and jump under the big tree.\nOne day, Tom and his friend, a magic bird named Lily, wanted to play hide and seek. But Lily said,'
+step   6000  tokens   24.58M  valid loss 1.8739  (10239s)
+step   7000  tokens   28.67M  valid loss 1.8398  (11630s)
+step   8000  tokens   32.77M  valid loss 1.8099  (13095s)
+step   9000  tokens   36.86M  valid loss 1.7872  (15351s)
+step  10000  tokens   40.96M  valid loss 1.7671  (16893s)
+--- sample at step 10000: 'Once upon a time, in a small town, there was a boy named Tim. Tim liked to play with his toys. One day, he found a big, red ball. He thought it was a very special toy.\nTim wanted to throw the ball right away. But the ball was too high for him to'
+step  11000  tokens   45.06M  valid loss 1.7450  (18614s)
+step  12000  tokens   49.15M  valid loss 1.7231  (20025s)
+step  13000  tokens   53.25M  valid loss 1.7018  (21417s)
+step  14000  tokens   57.34M  valid loss 1.7014  (22803s)
+step  15000  tokens   61.44M  valid loss 1.6893  (24194s)
+--- sample at step 15000: 'Once upon a time, in a small town, there was a mysterious big hill. One day, a little boy named Tim went to the hill. He wanted to see what was at the top. He walked up the hill, but then, a cat jumped right on the ground. Tim was scared, but he did'
+step  16000  tokens   65.54M  valid loss 1.6734  (25586s)
+step  17000  tokens   69.63M  valid loss 1.6596  (26978s)
+step  18000  tokens   73.73M  valid loss 1.6459  (28370s)
+step  19000  tokens   77.82M  valid loss 1.6355  (29763s)
+step  20000  tokens   81.92M  valid loss 1.6263  (31150s)
+--- sample at step 20000: 'Once upon a time, in a small town, there was a mysterious house. In the house, there was a big room. In the house, there was a little girl named Lily. Lily had a big book with many pages. She loved to look at the pictures in the book.\nOne day, Lily'
+step  21000  tokens   86.02M  valid loss 1.6227  (32523s)
+step  22000  tokens   90.11M  valid loss 1.6205  (33911s)
+step  23000  tokens   94.21M  valid loss 1.5986  (35298s)
+step  24000  tokens   98.30M  valid loss 1.5920  (36681s)
+step  25000  tokens  102.40M  valid loss 1.5773  (38069s)
+--- sample at step 25000: 'Once upon a time, in a small town, there was a mysterious map. The map showed the way to the big field. Many people walked around the field, looking for the spots. They all had a fun time playing in the fields, eating fruit and smiling. The map was dark, but the kids'
+step  26000  tokens  106.50M  valid loss 1.5764  (39458s)
+step  27000  tokens  110.59M  valid loss 1.5603  (40848s)
+step  28000  tokens  114.69M  valid loss 1.5676  (42230s)
+step  29000  tokens  118.78M  valid loss 1.5464  (43614s)
+step  30000  tokens  122.88M  valid loss 1.5343  (45001s)
+--- sample at step 30000: 'Once upon a time, in a small house, there was a little boy named Tim. Tim had a favorite toy, a big, soft bear. They played together every day.\nOne day, Tim and his friend, Sam, went outside to play. They played catch, and Tim threw a ball with the bear'
+step  31000  tokens  126.98M  valid loss 1.5377  (46387s)
+step  32000  tokens  131.07M  valid loss 1.5287  (47766s)
+step  33000  tokens  135.17M  valid loss 1.5191  (49152s)
+step  34000  tokens  139.26M  valid loss 1.5024  (50536s)
+step  35000  tokens  143.36M  valid loss 1.5015  (51920s)
+--- sample at step 35000: 'Once upon a time, in a nice little house, there lived a happy family. They loved to play together all day. One day, the family went to the park. The park was full of parks and the sun was shining.\nThe family had a great time. They played with a ball, ran in'
+step  36000  tokens  147.46M  valid loss 1.4929  (53304s)
+step  37000  tokens  151.55M  valid loss 1.4845  (54692s)
+step  38000  tokens  155.65M  valid loss 1.4742  (56080s)
+step  39000  tokens  159.74M  valid loss 1.4766  (57469s)
+step  40000  tokens  163.84M  valid loss 1.4585  (58851s)
+--- sample at step 40000: 'Once upon a time, in a big forest, there was a mysterious big hill. This hill was very big and very hard to cross. On the hill, there was a small house. In the house, there was a room with a big box. The box was so big that it made a lot of food.'
+step  41000  tokens  167.94M  valid loss 1.4573  (60236s)
+step  42000  tokens  172.03M  valid loss 1.4501  (61621s)
+step  43000  tokens  176.13M  valid loss 1.4438  (63008s)
+step  44000  tokens  180.22M  valid loss 1.4320  (64394s)
+step  45000  tokens  184.32M  valid loss 1.4297  (65784s)
+--- sample at step 45000: 'Once upon a time, in a big forest, there was a little bunny named Ben. Ben had a friend, a big bear named Ben. They liked to play together every day. Ben was very generous and always shared his toys.\nOne day, Ben and Ben found a big red ball. Ben wanted to play'
+step  46000  tokens  188.42M  valid loss 1.4190  (67168s)
+step  47000  tokens  192.51M  valid loss 1.4108  (68552s)
+step  48000  tokens  196.61M  valid loss 1.4131  (69940s)
+step  49000  tokens  200.70M  valid loss 1.4073  (71323s)
+step  50000  tokens  204.80M  valid loss 1.4025  (72708s)
+--- sample at step 50000: 'Once upon a time, in a nice little house, there lived a happy girl named Lily. Lily loved to play with her toy animals all day. They were her favorite toy.\nOne day, Lily had a friend named Tom. Tom came over to play with Lily. Lily and Tom were very happy to see each'
+step  51000  tokens  208.90M  valid loss 1.3937  (74095s)
+step  52000  tokens  212.99M  valid loss 1.3846  (75483s)
+step  53000  tokens  217.09M  valid loss 1.3811  (76861s)
+step  54000  tokens  221.18M  valid loss 1.3738  (78251s)
+step  55000  tokens  225.28M  valid loss 1.3693  (79643s)
+--- sample at step 55000: 'Once upon a time, in a small town, there was a mysterious house. In the house, there was a big bed. On this bed, a happy family lived. The family loved to play all day.\nOne day, the magic box started to shrink. It became very small. The mom and dad'
+step  56000  tokens  229.38M  valid loss 1.3657  (81299s)
+step  57000  tokens  233.47M  valid loss 1.3619  (82871s)
+step  58000  tokens  237.57M  valid loss 1.3595  (84272s)
+step  59000  tokens  241.66M  valid loss 1.3612  (85669s)
+step  60000  tokens  245.76M  valid loss 1.3558  (87165s)
+--- sample at step 60000: 'Once upon a time, in a small town, there was a little boy named Tim. Tim had a favorite piece of paper. It was a very pretty piece of chalk. He loved to draw with it every day.\nOne day, Tim saw a girl named Sue. Sue did not have a picture of her own'
+step  61000  tokens  249.86M  valid loss 1.3534  (88557s)
+step  62000  tokens  253.95M  valid loss 1.3597  (89957s)
+--- sample at step 62000: 'Once upon a time, in a small town, there was a mysterious big park. This park had many trees, flowers, and a pond with many fish. A little boy named Tim went to the park to play with his friend, Sam.\nTim and Sam played on the swings, the slide, and the sees'
