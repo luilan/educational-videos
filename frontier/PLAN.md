@@ -87,3 +87,17 @@ Prerequisites: How LLMs Work; Agents (the harness) for Part 3; LLMs in Practice 
 - Model-in-the-loop experiments are seeded where possible, and every accepted edit is logged with a before/after score
   so the scepticism episodes (x03, x07) can be built from the same logs.
 - Kokoro pronunciation: "Kwen", "W S P" (or "weight-space programming"), "Mem G P T", "Titans", "Alma".
+
+### x20 design notes (19 Dec, from reading 2611.18114)
+- Method: harness = one Python file, 3-layer GPT-style model (width 64); the agent fills `write_weights(model, task)` in
+  closed form (no backprop, no pretrained weights), is scored on 200 visible examples (exact match), 30–50 iterations;
+  audits (LLM judge; rerun on altered task data); best model scored on 2,000 hidden examples; a 200-word description
+  must let a fresh session rebuild it. Brain models: the agent writes features f(x), the evaluator fits ridge → Pearson r.
+- Headline numbers (Table A2, verbatim): algorithmic tasks at 100% hidden 26/26 (Opus 5.5), 25/26 (Sonnet, Haiku);
+  median smallest model at 100% visible 166 params (Opus) vs 41,600 (Sonnet) vs 100,000 (Haiku); TREC 87.3/86.6/71.1%.
+  Cost ≈ $17,500 total. Vision/fMRI/ECoG numbers came from a summary: check the PDF before using them.
+- Limitations: recombines known motifs, shallow models only, audits checked after the fact, observational neuroscience.
+- Our experiment (CPU, after train-llm): 5-digit addition (`12345+67890=` → `080235`). Arm A: I act as the proposer
+  and write the weights of a tiny transformer by hand, iterating against the evaluator (log every iteration, param
+  count, visible/hidden accuracy). Arm B: same architecture trained with Adam for ~1–2 h. Show compression after
+  accuracy plus the text-bottleneck rebuild. Caveat on screen: one proposer, one task.
