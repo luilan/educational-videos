@@ -196,13 +196,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 1,
-   "content_hash": "b01400078a494804",
-   "file": "train-llm-v1.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/train-llm-v1.zip",
-   "size": 3060551,
-   "sha256": "f8585681b23b27268bc9e6b80b974afb237fb24202cb04a05b0bcc835490bde2",
-   "lessons": 7
+   "version": 2,
+   "content_hash": "15634a361df0d631",
+   "file": "train-llm-v2.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/train-llm-v2.zip",
+   "size": 3486159,
+   "sha256": "6b5829f3227a52d4533fce06629dafd322fe006d238f9d23515d41c8eb2d902e",
+   "lessons": 8
   }
  ],
  "app": {
