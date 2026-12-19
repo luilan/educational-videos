@@ -1,0 +1,8 @@
+ours: 0.2976 nats per character = 0.429 bits
+gpt2: 0.6005 nats per character = 0.866 bits
+ours grammar: agreement 92%, pronoun 100%, a/an 93%, past tense 100%, all 96%
+gpt2 grammar: agreement 100%, pronoun 100%, a/an 100%, past tense 100%, all 100%
+consistency: name used again in 99% of continuations; pronouns matching the character 95.9%
+13-token windows found in training: model samples 21.1% (longest copied run: mean 25, max 58 tokens); unseen test stories 15.0% (mean 21, max 54)
+../t09_big_run/model_big.pt: required words used 14.4%, all three 0.3%, mean length 105 words
+sft.pt: required words used 20.6%, all three 0.3%, mean length 140 words
