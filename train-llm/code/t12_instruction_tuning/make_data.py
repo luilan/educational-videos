@@ -1,6 +1,6 @@
 """Instruction tuning, part 1: build a small instruction dataset from the stories themselves.
 
-    python make_data.py      # writes data/train.jsonl (20,000), data/test.jsonl (300); a few minutes
+    python make_data.py      # writes data/train.jsonl (20,000), data/test.jsonl (300), data/prefs.jsonl (2,000); a few minutes
 
 Each example: an instruction "Write a story that uses the words: W1, W2, W3." and a story that really uses them. The
 three words are content words of the story itself (letters only, at least 3 characters, not among the 150 most common
@@ -68,7 +68,16 @@ for s in stories(D / "TinyStoriesV2-GPT4-valid.txt"):
     e = example(s)
     if e:
         test.append(e)
-for name, rows in (("train", train), ("test", test)):
+prefs = []                                    # prompts for preference tuning (episode 13): stories the SFT never saw
+for i, s in enumerate(stories(D / "TinyStoriesV2-GPT4-train.txt")):
+    if i < 2_100_000:
+        continue
+    if len(prefs) >= 2000:
+        break
+    e = example(s)
+    if e and len(s) < 1000:
+        prefs.append(e)
+for name, rows in (("train", train), ("test", test), ("prefs", prefs)):
     with open(f"data/{name}.jsonl", "w") as f:
         for r in rows:
             f.write(json.dumps(r) + "\n")
