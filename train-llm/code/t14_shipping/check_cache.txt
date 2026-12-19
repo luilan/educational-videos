@@ -1,0 +1,2 @@
+'Once upon a time': 200 tokens compared, identical: True
+'Instruction: Write a story tha': 200 tokens compared, identical: True

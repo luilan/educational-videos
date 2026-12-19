@@ -1,0 +1,28 @@
+{
+ "model": "../t13_preference_tuning/dpo.pt",
+ "params": 22480640,
+ "bytes": {
+  "float32": 89939015,
+  "float16": 50219652,
+  "int8": 33590366
+ },
+ "loss_per_char": {
+  "float32": 0.3589914856398681,
+  "int8": 0.368823113113139
+ },
+ "speed_4_threads": {
+  "float32": {
+   "no_cache_tok_s": 41.406176751798085,
+   "cache_tok_s": 162.34540961640434
+  },
+  "int8": {
+   "no_cache_tok_s": 71.02734609814182,
+   "cache_tok_s": 554.439276896209
+  }
+ },
+ "sample_int8": ", there was a little girl named Sue. Sue had a pretty dress. She loved her dress. It was red and had a big bow. Sue liked to wear her dress every day. It was a perfect day to play outside.\nOne day, Sue went to the park. She saw a big tree. She wanted to climb it. Sue put her pretty dress on the ground. She went up the tree and saw a bird. The bird could talk!\nThe bird said, \"Hi, Sue! I like your dress.\" Sue was very surprised. She asked, \"Can you talk",
+ "int8_follow": {
+  "word_share": 0.3844444444444444,
+  "all_three": 0.056666666666666664
+ }
+}

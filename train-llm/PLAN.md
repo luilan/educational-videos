@@ -69,7 +69,7 @@ piece; episodes link to them instead of re-explaining.
 | t11 | done (name kept 99%; 21% of 13-grams in training vs 15% baseline) |
 | t12 | done (words used 14% → 21% → 31%; all three 1 → 1 → 12 of 300) |
 | t13 | done (DPO: 31% → 42% of words; all three 12 → 25 of 300) |
-| t14 | in production |
+| t14 | done (int8 34 MB, 554 tok/s with cache; series complete 19 Dec) |
 
 ## Production notes
 - One shared codebase (`code/tinyllm/`: tokenizer, model, data loader, trainer) so viewers can follow the whole build;

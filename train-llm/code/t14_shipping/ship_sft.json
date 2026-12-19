@@ -1,0 +1,24 @@
+{
+ "model": "../t12_instruction_tuning/sft.pt",
+ "params": 22480640,
+ "bytes": {
+  "float32": 89939015,
+  "float16": 50219652,
+  "int8": 33590366
+ },
+ "loss_per_char": {
+  "float32": 0.35849210966699124,
+  "int8": 0.36852204148306383
+ },
+ "speed_4_threads": {
+  "float32": {
+   "no_cache_tok_s": 41.867986400878124,
+   "cache_tok_s": 163.28160741082274
+  },
+  "int8": {
+   "no_cache_tok_s": 71.50513903664078,
+   "cache_tok_s": 550.4850499772328
+  }
+ },
+ "sample_int8": ", there was a small boy named Tim. Tim had a toy called Lil named Lil. Lil was a small bug. They liked to play together. One day, they went to the park to play.\nAt the park, they saw a bird. The bird could fly. Tim said, \"Let's play with the bird.\" Lil said, \"Yes, let's play a game.\" They played many game, but the bird could not fly.\nThe bird saw a cat. The cat was a pro too. The cat said, \"I can jump high. Can"
+}
