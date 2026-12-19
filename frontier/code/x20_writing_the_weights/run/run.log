@@ -1,0 +1,7 @@
+Overall results saved → /data/videos/educational-videos/frontier/code/x20_writing_the_weights/run/results/overall_results.csv
+Plot saved → /data/videos/educational-videos/frontier/code/x20_writing_the_weights/run/results/accuracy_over_iterations.png
+
+---
+task:          addition-five-digits
+accuracy:      1.0000  (200/200)
+total_seconds: 0.4s

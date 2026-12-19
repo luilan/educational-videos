@@ -1,0 +1,11 @@
+Causal transformer, no LayerNorm, residual width 16. Layer 1: two attention heads (7 query/key dims, 1 value dim each) and a 2-neuron ReLU MLP; layer 2: no attention, 2-neuron ReLU MLP. Positions: A's digits 0-4, '+' 5, B's digits 6-10, '=' 11; the token at position 11+j predicts answer digit j, i.e. column c = 5-j (c = 0 is units).
+
+Head 0, lower columns by place value: from the query at column c, input digits of column i < c score ln(10^i), the '=' token scores ln(Z - 2(10^c - 1)/9) with Z = 25,000, everything else -1000. Value = digit value. Output times Z = L = (A mod 10^c) + (B mod 10^c).
+
+Head 1: equal attention to the two digits of column c (for c = 5, to '=', value 0); output times 2 = a_c + b_c, kept in one dimension v.
+
+MLP 1: carry = ReLU(2(L - 10^c) + 1.5) - ReLU(2(L - 10^c) + 0.5), added to v.
+MLP 2: v becomes v - 10(ReLU(v - 9) - ReLU(v - 10)).
+Unembedding: score of digit d = 2d*v - d^2.
+
+Set every attention score directly: adding and subtracting large constants loses float32 precision.

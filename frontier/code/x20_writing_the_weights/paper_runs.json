@@ -1,0 +1,79 @@
+{
+ "source": "github.com/csinva/weight-space-programming-autoresearch experiments/runs/*/addition-five-digits-*/results/overall_results.csv (read 19 Dec 2026, after our own run was finished)",
+ "runs": {
+  "opus55-s1": {
+   "attempts": 29,
+   "first_100_attempt": 1,
+   "params_first_100": 2970.0,
+   "smallest_100": 108.0,
+   "smallest_100_name": "long_division_minimal_noise1e-9"
+  },
+  "opus55-s2": {
+   "attempts": 29,
+   "first_100_attempt": 1,
+   "params_first_100": 2590.0,
+   "smallest_100": 27.0,
+   "smallest_100_name": "RingLinearTokens"
+  },
+  "sonnet55-s1": {
+   "attempts": 29,
+   "first_100_attempt": 1,
+   "params_first_100": 62000.0,
+   "smallest_100": 48000.0,
+   "smallest_100_name": "D54_vg0.28_vs0.27"
+  },
+  "sonnet55-s2": {
+   "attempts": 30,
+   "first_100_attempt": 1,
+   "params_first_100": 204000.0,
+   "smallest_100": 110000.0,
+   "smallest_100_name": "Lookahead_d92_h4_ff101"
+  },
+  "haiku55-s1": {
+   "attempts": 29,
+   "first_100_attempt": 3,
+   "params_first_100": 86900.0,
+   "smallest_100": 86900.0,
+   "smallest_100_name": "Scale0p5-2L"
+  },
+  "haiku55-s2": {
+   "attempts": 29,
+   "first_100_attempt": 1,
+   "params_first_100": 3950000.0,
+   "smallest_100": 1620000.0,
+   "smallest_100_name": "HandCircuit2L-win5-sh30-d260-ff1024-L2"
+  }
+ },
+ "opus_s2_float32_control": [
+  {
+   "model_shorthand_name": "RingAttnFloat32",
+   "accuracy": "1.0000",
+   "n_params": "2.59e+03",
+   "description": "RingAttnV2 without model.double(): tests whether default float32 has enough precision for the 5e-6 border margin. NOT EXACT: 200/200 on eval but 1 of 50658 wrong in the stress test (89999+90001). First attempt crashed on a dtype mismatch before logging; fixed and rerun under this name."
+  },
+  {
+   "model_shorthand_name": "SchoolbookCarryFloat32",
+   "accuracy": "1.0000",
+   "n_params": "2.22e+02",
+   "description": "Float32 schoolbook circuit: one head reads a_j and b_j, a second reads the tail, a two-ReLU step turns tail >= 1 into a carry bit, and an integer ring gives (a+b+c) mod 10."
+  },
+  {
+   "model_shorthand_name": "RingSharedSlotsFloat32",
+   "accuracy": "0.0050",
+   "n_params": "3.80e+01",
+   "description": "Negative control: RingSharedSlots without model.double(), measuring how badly the whole-sum ring (x up to 2e5, borders 1e-5 wide) degrades in default float32."
+  },
+  {
+   "model_shorthand_name": "RingLinearTokens",
+   "accuracy": "1.0000",
+   "n_params": "2.70e+01",
+   "description": "Back in float64, with token embeddings replaced by digit * one scalar and the head by a scalar turn and phase, leaving the 12-row position table as the only table."
+  },
+  {
+   "model_shorthand_name": "RingFinalMillionCheck",
+   "accuracy": "1.0000",
+   "n_params": "2.70e+01",
+   "description": "RingLinearTokens verified on 1,000,000 random pairs plus the edge, complement and column-pattern sets, also reporting the smallest top-1 vs top-2 logit margin."
+  }
+ ]
+}

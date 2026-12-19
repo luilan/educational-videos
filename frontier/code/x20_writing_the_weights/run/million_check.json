@@ -1,0 +1,6 @@
+{
+ "model": "interpretable_transformers_lib/SlimHeads.py",
+ "problems": 1000000,
+ "wrong": 0,
+ "examples": []
+}
