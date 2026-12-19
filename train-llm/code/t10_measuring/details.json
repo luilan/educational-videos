@@ -1,0 +1,99 @@
+{
+ "model": "../t09_big_run/model_big.pt",
+ "our_tokens": 52274,
+ "chars": 209311,
+ "gpt2_tokens": 51578,
+ "our_chars_per_token": 4.004112943337032,
+ "gpt2_chars_per_token": 4.058144945519407,
+ "our_loss_per_token": 1.1914896439789002,
+ "our_perplexity": 3.2919814370044778,
+ "our_loss_per_char": 0.297566442515458,
+ "failures": [
+  {
+   "kind": "agreement",
+   "good": "The little frogs sing in the park.",
+   "bad": "The little frogs sings in the park.",
+   "margin": -1.3108177185058594
+  },
+  {
+   "kind": "agreement",
+   "good": "The little cats sing in the park.",
+   "bad": "The little cats sings in the park.",
+   "margin": -1.2274894714355469
+  },
+  {
+   "kind": "agreement",
+   "good": "The little frogs sing in the park.",
+   "bad": "The little frogs sings in the park.",
+   "margin": -1.3108177185058594
+  },
+  {
+   "kind": "agreement",
+   "good": "The little frogs sing in the park.",
+   "bad": "The little frogs sings in the park.",
+   "margin": -1.3108177185058594
+  },
+  {
+   "kind": "agreement",
+   "good": "The little frogs sing in the park.",
+   "bad": "The little frogs sings in the park.",
+   "margin": -1.3108177185058594
+  },
+  {
+   "kind": "a/an",
+   "good": "Amy saw an owl on the table.",
+   "bad": "Amy saw a owl on the table.",
+   "margin": -0.2568511962890625
+  },
+  {
+   "kind": "a/an",
+   "good": "Sue saw an owl on the table.",
+   "bad": "Sue saw a owl on the table.",
+   "margin": -0.3497314453125
+  },
+  {
+   "kind": "a/an",
+   "good": "Jack saw an owl on the table.",
+   "bad": "Jack saw a owl on the table.",
+   "margin": -0.3284263610839844
+  },
+  {
+   "kind": "a/an",
+   "good": "Lily saw an umbrella on the table.",
+   "bad": "Lily saw a umbrella on the table.",
+   "margin": -0.08123016357421875
+  }
+ ],
+ "unique_failures": [
+  [
+   "a/an",
+   "Amy saw an owl on the table.",
+   "Amy saw a owl on the table."
+  ],
+  [
+   "a/an",
+   "Jack saw an owl on the table.",
+   "Jack saw a owl on the table."
+  ],
+  [
+   "a/an",
+   "Lily saw an umbrella on the table.",
+   "Lily saw a umbrella on the table."
+  ],
+  [
+   "a/an",
+   "Sue saw an owl on the table.",
+   "Sue saw a owl on the table."
+  ],
+  [
+   "agreement",
+   "The little cats sing in the park.",
+   "The little cats sings in the park."
+  ],
+  [
+   "agreement",
+   "The little frogs sing in the park.",
+   "The little frogs sings in the park."
+  ]
+ ]
+}

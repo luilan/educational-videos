@@ -65,7 +65,8 @@ piece; episodes link to them instead of re-explaining.
 | t07 | done |
 | t08 | done |
 | t09 | done (run 18–19 Dec: 25 h, test loss 1.36 vs predicted 1.06) |
-| t10–t14 | planned |
+| t10 | done (0.43 vs GPT-2 0.87 bits/char; grammar 96% vs 100%) |
+| t11–t14 | planned (pipeline running) |
 
 ## Production notes
 - One shared codebase (`code/tinyllm/`: tokenizer, model, data loader, trainer) so viewers can follow the whole build;

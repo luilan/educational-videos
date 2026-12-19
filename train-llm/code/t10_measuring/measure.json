@@ -1,0 +1,51 @@
+{
+ "model": "../t09_big_run/model_big.pt",
+ "params": 22480640,
+ "test_stories": 300,
+ "ours": {
+  "loss_per_char": 0.297566442515458,
+  "bits_per_char": 0.42929763095202206
+ },
+ "gpt2": {
+  "loss_per_char": 0.6005475945354734,
+  "bits_per_char": 0.8664070364541234
+ },
+ "grammar": {
+  "ours": {
+   "agreement": 0.9166666666666666,
+   "pronoun": 1.0,
+   "a/an": 0.9333333333333333,
+   "past tense": 1.0,
+   "all": 0.9625
+  },
+  "gpt2": {
+   "agreement": 1.0,
+   "pronoun": 1.0,
+   "a/an": 1.0,
+   "past tense": 1.0,
+   "all": 1.0
+  }
+ },
+ "pairs_examples": [
+  [
+   "agreement",
+   "The little bird plays in the park.",
+   "The little bird play in the park."
+  ],
+  [
+   "pronoun",
+   "Lily was a happy girl. She liked to play.",
+   "Lily was a happy girl. He liked to play."
+  ],
+  [
+   "a/an",
+   "Amy saw an owl on the table.",
+   "Amy saw a owl on the table."
+  ],
+  [
+   "past tense",
+   "Yesterday, Max laughed with a friend.",
+   "Yesterday, Max laugh with a friend."
+  ]
+ ]
+}
