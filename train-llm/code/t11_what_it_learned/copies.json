@@ -1,0 +1,56 @@
+{
+ "model": "../t09_big_run/model_big.pt",
+ "longest": [
+  {
+   "sample": 49,
+   "tokens": 58,
+   "text": ", there was a happy little girl named Lily. She loved to play with her toys and have fun. One day, she found a big box in her room. Lily was very excited to see what was inside the box.\nLily opened the box and found a big, soft bear."
+  },
+  {
+   "sample": 100,
+   "tokens": 51,
+   "text": ", there was a little girl named Lucy. She had a small, red ball that she loved to play with. One day, Lucy went to the park with her mom and dad.\nAt the park, Lucy saw a big dog. The dog looked"
+  },
+  {
+   "sample": 191,
+   "tokens": 50,
+   "text": " had a new doll that she loved very much. The doll had a pretty dress and big eyes. Lily took her doll everywhere she went.\nOne day, Lily and her doll went to the park. They played on the swings and slide. Lily"
+  },
+  {
+   "sample": 15,
+   "tokens": 49,
+   "text": ", there was a little girl named Lily. She had a big, red ball that she loved to play with. One day, she went to the park with her mom. They played with the ball and had lots of fun.\nAfter they"
+  },
+  {
+   "sample": 25,
+   "tokens": 46,
+   "text": ". He was very excited and wanted to see what was inside.\nTim went to his mom and said, \"Mom, can I open the box?\" His mom smiled and said, \"Yes, Tim. It's a surprise"
+  },
+  {
+   "sample": 30,
+   "tokens": 44,
+   "text": ", there was a little boy named Tim. Tim had a big red ball that he loved to play with. One day, Tim went to the park with his mom and dad. He took his ball with him to play"
+  },
+  {
+   "sample": 185,
+   "tokens": 44,
+   "text": ", pink dress that she loved to wear. One day, she went to the park with her mom and dad. They played on the swings, and Lily was so happy.\nAt the park, Lily saw a boy"
+  },
+  {
+   "sample": 141,
+   "tokens": 43,
+   "text": ", in a big universe, there was a little girl named Lily. She loved to play with her friends in the forest. One day, while they were playing, they found a big box. It was a"
+  },
+  {
+   "sample": 168,
+   "tokens": 43,
+   "text": " Sue, \"Can I play with you?\" Sue looked at Tim and said, \"Yes, you can play with me.\" They played together and had lots of fun. Tim was happy he found a new friend and"
+  },
+  {
+   "sample": 121,
+   "tokens": 42,
+   "text": ", there was a little boy named Tim. Tim had a big, red ball. He loved to play with his ball every day. One day, he saw a big hill and thought it would be fun to"
+  }
+ ],
+ "runs": 1014
+}

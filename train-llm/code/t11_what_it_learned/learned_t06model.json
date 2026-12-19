@@ -1,0 +1,70 @@
+{
+ "model": "../t06_first_run/model_first.pt",
+ "consistency": {
+  "name_again": 0.85,
+  "pronoun_match": 0.9262883235485975,
+  "examples": [
+   {
+    "name": "Ella",
+    "girl": true,
+    "name_again": true,
+    "right_pronouns": 11,
+    "wrong_pronouns": 1,
+    "text": " She was very excited because she was going to learn more than anything. All her friends were playing in the park, and they all sat down and talked.\nOne day, Ella was playing with her friends, so she got a toy for everyone. Her favorite toy was a toy, a doll, and a toy. She loved her doll very much,"
+   },
+   {
+    "name": "Leo",
+    "girl": false,
+    "name_again": false,
+    "right_pronouns": 12,
+    "wrong_pronouns": 0,
+    "text": " He had a toy car and he loved to play with his friends. They loved to play with their toys and make funny jokes.\nOne day, he found a new toy box. It was a big, shiny toy in his toy box. He wanted to make it go outside. His mom said, \"Bum is a toy box. You can fix it.\"\nBut Ben did not listen. He tol"
+   },
+   {
+    "name": "Lily",
+    "girl": true,
+    "name_again": true,
+    "right_pronouns": 8,
+    "wrong_pronouns": 0,
+    "text": " She had a big, pretty dress that she liked to sit on it. Every day, she would sit in her room and look at the dress.\nOne day, Lily found a little girl named Lily. Lily was sad because she did not have a new dress. Lily wanted to play with Lily, so she opened the dress and said, \"Lily, please play w"
+   },
+   {
+    "name": "Tim",
+    "girl": false,
+    "name_again": true,
+    "right_pronouns": 5,
+    "wrong_pronouns": 0,
+    "text": " Tim had a toy car. One day, Tim saw a little girl named Sue. Sue was sad.\n\"Mom, can you fix my car?\" Tim asked. Sue said, \"Mom, I have a toy car for my toy car. Can you fix it? I can fix it.\"\nTim was very happy. He put the car in his car. He knew he had to give the car back. He took a deep breath f"
+   },
+   {
+    "name": "Zoe",
+    "girl": true,
+    "name_again": true,
+    "right_pronouns": 12,
+    "wrong_pronouns": 0,
+    "text": " She had a small, colorful ball that she loved to play with. Her mom would always jump on the ball, and she would run with her.\nOne day, Zoe was playing with her ball. She threw it and caught it. The ball went into the yard. Zoe loved to play with it. She and Zoe were having so much fun.\nZoe did not"
+   },
+   {
+    "name": "Leo",
+    "girl": false,
+    "name_again": false,
+    "right_pronouns": 5,
+    "wrong_pronouns": 0,
+    "text": " He had a big truck that he loved very much. Ben liked to play with his friends in the park. One day, he found a big sign that said \"Hello! Do you want to play with me?\"\nBen thought for a moment, \"I want to play with you, but I can be my friend.\" So he started to pull the sign. \"No, I want to play w"
+   }
+  ]
+ },
+ "copying": {
+  "samples": {
+   "share": 0.1361963190184049,
+   "mean_longest": 20.675,
+   "max_longest": 38
+  },
+  "test_stories": {
+   "share": 0.15023422227140276,
+   "mean_longest": 21.405,
+   "max_longest": 54
+  },
+  "example_sample": ", there was a little girl named Lily. She loved to pretend she were in the park. One day, she saw a bird stuck in a tree. The bird looked sad.\n\"Hi, little bird!\" said Lily. \"Why are you sad?\"\nThe bird told Lily and the bird thought for a moment. \"I want to help you, but I don't know how.\"\nLily and the wise bird flew closer to the bird. The bird was happy to help it. They tried the bird to move the bird's wing, but it could not hear her.\nLily and the bird became good friends. They learned that sometimes, when you help others, you know how to help others. And they all lived happily in the"
+ }
+}

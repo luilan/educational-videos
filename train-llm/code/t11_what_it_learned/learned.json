@@ -1,0 +1,70 @@
+{
+ "model": "../t09_big_run/model_big.pt",
+ "consistency": {
+  "name_again": 0.99,
+  "pronoun_match": 0.9590643274853801,
+  "examples": [
+   {
+    "name": "Ella",
+    "girl": true,
+    "name_again": true,
+    "right_pronouns": 7,
+    "wrong_pronouns": 0,
+    "text": " Ella was very clever. She had a bright yellow dress and loved to explore. One day, Ella was out cleaning her garden when she noticed something that caught her eye. It was a big yellow flower! Ella was so excited about this flower and wanted to give it a name.\nElla said to her garden, \"I will name i"
+   },
+   {
+    "name": "Leo",
+    "girl": false,
+    "name_again": true,
+    "right_pronouns": 8,
+    "wrong_pronouns": 2,
+    "text": " He had a toy car and he loved it so much. Every day he played with it and he was very happy. \nOne day, Leo was playing with it when he heard a loud crack. He looked up and saw a little bird. The bird looked very sad and scared. Leo felt sorry for the bird and he decided to help.\nLeo's mom had some "
+   },
+   {
+    "name": "Lily",
+    "girl": true,
+    "name_again": true,
+    "right_pronouns": 7,
+    "wrong_pronouns": 0,
+    "text": " She had a pretty dress and a big box of toys. One day, she wanted to play a game with her friends.\nLily put on her dress and ran to her friends. They played tag and hide and seek. They laughed a lot. Then, they saw the box of toys. Lily opened the box and found all her friends. They were so happy.\n"
+   },
+   {
+    "name": "Tim",
+    "girl": false,
+    "name_again": true,
+    "right_pronouns": 7,
+    "wrong_pronouns": 0,
+    "text": " Tim had a toy car. One day, Tim saw a big pile of junk in his yard. He thought it would be fun to play with the junk.\nTim picked up a toy car and started to play. He made the toy car go fast. But then, something unexpected happened. The toy car hit a big rock and it broke. Tim was sad. He knew he h"
+   },
+   {
+    "name": "Zoe",
+    "girl": true,
+    "name_again": true,
+    "right_pronouns": 10,
+    "wrong_pronouns": 0,
+    "text": " She was three years old, and she always wore a pink dress. Her mom told her to take a bath, and she filled the tub with warm water.\nZoe was very excited, so she jumped into the tub. She splashed around and giggled with her hands and faces, feeling the cool water on her skin and the warm water.\nShe "
+   },
+   {
+    "name": "Leo",
+    "girl": false,
+    "name_again": true,
+    "right_pronouns": 9,
+    "wrong_pronouns": 0,
+    "text": " Leo was a very original boy. He liked to play with his toys and run in the park.\nOne day, Leo went to the park. He saw his friends playing with a ball. Leo wanted to join them, so he walked to the park too. They all played together, and Leo joined them.\nLeo and his friends had so much fun. They pla"
+   }
+  ]
+ },
+ "copying": {
+  "samples": {
+   "share": 0.21106178320384758,
+   "mean_longest": 25.19,
+   "max_longest": 58
+  },
+  "test_stories": {
+   "share": 0.15023422227140276,
+   "mean_longest": 21.405,
+   "max_longest": 54
+  },
+  "example_sample": ", there was a little girl named Lily. She loved to pretend and play in her big yard. One day, she saw a tiny plant in her yard. The plant looked sad and weak.\nLily asked the plant, \"Why are you so sad?\" The plant replied, \"I am sad because I am very weak. I want to grow strong, but I don't know how.\" Lily thought for a moment and said, \"We can help you grow, little plant. Just give me some water and a place to rest.\"\nThe next day, Lily and the plant went to the park. The plant started to grow big and strong. It had many strong branches and lots of sun. Lily said, \"Look, little plant!"
+ }
+}
