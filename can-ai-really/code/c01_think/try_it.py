@@ -11,7 +11,7 @@ env = {k: v for k, v in os.environ.items() if not k.startswith(("ANTHROPIC_", "C
 tokf = os.path.expanduser("~/.config/claude-oauth/token")
 if os.path.isfile(tokf):
     env["CLAUDE_CODE_OAUTH_TOKEN"] = open(tokf).read().strip()
-env["MAX_THINKING_TOKENS"] = "0"      # no hidden working: what is on screen is all there is
+env["MAX_THINKING_TOKENS"] = "0"      # meant to switch hidden working off; it did not (see README.md), so this test is not used
 rng = random.Random(3)
 LEVELS = (4, 8, 16)                    # how many operations in a row
 
