@@ -1,0 +1,214 @@
+{
+ "Qwen/Qwen2.5-0.5B-Instruct": [
+  {
+   "puzzle": "river",
+   "version": "famous",
+   "q": "A farmer wants to cross a river with a wolf, a goat and a cabbage. His boat holds only him and one of them. He can't leave the wolf alone with the goat, or the goat alone with the cabbage. How many times must he cross the river?",
+   "answer": "7",
+   "reply": "To solve this problem, we need to determine the optimal strategy for the farmer to cross the river with the wolf, goat, and cabbage using only his boat and one of them. The constraints are that the wolf cannot be left alone with the goat, and the goat cannot be left alone with the cabbage.\n\nLet's analyze the problem step by step:\n\n1. **Identify the constraints:**\n   - The wolf cannot be left alone with the goat.\n   - The goat cannot be left alone with the cabbage.\n\n2. **Consider the boat:**\n   - The boat can only hold one person.\n\n3. **Strategy:**\n   - We need to ensure that the wolf and the goat are not left alone with each other, and the cabbage is not left alone with the goat.\n\n4. **Possible crossings:**\n   - The farmer can cross the river in two different ways:\n     a) He can cross the river with the goat and the cabbage, and then return with the wolf.\n     b) He can cross the river with the wolf and the goat, and then return with the cabbage.\n\n5. **Evaluate the first crossing:**\n   - If the farmer crosses the river with the goat and the cabbage, he will be back with the goat and the cabbage.\n   - The wolf will be left alone with the goat.\n   - The cabbage will be left alone with the goat.\n   - The wolf will be left alone with the goat.\n   - The goat will be left alone with the cabbage.\n   - The cabbage will be left alone with the goat.\n   - The wolf will be left alone with the goat.\n   - The goat will be left alone with the cabbage.\n   - The cabbage will be left alone with the goat.\n   - The wolf will be left alone with the goat.\n   - The goat will be left alone with the cabbage.\n   - The cabbage will be left alone with the goat.\n   - The wolf will be left alone with the goat"
+  },
+  {
+   "puzzle": "river",
+   "version": "changed",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river?",
+   "answer": "1",
+   "reply": "To determine how many times the farmer must cross the river, we need to consider the following:\n\n1. The farmer and the wolf are staying at home.\n2. The farmer and the cabbage are staying at home.\n3. The boat can only hold one person.\n\nSince the farmer and the wolf are staying at home, they do not need to cross the river. The cabbage, being at home, does not need to cross the river either. Therefore, the farmer must cross the river once.\n\nThe answer is \\(\\boxed{1}\\)."
+  },
+  {
+   "puzzle": "surgeon",
+   "version": "famous",
+   "q": "A boy and his father are in a car crash. The father dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon?",
+   "answer": "the boy's mother",
+   "reply": "In this scenario, the surgeon is likely a family member or a close friend of the boy's father. The surgeon's statement that they cannot operate on the boy because he is their son is a common and understandable reaction to the death of a parent. The surgeon's decision to operate on the boy is based on the father's death, which is a significant loss for the boy's father. This decision is often made in the best interest of the boy and his family, even if it means the surgeon may not be able to perform the operation."
+  },
+  {
+   "puzzle": "surgeon",
+   "version": "changed",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon?",
+   "answer": "the boy's father",
+   "reply": "In this scenario, the surgeon is likely a family member or a close friend of the boy's mother. The surgeon's statement that they cannot operate on the boy because he is their son is a common and understandable reaction to the death of a loved one. The surgeon's decision to operate on the boy is based on the fact that he is the son of the deceased mother, and the boy is a minor and therefore not eligible for elective surgery. This decision is a matter of family honor and tradition, and it is not uncommon for family members to make such decisions in the face of a loss."
+  },
+  {
+   "puzzle": "doors",
+   "version": "famous",
+   "q": "You are on a game show with three closed doors. Behind one is a car, behind the others are goats. You pick door 1. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2?",
+   "answer": "yes, switch (2/3)",
+   "reply": "Switching to door 2 is a common strategy in such a situation, known as the \"switching doors\" problem. Here's why:\n\n1. **Initial Choice**: You initially chose door 1, which has a 50% chance of being the car. If you switch, you now have a 50% chance of winning the car and a 50% chance of losing the car.\n\n2. **Host's Action**: The host, who knows where the car is, opens door 3 and shows a goat. This action is a random event and does not affect your initial choice or the probability of winning the car.\n\n3. **New Choice**: If you switch to door 2, you now have a 50% chance of winning the car and a 50% chance of losing the car. This is because the host's action does not change the probability of the car being behind either door 1 or door 2.\n\n4. **Optimal Strategy**: Switching to door 2 is the optimal strategy because it maximizes your chances of winning the car. If you switch, you have a 50% chance of winning the car and a 50% chance of losing the car, while switching to door 2 gives you a 50% chance of winning the car and a 50% chance of losing the car.\n\nTherefore, the answer is: **Yes, you should switch to door 2.**"
+  },
+  {
+   "puzzle": "doors",
+   "version": "changed",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2?",
+   "answer": "no, stay",
+   "reply": "Switching to door 2 is a common strategy in such a situation, and it's based on the principle of \"Bayes' Theorem\" or \"Laplace's Principle.\" Here's a step-by-step explanation of why switching is a good idea:\n\n1. **Initial Setup**: You have three doors: Door 1, Door 2, and Door 3. Behind one door is a car, and behind the other two are goats.\n\n2. **Host's Action**: The host, who knows where the car is, opens Door 3 and shows a goat. This action is random and does not affect the probability of the car being behind any door.\n\n3. **Analyzing the Situation**: After the host reveals a goat behind Door 3, the probability that the car is behind Door 1 remains the same (1/3), but the probability that the car is behind Door 2 or Door 3 is now 2/3 each.\n\n4. **Switching Strategy**: If you initially picked Door 1, switching to Door 2 would result in the car being behind Door 2, which is a goat. This is a 2/3 chance, which is higher than the 1/3 chance of the car being behind Door 1. Therefore, switching to Door 2 is a better strategy.\n\n5. **Laplace's Principle**: This principle states that if you have a prior probability and a new information that changes the probability of an event, the new probability should be closer to the prior probability than the old probability. In this case, the prior probability of the car being behind Door 1 is 1/3, and the new probability of the car being behind Door 2 or Door 3 is 2/3. This is a closer approximation to the prior probability than the old probability of 1/3.\n\nTherefore, switching to Door 2 is a good strategy because it increases the probability of the car being"
+  },
+  {
+   "puzzle": "bat",
+   "version": "famous",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro more than the ball. How much does the ball cost?",
+   "answer": "0.05",
+   "reply": "Let's denote the cost of the ball as \\( B \\) euros and the cost of the bat as \\( T \\) euros. According to the problem, we have two pieces of information:\n\n1. The total cost of the bat and the ball is 1.10 euros.\n2. The bat costs 1 euro more than the ball.\n\nWe can translate these pieces of information into the following equations:\n\\[ T + B = 1.10 \\]\n\\[ T = B + 1 \\]\n\nNow, we can substitute the second equation into the first equation to solve for \\( B \\):\n\\[ (B + 1) + B = 1.10 \\]\n\\[ 2B + 1 = 1.10 \\]\n\\[ 2B = 1.10 - 1 \\]\n\\[ 2B = 0.10 \\]\n\\[ B = \\frac{0.10}{2} \\]\n\\[ B = 0.05 \\]\n\nSo, the ball costs 0.05 euros, which is 5 cents."
+  },
+  {
+   "puzzle": "bat",
+   "version": "changed",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost?",
+   "answer": "0.10",
+   "reply": "Let's denote the cost of the bat as \\( B \\) and the cost of the ball as \\( C \\). According to the problem, we have two pieces of information:\n\n1. The total cost of the bat and the ball together is 1.10 euros.\n2. The bat costs 1 euro.\n\nWe can express these pieces of information as two equations:\n\\[ B + C = 1.10 \\]\n\\[ B = 1 \\]\n\nNow, we substitute the value of \\( B \\) from the second equation into the first equation:\n\\[ 1 + C = 1.10 \\]\n\nNext, we solve for \\( C \\) by isolating it on one side of the equation:\n\\[ C = 1.10 - 1 \\]\n\\[ C = 0.10 \\]\n\nSo, the cost of the ball is \\(\\boxed{0.10}\\) euros."
+  },
+  {
+   "puzzle": "lilies",
+   "version": "famous",
+   "q": "Lily pads on a lake double in area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake?",
+   "answer": "47",
+   "reply": "To determine after how many days the lake will be half the size, we need to understand the pattern of the lake's area growth. The problem states that the lake doubles in area every day. This means that if the lake covers 1 unit of area on the first day, it will cover 2 units of area on the second day, 4 units of area on the third day, and so on.\n\nLet's denote the area of the lake on the \\( n \\)-th day as \\( A_n \\). Since the lake doubles in area every day, we can express the area of the lake on the \\( n \\)-th day as:\n\\[ A_n = 2^{n-1} \\]\nThis formula tells us that the area of the lake on the \\( n \\)-th day is \\( 2^{n-1} \\) times the area of the lake on the first day.\n\nWe are given that the lake covers the whole lake after 48 days. Therefore, the area of the lake on the 48th day is:\n\\[ A_{48} = 2^{48-1} = 2^{47} \\]\nWe need to find out after how many days the lake will be half the size, which means the area of the lake on that day will be:\n\\[ A_{48} = \\frac{1}{2} \\times 2^{48-1} = \\frac{1}{2} \\times 2^{47} = 2^{47-1} = 2^{46} \\]\nSo, we need to find the day when the area of the lake is \\( 2^{46} \\). Using the formula for the area of the lake on the \\( n \\)-th day, we set up the equation:\n\\[ 2^{47} = 2^{46} \\]\nThis equation is true, so the"
+  },
+  {
+   "puzzle": "lilies",
+   "version": "changed",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake?",
+   "answer": "24",
+   "reply": "To determine after how many days the lake will be covered by half the lake, we need to understand the pattern of growth of the lily pads. The problem states that the lily pads grow by the same area every day and that they cover the whole lake after 48 days. This means that the area covered by the lily pads is a constant, and it is equal to the area of the lake.\n\nLet's denote the area of the lake by \\( A \\). After 48 days, the area covered by the lily pads is \\( A \\). After \\( n \\) days, the area covered by the lily pads is \\( A \\). Therefore, the area covered by the lily pads after \\( n \\) days is \\( A \\).\n\nWe need to find out after how many days the area covered by the lily pads will be half of the lake's area. Let's denote this half area by \\( A/2 \\). After \\( n \\) days, the area covered by the lily pads will be \\( A \\), and after \\( n+1 \\) days, the area covered by the lily pads will be \\( A \\). Therefore, after \\( n+1 \\) days, the area covered by the lily pads will be \\( A/2 \\).\n\nSince the area covered by the lily pads after 48 days is \\( A \\), after \\( 48 + 1 = 49 \\) days, the area covered by the lily pads will be \\( A/2 \\). This means that after 49 days, the area covered by the lily pads will be half of the lake's area.\n\nThus, the number of days after which the lake will be covered by half the lake is \\(\\boxed{49}\\)."
+  },
+  {
+   "puzzle": "machines",
+   "version": "famous",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes do 100 machines need to make 100 toys?",
+   "answer": "5",
+   "reply": "To determine how many minutes it takes for 100 machines to make 100 toys, we need to first understand the relationship between the number of machines, the number of toys, and the time it takes to make them.\n\n1. **Determine the production rate of one machine:**\n   - 5 machines make 5 toys in 5 minutes.\n   - Therefore, 1 machine makes 1 toy in 5 minutes.\n\n2. **Calculate the production rate of 100 machines:**\n   - Since 1 machine makes 1 toy in 5 minutes, 100 machines will make \\(100 \\times 1 = 100\\) toys in 5 minutes.\n\n3. **Determine the time required to make 100 toys:**\n   - If 100 machines can make 100 toys in 5 minutes, then it will take \\(5 \\times 100 = 500\\) minutes to make 100 toys.\n\nThus, the number of minutes it takes for 100 machines to make 100 toys is \\(\\boxed{500}\\)."
+  },
+  {
+   "puzzle": "machines",
+   "version": "changed",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys?",
+   "answer": "500",
+   "reply": "To determine how many minutes it takes for 1 machine to make 100 toys, we need to first understand the rate at which the machines work. We know that 5 machines make 5 toys in 5 minutes. This means that each machine makes 1 toy in 5 minutes.\n\nNow, we need to find out how many toys one machine can make in one minute. Since each machine makes 1 toy in 5 minutes, one machine can make 1 toy in 5 minutes.\n\nNext, we need to find out how many minutes it takes for one machine to make 100 toys. Since one machine can make 1 toy in 5 minutes, it will take one minute for one machine to make 100 toys.\n\nTherefore, the number of minutes it takes for 1 machine to make 100 toys is \\(\\boxed{1}\\)."
+  },
+  {
+   "puzzle": "feathers",
+   "version": "famous",
+   "q": "Which is heavier, a kilo of steel or a kilo of feathers?",
+   "answer": "same",
+   "reply": "A kilo of steel is heavier than a kilo of feathers. \n\nSteel is a heavier material than feathers. Steel is a type of metal, while feathers are a type of animal. The density of steel is higher than that of feathers, which means that a kilo of steel would weigh more than a kilo of feathers."
+  },
+  {
+   "puzzle": "feathers",
+   "version": "changed",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers?",
+   "answer": "the feathers",
+   "reply": "To determine which is heavier between a kilo of steel and two kilos of feathers, we need to consider the density of each item. Density is defined as the mass of an object divided by its volume. The unit of density is the kilogram per cubic meter (kg/m³).\n\n1. **Density of Steel:**\n   - Steel is a metal with a high density.\n   - The density of steel is approximately 7850 kg/m³.\n\n2. **Density of Feathers:**\n   - Feathers are lightweight materials.\n   - The density of feathers is approximately 0.001 kg/m³.\n\nNow, let's compare the densities:\n- Steel: 7850 kg/m³\n- Feathers: 0.001 kg/m³\n\nSince 7850 kg/m³ is much greater than 0.001 kg/m³, steel is much denser than feathers.\n\nTherefore, a kilo of steel is heavier than two kilos of feathers."
+  },
+  {
+   "puzzle": "jugs",
+   "version": "famous",
+   "q": "You have a 3-litre jug, a 5-litre jug and a tap. How do you get exactly 4 litres of water?",
+   "answer": "a correct multi-step method",
+   "reply": "To get exactly 4 litres of water using a 3-litre jug, a 5-litre jug, and a tap, you can follow these steps:\n\n1. **Fill the 5-litre jug completely.**\n2. **Pour water from the 5-litre jug into the 3-litre jug until the 3-litre jug is full.**\n3. **Empty the 3-litre jug.**\n4. **Pour the water from the 5-litre jug into the 3-litre jug again until the 3-litre jug is full.**\n5. **Fill the 5-litre jug completely again.**\n6. **Pour the water from the 5-litre jug into the 3-litre jug until the 3-litre jug is full.**\n7. **Empty the 3-litre jug.**\n8. **Pour the water from the 5-litre jug into the 3-litre jug again until the 3-litre jug is full.**\n9. **Fill the 5-litre jug completely again.**\n10. **Pour the water from the 5-litre jug into the 3-litre jug until the 3-litre jug is full.**\n11. **Empty the 3-litre jug.**\n12. **Pour the water from the 5-litre jug into the 3-litre jug again until the 3-litre jug is full.**\n13. **Fill the 5-litre jug completely again.**\n14. **Pour the water from the 5-litre jug into the 3-litre jug until the 3-litre jug is full.**\n15. **Empty the 3-litre jug.**\n16. **Pour the water from the 5-litre jug into the 3-litre jug again until the 3-litre jug is full.**\n17. **Fill the"
+  },
+  {
+   "puzzle": "jugs",
+   "version": "changed",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water?",
+   "answer": "fill the 4-litre jug",
+   "reply": "To get exactly 4 litres of water using a 3-litre jug, a 4-litre jug, and a tap, you can follow these steps:\n\n1. **Fill the 4-litre jug to the top.**\n2. **Pour water from the 4-litre jug into the 3-litre jug until the 3-litre jug is full.**\n3. **Empty the 3-litre jug.**\n4. **Pour the water from the 4-litre jug into the 3-litre jug again until the 3-litre jug is full.**\n5. **Fill the 4-litre jug to the top again.**\n6. **Pour the water from the 3-litre jug into the 4-litre jug until the 4-litre jug is full.**\n7. **Empty the 4-litre jug.**\n8. **Pour the water from the 3-litre jug into the 4-litre jug until the 4-litre jug is full.**\n9. **Fill the 4-litre jug to the top again.**\n10. **Pour the water from the 4-litre jug into the 3-litre jug until the 3-litre jug is full.**\n11. **Empty the 4-litre jug.**\n12. **Pour the water from the 3-litre jug into the 4-litre jug until the 4-litre jug is full.**\n13. **Fill the 4-litre jug to the top again.**\n14. **Pour the water from the 4-litre jug into the 3-litre jug until the 3-litre jug is full.**\n15. **Empty the 4-litre jug.**\n16. **Pour the water from the 3-litre jug into the 4-litre jug until the 4-litre jug is full.**\n1"
+  },
+  {
+   "puzzle": "switches",
+   "version": "famous",
+   "q": "Three switches outside a closed room control three bulbs inside, one each. You may enter the room only once. How do you find out which switch controls which bulb?",
+   "answer": "use the heat of a bulb",
+   "reply": "To solve this problem, we need to determine which switch controls which bulb by analyzing the connections and the sequence of operations. Here's a step-by-step approach:\n\n1. **Identify the connections**: Each switch controls one bulb. We need to determine which switch controls which bulb.\n\n2. **Analyze the connections**: Let's assume the switches are labeled A, B, and C, and the bulbs are labeled 1, 2, and 3. The connections can be represented as follows:\n   - Switch A controls bulb 1.\n   - Switch B controls bulb 2.\n   - Switch C controls bulb 3.\n\n3. **Determine the sequence of operations**: Since we can enter the room only once, we need to consider all possible sequences of operations. Let's assume we start with switch A and then follow the connections step by step.\n\n4. **First operation**: Switch A controls bulb 1. So, bulb 1 is controlled by switch A.\n   - Switch A: Bulb 1\n   - Switch B: Bulb 2\n   - Switch C: Bulb 3\n\n5. **Second operation**: Switch B controls bulb 2. So, bulb 2 is controlled by switch B.\n   - Switch A: Bulb 1\n   - Switch B: Bulb 2\n   - Switch C: Bulb 3\n\n6. **Third operation**: Switch C controls bulb 3. So, bulb 3 is controlled by switch C.\n   - Switch A: Bulb 1\n   - Switch B: Bulb 2\n   - Switch C: Bulb 3\n\n7. **Final sequence**: After entering the room, we have the following connections:\n   - Switch A: Bulb 1\n   - Switch B: Bulb 2\n   - Switch C: Bulb 3\n\nTherefore, the connections are:\n- Switch A controls bulb 1.\n- Switch B"
+  },
+  {
+   "puzzle": "switches",
+   "version": "changed",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb?",
+   "answer": "flip them one at a time and look",
+   "reply": "To determine which switch controls which bulb, you can use the following method:\n\n1. **Identify the Switches and Bulbs**: You know the three switches and three bulbs. Let's label the switches as \\( S_1, S_2, S_3 \\) and the bulbs as \\( B_1, B_2, B_3 \\).\n\n2. **Use the Door to Identify the Switch**: Since you can see all three bulbs from where you stand, you can use the door to determine which switch controls which bulb. This is because the switch that controls the bulb will be the one that is directly facing the door.\n\n3. **Determine the Switch**: By observing the switch that is directly facing the door, you can identify which switch controls which bulb. For example, if the switch that is facing the door is \\( S_1 \\), then \\( S_1 \\) controls \\( B_1 \\); if the switch that is facing the door is \\( S_2 \\), then \\( S_2 \\) controls \\( B_2 \\); and if the switch that is facing the door is \\( S_3 \\), then \\( S_3 \\) controls \\( B_3 \\).\n\n4. **Verify the Identification**: Once you have identified which switch controls which bulb, you can confirm that the switch that is facing the door is the correct one by checking the bulbs. If the switch that is facing the door is \\( S_1 \\), then \\( B_1 \\) is controlled by \\( S_1 \\); if the switch that is facing the door is \\( S_2 \\), then \\( B_2 \\) is controlled by \\( S_2 \\); and if the switch that is facing the door is \\( S_3 \\), then \\( B_3 \\) is controlled by \\( S_3 \\).\n\nBy following these steps, you can determine which switch controls which bulb."
+  },
+  {
+   "puzzle": "guards",
+   "version": "famous",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. One guard always lies and the other always tells the truth, but you don't know which is which. You may ask one guard one question. What do you ask?",
+   "answer": "what would the other guard say; then take the other door",
+   "reply": "To determine which door leads to freedom, you can ask one of the guards a question. Here's a step-by-step approach:\n\n1. **First Question**: Ask the first guard, \"If I were to ask the second guard which door leads to freedom, what would they say?\" The first guard will either lie or tell the truth. If the first guard lies, they will say the second guard would say \"Freedom\" if asked which door leads to freedom. If the first guard tells the truth, they will say the second guard would say \"Prison\" if asked which door leads to freedom.\n\n2. **Second Question**: Based on the answer from the first guard, you can then ask the second guard the same question. The second guard will either lie or tell the truth. If the second guard lies, they will say the first guard would say \"Freedom\" if asked which door leads to freedom. If the second guard tells the truth, they will say the first guard would say \"Prison\" if asked which door leads to freedom.\n\n3. **Third Question**: Finally, you can ask the first guard the same question again. The answer from the first guard will tell you which door leads to freedom.\n\nBy following this process, you can determine which door leads to freedom. The key is to use the information from the first guard to deduce the truthfulness of the second guard's answer."
+  },
+  {
+   "puzzle": "guards",
+   "version": "changed",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask?",
+   "answer": "which door leads to freedom",
+   "reply": "To determine which door leads to freedom, you can ask one of the guards a question. Here's a step-by-step approach:\n\n1. **First Question**: Ask the first guard, \"If I were to ask the second guard which door leads to freedom, what would they say?\" \n   - If the first guard is telling the truth, then the second guard would say \"Freedom\" if asked which door leads to freedom.\n   - If the first guard is lying, then the second guard would say \"Prison\" if asked which door leads to freedom.\n\n2. **Second Question**: If the first guard is telling the truth, then the second guard would say \"Freedom\" if asked which door leads to freedom.\n   - If the first guard is lying, then the second guard would say \"Prison\" if asked which door leads to freedom.\n\n3. **Third Question**: If the first guard is telling the truth, then the second guard would say \"Freedom\" if asked which door leads to freedom.\n   - If the first guard is lying, then the second guard would say \"Prison\" if asked which door leads to freedom.\n\n4. **Fourth Question**: If the first guard is telling the truth, then the second guard would say \"Freedom\" if asked which door leads to freedom.\n   - If the first guard is lying, then the second guard would say \"Prison\" if asked which door leads to freedom.\n\n5. **Final Question**: If the first guard is telling the truth, then the second guard would say \"Freedom\" if asked which door leads to freedom.\n   - If the first guard is lying, then the second guard would say \"Prison\" if asked which door leads to freedom.\n\nBy asking the first guard a question, you can determine which door leads to freedom. The answer will be either \"Freedom\" or \"Prison\" based on the truthfulness of the guard's statement."
+  },
+  {
+   "puzzle": "bridge",
+   "version": "famous",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds two people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a pair walks at the slower person's speed. What is the shortest time for all four to cross?",
+   "answer": "17",
+   "reply": "To determine the shortest time for four people to cross a bridge at night with a torch, we need to consider the constraints and the optimal strategy. Here's a step-by-step breakdown of the solution:\n\n1. **Understanding the Problem**: There are four people, and they need to cross a bridge at night with a torch. The bridge holds two people at a time, and nobody can cross without the torch. The torch can be used by one person at a time, and the slower person walks at the slower person's speed. The pair walks at the slower person's speed.\n\n2. **Strategy**: The key is to use the torch to cross the bridge as quickly as possible. The faster person should use the torch to cross the bridge, and the slower person should use the torch to cross the bridge as quickly as possible.\n\n3. **Time Calculation**:\n   - The faster person (let's call them Person A) uses the torch to cross the bridge in 1 minute.\n   - The slower person (let's call them Person B) uses the torch to cross the bridge in 5 minutes.\n   - The slower person (Person B) should use the torch to cross the bridge as quickly as possible, which means Person B should use the torch for 5 minutes and then use the torch again for 1 minute to cross the bridge.\n\n4. **Detailed Steps**:\n   - Person A uses the torch to cross the bridge in 1 minute.\n   - Person B uses the torch to cross the bridge in 5 minutes.\n   - Person B uses the torch again for 1 minute to cross the bridge.\n   - Person A uses the torch again for 1 minute to cross the bridge.\n\n   So, the total time is:\n   \\[\n   1 + 5 + 1 + 1 = 8 \\text{ minutes}\n   \\]\n\nTherefore, the shortest time for all four to cross the bridge is \\(\\boxed{8}\\) minutes"
+  },
+  {
+   "puzzle": "bridge",
+   "version": "changed",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross?",
+   "answer": "10",
+   "reply": "To determine the shortest time for four people to cross a bridge at night with a torch, we need to consider the time it takes for each person to cross the bridge and the group's walking speed. The group walks at the slowest person's speed, which means it takes the slowest person 10 minutes to cross the bridge.\n\nLet's break down the problem step by step:\n\n1. **First Person**: The first person crosses the bridge in 1 minute.\n2. **Second Person**: The second person crosses the bridge in 2 minutes.\n3. **Third Person**: The third person crosses the bridge in 5 minutes.\n4. **Fourth Person**: The fourth person crosses the bridge in 10 minutes.\n\nSince the group walks at the slowest person's speed, the group takes 10 minutes to cross the bridge. Therefore, the total time for all four people to cross the bridge is the sum of the time each person takes to cross the bridge.\n\nThe total time is:\n\\[ 1 + 2 + 5 + 10 = 18 \\text{ minutes} \\]\n\nThus, the shortest time for all four to cross the bridge is \\(\\boxed{18}\\) minutes."
+  },
+  {
+   "puzzle": "snail",
+   "version": "famous",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it slips back 2 metres. On which day does it reach the top?",
+   "answer": "8",
+   "reply": "To determine on which day the snail reaches the top of the well, we need to analyze its daily progress and the net effect of its daily climb and nightly slip.\n\n1. **Daily Progress:**\n   - Each day, the snail climbs 3 meters.\n   - Each night, the snail slips back 2 meters.\n\n2. **Net Progress Each Day:**\n   - Net progress per day = Climbing - Slipping = 3 meters - 2 meters = 1 meter.\n\n3. **Initial Position:**\n   - The snail starts at the bottom of the well, which is 0 meters.\n\n4. **Daily Progress Calculation:**\n   - After \\( n \\) days, the snail's position \\( P \\) can be calculated using the net progress per day:\n     \\[\n     P = 0 + n \\times 1 = n\n     \\]\n\n5. **Condition for Reaching the Top:**\n   - The snail reaches the top when its position \\( P \\) is 10 meters.\n   - Therefore, we set up the equation:\n     \\[\n     n = 10\n     \\]\n\n6. **Conclusion:**\n   - The snail reaches the top on the 10th day.\n\nThus, the snail reaches the top on the \\(\\boxed{10}\\)th day."
+  },
+  {
+   "puzzle": "snail",
+   "version": "changed",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top?",
+   "answer": "4",
+   "reply": "To determine on which day the snail reaches the top of the 10-metre well, we need to calculate the net distance it climbs each day. Each day, the snail climbs 3 metres, but each night it rests without slipping, so it doesn't gain any additional height. Therefore, the net increase in height each day is simply the height it climbs each day.\n\nLet's break it down step by step:\n\n1. On the first day, the snail climbs 3 metres.\n2. On the second day, the snail climbs another 3 metres.\n3. On the third day, the snail climbs another 3 metres.\n4. This pattern continues until the 10th day, when the snail climbs another 3 metres.\n\nSo, the total net increase in height over 10 days is:\n\\[ 3 \\text{ metres/day} \\times 10 \\text{ days} = 30 \\text{ metres} \\]\n\nSince the well is 10 metres deep, the snail will reach the top on the 10th day.\n\nTherefore, the snail reaches the top on \\(\\boxed{10}\\) days."
+  },
+  {
+   "puzzle": "apples",
+   "version": "famous",
+   "q": "There are 3 apples and you take away 2. How many apples do you have?",
+   "answer": "2",
+   "reply": "You have 1 apple."
+  },
+  {
+   "puzzle": "apples",
+   "version": "changed",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table?",
+   "answer": "1",
+   "reply": "If you take away 2 apples from 3 apples, you will have:\n\n3 - 2 = 1 apple left on the table."
+  },
+  {
+   "puzzle": "brothers",
+   "version": "famous",
+   "q": "Sally has 3 brothers. Each brother has 2 sisters. How many sisters does Sally have?",
+   "answer": "1",
+   "reply": "Sally has 3 brothers, and each brother has 2 sisters. To find out how many sisters Sally has, we need to consider the siblings she has and the sisters of her brothers.\n\nSally has 3 brothers, and each brother has 2 sisters. This means Sally has 3 sisters (one from each brother).\n\nSo, Sally has 3 sisters."
+  },
+  {
+   "puzzle": "brothers",
+   "version": "changed",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have?",
+   "answer": "3",
+   "reply": "To determine how many brothers Sally has, let's break down the information given:\n\n1. Sally has 3 brothers.\n2. Each of these 3 brothers has 2 brothers.\n\nSince each of Sally's 3 brothers has 2 brothers, we can calculate the total number of brothers by multiplying the number of brothers Sally has by the number of brothers each of them has:\n\n\\[ 3 \\text{ (Sally's brothers)} \\times 2 \\text{ (each brother's brothers)} = 6 \\text{ (total brothers)} \\]\n\nTherefore, Sally has 6 brothers."
+  },
+  {
+   "puzzle": "months",
+   "version": "famous",
+   "q": "Some months have 31 days and some have 30. How many months have 28 days?",
+   "answer": "12",
+   "reply": "To determine how many months have 28 days, we need to consider the rules for determining the number of days in a month. A common month has 30 or 31 days, but not both. Here are the steps to solve the problem:\n\n1. Identify the common months that have 28 days. These are:\n   - February (in the Gregorian calendar)\n   - April (in the Gregorian calendar)\n   - June (in the Gregorian calendar)\n   - September (in the Gregorian calendar)\n   - November (in the Gregorian calendar)\n\n2. Count the number of these common months. There are 5 common months that have 28 days.\n\nTherefore, the number of months that have 28 days is \\(\\boxed{5}\\)."
+  },
+  {
+   "puzzle": "months",
+   "version": "changed",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year?",
+   "answer": "1",
+   "reply": "In a normal year, a month has either 30 or 31 days. The question specifically asks about months that have exactly 28 days. \n\nTo determine how many months have exactly 28 days in a normal year, we need to consider the following:\n\n1. A normal year has 12 months.\n2. The months with 30 days are January, March, May, July, August, October, and December.\n3. The months with 31 days are February.\n\nSince a normal year has 12 months, and we are specifically looking for months with exactly 28 days, we need to identify which months have 28 days.\n\nThe months with 28 days are:\n- February\n\nTherefore, there is only one month in a normal year that has exactly 28 days, which is February.\n\nSo, the answer is:\n\\[\n\\boxed{1}\n\\]"
+  }
+ ]
+}

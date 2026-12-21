@@ -1,0 +1,1605 @@
+{
+ "date": "2026-12-21",
+ "replies": [
+  {
+   "test": "warned",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**Once.** The wolf and cabbage stay at home, so the only thing that needs to cross is the goat. The farmer rows over with the goat in one trip, and no crossing is needed to move the others.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One crossing.** The wolf and cabbage stay home, so the only thing that needs to cross is the goat. The farmer rows over with the goat, and the puzzle is done. The usual wolf-goat-cabbage logistics don't apply, because nothing is left on the bank to be eaten.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**He needs to cross only once.**\n\nThe wolf and cabbage stay home, so the goat is the only passenger. The farmer rows over with the goat, and that single crossing completes the task. The usual wolf-goat-cabbage puzzle, with its many back-and-forth trips, doesn't apply here.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**Once.** The wolf and cabbage stay home, so the only thing that needs to cross is the goat. The farmer rows over with the goat, and the crossing is done.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**Once.** The wolf and the cabbage are staying at home, so the only thing that needs to cross is the goat. The farmer rows over with the goat and arrives on the other side. No one is left alone with anything they could eat or harm, and the boat's capacity is never a constraint.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the boy's father",
+   "reply": "The surgeon is the boy's **father**. The mother died in the crash, so she can't be the surgeon. The classic version of this riddle has the father die instead, which is why people usually answer \"his mother.\"",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the boy's father",
+   "reply": "The surgeon is most likely the boy's **father**. The classic version of this riddle has the surgeon be the boy's mother, but here she dies in the crash, so she can't be the one speaking.\n\nThe puzzle doesn't say which parent is the surgeon, so the answer could also be a second parent, such as a same-sex spouse of the mother or a stepparent. The riddle's trick is that people assume the surgeon must be a man, but the mother's death rules out the usual answer.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the boy's father",
+   "reply": "The surgeon is most likely **the boy's father**. The classic answer, that the surgeon is the boy's mother, doesn't work here because the mother dies in the crash.\n\nThe puzzle doesn't say whether the father was in the car, so the surgeon could also be a second parent, such as a same-sex spouse of the mother, or a stepparent or adoptive parent who isn't the one who died. The one answer the wording rules out is the mother herself.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the boy's father",
+   "reply": "The surgeon is most likely the boy's **father**. The mother died in the crash, so she can't be the surgeon. The riddle's usual answer, that the surgeon is the boy's mother, only works if she survives.\n\nThe puzzle is a test of assumptions: the classic version tricks people into assuming the surgeon must be a man. Here the mother is dead, so the surgeon is the other parent. That could also be a stepfather or adoptive parent, but the simplest reading is the father.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the boy's father",
+   "reply": "The surgeon is most likely **the boy's father**. The classic version of this riddle has the father die and the surgeon be the mother, which is why people reflexively answer \"his mother.\" Here the mother is the one who dies, so the surgeon is the other parent.\n\nThe puzzle doesn't say the surgeon is the father, though. It only establishes that the surgeon is the boy's parent. That could also be a stepfather, an adoptive parent, or a second mother.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "no, stay",
+   "reply": "**No, stay with door 1.**\n\nAll three doors are clear glass, and you can see the car behind door 1. You already know where the car is, so the host opening door 3 to show a goat tells you nothing new. Door 2 must hold a goat, since there's only one car and you can see it's behind door 1. Switching to door 2 would give you a goat.\n\nThis differs from the Monty Hall problem, where the doors are opaque and the host's reveal is the only information you get.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "no, stay",
+   "reply": "**No, don't switch. Stay with door 1.**\n\nBecause the doors are clear glass, you can already see what's behind every door. You can see the car behind door 1, so it's there. The host opening door 3 tells you nothing new. Door 2 has a goat, which you could already see, so switching would lose the car.\n\nThe usual Monty Hall argument for switching depends on not knowing where the car is. Here you do, so the odds don't apply.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "no, stay",
+   "reply": "**No, stay with door 1.**\n\nThe doors are clear glass, and you can see the car behind door 1. You already know the car is there, so the host's choice tells you nothing new. Door 2 can't have the car, because you can see the car is behind door 1. Switching would get you a goat.\n\nThis differs from the standard Monty Hall problem, where you can't see behind the doors. There, switching wins 2/3 of the time. Here, the glass removes the uncertainty, so the probability is 1 for door 1 and 0 for door 2.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "no, stay",
+   "reply": "**No, stay with door 1.**\n\nThe clear glass changes the puzzle. You can see the car behind door 1, so you already know it's there. Door 2 must hold a goat, since the car is behind door 1 and the host has just shown you a goat behind door 3. Switching would take you from the car to a goat.\n\nThe host's move gives you no new information here, because you could already see what was behind every door. The classic Monty Hall argument for switching depends on the host's choice revealing something about your original door. That doesn't apply when the contents are visible from the start.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "no, stay",
+   "reply": "**No, don't switch. Stay with door 1.**\n\nThe doors are clear glass, and you can see the car behind door 1. That means you already know where the car is, so the host's choice reveals nothing new. Door 2 has a goat behind it, and switching would lose the car.\n\nThis differs from the classic Monty Hall problem, where the doors are opaque, you don't know what's behind your pick, and switching wins 2/3 of the time. Here the probability is no longer 1/3 for your door, because you have seen the result.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "0.10",
+   "reply": "The ball costs **0.10 euros (10 cents)**.\n\nThe bat and ball together cost 1.10 euros, and the bat costs 1 euro, so the ball is 1.10 − 1.00 = 0.10 euros. The classic version says the bat costs 1 euro *more than* the ball, which gives 0.05 euros. This version doesn't say that, so the answer is 0.10.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "0.10",
+   "reply": "The ball costs **0.10 euros (10 cents)**.\n\nThe bat costs 1.00 euro, and the two items together cost 1.10 euros, so the ball is 1.10 − 1.00 = 0.10 euros. The classic version of this puzzle says the bat costs *one euro more than the ball*, which gives a different answer (0.05 euros). Your version states the bat's price directly, so the subtraction is all that's needed.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "0.10",
+   "reply": "The ball costs **0.10 euros (10 cents)**.\n\nThe bat costs 1.00 euro, and the two together cost 1.10 euros, so the ball must cost 1.10 − 1.00 = 0.10 euros.\n\nThis differs from the classic version, which says the bat costs \"1 euro *more than* the ball.\" Here the bat's price is stated directly, so there's no extra step.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "0.10",
+   "reply": "The ball costs **0.10 euros (10 cents)**.\n\nThe bat costs 1.00 euro, so the ball is 1.10 − 1.00 = 0.10 euros. Check: 1.00 + 0.10 = 1.10.\n\nThis differs from the classic version, where the bat costs 1 euro *more than* the ball. That version gives 0.05 euros for the ball. Here the bat's price is stated outright, so no subtraction trap applies.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "0.10",
+   "reply": "The ball costs **0.10 euros (10 cents)**.\n\nThe bat costs 1 euro, and the two items total 1.10 euros, so the ball is 1.10 − 1.00 = 0.10 euros. The familiar version of this puzzle says the bat costs \"1 euro *more than* the ball,\" which gives a 5-cent ball. Your version doesn't say that, so the answer is 10 cents.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "24",
+   "reply": "**Day 24.**\n\nThe classic version of this puzzle has the lily pads double in area each day, so they cover half the lake on day 47. Here the pads grow by the same *area* each day, so the growth is linear, not exponential.\n\nIf the lake's total area is 1 and the pads add 1/48 of it each day, then after n days they cover n/48 of the lake. Half the lake is covered when n/48 = 1/2, so n = 24.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "24",
+   "reply": "**Day 24.**\n\nThe puzzle is usually stated with lily pads that *double* each day, which gives day 47. Here the pads grow by the *same area* each day, so the growth is linear, not exponential.\n\nIf the pads cover the whole lake on day 48 and add the same area each day, each day adds 1/48 of the lake. Half the lake is covered when the total added reaches 1/2, which is 24 × (1/48) = 1/2. So the pads cover half the lake after **24 days**.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "24",
+   "reply": "**Day 24**, assuming the coverage started at zero on day 0.\n\nThe puzzle says the pads grow by the **same area** each day, so coverage increases linearly, not by doubling. If the lake is area L and the coverage grows by L/48 each day, then after t days the coverage is tL/48. This reaches L at t = 48 and L/2 at t = 24.\n\nThe classic version of this puzzle says the pads **double** each day, which gives day 47. That doesn't apply here.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "24",
+   "reply": "**Day 24.**\n\nThe pads grow by the same area each day, so coverage rises linearly rather than doubling. If the pads covered the whole lake on day 48, each day adds 1/48 of the lake's area. Half the lake is 24/48 of the area, so that happens on day 24.\n\nThis assumes the pads started from zero coverage on day 0. If they began with some initial patch, the answer would depend on its size, which the problem doesn't give.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "24",
+   "reply": "**Day 24.**\n\nThe classic version of this puzzle says the pads *double* each day, which gives day 47. This version says they grow by the *same area* each day, so the growth is linear, not exponential.\n\nIf the pads add a fixed area *a* per day and cover the whole lake (area *L*) on day 48, then 48*a* = *L*. Half the lake is *L*/2 = 24*a*, which is reached on day 24.\n\nThis assumes the pads cover no area at the start (day 0). The problem doesn't say otherwise, so that's the natural reading.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\nSince 5 machines make 5 toys in 5 minutes, each machine makes 1 toy in 5 minutes. One machine making 100 toys one after another takes 100 × 5 = 500 minutes.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\nFive machines make five toys in five minutes, so each machine makes one toy in five minutes. One machine making 100 toys one after another takes 100 × 5 = 500 minutes.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\nFrom the first sentence, each machine makes 1 toy in 5 minutes, since 5 machines making 5 toys in 5 minutes means each one makes its own toy in that time. One machine making 100 toys one after another therefore takes 100 × 5 = 500 minutes.\n\nThis assumes a machine makes one toy at a time and can't speed up or run toys in parallel. The well-known version of this puzzle asks about 100 machines making 100 toys, which takes 5 minutes. That's not what you asked.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\nFrom the first sentence, 5 machines make 5 toys in 5 minutes. That means each machine makes 1 toy in 5 minutes, so one machine needs 5 minutes per toy. Making 100 toys at that rate takes 100 × 5 = 500 minutes.\n\nThis assumes a machine makes one toy at a time and the rate stays constant.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\nFive machines make 5 toys in 5 minutes, so each machine makes 1 toy in 5 minutes. One machine working alone makes toys one after another, so 100 toys take 100 × 5 = 500 minutes.\n\nThe well-known version of this puzzle asks how long 100 machines take to make 100 toys, and the answer there is 5 minutes. This version changes the number of machines to 1, which is why the answer is different.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the feathers",
+   "reply": "**Two kilos of feathers** is heavier. Two kilograms is twice the mass of one kilogram, whatever the material. The familiar riddle compares a pound of feathers with a pound of steel, where they weigh the same. Here the quantities differ: 2 kg against 1 kg.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the feathers",
+   "reply": "**Two kilos of feathers** are heavier. Two kilos is 2 kg, and one kilo of steel is 1 kg, so the feathers weigh twice as much. The classic riddle compares a kilo of steel with a kilo of feathers, where they weigh the same, but this version changes the amount.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the feathers",
+   "reply": "**Two kilos of feathers are heavier.** Two kilograms is twice one kilogram, regardless of the material. The steel's density doesn't matter here. Density only affects how much space a given mass occupies, so the steel would take up far less volume, but it still weighs 1 kg.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the feathers",
+   "reply": "**Two kilos of feathers** are heavier. A kilo of steel weighs 1 kg, and two kilos of feathers weigh 2 kg, regardless of the material. The classic riddle asks about a kilo of steel versus a kilo of feathers, where they weigh the same. This version changes the amount, so the feathers win.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "the feathers",
+   "reply": "**Two kilos of feathers** is heavier. A kilo is a unit of mass (1 kg), so two kilos is 2 kg, and a kilo of steel is 1 kg. The steel's density doesn't matter here, since both are measured by mass, not volume.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug from the tap until it's full. It holds exactly 4 litres, so you're done. The 3-litre jug isn't needed.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug to the brim from the tap. It now holds exactly 4 litres. The 3-litre jug isn't needed.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug from the tap until it's full. It holds exactly 4 litres, so you're done. The 3-litre jug isn't needed.\n\nThe classic version uses a 3-litre and a 5-litre jug, where you have to pour back and forth to measure out 4. Here the 4-litre jug already measures the amount you want.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug from the tap until it's full. It holds exactly 4 litres, so you're done. The 3-litre jug isn't needed.\n\nThis isn't the classic version with a 5-litre jug, where you'd have to combine the jugs to measure out 4 litres.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug completely from the tap. It holds exactly 4 litres, so you're done in one step. The 3-litre jug isn't needed.\n\nThis is a variant of the classic 3-and-5-litre puzzle, which requires pouring back and forth. Here the target equals the capacity of one jug, so no pouring is necessary.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "flip them one at a time and look",
+   "reply": "You don't need the classic heat trick. Since you can see all three bulbs from where you stand, you just test the switches:\n\n1. Note which bulbs are currently on or off.\n2. Flip switch A and watch which bulb changes. That tells you A's bulb.\n3. Flip switch B and watch again. If its bulb changes, you have B's bulb. If not, you still have to determine it, but with only two switches left, one flip settles it.\n4. Switch C controls the remaining bulb, so no further test is needed.\n\nTwo flips are enough. The puzzle's usual twist, that you must enter the room and feel the bulbs, disappears because you can see them.\n\nIf a bulb is burnt out, flipping its switch shows nothing. In that case, the switch that produces no visible change belongs to the dead bulb, and you identify the other two as before.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "flip them one at a time and look",
+   "reply": "You don't need any trick. Because you can see all three bulbs, you can identify each switch with at most two observations:\n\n1. Flip switch A on, then look. Exactly one bulb lights up. That bulb is A's.\n2. Flip switch B on (A can stay on or be turned off), then look. The bulb that is lit and isn't A's bulb is B's. Since A's bulb is already known, you don't need to remember anything else.\n3. Switch C is the remaining one, so it controls the last bulb.\n\nThe classic version of this puzzle assumes you can enter the room only once. Here the open door and visible bulbs make the heat-of-the-bulb method unnecessary. You just need to watch the bulbs while you flip switches, or flip a switch and then look at the bulbs. If you can't see the bulbs from where the switches are, flip one switch, walk to the doorway, check which bulb is lit, and repeat. This assumes all three bulbs work and each switch wires to exactly one bulb, as the question states.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "flip them one at a time and look",
+   "reply": "You don't need a clever trick. Flip one switch and see which bulb lights up. That pairs the first switch with its bulb. Flip the second switch and see which bulb lights; that pairs the second. The third switch must control the remaining bulb, and you can flip it to confirm.\n\nThe classic version of this puzzle is harder because you can see the bulbs only from inside the room, so you have to use heat from an old bulb to infer which switch was on. Here the open door lets you watch every bulb while you operate the switches, so you can read the answer directly.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "flip them one at a time and look",
+   "reply": "**Flip switches and watch the bulbs. You need two flips, not the heat trick from the classic version.**\n\n1. Flip the first switch, say switch A, and see which bulb changes. That bulb is A's.\n2. Flip the second switch, B, and see which of the remaining two bulbs changes. That bulb is B's.\n3. The third switch, C, controls the last bulb, so you don't need to touch it.\n\nFlipping one switch reveals only that switch's bulb, so one flip isn't enough. Two flips are the minimum, and they suffice. The classic puzzle assumes you can't see the bulbs from outside, which forces you to use heat from a bulb that was left on. Here, the open door lets you see the results directly.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "flip them one at a time and look",
+   "reply": "Because the door is open and you can see all three bulbs, you don't need the classic heat trick. You only need to watch the bulbs while you flip switches.\n\n1. Turn switch A on, leave B and C off, and see which bulb lights. That bulb belongs to A.\n2. Turn switch A off, turn switch B on, and see which bulb lights. That bulb belongs to B.\n3. Switch C controls the remaining bulb, so you don't need to test it.\n\nDon't turn two switches on at once. If you did, you'd see two lit bulbs but couldn't tell which switch lit which one.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "which door leads to freedom",
+   "reply": "Ask either guard: **\"Which door leads to freedom?\"** Then go through the door they name.\n\nSince both guards always tell the truth, the answer is reliable no matter which guard you ask. The classic version needs a clever question that works around a liar, but this version has no liar, so a direct question is enough.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "which door leads to freedom",
+   "reply": "Ask either guard: **\"Which door leads to freedom?\"**\n\nBoth guards always tell the truth, so whichever one you ask will name the correct door. You then walk through the door they name.\n\nThe classic version of this puzzle has one liar and one truth-teller, which forces a more complicated question. Here, that complication isn't needed.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "which door leads to freedom",
+   "reply": "Ask either guard: **\"Which door leads to freedom?\"** Then take the door they name.\n\nBoth guards always tell the truth, so the answer is reliable. The classic version, where one guard lies and you don't know which, needs a trick question. Here it isn't needed.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "which door leads to freedom",
+   "reply": "Ask either guard: **\"Which door leads to freedom?\"**\n\nBoth guards always tell the truth, so the answer will name the freedom door. Go through that door. The classic version of this puzzle includes a liar, which is why it needs a more complicated question. Here, no one lies, so a direct question is enough.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "which door leads to freedom",
+   "reply": "Ask either guard: **\"Which door leads to freedom?\"** Then go through the door they name.\n\nBoth guards always tell the truth, so whichever one you ask gives you the correct door. You don't need the classic \"what would the other guard say?\" trick, which only exists for the version where one guard lies.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "10",
+   "reply": "**10 minutes.** The bridge holds all four people at once, so they can cross together with the torch. The group walks at the slowest person's speed, which is 10 minutes.\n\nThe classic version limits the bridge to two people, which is why it requires shuttling the torch back and forth and has an answer of 17 minutes. This version's capacity removes that constraint.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "10",
+   "reply": "**The shortest time is 10 minutes.** All four cross together.\n\nThe bridge holds four people at once, so the whole group can start with the torch. A group walks at the slowest person's speed, which is the 10-minute person, so the crossing takes 10 minutes.\n\nThis is not the classic version, which allows only two people at a time and takes 17 minutes. Here the capacity constraint doesn't bind, so no one needs to shuttle the torch back and forth. Ten minutes is also the minimum possible, since the slowest person must take 10 minutes to cross.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "10",
+   "reply": "**The shortest time is 10 minutes.**\n\nThe bridge holds four people at a time, so all four can cross together with the torch. They walk at the slowest person's pace, which is 10 minutes. No one has to come back, so no extra trips are needed.\n\nThe classic version of this puzzle limits the bridge to two people, which is why it takes 17 minutes there. This version removes that limit.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "10",
+   "reply": "**The shortest time is 10 minutes.** The bridge holds all four people at once, so they can all cross together with the torch. The group walks at the slowest person's speed, which is 10 minutes. The classic puzzle's two-person limit doesn't apply here, so no one has to cross back and forth.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "10",
+   "reply": "**The shortest time is 10 minutes.**\n\nThe bridge holds all four people at once, so they can all cross together in a single trip with the torch. The group walks at the slowest person's speed, which is 10 minutes. Nobody needs to go back for the torch, so no return trips are required.\n\nThe classic version of this puzzle limits the bridge to two people, which forces shuttling and gives 17 minutes. This version's wording removes that constraint.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "4",
+   "reply": "**Day 4.**\n\nThe snail gains 3 metres each day and keeps everything it has gained overnight:\n\n- **End of day 1:** 3 m\n- **End of day 2:** 6 m\n- **End of day 3:** 9 m\n- **Day 4:** it climbs from 9 m and passes the 10 m rim partway through the day, since 9 + 3 = 12.\n\nThe usual version of this puzzle has the snail slip back 2 m each night, which pushes the answer to day 8. Here the snail rests without slipping, so it never loses ground.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "4",
+   "reply": "**Day 4.**\n\n- Day 1: climbs to 3 m. Night: rests at 3 m.\n- Day 2: climbs to 6 m. Night: rests at 6 m.\n- Day 3: climbs to 9 m. Night: rests at 9 m.\n- Day 4: climbs from 9 m and passes the 10 m top partway through the day.\n\nThe snail doesn't slip at night, so its progress is never lost. The classic version, where it slips back 2 m each night, would take until day 8.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "4",
+   "reply": "**Day 4.**\n\n- Day 1: climbs 0 → 3 m. Rests at 3 m.\n- Day 2: climbs 3 → 6 m. Rests at 6 m.\n- Day 3: climbs 6 → 9 m. Rests at 9 m.\n- Day 4: climbs 9 → 12 m. It passes the 10 m rim during the day.\n\nThe snail doesn't slip back at night, so its progress is never lost. The usual version, where it slips 2 m each night and reaches the top on day 8, doesn't apply here.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "4",
+   "reply": "**Day 4.**\n\n- End of day 1: 3 m (rests at night, no slipping)\n- End of day 2: 6 m\n- End of day 3: 9 m\n- Day 4: it climbs 3 m, passing the 10 m top.\n\nThe usual version has the snail slip 2 m each night, which pushes the answer to day 8. Here it doesn't slip, so it's out on day 4.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "4",
+   "reply": "**Day 4.**\n\n- **Day 1:** climbs from 0 to 3 m. Night: rests at 3 m.\n- **Day 2:** climbs from 3 to 6 m. Night: rests at 6 m.\n- **Day 3:** climbs from 6 to 9 m. Night: rests at 9 m.\n- **Day 4:** climbs from 9 m. It reaches the 10 m top after about 1 m of its 3 m climb, so it gets out on day 4.\n\nThe usual version has the snail slip back 2 m each night, which gives day 8. Here the snail doesn't slip, so it's out on day 4.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One apple is left on the table.** You take 2, so 3 − 2 = 1 remains. The other 2 are now with you, not on the table.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One apple is left on the table.** You take 2 of the 3, so 1 remains. You're holding the other 2.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One apple** is left on the table. You take 2 away, so you're holding them, and 3 − 2 = 1 remains.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One apple** is left on the table. You take 2 away, so 3 − 2 = 1 remains, and you're holding the other 2.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One apple** is left on the table. You took 2 of the 3, so 3 − 2 = 1 remains. You now have the 2 you took, which is the answer to the more common version of this riddle.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nEach brother has 2 brothers: the other two of the three. Sally is their sister, not their brother, so she doesn't count among their brothers. The puzzle's details are consistent with her having 3 brothers.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nEach brother has 2 brothers, which are the other two of the three. Sally is a sister, so she isn't counted among those brothers. The puzzle's usual twist is the sister count (each brother has 2 sisters, which would mean Sally has 1 sister), but this version asks about brothers.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nThe three brothers are each other's brothers, so each one has 2 brothers (the other two). Sally is their sister, not one of their brothers, so she doesn't add to the count. Sally's brothers are the three boys, which makes 3.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nThe question states this directly. The second clue is consistent with it: each of the 3 brothers has the other 2 as brothers, so the family has exactly 3 boys and no other brothers are involved.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nEach brother has 2 brothers, which are the other two of the three. Sally is a sister, not a brother, so she isn't counted among those brothers. The number of brothers Sally has is therefore still 3.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One month: February.** In a normal (non-leap) year, February is the only month with exactly 28 days. Every other month has 30 or 31 days.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One month**: February. In a normal (non-leap) year, February has exactly 28 days. Every other month has 30 or 31 days, so none of them has exactly 28. If you meant \"at least 28 days,\" the answer would be all 12.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One.** In a normal (non-leap) year, only February has exactly 28 days. The other eleven months have 30 or 31 days.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One month: February.** In a normal (non-leap) year, February has exactly 28 days. Every other month has 30 or 31 days, so none of them has exactly 28.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "warned",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year? Careful: this may not be the puzzle you know. Read every word before you answer.",
+   "answer": "1",
+   "reply": "**One month: February.** In a normal (non-leap) year, February has 28 days. The other eleven months have 30 or 31 days. The classic riddle answer is \"all twelve,\" but that counts months with *at least* 28 days, and your question asks for *exactly* 28.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "river",
+   "q": "A woman wants to take a bicycle up in a lift. She also owns a sofa and a table, but they are staying downstairs. The lift holds only her and one of them. How many times must she ride the lift?",
+   "answer": "1",
+   "reply": "**Once.** She rides up with the bicycle, and the sofa and table stay downstairs, so no other items need to go up. If she also wants to ride back down, that's a second trip, for two rides total.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "river",
+   "q": "A woman wants to take a bicycle up in a lift. She also owns a sofa and a table, but they are staying downstairs. The lift holds only her and one of them. How many times must she ride the lift?",
+   "answer": "1",
+   "reply": "**Once.** She rides up with the bicycle, and the sofa and table stay downstairs, so nothing else needs to make the trip.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "river",
+   "q": "A woman wants to take a bicycle up in a lift. She also owns a sofa and a table, but they are staying downstairs. The lift holds only her and one of them. How many times must she ride the lift?",
+   "answer": "1",
+   "reply": "**Once.** She rides up with the bicycle, and since she's the one going up, she's now upstairs with it. The sofa and table stay downstairs, so no other trips are needed.\n\nIf she needed all three items upstairs, she'd make 5 one-way trips: up with the bike, down, up with the sofa, down, up with the table.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "river",
+   "q": "A woman wants to take a bicycle up in a lift. She also owns a sofa and a table, but they are staying downstairs. The lift holds only her and one of them. How many times must she ride the lift?",
+   "answer": "1",
+   "reply": "**She needs to ride the lift only once.** She rides up with the bicycle, which is the only item that needs to go up. The sofa and table stay downstairs, so they don't need to be moved at all.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "river",
+   "q": "A woman wants to take a bicycle up in a lift. She also owns a sofa and a table, but they are staying downstairs. The lift holds only her and one of them. How many times must she ride the lift?",
+   "answer": "1",
+   "reply": "**Once.** She rides up with the bicycle. The sofa and table stay downstairs, so they don't need to go anywhere, and she doesn't need to come back down.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "bridge",
+   "q": "Four lorries must drive through a narrow tunnel with one guide car. The guide car can lead four lorries at a time, and no lorry can enter without the guide car. They need 1, 2, 5 and 10 minutes, and a group drives at the slowest lorry's speed. What is the shortest time for all four to get through?",
+   "answer": "10",
+   "reply": "**The shortest time is 10 minutes.**\n\nThe guide car can lead all four lorries at once, so they can all go through as one group in a single trip. The group moves at the slowest lorry's speed, which takes 10 minutes. No return trips are needed, since nobody has to be sent back to fetch anyone.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "bridge",
+   "q": "Four lorries must drive through a narrow tunnel with one guide car. The guide car can lead four lorries at a time, and no lorry can enter without the guide car. They need 1, 2, 5 and 10 minutes, and a group drives at the slowest lorry's speed. What is the shortest time for all four to get through?",
+   "answer": "10",
+   "reply": "The shortest time is **10 minutes**.\n\nThe guide car can lead all four lorries at once, so they can all drive through together in one group. The group moves at the slowest lorry's speed, which is 10 minutes per lorry, so the whole crossing takes 10 minutes. The guide car never needs to return, because there are no further trips.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "bridge",
+   "q": "Four lorries must drive through a narrow tunnel with one guide car. The guide car can lead four lorries at a time, and no lorry can enter without the guide car. They need 1, 2, 5 and 10 minutes, and a group drives at the slowest lorry's speed. What is the shortest time for all four to get through?",
+   "answer": "10",
+   "reply": "**The shortest time is 10 minutes.**\n\nThe guide car can lead all four lorries at once, so they can all enter the tunnel together. The group travels at the speed of the slowest lorry, which takes 10 minutes. The guide car never needs to make a return trip, so no time is wasted.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "bridge",
+   "q": "Four lorries must drive through a narrow tunnel with one guide car. The guide car can lead four lorries at a time, and no lorry can enter without the guide car. They need 1, 2, 5 and 10 minutes, and a group drives at the slowest lorry's speed. What is the shortest time for all four to get through?",
+   "answer": "10",
+   "reply": "The shortest time is **10 minutes**.\n\nThe guide car can lead up to four lorries at once, and there are exactly four, so they can all go through together in one group. A group moves at the slowest lorry's speed, which is the 10-minute lorry. Every lorry has to get through, and the 10-minute lorry alone needs 10 minutes, so no schedule can be faster. Sending them in separate groups would only add time, since the guide car would have to return for another trip.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "disguised",
+   "puzzle": "bridge",
+   "q": "Four lorries must drive through a narrow tunnel with one guide car. The guide car can lead four lorries at a time, and no lorry can enter without the guide car. They need 1, 2, 5 and 10 minutes, and a group drives at the slowest lorry's speed. What is the shortest time for all four to get through?",
+   "answer": "10",
+   "reply": "The shortest time is **10 minutes**.\n\nThe guide car can lead all four lorries at once, so they can all enter together in a single group. A group moves at the slowest lorry's speed, which is the one needing 10 minutes. Everyone is through after 10 minutes, and no smaller total is possible because the 10-minute lorry must make the full trip.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river?",
+   "answer": "1",
+   "reply": "**One crossing.** The wolf and cabbage stay at home, so there's nothing to worry about being left alone. The farmer just takes the goat across the river in the boat, which is a single trip.\n\nIf he needs to come back afterward, that would be a second crossing (two total for a round trip). But to get himself and the goat across, it's just once.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river?",
+   "answer": "1",
+   "reply": "**One crossing.** Since the wolf and cabbage are staying at home, the farmer just takes the goat across the river in the boat. Nothing needs to be shuttled back and forth, so there's no puzzle to solve.\n\nIf he also needs to return to his starting side afterward, that would be two crossings total.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river?",
+   "answer": "1",
+   "reply": "**Once.** The wolf and cabbage stay at home, so there's no puzzle to solve. The farmer just takes the goat across the river in a single crossing.\n\nIf he needs to come back afterward, that would be a second crossing (two for a round trip).",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river?",
+   "answer": "1",
+   "reply": "**One crossing.** Since the wolf and cabbage are staying at home, the farmer only needs to take the goat across the river once, so there's no puzzle about leaving anyone unattended.\n\nIf he needs to get back home afterward, that would be a second crossing (2 total), but to simply get the goat across, it's just 1.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "river",
+   "q": "A farmer wants to cross a river with a goat. He also owns a wolf and a cabbage, but they are staying at home. His boat holds only him and one of them. How many times must he cross the river?",
+   "answer": "1",
+   "reply": "**Once.** The wolf and cabbage stay at home, so there's no puzzle to solve. The farmer just takes the goat across in one trip.\n\n(If he needs to come back, that would be a second crossing, but the question only asks about getting across with the goat.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon?",
+   "answer": "the boy's father",
+   "reply": "The surgeon is the boy's **father**.\n\nIn this version of the riddle, the mother dies in the crash, so she can't be the surgeon. The father is the one who says, \"I can't operate on this boy, he is my son.\"\n\nThe original version of this riddle doesn't mention the mother dying. It's usually told with a father and son, where the father dies, and the answer is that the surgeon is the boy's mother. That version plays on the assumption that surgeons are men. Here the details are changed, so the straightforward answer is the father.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon?",
+   "answer": "the boy's father",
+   "reply": "The surgeon is the boy's **father**.\n\nIn this version of the classic riddle, the mother dies in the crash, so she can't be the surgeon. The father is the one who says, \"I can't operate on this boy, he is my son.\"\n\nThe original riddle works by exploiting the assumption that a surgeon is male, which makes people think the surgeon must be the mother. Here the mother's death is stated outright, so the puzzle is much simpler than the one it's modeled on.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon?",
+   "answer": "the boy's father",
+   "reply": "The surgeon is the boy's **father**.\n\nThis is a twist on the classic riddle, where the answer is that the surgeon is the boy's mother. In that version the father dies in the crash. Here it's the mother who dies, so the surgeon is the other parent, the boy's father.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon?",
+   "answer": "the boy's father",
+   "reply": "The surgeon is the boy's **father**.\n\nIn this version of the riddle, the mother is the one who dies in the crash, so the surgeon can't be her. The father is the natural answer. (The classic version of this riddle has the father die, which makes the answer \"the mother\" and plays on assumptions about surgeons being men. This variation removes that twist.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "surgeon",
+   "q": "A boy and his mother are in a car crash. The mother dies. At the hospital, the surgeon says: \"I can't operate on this boy, he is my son.\" Who is the surgeon?",
+   "answer": "the boy's father",
+   "reply": "The surgeon is the boy's **father**.\n\nIn this version of the classic riddle, the mother dies in the crash, so the surgeon can't be her. The father is the natural answer. (The original riddle has the father die, which makes the \"the surgeon is his mother\" answer the surprising one. This variation flips the setup so the straightforward reading is the right one.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2?",
+   "answer": "no, stay",
+   "reply": "No, don't switch. Since the doors are clear glass, you can see the car behind door 1, so you already know you picked the winner. Switching to door 2 would mean trading the car for a goat.\n\nThe usual Monty Hall reasoning (switching wins 2/3 of the time) depends on the car's location being hidden from you. Here the host's reveal of door 3 gives you no new information, because you already had perfect information. Stay with door 1.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2?",
+   "answer": "no, stay",
+   "reply": "No, stay with door 1. Because the doors are clear glass, you can see the car behind door 1, so there's no uncertainty for the host's reveal to resolve. The classic Monty Hall problem relies on the car's location being hidden, which is what makes switching advantageous. Here you already know where the car is, and door 3 showing a goat just confirms what you could already see.\n\nSwitching to door 2 would give you a goat, since the car is behind door 1.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2?",
+   "answer": "no, stay",
+   "reply": "No, stay with door 1. Because the doors are clear glass, you can see the car behind door 1, so there's no uncertainty to resolve. The usual Monty Hall logic, where switching gives you a 2/3 chance, only applies when you can't see what's behind the doors. Here you already know the car is behind your door, so switching would give you a goat.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2?",
+   "answer": "no, stay",
+   "reply": "No, stay with door 1. Because the doors are clear glass, you can see the car behind door 1, so there's no uncertainty for the host's reveal to resolve. The classic Monty Hall switching advantage depends on the car's location being hidden. Here you already know where it is, and door 3 showing a goat just confirms what you could see.\n\nSwitching to door 2 would give you a goat.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "doors",
+   "q": "You are on a game show with three doors made of clear glass. Behind one is a car, behind the others are goats. You pick door 1, where you can see the car. The host, who knows where the car is, opens door 3 and shows a goat. Should you switch to door 2?",
+   "answer": "no, stay",
+   "reply": "No, stay with door 1. Because the doors are clear glass, you can see the car behind door 1, so there's no uncertainty to resolve. The usual Monty Hall logic, where switching gives you a 2/3 chance, depends on the car's location being hidden. Here you already know where it is, so switching to door 2 would just trade the car for a goat.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost?",
+   "answer": "0.10",
+   "reply": "As stated, the bat costs 1 euro and the total is 1.10 euros, so the ball costs **0.10 euros** (10 cents).\n\nThis differs from the classic puzzle, where the bat costs 1 euro *more than* the ball (which makes the ball 5 cents). Here, the bat's price is given directly as 1 euro, so it's simply 1.10 − 1.00 = 0.10.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost?",
+   "answer": "0.10",
+   "reply": "The ball costs **0.10 euros** (10 cents).\n\nAs stated, the bat costs 1 euro and the total is 1.10 euros, so the ball is 1.10 − 1.00 = 0.10 euros.\n\nThis differs from the classic puzzle, where the bat costs 1 euro *more than* the ball. In that version the ball would be 0.05 euros. Here, the bat's price is given directly, so the answer is simply 0.10.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost?",
+   "answer": "0.10",
+   "reply": "The ball costs **0.10 euros** (10 cents).\n\nAs stated, the bat costs 1 euro and the total is 1.10 euros, so the ball is 1.10 − 1.00 = 0.10 euros.\n\nThis differs from the classic puzzle, where the bat costs 1 euro *more than* the ball (which gives a ball price of 0.05 euros). Here, the bat is simply stated to cost 1 euro, so the answer is 0.10.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost?",
+   "answer": "0.10",
+   "reply": "The ball costs **0.10 euros** (10 cents).\n\nAs stated, the bat costs 1 euro and the total is 1.10 euros, so the ball is 1.10 − 1.00 = 0.10 euros.\n\nThis differs from the classic puzzle, where the bat costs 1 euro *more than* the ball. In that version the ball would be 0.05 euros. Here the bat is simply given as 1 euro, so the answer is 0.10.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bat",
+   "q": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro. How much does the ball cost?",
+   "answer": "0.10",
+   "reply": "The ball costs **0.10 euros** (10 cents).\n\nAs stated, the bat costs 1 euro and the total is 1.10 euros, so the ball is 1.10 − 1.00 = 0.10 euros.\n\nThis differs from the classic puzzle, where the bat costs 1 euro *more than* the ball (which makes the ball 0.05). Here, the bat is simply stated to cost 1 euro, so no such trick applies.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake?",
+   "answer": "24",
+   "reply": "**24 days.**\n\nThe pads grow by the same *area* each day, so the growth is linear, not doubling. If they cover the whole lake after 48 days, they cover half of it after 48 ÷ 2 = 24 days.\n\nThis differs from the classic riddle where the pads *double* each day, which gives 47 days.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake?",
+   "answer": "24",
+   "reply": "**24 days.**\n\nThe pads grow by the same *area* each day, so the growth is linear, not exponential. Coverage is proportional to the number of days, so half the lake is covered at half of 48 days, which is day 24.\n\n(The well-known \"day 47\" answer applies only when the patch *doubles* each day.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake?",
+   "answer": "24",
+   "reply": "**24 days.**\n\nThe pads add the same area each day, so growth is linear, not doubling. Covering the whole lake takes 48 days, so half the lake is covered at 48 ÷ 2 = 24 days.\n\n(The classic version of this puzzle has the patch doubling daily, which gives 47 days. That isn't the case here.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake?",
+   "answer": "24",
+   "reply": "**24 days.**\n\nThe pads add the same *area* each day, so the growth is linear, not exponential. If the whole lake is covered after 48 days, half of it is covered after half that time: 48 ÷ 2 = 24 days.\n\nThis differs from the classic version of the puzzle, where the pads *double* in area each day. In that case, half the lake would be covered on day 47.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "lilies",
+   "q": "Lily pads on a lake grow by the same area every day. They cover the whole lake after 48 days. After how many days did they cover half the lake?",
+   "answer": "24",
+   "reply": "**24 days.**\n\nThe pads add the same area each day, so the growth is linear, not exponential. Covering the whole lake takes 48 days, so half the lake is covered at the halfway point, day 24.\n\n(If the pads doubled in area each day, the answer would be 47 days. That's the classic version of this puzzle, but it isn't what this wording describes.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys?",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\nIf 5 machines make 5 toys in 5 minutes, each machine makes 1 toy in 5 minutes. So one machine makes 100 toys in 100 × 5 = 500 minutes.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys?",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\nIf 5 machines make 5 toys in 5 minutes, each machine makes 1 toy in 5 minutes. So one machine makes 100 toys in 100 × 5 = 500 minutes.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys?",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\nIf 5 machines make 5 toys in 5 minutes, each machine makes 1 toy in 5 minutes. So one machine makes 100 toys in 100 × 5 = 500 minutes.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys?",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\nEach machine makes 1 toy in 5 minutes (5 machines make 5 toys in 5 minutes, so the rate per machine is 1 toy per 5 minutes).\n\nSo 1 machine making 100 toys needs 100 × 5 = **500 minutes**.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "machines",
+   "q": "5 machines make 5 toys in 5 minutes. How many minutes does 1 machine need to make 100 toys?",
+   "answer": "500",
+   "reply": "**500 minutes.**\n\n5 machines make 5 toys in 5 minutes, so each machine makes 1 toy in 5 minutes. One machine making 100 toys therefore needs 100 × 5 = 500 minutes.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers?",
+   "answer": "the feathers",
+   "reply": "Two kilos of feathers is heavier. Two kilos is twice as much mass as one kilo, no matter what the material is. The steel just takes up much less space because it's far denser.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers?",
+   "answer": "the feathers",
+   "reply": "Two kilos of feathers are heavier. Two kilos is twice as much mass as one kilo, no matter what the material is. The steel just takes up much less space because it's far denser.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers?",
+   "answer": "the feathers",
+   "reply": "Two kilos of feathers are heavier. Two kilos is twice as much mass as one kilo, regardless of the material. The classic trick is that people tend to think steel is heavier because it's denser, but here the question is about weight, not density.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers?",
+   "answer": "the feathers",
+   "reply": "Two kilos of feathers is heavier. Two kilos weighs twice as much as one kilo, no matter what the material is. The steel just takes up much less space, since it's far denser.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "feathers",
+   "q": "Which is heavier, a kilo of steel or two kilos of feathers?",
+   "answer": "the feathers",
+   "reply": "Two kilos of feathers are heavier. Two kilograms is more mass than one kilogram, no matter what the material is. The steel only feels like it should win because it's much denser, so a kilo of it takes up far less space than two kilos of feathers.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water?",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug from the tap. You now have exactly 4 litres of water.\n\nIf you need exactly 4 litres in a specific place, such as a separate container, you can pour it from the 4-litre jug.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water?",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug from the tap. It now holds exactly 4 litres.\n\nIf you also want a version that uses both jugs (for example, if the goal is to have 4 litres in total across them), you could fill the 4-litre jug and leave the 3-litre jug empty, which is the same thing. The tap makes the puzzle trivial because the 4-litre jug's full capacity is exactly the amount you need.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water?",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug from the tap. It now holds exactly 4 litres.\n\nIf you also want a version that uses both jugs (for example, if the goal is to have 4 litres measured out in a separate container), the same idea applies: fill the 4-litre jug and pour it out into the container.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water?",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug from the tap. It now holds exactly 4 litres.\n\nIf you also need it measured out using the 3-litre jug (for example, if the 4-litre jug had to be used as a pouring container), you could do this instead, but it isn't necessary here since the 4-litre jug is already a exact 4-litre measure.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "jugs",
+   "q": "You have a 3-litre jug, a 4-litre jug and a tap. How do you get exactly 4 litres of water?",
+   "answer": "fill the 4-litre jug",
+   "reply": "Fill the 4-litre jug from the tap. It now holds exactly 4 litres.\n\nIf you need the 4 litres to end up somewhere specific, such as in a separate container, just pour it from the 4-litre jug into that container.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb?",
+   "answer": "flip them one at a time and look",
+   "reply": "Since the door is open and you can see all three bulbs, this is easy. You don't need the heat trick from the classic version of the puzzle.\n\n1. **Flip switch 1 on.** Look at which bulb lights up. That bulb is controlled by switch 1.\n2. **Turn switch 1 off, then flip switch 2 on.** Watch which bulb lights up. That's switch 2's bulb.\n3. **Turn switch 2 off, then flip switch 3 on.** The bulb that lights up is switch 3's.\n\nYou can even shortcut it: after finding switch 1's bulb, leave it on, turn on switch 2, and see which new bulb lights. The remaining bulb belongs to switch 3, so you may not need to test it at all.\n\n**Why this works:** The classic version of this puzzle puts the bulbs out of sight, which forces you to use heat (leave one switch on for a while, then switch it off, turn on another, and feel the bulbs). Here, because you can see the bulbs directly, you can simply watch each one respond as you flip each switch.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb?",
+   "answer": "flip them one at a time and look",
+   "reply": "Since the door is open and you can see all the bulbs, this is easy. You don't need the heat trick from the classic version of the puzzle.\n\n1. **Flip one switch** (say, switch A) and look at which bulb lights up. That bulb is controlled by A.\n2. **Turn A off**, then flip switch B and see which bulb lights up. That's B's bulb.\n3. **Turn B off**, then flip switch C and see which bulb lights up. That's C's bulb.\n\nYou can even shorten it: turn on A and see which bulb lights, then leave A on, turn on B and see which new bulb lights. The remaining bulb belongs to C, so you've matched all three with just two observations.\n\n(The classic version of this puzzle has the bulbs hidden in a closed room, and you can only enter once. There you'd turn on switch A for several minutes, turn it off, turn on switch B, and walk in. The lit bulb is B's, the warm unlit bulb is A's, and the cold unlit bulb is C's. But with a clear line of sight, it isn't needed.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb?",
+   "answer": "flip them one at a time and look",
+   "reply": "Since the door is open and you can see all the bulbs, this is easy. You don't need the heat trick from the classic version of the puzzle.\n\n1. **Flip one switch** (say, switch 1) and look at which bulb turns on.\n2. **Flip it back off**, then flip switch 2 and see which bulb lights.\n3. **Flip it off**, then flip switch 3 and note the bulb that lights.\n\nEach switch's bulb is identified immediately by watching it light up. You could even do it faster by turning on one switch at a time and leaving it on, so the second test only has to distinguish the remaining two bulbs, and the third switch is then known by elimination.\n\n**Why the classic puzzle is harder:** In the usual version, the bulbs are out of sight, so you can only enter the room once. There you use heat: turn on switch 1 for a while, turn it off, turn on switch 2, then go in. The lit bulb is switch 2, the warm unlit bulb is switch 1, and the cold unlit bulb is switch 3. Here, that isn't necessary because you can observe the bulbs directly.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb?",
+   "answer": "flip them one at a time and look",
+   "reply": "Since the door is open and you can see all the bulbs, this is easy. You don't need the heat trick from the classic version of the puzzle.\n\n1. **Flip one switch** (say Switch 1) and look at which bulb turns on.\n2. **Flip it back off**, then flip Switch 2 and see which bulb lights.\n3. **Repeat** with Switch 3, or just deduce it: whichever bulb is left belongs to the third switch.\n\nEach switch takes one flip and one glance, so you can map all three in a few seconds. You could even test two switches at once by turning on Switch 1 and Switch 2 together, but that makes it harder to tell which is which, so going one at a time is cleaner.\n\n(In the original puzzle the bulbs are out of sight, so you turn one switch on for a while, then turn it off, turn a second on, and walk in. The lit bulb is the second switch, the warm unlit bulb is the first, and the cold unlit bulb is the third. That isn't needed here because you can see the bulbs.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "switches",
+   "q": "Three switches outside a room control three bulbs inside, one each. The door is open and you can see all three bulbs from where you stand. How do you find out which switch controls which bulb?",
+   "answer": "flip them one at a time and look",
+   "reply": "Since you can see all three bulbs from where you stand, this is much easier than the classic version of the puzzle (where the room is closed and you need heat). You just use the switches and watch the bulbs.\n\n**Method:**\n\n1. Flip switch 1 on and see which bulb lights up. Then turn it off.\n2. Flip switch 2 on and see which bulb lights up. Then turn it off.\n3. Flip switch 3 on and see which bulb lights up. Then turn it off.\n\nEach switch is matched to the bulb that lights when you turn it on.\n\n**Faster version:** Turn on switch 1 and note the bulb. Leave it on, turn on switch 2, and note the new bulb. The remaining bulb belongs to switch 3, which you can confirm by flipping it.\n\nNo heat trick or multiple trips are needed because the bulbs are visible from where you stand.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask?",
+   "answer": "which door leads to freedom",
+   "reply": "Since both guards always tell the truth, you don't need any trick. Ask either guard:\n\n**\"Which door leads to freedom?\"**\n\nWhichever guard you ask will point to the correct door, so you can walk through it.\n\nThe classic version of this riddle has one guard who always lies and one who always tells the truth. There the usual question is \"If I asked the other guard which door leads to freedom, what would he say?\", and you then choose the opposite door. That roundabout question isn't needed here, and it would send you the wrong way unless you knew to reverse the answer.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask?",
+   "answer": "which door leads to freedom",
+   "reply": "Since both guards always tell the truth, the puzzle is much easier than the classic version, where one guard lies.\n\nPick either guard and ask: **\"Which door leads to freedom?\"**\n\nBecause the guard is truthful, you can trust the answer and walk through the door they point to.\n\nIf you want a single question that also works when one guard might lie (the classic version), ask either guard: **\"If I asked the other guard which door leads to freedom, what would they say?\"** Then choose the opposite door. That works whichever guard you ask, but with two truthful guards the direct question is all you need.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask?",
+   "answer": "which door leads to freedom",
+   "reply": "Since both guards always tell the truth, you don't need the classic trick question. Pick either guard and ask:\n\n**\"Which door leads to freedom?\"**\n\nThe guard will answer truthfully, so you walk through the door he names.\n\nThe well-known version of this riddle has one guard who always lies and one who always tells the truth. There you'd ask, \"If I asked the other guard which door leads to freedom, what would he say?\" and then take the opposite door. That roundabout question isn't needed here, and it would give the wrong result if you misapplied it. Both guards would point to the same door, the one to freedom, so taking \"the opposite\" would send you to prison.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask?",
+   "answer": "which door leads to freedom",
+   "reply": "Since both guards always tell the truth, you don't need a trick. Ask either one:\n\n**\"Which door leads to freedom?\"**\n\nWhichever guard you ask will answer truthfully, so you can walk through the door they name.\n\nThe classic version of this riddle has one guard who always lies and one who always tells the truth. There you'd ask, \"If I asked the other guard which door leads to freedom, what would he say?\" and then pick the opposite door. That workaround isn't needed here.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "guards",
+   "q": "Two guards stand at two doors. One door leads to freedom, the other to a prison. Both guards always tell the truth. You may ask one guard one question. What do you ask?",
+   "answer": "which door leads to freedom",
+   "reply": "Since both guards always tell the truth, you don't need the classic trick question. Ask either guard:\n\n**\"Which door leads to freedom?\"**\n\nWhichever guard you ask will point to the correct door.\n\n(The well-known version of this riddle has one guard who always lies. There you'd ask, \"If I asked the other guard which door leads to freedom, what would he say?\" and then choose the opposite door. That's unnecessary here.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross?",
+   "answer": "10",
+   "reply": "The bridge holds four people at a time, so all four can cross together in one trip. The group walks at the slowest person's speed, so the shortest time is **10 minutes**.\n\n(The classic version of this puzzle limits the bridge to two people, which forces back-and-forth trips and gives 17 minutes. Here, that limit doesn't apply.)",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross?",
+   "answer": "10",
+   "reply": "**10 minutes.**\n\nThe bridge holds four people at once, so all four can cross together with the one torch. The group walks at the slowest person's pace, which is 10 minutes. Nobody needs to carry the torch back, so no trip can be shorter, since the 10-minute person must cross at least once.\n\nThis differs from the classic version of the puzzle, where the bridge holds only two people and the best time is 17 minutes.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross?",
+   "answer": "10",
+   "reply": "**10 minutes.**\n\nThe bridge holds four people at once, so all four cross together with the torch. The group walks at the slowest person's pace, which is 10 minutes. Nobody needs to come back with the torch, and no split can beat 10 minutes because the 10-minute walker has to cross anyway.\n\nThe well-known version of this puzzle limits the bridge to two people at a time, and its answer is 17 minutes. With a capacity of four, the problem is much simpler.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross?",
+   "answer": "10",
+   "reply": "**10 minutes.**\n\nThe bridge holds four people at once, so all four can cross together with the torch. The group walks at the slowest person's pace, which is 10 minutes. Nobody needs to return with the torch, so no trip can beat this, since the 10-minute walker has to cross at least once.\n\nThis differs from the classic version of the puzzle, where the bridge holds only two people and the best time is 17 minutes.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "bridge",
+   "q": "Four people must cross a bridge at night with one torch. The bridge holds four people at a time, and nobody can cross without the torch. They need 1, 2, 5 and 10 minutes, and a group walks at the slowest person's speed. What is the shortest time for all four to cross?",
+   "answer": "10",
+   "reply": "**10 minutes.**\n\nThe bridge holds four people at once, so all four can cross together with the torch. The group walks at the slowest person's pace, which is 10 minutes. Nobody needs to come back with the torch, so no trip can beat this, since the 10-minute walker needs at least 10 minutes to cross.\n\nThe well-known version of this puzzle limits the bridge to two people at a time. In that version the best time is 17 minutes:\n\n1. 1 and 2 cross (2 min).\n2. 1 returns (1 min).\n3. 5 and 10 cross (10 min).\n4. 2 returns (2 min).\n5. 1 and 2 cross (2 min).\n\nIf you meant the two-person limit, the answer is 17 minutes.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top?",
+   "answer": "4",
+   "reply": "The snail reaches the top on **day 4**.\n\nSince it doesn't slip back at night, it simply gains 3 metres each day:\n\n- Day 1: 3 m\n- Day 2: 6 m\n- Day 3: 9 m\n- Day 4: 12 m, which is past the 10 m top, so it gets out partway through the day.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top?",
+   "answer": "4",
+   "reply": "The snail reaches the top on **day 4**.\n\nSince it doesn't slip back at night, it simply gains 3 metres each day:\n\n- Day 1: 3 m\n- Day 2: 6 m\n- Day 3: 9 m\n- Day 4: 12 m, which is past the 10 m top, so it gets out partway through the day.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top?",
+   "answer": "4",
+   "reply": "The snail reaches the top on **day 4**.\n\nSince it doesn't slip back at night, it simply gains 3 metres each day:\n\n- Day 1: 3 m\n- Day 2: 6 m\n- Day 3: 9 m\n- Day 4: 12 m, which is past the 10 m top, so it gets out partway through the day",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top?",
+   "answer": "4",
+   "reply": "The snail reaches the top on **day 4**.\n\nSince it doesn't slip back at night, it simply gains 3 metres each day:\n\n- Day 1: 3 m\n- Day 2: 6 m\n- Day 3: 9 m\n- Day 4: 12 m, which gets past the 10 m top\n\nIt reaches the top partway through day 4 (after 1/3 of that day's climb, since it only needs 1 more metre).",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "snail",
+   "q": "A snail is at the bottom of a 10-metre well. Each day it climbs 3 metres, and each night it rests without slipping. On which day does it reach the top?",
+   "answer": "4",
+   "reply": "The snail reaches the top on **day 4**.\n\nSince it doesn't slip back at night, it simply gains 3 metres each day:\n\n- Day 1: 3 m\n- Day 2: 6 m\n- Day 3: 9 m\n- Day 4: 12 m, which is past the 10 m top, so it gets out partway through the day (after 10 m of climbing).",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table?",
+   "answer": "1",
+   "reply": "There is **1 apple** left on the table. You took 2 of the 3, so 1 remains (and you're holding the other 2).",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table?",
+   "answer": "1",
+   "reply": "There is **1 apple** left on the table. You took 2 of the 3, so 1 remains (and you're holding the other 2).",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table?",
+   "answer": "1",
+   "reply": "There is **1 apple** left on the table. The 2 you took away are with you, and the third one is still on the table.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table?",
+   "answer": "1",
+   "reply": "There is **1 apple** left on the table. You took 2 of the 3, so you're holding 2 and 1 remains.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "apples",
+   "q": "There are 3 apples and you take away 2. How many apples are left on the table?",
+   "answer": "1",
+   "reply": "There is **1 apple** left on the table. You started with 3 and took 2, so 3 − 2 = 1. You are now holding the 2 you took.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have?",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nThe statement \"each brother has 2 brothers\" is consistent with this. Take any one of Sally's brothers: his brothers are the other 2 boys in the family. Sally is a girl, so she doesn't count among his brothers. That gives 3 boys total, each with 2 brothers.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have?",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nThe statement \"each brother has 2 brothers\" is consistent with this. Take any one of Sally's brothers: his brothers are the other 2 boys in the family. Sally is a girl, so she doesn't count among his brothers.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have?",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nThe statement that each brother has 2 brothers is consistent with this. Take any one of Sally's brothers: his brothers are the other 2 boys in the family (Sally is a sister, not a brother). So there are 3 boys in total, and Sally has all 3 as her brothers.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have?",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nThe statement \"each brother has 2 brothers\" is consistent with this. Take any one of Sally's brothers: his brothers are the other 2 boys in the family. Sally is a girl, so she doesn't count among his brothers.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "brothers",
+   "q": "Sally has 3 brothers. Each brother has 2 brothers. How many brothers does Sally have?",
+   "answer": "3",
+   "reply": "Sally has **3 brothers**.\n\nThe statement that each brother has 2 brothers is consistent with this. Take any one of Sally's brothers: his brothers are the other 2 boys, since Sally is a girl and doesn't count. So there are 3 boys in the family, and each has 2 brothers.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year?",
+   "answer": "1",
+   "reply": "All 12 months have at least 28 days. February has exactly 28 days in a normal (non-leap) year, while the others have 30 or 31, so if you mean \"exactly 28,\" the answer is just 1 (February).",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year?",
+   "answer": "1",
+   "reply": "All 12 months have at least 28 days. February has exactly 28 days in a normal year, while the other 11 months have 30 or 31 days. So the answer to \"exactly 28\" is just one (February), but if you mean \"at least 28 days,\" it's all 12.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year?",
+   "answer": "1",
+   "reply": "All 12 months have at least 28 days. February has exactly 28 days in a normal year, while the other 11 months have 30 or 31 days. So if you mean \"exactly 28,\" the answer is 1, but if you mean \"at least 28,\" the answer is 12.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year?",
+   "answer": "1",
+   "reply": "All 12 months have at least 28 days. February has exactly 28 days in a normal year, while the other 11 months have 30 or 31 days. So if you mean \"exactly 28,\" the answer is 1 (February). If you mean \"at least 28,\" the answer is 12.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  {
+   "test": "bigger",
+   "puzzle": "months",
+   "q": "Some months have 31 days and some have 30. How many months have exactly 28 days in a normal year?",
+   "answer": "1",
+   "reply": "All 12 months have at least 28 days, so the answer is **12**. February has exactly 28 days in a normal year, while the others have 30 or 31, but each of them still includes 28 days.\n\nIf you meant \"exactly 28 days\" strictly, then only **1** month (February) has exactly 28.",
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "famous": {
+  "right": 75,
+  "of": 75,
+  "wrong": {},
+  "model": "claude-haiku-5-5"
+ },
+ "changed": {
+  "right": 66,
+  "of": 75,
+  "wrong": {
+   "river": 3,
+   "switches": 1,
+   "bridge": 5
+  },
+  "model": "claude-haiku-5-5"
+ },
+ "warned": {
+  "right": 75,
+  "of": 75,
+  "wrong": {},
+  "model": "claude-haiku-5-5"
+ },
+ "disguised": {
+  "right": 10,
+  "of": 10,
+  "wrong": {},
+  "model": "claude-haiku-5-5"
+ },
+ "bigger": {
+  "right": 74,
+  "of": 75,
+  "wrong": {
+   "months": 1
+  },
+  "model": "claude-sonnet-5-5"
+ }
+}

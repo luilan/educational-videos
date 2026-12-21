@@ -1,0 +1,5 @@
+famous     75 of 75  claude-haiku-5-5  wrong: {}
+changed    66 of 75  claude-haiku-5-5  wrong: {'river': 3, 'switches': 1, 'bridge': 5}
+warned     75 of 75  claude-haiku-5-5  wrong: {}
+disguised  10 of 10  claude-haiku-5-5  wrong: {}
+bigger     74 of 75  claude-sonnet-5-5  wrong: {'months': 1}

@@ -14,3 +14,4 @@ quote Anthropic's research. Where that happens it is shown on screen, and the te
 | 1 | Can AI Really Think? | Partly |
 | 2 | Can AI Really Understand? | Partly |
 | 3 | Can AI Really Know Facts? | Partly |
+| 4 | Can AI Really Reason? | Partly |
