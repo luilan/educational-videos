@@ -1,5 +1,17 @@
 # Train Your Own LLM, episode 14 · Shipping It (series finale)
 
+**Just want to run it?** From a clone of this repository, no training needed:
+
+```bash
+cd train-llm/code/t14_shipping
+pip install -r requirements.txt
+curl -LO https://github.com/luilan/educational-videos/releases/download/train-llm-v1/tinystories-22m-int8.pt
+python chat.py --model tinystories-22m-int8.pt --words dragon cookie brave --seed 1
+```
+
+`tinystories-22m-int8.pt` is 34 MB and fast on a laptop CPU; `tinystories-22m.pt` (90 MB) is the full-precision model,
+to use for further training or on a machine without 8-bit support. Both were made with `export.py` from the DPO model.
+
 Make the final model (episode 13's DPO model) small and fast, check what that costs, and run it with a tiny script.
 
 ```bash
@@ -28,4 +40,5 @@ Results (19 Dec 2026, `ship.json`, `run_ship.txt`):
 - `chat_samples.txt`: three seeds for three word sets. Everyday words (dragon, cookie, brave) are used reliably;
   rarer requested words are much harder, as the test-set numbers show.
 - `ship_sft.json`: the same measurements on the instruction-tuned model of episode 12, before DPO (run first).
-- Model files are not in the repository; every episode's folder has the commands that rebuild them.
+- The final model is a download, not a file in the repository (see below); every episode's folder also has the commands
+  that rebuild its model.

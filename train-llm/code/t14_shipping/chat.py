@@ -1,9 +1,9 @@
 """Write a story with our own small language model, on any laptop.
 
-    pip install torch tokenizers
+    pip install -r requirements.txt
     python chat.py --model tinystories-22m.pt --words dragon, cookie, brave
 
-Needs the model file and the tokenizer file tok_4096.json (same folder, or pass --tokenizer).
+Download the model file from the GitHub release train-llm-v1 (see README.md); the tokenizer is in this repository.
 """
 import argparse
 from pathlib import Path

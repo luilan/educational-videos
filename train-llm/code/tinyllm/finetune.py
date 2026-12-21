@@ -23,6 +23,8 @@ FMT = "Instruction: {prompt}\nStory:"
 def load(path):
     ck = torch.load(path, weights_only=False)
     m = GPT(Config(**ck["config"]))
+    if ck.get("int8"):                                    # the 8-bit file made by t14_shipping/export.py
+        m = torch.ao.quantization.quantize_dynamic(m.eval(), {torch.nn.Linear}, dtype=torch.qint8)
     m.load_state_dict(ck["state"] if "state" in ck else ck["model"])
     return m, ck["config"]
 
