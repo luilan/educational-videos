@@ -12,3 +12,4 @@ quote Anthropic's research. Where that happens it is shown on screen, and the te
 | # | Episode | Verdict |
 |---|---|---|
 | 1 | Can AI Really Think? | Partly |
+| 2 | Can AI Really Understand? | Partly |

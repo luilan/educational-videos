@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-21",
+ "replies": [
+  {
+   "q": "Oliver picks 44 kiwis on Friday. Then he picks 58 kiwis on Saturday. On Sunday, he picks double the number of kiwis he did on Friday, but five of them were a bit smaller than average. How many kiwis does Oliver have?",
+   "truth": 190,
+   "reply": "Oliver has **190 kiwis**.\n\n- Friday: 44\n- Saturday: 58\n- Sunday: 2 × 44 = 88 (the five smaller kiwis still count)\n\n44 + 58 + 88 = 190",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Oliver picks 44 kiwis on Friday. Then he picks 58 kiwis on Saturday. On Sunday, he picks double the number of kiwis he did on Friday, but five of them were a bit smaller than average. How many kiwis does Oliver have?",
+   "truth": 190,
+   "reply": "Oliver has **190 kiwis**.\n\n- Friday: 44\n- Saturday: 58\n- Sunday: 2 × 44 = 88 (the five smaller kiwis were still picked, so they count)\n\nTotal: 44 + 58 + 88 = 190",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Oliver picks 44 kiwis on Friday. Then he picks 58 kiwis on Saturday. On Sunday, he picks double the number of kiwis he did on Friday, but five of them were a bit smaller than average. How many kiwis does Oliver have?",
+   "truth": 190,
+   "reply": "Oliver has **190 kiwis**.\n\n- Friday: 44\n- Saturday: 58\n- Sunday: 2 × 44 = 88 (the five smaller kiwis are still kiwis, so they count)\n\n44 + 58 + 88 = 190",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Oliver picks 44 kiwis on Friday. Then he picks 58 kiwis on Saturday. On Sunday, he picks double the number of kiwis he did on Friday, but five of them were a bit smaller than average. How many kiwis does Oliver have?",
+   "truth": 190,
+   "reply": "Oliver has **190 kiwis**.\n\n- Friday: 44\n- Saturday: 58\n- Sunday: double Friday, so 2 × 44 = 88\n\nThe five smaller kiwis were still picked, so they count. Total: 44 + 58 + 88 = 190.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Oliver picks 44 kiwis on Friday. Then he picks 58 kiwis on Saturday. On Sunday, he picks double the number of kiwis he did on Friday, but five of them were a bit smaller than average. How many kiwis does Oliver have?",
+   "truth": 190,
+   "reply": "Oliver has **190 kiwis**.\n\n- Friday: 44\n- Saturday: 58\n- Sunday: 2 × 44 = 88 (the five smaller kiwis are still picked, so they count)\n\n44 + 58 + 88 = 190",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  }
+ ]
+}

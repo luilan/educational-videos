@@ -1,0 +1,14 @@
+small original 78 / 100
+small reworded 10 / 100
+small spanish 78 / 100
+small extra 6 / 100
+  vs original, reworded lost 72 gained 4
+  vs original, spanish lost 20 gained 20
+  vs original, extra lost 73 gained 1
+claude original 40 / 40
+claude reworded 40 / 40
+claude spanish 40 / 40
+claude extra 40 / 40
+  vs original, reworded lost 0 gained 0
+  vs original, spanish lost 0 gained 0
+  vs original, extra lost 0 gained 0

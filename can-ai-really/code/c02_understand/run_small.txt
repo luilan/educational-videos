@@ -1,0 +1,4 @@
+original 78 / 100  naive 0
+reworded 10 / 100  naive 0
+spanish 78 / 100  naive 0
+extra 6 / 100  naive 51

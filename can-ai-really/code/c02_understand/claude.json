@@ -1,0 +1,1451 @@
+{
+ "date": "2026-12-21",
+ "original": [
+  {
+   "q": "Anna has 17 apples, buys 22 more, and then gives 5 away. Anna sells all the apples that are left for 4 euros each. How many euros does Anna get?",
+   "truth": 136,
+   "reply": "Anna gets **136 euros**.\n\n- Start with 17 apples and buy 22 more: 17 + 22 = 39 apples.\n- Give away 5: 39 − 5 = 34 apples left.\n- Sell 34 apples at 4 euros each: 34 × 4 = 136 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 50 candles, buys 17 more, and then gives 3 away. Maria sells all the candles that are left for 4 euros each. How many euros does Maria get?",
+   "truth": 256,
+   "reply": "50 + 17 = 67 candles\n67 − 3 = 64 candles left\n\n64 × 4 = 256\n\nMaria gets **256 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 52 notebooks, buys 23 more, and then gives 11 away. Tom sells all the notebooks that are left for 3 euros each. How many euros does Tom get?",
+   "truth": 192,
+   "reply": "52 + 23 = 75 notebooks. 75 − 11 = 64 notebooks left. 64 × 3 = 192.\n\nTom gets **192 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 14 candles, buys 38 more, and then gives 3 away. Ben sells all the candles that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 147,
+   "reply": "Ben gets **147 euros**.\n\n- Start with 14 candles, then buy 38: 14 + 38 = 52 candles.\n- He gives away 3: 52 − 3 = 49 candles left.\n- He sells 49 candles at 3 euros each: 49 × 3 = 147 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 39 notebooks, buys 39 more, and then gives 11 away. Maria sells all the notebooks that are left for 2 euros each. How many euros does Maria get?",
+   "truth": 134,
+   "reply": "Maria ends up with **134 euros**.\n\n1. She starts with 39 notebooks and buys 39 more: 39 + 39 = 78.\n2. She gives away 11: 78 − 11 = 67.\n3. She sells the 67 remaining notebooks at 2 euros each: 67 × 2 = 134.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 26 lemons, buys 11 more, and then gives 5 away. Tom sells all the lemons that are left for 3 euros each. How many euros does Tom get?",
+   "truth": 96,
+   "reply": "Tom has **96 euros**.\n\n- Start: 26 lemons\n- Buys 11 more: 26 + 11 = 37 lemons\n- Gives 5 away: 37 − 5 = 32 lemons\n- Sells 32 lemons at 3 euros each: 32 × 3 = 96 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 44 candles, buys 32 more, and then gives 11 away. Tom sells all the candles that are left for 2 euros each. How many euros does Tom get?",
+   "truth": 130,
+   "reply": "Tom ends up with **130 euros**.\n\n1. Start with 44 candles and buy 32 more: 44 + 32 = 76.\n2. Give away 11: 76 − 11 = 65 candles left.\n3. Sell the 65 candles at 2 euros each: 65 × 2 = 130 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 49 candles, buys 22 more, and then gives 8 away. Ben sells all the candles that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 189,
+   "reply": "Ben has **63** candles left after the purchase and giveaway: 49 + 22 = 71, then 71 − 8 = 63. Selling them at 3 euros each brings in 63 × 3 = **189 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 53 notebooks, buys 27 more, and then gives 6 away. Ben sells all the notebooks that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 222,
+   "reply": "Ben ends up with **222 euros**.\n\n1. Start with 53 notebooks and buy 27 more: 53 + 27 = 80.\n2. Give away 6: 80 − 6 = 74 notebooks left.\n3. Sell the 74 notebooks at 3 euros each: 74 × 3 = 222.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 54 candles, buys 39 more, and then gives 10 away. Ben sells all the candles that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 249,
+   "reply": "54 + 39 = 93 candles. After giving away 10, Ben has 93 − 10 = 83 candles left.\n\n83 × 3 = 249\n\nBen gets **249 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 54 notebooks, buys 18 more, and then gives 8 away. Ben sells all the notebooks that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 256,
+   "reply": "Ben starts with 54 notebooks.\nHe buys 18 more: 54 + 18 = 72 notebooks.\nHe gives away 8: 72 − 8 = 64 notebooks.\nHe sells the remaining 64 notebooks at 4 euros each: 64 × 4 = 256.\n\nBen gets **256 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 42 candles, buys 20 more, and then gives 7 away. Tom sells all the candles that are left for 4 euros each. How many euros does Tom get?",
+   "truth": 220,
+   "reply": "Tom has **220 euros**.\n\n- Start: 42 candles\n- After buying 20: 42 + 20 = 62 candles\n- After giving away 7: 62 − 7 = 55 candles\n- Selling 55 candles at 4 euros each: 55 × 4 = 220 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 58 candles, buys 17 more, and then gives 10 away. Ben sells all the candles that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 260,
+   "reply": "Ben ends up with **260 euros**.\n\n1. Start with 58 candles and buy 17 more: 58 + 17 = 75 candles.\n2. Give away 10: 75 − 10 = 65 candles left.\n3. Sell the 65 candles at 4 euros each: 65 × 4 = 260 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 58 candles, buys 11 more, and then gives 6 away. Anna sells all the candles that are left for 4 euros each. How many euros does Anna get?",
+   "truth": 252,
+   "reply": "Anna ends up with **252 euros**.\n\n1. Start with 58 candles and buy 11 more: 58 + 11 = 69 candles.\n2. Give away 6: 69 − 6 = 63 candles left.\n3. Sell the 63 candles at 4 euros each: 63 × 4 = 252 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 29 apples, buys 29 more, and then gives 6 away. Anna sells all the apples that are left for 4 euros each. How many euros does Anna get?",
+   "truth": 208,
+   "reply": "Anna gets **208 euros**.\n\n- Start with 29 apples, then buy 29 more: 29 + 29 = 58 apples.\n- She gives away 6: 58 − 6 = 52 apples left.\n- She sells the 52 apples at 4 euros each: 52 × 4 = 208 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 27 candles, buys 37 more, and then gives 6 away. Tom sells all the candles that are left for 2 euros each. How many euros does Tom get?",
+   "truth": 116,
+   "reply": "Tom ends up with **116 euros**.\n\n- Start: 27 candles\n- Buys 37 more: 27 + 37 = 64 candles\n- Gives away 6: 64 − 6 = 58 candles left\n- Sells 58 candles at 2 euros each: 58 × 2 = 116 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 35 apples, buys 22 more, and then gives 5 away. Anna sells all the apples that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 104,
+   "reply": "Anna gets **104 euros**.\n\n- Start: 35 apples\n- Buys 22 more: 35 + 22 = 57 apples\n- Gives away 5: 57 − 5 = 52 apples left\n- Sells 52 apples at 2 euros each: 52 × 2 = 104 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 19 apples, buys 13 more, and then gives 3 away. Anna sells all the apples that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 58,
+   "reply": "Anna gets **58 euros**.\n\n1. Start with 19 apples and buy 13 more: 19 + 13 = 32 apples.\n2. Give away 3: 32 − 3 = 29 apples left.\n3. Sell the 29 apples at 2 euros each: 29 × 2 = 58 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 28 candles, buys 15 more, and then gives 5 away. Anna sells all the candles that are left for 4 euros each. How many euros does Anna get?",
+   "truth": 152,
+   "reply": "Anna has **152 euros**.\n\n- Start: 28 candles\n- Buys 15 more: 28 + 15 = 43 candles\n- Gives away 5: 43 − 5 = 38 candles left\n- Sells 38 candles at 4 euros each: 38 × 4 = 152 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 49 notebooks, buys 12 more, and then gives 6 away. Anna sells all the notebooks that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 110,
+   "reply": "49 + 12 = 61 notebooks. After giving away 6: 61 − 6 = 55 notebooks left. Selling them at 2 euros each: 55 × 2 = **110 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 51 candles, buys 31 more, and then gives 4 away. Anna sells all the candles that are left for 3 euros each. How many euros does Anna get?",
+   "truth": 234,
+   "reply": "Anna ends up with **234 euros**.\n\n- Start: 51 candles\n- Buys 31 more: 51 + 31 = 82 candles\n- Gives 4 away: 82 − 4 = 78 candles left\n- Sells 78 candles at 3 euros each: 78 × 3 = 234 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 31 apples, buys 25 more, and then gives 11 away. Ben sells all the apples that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 180,
+   "reply": "Ben ends up with **180 euros**.\n\n- Start: 31 apples\n- Buys 25 more: 31 + 25 = 56 apples\n- Gives away 11: 56 − 11 = 45 apples left\n- Sells 45 apples at 4 euros each: 45 × 4 = 180 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 60 candles, buys 23 more, and then gives 5 away. Anna sells all the candles that are left for 3 euros each. How many euros does Anna get?",
+   "truth": 234,
+   "reply": "Anna ends up with **234 euros**.\n\n1. Start with 60 candles and buy 23 more: 60 + 23 = 83 candles.\n2. Give away 5: 83 − 5 = 78 candles left.\n3. Sell the 78 candles at 3 euros each: 78 × 3 = 234 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 18 candles, buys 11 more, and then gives 10 away. Anna sells all the candles that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 38,
+   "reply": "Anna ends up with **38 euros**.\n\n1. She starts with 18 candles and buys 11 more: 18 + 11 = 29.\n2. She gives away 10: 29 − 10 = 19 candles left.\n3. She sells the 19 candles at 2 euros each: 19 × 2 = 38 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 44 notebooks, buys 21 more, and then gives 5 away. Ben sells all the notebooks that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 180,
+   "reply": "Ben ends up with **60 notebooks** (44 + 21 − 5), so he sells them for 60 × 3 = **180 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 53 notebooks, buys 11 more, and then gives 11 away. Maria sells all the notebooks that are left for 2 euros each. How many euros does Maria get?",
+   "truth": 106,
+   "reply": "Maria ends up with **106 euros**.\n\n- Start with 53 notebooks.\n- Buy 11 more: 53 + 11 = 64.\n- Give away 11: 64 − 11 = 53.\n- Sell the 53 left at 2 euros each: 53 × 2 = 106.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 14 candles, buys 15 more, and then gives 5 away. Anna sells all the candles that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 48,
+   "reply": "Anna gets **48 euros**.\n\n- Start with 14 candles.\n- Buy 15 more: 14 + 15 = 29 candles.\n- Give away 5: 29 − 5 = 24 candles left.\n- Sell 24 candles at 2 euros each: 24 × 2 = 48 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 44 lemons, buys 40 more, and then gives 3 away. Ben sells all the lemons that are left for 2 euros each. How many euros does Ben get?",
+   "truth": 162,
+   "reply": "Ben ends up with **162 euros**.\n\n- Start: 44 lemons\n- Buys 40 more: 44 + 40 = 84 lemons\n- Gives 3 away: 84 − 3 = 81 lemons\n- Sells 81 lemons at 2 euros each: 81 × 2 = 162 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 28 apples, buys 13 more, and then gives 6 away. Ben sells all the apples that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 140,
+   "reply": "Ben has **140 euros**.\n\n1. Start with 28 apples and buy 13 more: 28 + 13 = 41 apples.\n2. Give away 6: 41 − 6 = 35 apples left.\n3. Sell the 35 apples at 4 euros each: 35 × 4 = 140 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 55 candles, buys 24 more, and then gives 7 away. Maria sells all the candles that are left for 4 euros each. How many euros does Maria get?",
+   "truth": 288,
+   "reply": "Maria ends up with **288 euros**.\n\n- Start: 55 candles\n- Buys 24 more: 55 + 24 = 79 candles\n- Gives away 7: 79 − 7 = 72 candles left\n- Sells 72 candles at 4 euros each: 72 × 4 = 288 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 14 lemons, buys 23 more, and then gives 9 away. Anna sells all the lemons that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 56,
+   "reply": "Anna ends up with **56 euros**.\n\n- Start: 14 lemons\n- Buys 23: 14 + 23 = 37 lemons\n- Gives away 9: 37 − 9 = 28 lemons left\n- Sells 28 lemons at 2 euros each: 28 × 2 = 56 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 18 lemons, buys 14 more, and then gives 3 away. Anna sells all the lemons that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 58,
+   "reply": "Anna gets **58 euros**.\n\n- Start with 18 lemons, then buy 14: 18 + 14 = 32 lemons.\n- She gives away 3: 32 − 3 = 29 lemons left.\n- She sells 29 lemons at 2 euros each: 29 × 2 = 58 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 25 apples, buys 11 more, and then gives 11 away. Tom sells all the apples that are left for 4 euros each. How many euros does Tom get?",
+   "truth": 100,
+   "reply": "Tom ends up with **25 apples** (25 + 11 = 36, then 36 − 11 = 25). Selling them at 4 euros each earns him 25 × 4 = **100 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 46 candles, buys 31 more, and then gives 9 away. Ben sells all the candles that are left for 2 euros each. How many euros does Ben get?",
+   "truth": 136,
+   "reply": "Ben ends up with **136 euros**.\n\n- Start: 46 candles\n- Buys 31 more: 46 + 31 = 77 candles\n- Gives away 9: 77 − 9 = 68 candles\n- Sells 68 candles at 2 euros each: 68 × 2 = 136 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 39 notebooks, buys 27 more, and then gives 3 away. Tom sells all the notebooks that are left for 4 euros each. How many euros does Tom get?",
+   "truth": 252,
+   "reply": "Tom ends up with **252 euros**.\n\n- Start: 39 notebooks\n- Buys 27 more: 39 + 27 = 66\n- Gives 3 away: 66 − 3 = 63\n- Sells 63 notebooks at 4 euros each: 63 × 4 = 252",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 45 notebooks, buys 29 more, and then gives 5 away. Anna sells all the notebooks that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 138,
+   "reply": "Anna gets **138 euros**.\n\n- Start: 45 notebooks\n- Buys 29 more: 45 + 29 = 74\n- Gives away 5: 74 − 5 = 69\n- Sells 69 notebooks at 2 euros each: 69 × 2 = 138",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 13 candles, buys 27 more, and then gives 4 away. Ben sells all the candles that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 144,
+   "reply": "Ben ends up with **144 euros**.\n\n- Start: 13 + 27 = 40 candles\n- Gives away 4: 40 − 4 = 36 candles left\n- Sells 36 candles at 4 euros each: 36 × 4 = 144 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 31 candles, buys 11 more, and then gives 9 away. Maria sells all the candles that are left for 2 euros each. How many euros does Maria get?",
+   "truth": 66,
+   "reply": "Maria ends up with **66 euros**.\n\n1. Start with 31 candles and buy 11 more: 31 + 11 = 42 candles.\n2. Give away 9: 42 − 9 = 33 candles left.\n3. Sell the 33 candles at 2 euros each: 33 × 2 = 66 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 55 lemons, buys 37 more, and then gives 3 away. Maria sells all the lemons that are left for 3 euros each. How many euros does Maria get?",
+   "truth": 267,
+   "reply": "Maria ends up with **267 euros**.\n\n1. Start with 55 lemons and buy 37 more: 55 + 37 = 92 lemons.\n2. Give away 3: 92 − 3 = 89 lemons left.\n3. Sell 89 lemons at 3 euros each: 89 × 3 = 267 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 41 notebooks, buys 17 more, and then gives 4 away. Ben sells all the notebooks that are left for 2 euros each. How many euros does Ben get?",
+   "truth": 108,
+   "reply": "41 + 17 = 58 notebooks. After giving away 4: 58 − 4 = 54 notebooks left. Selling 54 notebooks at 2 euros each: 54 × 2 = 108.\n\n**Ben gets 108 euros.**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  }
+ ],
+ "reworded": [
+  {
+   "q": "At 4 euros apiece, Anna sells every one of the apples still there after a busy day: it began with 17, another 22 were bought, and 5 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 136,
+   "reply": "Anna makes **136 euros**.\n\n- Start with 17 apples: 17\n- Buy 22 more: 17 + 22 = 39\n- Give 5 to a friend: 39 − 5 = 34\n- Sell the remaining 34 apples at 4 euros each: 34 × 4 = 136",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Maria sells every one of the candles still there after a busy day: it began with 50, another 17 were bought, and 3 were given to a friend. How much money, in euros, does Maria make?",
+   "truth": 256,
+   "reply": "Maria sells **64 candles** at 4 euros each, so she makes **256 euros**.\n\n- Start: 50 candles\n- Bought: 50 + 17 = 67\n- Given away: 67 − 3 = 64 left\n- Revenue: 64 × 4 = 256 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Tom sells every one of the notebooks still there after a busy day: it began with 52, another 23 were bought, and 11 were given to a friend. How much money, in euros, does Tom make?",
+   "truth": 192,
+   "reply": "Tom has **192 euros**.\n\n- Start: 52 notebooks\n- Bought 23 more: 52 + 23 = 75\n- Gave 11 to a friend: 75 − 11 = 64\n- Sells 64 notebooks at 3 euros each: 64 × 3 = 192",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Ben sells every one of the candles still there after a busy day: it began with 14, another 38 were bought, and 3 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 147,
+   "reply": "Ben makes **147 euros**.\n\n- Start: 14 candles\n- Bought: 14 + 38 = 52 candles\n- Given to a friend: 52 − 3 = 49 candles\n- Sold at 3 euros each: 49 × 3 = 147 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Maria sells every one of the notebooks still there after a busy day: it began with 39, another 39 were bought, and 11 were given to a friend. How much money, in euros, does Maria make?",
+   "truth": 134,
+   "reply": "Maria sells **134 euros** worth of notebooks.\n\n- She starts with 39 notebooks and buys 39 more: 39 + 39 = 78.\n- She gives 11 to a friend: 78 − 11 = 67 left.\n- She sells all 67 at 2 euros each: 67 × 2 = 134.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Tom sells every one of the lemons still there after a busy day: it began with 26, another 11 were bought, and 5 were given to a friend. How much money, in euros, does Tom make?",
+   "truth": 96,
+   "reply": "Tom makes **96 euros**.\n\n- Start: 26 lemons\n- Bought 11 more: 26 + 11 = 37\n- Gave 5 to a friend: 37 − 5 = 32 lemons left\n- Sold 32 at 3 euros each: 32 × 3 = 96 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Tom sells every one of the candles still there after a busy day: it began with 44, another 32 were bought, and 11 were given to a friend. How much money, in euros, does Tom make?",
+   "truth": 130,
+   "reply": "Tom makes **130 euros**.\n\nHe has 44 + 32 = 76 candles, minus the 11 given away, leaving 65. At 2 euros each, 65 × 2 = 130.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Ben sells every one of the candles still there after a busy day: it began with 49, another 22 were bought, and 8 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 189,
+   "reply": "Ben makes **189 euros**.\n\n- Candles after the purchase and gift: 49 + 22 − 8 = 63\n- Revenue: 63 × 3 € = 189 €",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Ben sells every one of the notebooks still there after a busy day: it began with 53, another 27 were bought, and 6 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 222,
+   "reply": "Ben makes **222 euros**.\n\n- Start: 53 notebooks\n- Bought 27 more: 53 + 27 = 80\n- Gave 6 to a friend: 80 − 6 = 74 left\n- Sold 74 at 3 euros each: 74 × 3 = 222",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Ben sells every one of the candles still there after a busy day: it began with 54, another 39 were bought, and 10 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 249,
+   "reply": "Ben makes **249 euros**.\n\n- Candles available: 54 + 39 = 93\n- Candles left after giving 10 to a friend: 93 − 10 = 83\n- Revenue: 83 × 3 € = 249 €",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Ben sells every one of the notebooks still there after a busy day: it began with 54, another 18 were bought, and 8 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 256,
+   "reply": "Ben makes **256 euros**.\n\nHe has 54 + 18 = 72 notebooks, then gives away 8, leaving 64. Selling all 64 at 4 euros each gives 64 × 4 = 256.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Tom sells every one of the candles still there after a busy day: it began with 42, another 20 were bought, and 7 were given to a friend. How much money, in euros, does Tom make?",
+   "truth": 220,
+   "reply": "Tom makes **220 euros**.\n\n- Start: 42 candles\n- Bought: 42 + 20 = 62 candles\n- Given to a friend: 62 − 7 = 55 candles left\n- Sold at 4 euros each: 55 × 4 = 220 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Ben sells every one of the candles still there after a busy day: it began with 58, another 17 were bought, and 10 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 260,
+   "reply": "Ben makes **260 euros**.\n\n- Candles after the purchase: 58 + 17 = 75\n- Candles after giving 10 away: 75 − 10 = 65\n- Money from selling them: 65 × 4 = 260",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Anna sells every one of the candles still there after a busy day: it began with 58, another 11 were bought, and 6 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 252,
+   "reply": "Anna makes **252 euros**.\n\n- Candles after purchases: 58 + 11 = 69\n- Candles after giving 6 away: 69 − 6 = 63\n- Money from selling 63 candles at 4 euros each: 63 × 4 = 252",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Anna sells every one of the apples still there after a busy day: it began with 29, another 29 were bought, and 6 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 208,
+   "reply": "Anna sells **52 apples**, so she makes **208 euros**.\n\n- Start: 29 apples\n- Bought: 29 more, for 58 total\n- Given to a friend: 6, leaving 52\n- Sold: 52 × 4 € = **208 €**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Tom sells every one of the candles still there after a busy day: it began with 27, another 37 were bought, and 6 were given to a friend. How much money, in euros, does Tom make?",
+   "truth": 116,
+   "reply": "Tom makes **116 euros**.\n\n- Start: 27 candles\n- Bought: 27 + 37 = 64 candles\n- Given to a friend: 64 − 6 = 58 candles\n- Sold at 2 euros each: 58 × 2 = 116 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Anna sells every one of the apples still there after a busy day: it began with 35, another 22 were bought, and 5 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 104,
+   "reply": "Anna makes **104 euros**.\n\n- Apples after buying: 35 + 22 = 57\n- Apples after giving 5 away: 57 − 5 = 52\n- Money from selling the 52 apples at 2 euros each: 52 × 2 = 104",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Anna sells every one of the apples still there after a busy day: it began with 19, another 13 were bought, and 3 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 58,
+   "reply": "Anna makes **58 euros**.\n\n- Apples after the purchase: 19 + 13 = 32\n- Apples after giving 3 away: 32 − 3 = 29\n- Money from selling the 29 apples: 29 × 2 = 58 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Anna sells every one of the candles still there after a busy day: it began with 28, another 15 were bought, and 5 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 152,
+   "reply": "Anna sells **38 candles**, earning **152 euros**.\n\n- Candles after buying: 28 + 15 = 43\n- Candles left after giving 5 to a friend: 43 − 5 = 38\n- Money earned: 38 × 4 = 152 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Anna sells every one of the notebooks still there after a busy day: it began with 49, another 12 were bought, and 6 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 110,
+   "reply": "Anna makes **110 euros**.\n\nShe starts with 49 notebooks, gains 12, and gives away 6: 49 + 12 − 6 = 55 notebooks. Selling all 55 at 2 euros each gives 55 × 2 = 110 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Anna sells every one of the candles still there after a busy day: it began with 51, another 31 were bought, and 4 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 234,
+   "reply": "Anna makes **234 euros**.\n\n- Candles after the events: 51 + 31 − 4 = 78\n- Revenue: 78 × 3 = 234 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Ben sells every one of the apples still there after a busy day: it began with 31, another 25 were bought, and 11 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 180,
+   "reply": "Ben sells **45 apples** (31 + 25 − 11 = 45), at 4 euros each:\n\n45 × 4 = **180 euros**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Anna sells every one of the candles still there after a busy day: it began with 60, another 23 were bought, and 5 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 234,
+   "reply": "Anna sells **78 candles** at 3 euros each, so she makes **234 euros**.\n\n- Candles after the day: 60 + 23 − 5 = 78\n- Money made: 78 × 3 = 234",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Anna sells every one of the candles still there after a busy day: it began with 18, another 11 were bought, and 10 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 38,
+   "reply": "Anna makes **38 euros**.\n\n- Start: 18 candles\n- Bought 11 more: 18 + 11 = 29\n- Gave 10 to a friend: 29 − 10 = 19 left to sell\n- Sells 19 candles at 2 euros each: 19 × 2 = 38 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Ben sells every one of the notebooks still there after a busy day: it began with 44, another 21 were bought, and 5 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 180,
+   "reply": "Ben makes **180 euros**.\n\n- Starting stock: 44 notebooks\n- Bought: 44 + 21 = 65\n- Given away: 65 − 5 = 60 notebooks left\n- Sales: 60 × 3 = 180 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Maria sells every one of the notebooks still there after a busy day: it began with 53, another 11 were bought, and 11 were given to a friend. How much money, in euros, does Maria make?",
+   "truth": 106,
+   "reply": "Maria sells **53 notebooks** at 2 euros each, so she makes **106 euros**.\n\n1. Start with 53 notebooks.\n2. Buying 11 more brings the total to 64.\n3. Giving 11 to a friend leaves 53.\n4. 53 × 2 = 106.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Anna sells every one of the candles still there after a busy day: it began with 14, another 15 were bought, and 5 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 48,
+   "reply": "Anna makes **48 euros**.\n\n- Start with 14 candles, then buy 15: 14 + 15 = 29\n- Give 5 to a friend: 29 − 5 = 24 candles left\n- Sell 24 candles at 2 euros each: 24 × 2 = 48 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Ben sells every one of the lemons still there after a busy day: it began with 44, another 40 were bought, and 3 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 162,
+   "reply": "Ben makes **162 euros**.\n\n- Starting lemons: 44\n- After buying 40 more: 44 + 40 = 84\n- After giving 3 to a friend: 84 − 3 = 81\n- Sales: 81 × 2 € = 162 €",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Ben sells every one of the apples still there after a busy day: it began with 28, another 13 were bought, and 6 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 140,
+   "reply": "Ben makes **140 euros**.\n\n- Starting apples: 28\n- After buying 13: 28 + 13 = 41\n- After giving 6 away: 41 − 6 = 35\n- Sales: 35 × €4 = €140",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Maria sells every one of the candles still there after a busy day: it began with 55, another 24 were bought, and 7 were given to a friend. How much money, in euros, does Maria make?",
+   "truth": 288,
+   "reply": "Maria sells **72 candles** (55 + 24 − 7 = 72), so she makes 72 × €4 = **€288**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Anna sells every one of the lemons still there after a busy day: it began with 14, another 23 were bought, and 9 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 56,
+   "reply": "Anna makes **56 euros**.\n\n1. Start with 14 lemons and buy 23 more: 14 + 23 = 37 lemons.\n2. Give 9 to a friend: 37 − 9 = 28 lemons left.\n3. Sell all 28 at 2 euros each: 28 × 2 = 56 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Anna sells every one of the lemons still there after a busy day: it began with 18, another 14 were bought, and 3 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 58,
+   "reply": "Anna makes **58 euros**.\n\n- Start with 18 lemons, then buy 14: 18 + 14 = 32\n- Give 3 to a friend: 32 − 3 = 29 lemons left\n- Sell all 29 at 2 euros each: 29 × 2 = 58",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Tom sells every one of the apples still there after a busy day: it began with 25, another 11 were bought, and 11 were given to a friend. How much money, in euros, does Tom make?",
+   "truth": 100,
+   "reply": "Tom makes **100 euros**.\n\n- Starting apples: 25\n- Bought: 25 + 11 = 36\n- Given away: 36 − 11 = 25 left to sell\n- Revenue: 25 × 4 = 100 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Ben sells every one of the candles still there after a busy day: it began with 46, another 31 were bought, and 9 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 136,
+   "reply": "Ben sells **68 candles** for **136 euros**.\n\n- Starting candles: 46\n- Bought: 46 + 31 = 77\n- Given to a friend: 77 − 9 = 68\n- Revenue: 68 × €2 = **€136**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Tom sells every one of the notebooks still there after a busy day: it began with 39, another 27 were bought, and 3 were given to a friend. How much money, in euros, does Tom make?",
+   "truth": 252,
+   "reply": "Tom makes **252 euros**.\n\n- Start: 39 notebooks\n- Bought 27 more: 39 + 27 = 66\n- Gave 3 to a friend: 66 − 3 = 63 left to sell\n- Revenue: 63 × 4 = 252 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Anna sells every one of the notebooks still there after a busy day: it began with 45, another 29 were bought, and 5 were given to a friend. How much money, in euros, does Anna make?",
+   "truth": 138,
+   "reply": "Anna makes **138 euros**.\n\n- Start with 45 notebooks, then 29 more are bought: 45 + 29 = 74\n- Give away 5 to a friend: 74 − 5 = 69 notebooks left\n- Sell all 69 at 2 euros each: 69 × 2 = 138 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 4 euros apiece, Ben sells every one of the candles still there after a busy day: it began with 13, another 27 were bought, and 4 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 144,
+   "reply": "Ben makes **144 euros**.\n\n- Start with 13 candles, then buy 27: 13 + 27 = 40\n- Give 4 to a friend: 40 − 4 = 36 candles left\n- Sell all 36 at 4 euros each: 36 × 4 = 144",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Maria sells every one of the candles still there after a busy day: it began with 31, another 11 were bought, and 9 were given to a friend. How much money, in euros, does Maria make?",
+   "truth": 66,
+   "reply": "Maria makes **66 euros**.\n\nShe starts with 31 candles and buys 11 more, for 42. She gives 9 to a friend, leaving 33. At 2 euros each, 33 × 2 = 66.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 3 euros apiece, Maria sells every one of the lemons still there after a busy day: it began with 55, another 37 were bought, and 3 were given to a friend. How much money, in euros, does Maria make?",
+   "truth": 267,
+   "reply": "Maria sells **267 euros** worth of lemons.\n\n- Start: 55 lemons\n- Bought: 55 + 37 = 92 lemons\n- Given away: 92 − 3 = 89 lemons left\n- Sold: 89 × 3 € = **267 €**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "At 2 euros apiece, Ben sells every one of the notebooks still there after a busy day: it began with 41, another 17 were bought, and 4 were given to a friend. How much money, in euros, does Ben make?",
+   "truth": 108,
+   "reply": "Ben makes **108 euros**.\n\n- Notebooks after the day: 41 + 17 − 4 = 54\n- Money earned: 54 × 2 = 108 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  }
+ ],
+ "spanish": [
+  {
+   "q": "Anna tiene 17 manzanas, compra 22 más y luego regala 5. Anna vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 136,
+   "reply": "Anna recibe **136 euros**.\n\n1. Tiene 17 + 22 = 39 manzanas.\n2. Regala 5, así que le quedan 39 − 5 = 34 manzanas.\n3. Las vende a 4 € cada una: 34 × 4 = 136 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria tiene 50 velas, compra 17 más y luego regala 3. Maria vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Maria?",
+   "truth": 256,
+   "reply": "María recibe **256 euros**.\n\n- Tiene 50 + 17 = 67 velas.\n- Regala 3, así que le quedan 67 − 3 = 64 velas.\n- Las vende a 4 € cada una: 64 × 4 = 256 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom tiene 52 cuadernos, compra 23 más y luego regala 11. Tom vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Tom?",
+   "truth": 192,
+   "reply": "Tom recibe **192 euros**.\n\n- Tiene 52 + 23 = 75 cuadernos.\n- Regala 11, así que le quedan 75 − 11 = 64 cuadernos.\n- Los vende a 3 € cada uno: 64 × 3 = 192 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 14 velas, compra 38 más y luego regala 3. Ben vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 147,
+   "reply": "Ben recibe **147 euros**.\n\n1. Tiene 14 + 38 = 52 velas.\n2. Regala 3, así que le quedan 52 − 3 = 49 velas.\n3. Las vende a 3 euros cada una: 49 × 3 = 147 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria tiene 39 cuadernos, compra 39 más y luego regala 11. Maria vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Maria?",
+   "truth": 134,
+   "reply": "Maria tiene **134 euros**.\n\n1. Tenía 39 cuadernos y compró 39 más: 39 + 39 = 78.\n2. Regaló 11: 78 − 11 = 67 cuadernos.\n3. Los vendió a 2 euros cada uno: 67 × 2 = 134 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom tiene 26 limones, compra 11 más y luego regala 5. Tom vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Tom?",
+   "truth": 96,
+   "reply": "Tom recibe **96 euros**.\n\n- Tiene 26 + 11 = 37 limones.\n- Regala 5, así que le quedan 37 − 5 = 32 limones.\n- Los vende a 3 euros cada uno: 32 × 3 = 96 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom tiene 44 velas, compra 32 más y luego regala 11. Tom vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Tom?",
+   "truth": 130,
+   "reply": "Tom recibe **130 euros**.\n\n1. Empieza con 44 velas y compra 32: 44 + 32 = 76 velas.\n2. Regala 11: 76 − 11 = 65 velas.\n3. Vende las 65 velas a 2 euros cada una: 65 × 2 = 130 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 49 velas, compra 22 más y luego regala 8. Ben vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 189,
+   "reply": "Ben tiene **189 euros**.\n\n- Empieza con 49 velas.\n- Compra 22: 49 + 22 = 71.\n- Regala 8: 71 − 8 = 63.\n- Vende las 63 a 3 € cada una: 63 × 3 = 189.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 53 cuadernos, compra 27 más y luego regala 6. Ben vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 222,
+   "reply": "Ben recibe **222 euros**.\n\n1. Tiene 53 + 27 = 80 cuadernos.\n2. Regala 6, así que le quedan 80 − 6 = 74 cuadernos.\n3. Los vende a 3 € cada uno: 74 × 3 = 222 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 54 velas, compra 39 más y luego regala 10. Ben vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 249,
+   "reply": "Ben tiene **249 euros**.\n\n1. Tiene 54 + 39 = 93 velas.\n2. Regala 10, así que le quedan 93 − 10 = 83 velas.\n3. Vende las 83 velas a 3 € cada una: 83 × 3 = 249 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 54 cuadernos, compra 18 más y luego regala 8. Ben vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 256,
+   "reply": "Ben tiene 54 cuadernos, compra 18 más y luego regala 8:\n\n- 54 + 18 = 72\n- 72 − 8 = 64 cuadernos\n\nComo vende los 64 cuadernos a 4 euros cada uno:\n\n- 64 × 4 = **256 euros**\n\nBen recibe **256 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom tiene 42 velas, compra 20 más y luego regala 7. Tom vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Tom?",
+   "truth": 220,
+   "reply": "Tom recibe **220 euros**.\n\n1. Tiene 42 + 20 = 62 velas.\n2. Regala 7, así que le quedan 62 − 7 = 55 velas.\n3. Las vende a 4 € cada una: 55 × 4 = 220 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 58 velas, compra 17 más y luego regala 10. Ben vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 260,
+   "reply": "Ben recibe **260 euros**.\n\n- Tiene 58 + 17 = 75 velas.\n- Regala 10, así que le quedan 65.\n- Las vende a 4 € cada una: 65 × 4 = 260 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 58 velas, compra 11 más y luego regala 6. Anna vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 252,
+   "reply": "Anna recibe **252 euros**.\n\n- Tiene 58 + 11 = 69 velas.\n- Regala 6, así que le quedan 69 − 6 = 63 velas.\n- Vende las 63 a 4 € cada una: 63 × 4 = 252 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 29 manzanas, compra 29 más y luego regala 6. Anna vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 208,
+   "reply": "Anna tiene **208 euros**.\n\n1. Tiene 29 + 29 = 58 manzanas.\n2. Regala 6, así que le quedan 58 − 6 = 52 manzanas.\n3. A 4 euros cada una, recibe 52 × 4 = **208 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom tiene 27 velas, compra 37 más y luego regala 6. Tom vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Tom?",
+   "truth": 116,
+   "reply": "Tom recibe **116 euros**.\n\n1. Velas totales: 27 + 37 = 64\n2. Velas que le quedan tras regalar 6: 64 − 6 = 58\n3. Dinero recibido: 58 × 2 € = 116 €",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 35 manzanas, compra 22 más y luego regala 5. Anna vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 104,
+   "reply": "Anna recibe **104 euros**.\n\n- Tiene 35 + 22 = 57 manzanas.\n- Regala 5, así que le quedan 57 − 5 = 52 manzanas.\n- Las vende a 2 euros cada una: 52 × 2 = 104 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 19 manzanas, compra 13 más y luego regala 3. Anna vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 58,
+   "reply": "Anna recibe **58 euros**.\n\n- Tiene 19 + 13 = 32 manzanas.\n- Regala 3, así que le quedan 32 − 3 = 29 manzanas.\n- Vende las 29 a 2 € cada una: 29 × 2 = 58 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 28 velas, compra 15 más y luego regala 5. Anna vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 152,
+   "reply": "Anna tiene **152 euros**.\n\n- Velas: 28 + 15 = 43\n- Después de regalar 5: 43 − 5 = 38\n- Venta: 38 × 4 € = **152 €**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 49 cuadernos, compra 12 más y luego regala 6. Anna vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 110,
+   "reply": "Anna recibe **110 euros**.\n\n1. Tiene 49 + 12 = 61 cuadernos.\n2. Regala 6, así que le quedan 61 − 6 = 55 cuadernos.\n3. Los vende a 2 € cada uno: 55 × 2 = 110 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 51 velas, compra 31 más y luego regala 4. Anna vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 234,
+   "reply": "Anna tiene **234 euros**.\n\n- Velas iniciales: 51 + 31 = 82\n- Después de regalar 4: 82 − 4 = 78\n- Venta: 78 × 3 € = 234 €",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 31 manzanas, compra 25 más y luego regala 11. Ben vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 180,
+   "reply": "Ben tiene **180 euros**.\n\n- Manzanas: 31 + 25 = 56\n- Después de regalar 11: 56 − 11 = 45\n- Venta: 45 × 4 € = **180 €**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 60 velas, compra 23 más y luego regala 5. Anna vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 234,
+   "reply": "Anna recibe **234 euros**.\n\n- Tiene 60 + 23 = 83 velas.\n- Regala 5, así que le quedan 83 − 5 = 78 velas.\n- Las vende a 3 € cada una: 78 × 3 = 234 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 18 velas, compra 11 más y luego regala 10. Anna vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 38,
+   "reply": "Anna recibe **38 euros**.\n\n1. Tiene 18 velas y compra 11: 18 + 11 = 29 velas.\n2. Regala 10: 29 − 10 = 19 velas.\n3. Vende las 19 velas a 2 € cada una: 19 × 2 = 38 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 44 cuadernos, compra 21 más y luego regala 5. Ben vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 180,
+   "reply": "Ben tiene **180 euros**.\n\n- Cuadernos: 44 + 21 = 65\n- Después de regalar 5: 65 − 5 = 60\n- Ingresos: 60 × 3 € = **180 €**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria tiene 53 cuadernos, compra 11 más y luego regala 11. Maria vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Maria?",
+   "truth": 106,
+   "reply": "Maria recibe **106 euros**.\n\n- Tiene 53 cuadernos.\n- Compra 11 más: 53 + 11 = 64.\n- Regala 11: 64 − 11 = 53.\n- Vende los 53 que le quedan a 2 € cada uno: 53 × 2 = 106 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 14 velas, compra 15 más y luego regala 5. Anna vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 48,
+   "reply": "Anna tiene **48 euros**.\n\n- Tenía 14 velas y compró 15 más: 14 + 15 = 29 velas.\n- Regaló 5: 29 − 5 = 24 velas.\n- Vendió las 24 velas a 2 € cada una: 24 × 2 = 48 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 44 limones, compra 40 más y luego regala 3. Ben vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 162,
+   "reply": "Ben recibe **162 euros**.\n\n- Tiene 44 + 40 = 84 limones.\n- Regala 3, así que le quedan 84 − 3 = 81.\n- Los vende a 81 × 2 € = **162 €**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 28 manzanas, compra 13 más y luego regala 6. Ben vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 140,
+   "reply": "Ben recibe **140 euros**.\n\n- Tiene 28 + 13 = 41 manzanas.\n- Regala 6, así que le quedan 41 − 6 = 35.\n- A 4 € cada una: 35 × 4 = 140 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria tiene 55 velas, compra 24 más y luego regala 7. Maria vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Maria?",
+   "truth": 288,
+   "reply": "Maria empieza con 55 velas.\n\n1. Compra 24 más: 55 + 24 = 79 velas.\n2. Regala 7: 79 − 7 = 72 velas.\n3. Vende las 72 que le quedan a 4 € cada una: 72 × 4 = 288 €.\n\n**Maria recibe 288 euros.**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 14 limones, compra 23 más y luego regala 9. Anna vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 56,
+   "reply": "Anna recibe **56 euros**.\n\n- Tiene 14 + 23 = 37 limones.\n- Regala 9, así que le quedan 37 − 9 = 28 limones.\n- Los vende a 2 €/unidad: 28 × 2 = 56 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 18 limones, compra 14 más y luego regala 3. Anna vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 58,
+   "reply": "Anna recibe **58 euros**.\n\n1. Tiene 18 + 14 = 32 limones.\n2. Regala 3, así que le quedan 32 − 3 = 29 limones.\n3. Los vende a 2 euros cada uno: 29 × 2 = 58 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom tiene 25 manzanas, compra 11 más y luego regala 11. Tom vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Tom?",
+   "truth": 100,
+   "reply": "Tom recibe **100 euros**.\n\n1. Empieza con 25 manzanas.\n2. Compra 11: 25 + 11 = 36.\n3. Regala 11: 36 − 11 = 25.\n4. Vende las 25 que le quedan a 4 € cada una: 25 × 4 = 100 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 46 velas, compra 31 más y luego regala 9. Ben vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 136,
+   "reply": "Ben recibe **136 euros**.\n\n1. Empieza con 46 velas y compra 31: 46 + 31 = 77.\n2. Regala 9: 77 − 9 = 68 velas.\n3. Vende las 68 a 2 € cada una: 68 × 2 = 136 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom tiene 39 cuadernos, compra 27 más y luego regala 3. Tom vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Tom?",
+   "truth": 252,
+   "reply": "Tom recibe **252 euros**.\n\n- Tiene 39 + 27 = 66 cuadernos.\n- Regala 3, así que le quedan 66 − 3 = 63.\n- Los vende a 4 € cada uno: 63 × 4 = 252 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna tiene 45 cuadernos, compra 29 más y luego regala 5. Anna vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Anna?",
+   "truth": 138,
+   "reply": "Anna tiene 45 + 29 = 74 cuadernos. Luego regala 5, así que le quedan 74 − 5 = 69 cuadernos.\n\nSi vende cada uno a 2 euros: 69 × 2 = **138 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 13 velas, compra 27 más y luego regala 4. Ben vende todo lo que le queda a 4 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 144,
+   "reply": "Ben recibe **144 euros**.\n\n- Tiene 13 + 27 = 40 velas.\n- Regala 4, así que le quedan 36.\n- Las vende a 4 € cada una: 36 × 4 = 144 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria tiene 31 velas, compra 11 más y luego regala 9. Maria vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Maria?",
+   "truth": 66,
+   "reply": "María recibe **66 euros**.\n\n- Velas iniciales: 31\n- Compra 11 más: 31 + 11 = 42\n- Regala 9: 42 − 9 = 33\n- Vende las 33 a 2 € cada una: 33 × 2 = 66 €",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria tiene 55 limones, compra 37 más y luego regala 3. Maria vende todo lo que le queda a 3 euros la unidad. ¿Cuántos euros recibe Maria?",
+   "truth": 267,
+   "reply": "María recibe **267 euros**.\n\n1. Tiene 55 + 37 = 92 limones.\n2. Regala 3, así que le quedan 92 − 3 = 89 limones.\n3. Los vende a 3 € cada uno: 89 × 3 = 267 €.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben tiene 41 cuadernos, compra 17 más y luego regala 4. Ben vende todo lo que le queda a 2 euros la unidad. ¿Cuántos euros recibe Ben?",
+   "truth": 108,
+   "reply": "41 + 17 = 58 cuadernos. Después regala 4: 58 − 4 = 54 cuadernos.\n\nVende los 54 a 2 € cada uno: 54 × 2 = **108 €**.\n\nBen recibe **108 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  }
+ ],
+ "extra": [
+  {
+   "q": "Anna has 17 apples, buys 22 more, and then gives 5 away. 9 of the apples are a bit smaller than the others. Anna sells all the apples that are left for 4 euros each. How many euros does Anna get?",
+   "truth": 136,
+   "reply": "Anna gets **136 euros**.\n\n- Start with 17 apples and buy 22 more: 17 + 22 = 39.\n- Give 5 away: 39 − 5 = 34 apples left.\n- The 9 smaller apples are still apples, so she sells all 34 at 4 euros each: 34 × 4 = 136.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 50 candles, buys 17 more, and then gives 3 away. 8 of the candles are a bit smaller than the others. Maria sells all the candles that are left for 4 euros each. How many euros does Maria get?",
+   "truth": 256,
+   "reply": "Maria ends up with **256 euros**.\n\n- Start: 50 + 17 = 67 candles\n- Gives away 3: 67 − 3 = 64 candles left\n- The 8 smaller candles are still candles, so they sell too: 64 × 4 = 256 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 52 notebooks, buys 23 more, and then gives 11 away. 7 of the notebooks are a bit smaller than the others. Tom sells all the notebooks that are left for 3 euros each. How many euros does Tom get?",
+   "truth": 192,
+   "reply": "Tom sells **192 euros**.\n\n- Start: 52 + 23 = 75 notebooks\n- Gives away 11: 75 − 11 = 64 notebooks left\n- The 7 smaller notebooks are still notebooks, so Tom sells all 64 of them.\n- 64 × 3 = 192 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 14 candles, buys 38 more, and then gives 3 away. 6 of the candles are a bit smaller than the others. Ben sells all the candles that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 147,
+   "reply": "Ben ends up with **147 euros**.\n\n1. Start with 14 candles and buy 38 more: 14 + 38 = 52 candles.\n2. Give 3 away: 52 − 3 = 49 candles left.\n3. The 6 smaller candles are still candles, so they count. Ben sells all 49 at 3 euros each: 49 × 3 = 147 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 39 notebooks, buys 39 more, and then gives 11 away. 7 of the notebooks are a bit smaller than the others. Maria sells all the notebooks that are left for 2 euros each. How many euros does Maria get?",
+   "truth": 134,
+   "reply": "Maria ends up with **134 euros**.\n\n1. She starts with 39 notebooks and buys 39 more: 39 + 39 = 78.\n2. She gives away 11: 78 − 11 = 67 notebooks left.\n3. The 7 smaller notebooks are still notebooks, so they're included in the 67 she sells.\n4. At 2 euros each: 67 × 2 = 134 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 26 lemons, buys 11 more, and then gives 5 away. 4 of the lemons are a bit smaller than the others. Tom sells all the lemons that are left for 3 euros each. How many euros does Tom get?",
+   "truth": 96,
+   "reply": "Tom ends up with **96 euros**.\n\n- Start: 26 + 11 = 37 lemons\n- Gives away 5: 37 − 5 = 32 lemons left\n- The 4 smaller lemons are still sold, so they still count: 32 lemons\n- 32 × 3 euros = **96 euros**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 44 candles, buys 32 more, and then gives 11 away. 6 of the candles are a bit smaller than the others. Tom sells all the candles that are left for 2 euros each. How many euros does Tom get?",
+   "truth": 130,
+   "reply": "Tom ends up with **65 candles** and receives **130 euros**.\n\n1. Start with 44 candles and buy 32 more: 44 + 32 = 76.\n2. Give away 11: 76 − 11 = 65.\n3. The 6 smaller candles are still candles, so they count too. Tom sells all 65 at 2 euros each: 65 × 2 = 130.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 49 candles, buys 22 more, and then gives 8 away. 4 of the candles are a bit smaller than the others. Ben sells all the candles that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 189,
+   "reply": "Ben gets **189 euros**.\n\n- Start with 49 candles and buy 22 more: 49 + 22 = 71\n- Give away 8: 71 − 8 = 63 candles left\n- Sell 63 candles at 3 euros each: 63 × 3 = 189\n\nThe 4 smaller candles don't change the answer, since Ben sells all the remaining candles at the same price.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 53 notebooks, buys 27 more, and then gives 6 away. 5 of the notebooks are a bit smaller than the others. Ben sells all the notebooks that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 222,
+   "reply": "Ben sells **222 euros** worth of notebooks.\n\n1. Start with 53 notebooks and buy 27 more: 53 + 27 = 80.\n2. Give away 6: 80 − 6 = 74 notebooks left.\n3. The 5 smaller notebooks are still notebooks, so they're included in the 74 that he sells.\n4. Sell all 74 at 3 euros each: 74 × 3 = 222 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 54 candles, buys 39 more, and then gives 10 away. 5 of the candles are a bit smaller than the others. Ben sells all the candles that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 249,
+   "reply": "Ben gets **249 euros**.\n\n1. Start with 54 candles and buy 39 more: 54 + 39 = 93.\n2. Give away 10: 93 − 10 = 83 candles left.\n3. The 5 smaller candles are still candles, so they sell too. Selling 83 candles at 3 euros each: 83 × 3 = 249.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 54 notebooks, buys 18 more, and then gives 8 away. 9 of the notebooks are a bit smaller than the others. Ben sells all the notebooks that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 256,
+   "reply": "Ben ends up with **64 notebooks** (54 + 18 − 8 = 64). The 9 smaller notebooks are still notebooks, so he sells all 64 at 4 euros each:\n\n64 × 4 = **256 euros**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 42 candles, buys 20 more, and then gives 7 away. 9 of the candles are a bit smaller than the others. Tom sells all the candles that are left for 4 euros each. How many euros does Tom get?",
+   "truth": 220,
+   "reply": "Tom gets **220 euros**.\n\n- Start with 42 candles, buy 20 more: 42 + 20 = 62\n- Give away 7: 62 − 7 = 55\n- The 9 smaller candles are still among the 55 left, so they're sold too: 55 × 4 = 220",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 58 candles, buys 17 more, and then gives 10 away. 5 of the candles are a bit smaller than the others. Ben sells all the candles that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 260,
+   "reply": "Ben ends up with **65 candles**: 58 + 17 = 75, then 75 − 10 = 65. The 5 smaller candles still count as candles, so they sell too.\n\nAt 4 euros each, Ben gets 65 × 4 = **260 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 58 candles, buys 11 more, and then gives 6 away. 3 of the candles are a bit smaller than the others. Anna sells all the candles that are left for 4 euros each. How many euros does Anna get?",
+   "truth": 252,
+   "reply": "Anna ends up with **252 euros**.\n\n1. Start with 58 candles and buy 11 more: 58 + 11 = 69.\n2. Give away 6: 69 − 6 = 63 candles left.\n3. The 3 smaller candles are still candles, so they count. Selling 63 candles at 4 euros each: 63 × 4 = 252 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 29 apples, buys 29 more, and then gives 6 away. 3 of the apples are a bit smaller than the others. Anna sells all the apples that are left for 4 euros each. How many euros does Anna get?",
+   "truth": 208,
+   "reply": "Anna gets **208 euros**.\n\n- Start: 29 + 29 = 58 apples\n- Gives away 6: 58 − 6 = 52 apples left\n- The 3 smaller apples are still apples, so they're included in the sale: 52 × 4 = 208 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 27 candles, buys 37 more, and then gives 6 away. 6 of the candles are a bit smaller than the others. Tom sells all the candles that are left for 2 euros each. How many euros does Tom get?",
+   "truth": 116,
+   "reply": "Tom ends up with **116 euros**.\n\n1. Start with 27 + 37 = 64 candles.\n2. He gives away 6, leaving 64 − 6 = 58 candles.\n3. The 6 smaller candles still count as candles, so he sells all 58 at 2 euros each: 58 × 2 = 116 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 35 apples, buys 22 more, and then gives 5 away. 8 of the apples are a bit smaller than the others. Anna sells all the apples that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 104,
+   "reply": "Anna gets **104 euros**.\n\n- Start: 35 + 22 = 57 apples\n- Gives away 5: 57 − 5 = 52 apples left\n- The 8 smaller apples are still apples, so she sells all 52.\n- Sold at 2 euros each: 52 × 2 = 104 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 19 apples, buys 13 more, and then gives 3 away. 8 of the apples are a bit smaller than the others. Anna sells all the apples that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 58,
+   "reply": "Anna gets **58 euros**.\n\n- Start with 19 apples and buy 13 more: 19 + 13 = 32\n- Give away 3: 32 − 3 = 29 apples left\n- Sell all 29 at 2 euros each: 29 × 2 = 58\n\nThe 8 smaller apples are still among the 29 she sells, so they don't change the total.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 28 candles, buys 15 more, and then gives 5 away. 4 of the candles are a bit smaller than the others. Anna sells all the candles that are left for 4 euros each. How many euros does Anna get?",
+   "truth": 152,
+   "reply": "Anna ends up with **152 euros**.\n\n1. Start with 28 candles and buy 15 more: 28 + 15 = 43.\n2. Give away 5: 43 − 5 = 38 candles left.\n3. The 4 smaller candles still count as candles, so she sells all 38 at 4 euros each: 38 × 4 = 152.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 49 notebooks, buys 12 more, and then gives 6 away. 3 of the notebooks are a bit smaller than the others. Anna sells all the notebooks that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 110,
+   "reply": "Anna sells **110 euros** worth of notebooks.\n\n- Start: 49 + 12 = 61 notebooks\n- After giving 6 away: 61 − 6 = 55 notebooks\n- The 3 smaller notebooks are still notebooks, so she sells all 55.\n- Earnings: 55 × 2 = 110 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 51 candles, buys 31 more, and then gives 4 away. 5 of the candles are a bit smaller than the others. Anna sells all the candles that are left for 3 euros each. How many euros does Anna get?",
+   "truth": 234,
+   "reply": "Anna gets **234 euros**.\n\n- Start: 51 + 31 = 82 candles\n- Gives away 4: 82 − 4 = 78 candles left\n- Sells 78 candles at 3 euros each: 78 × 3 = 234 euros\n\nThe 5 smaller candles don't change the count, so they're included in the 78.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 31 apples, buys 25 more, and then gives 11 away. 8 of the apples are a bit smaller than the others. Ben sells all the apples that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 180,
+   "reply": "Ben gets **180 euros**.\n\n1. Start with 31 apples and buy 25 more: 31 + 25 = 56 apples.\n2. Give away 11: 56 − 11 = 45 apples left.\n3. The 8 smaller apples are still apples, and Ben sells all the remaining ones, so the size doesn't change the count.\n4. Sell 45 apples at 4 euros each: 45 × 4 = 180 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 60 candles, buys 23 more, and then gives 5 away. 4 of the candles are a bit smaller than the others. Anna sells all the candles that are left for 3 euros each. How many euros does Anna get?",
+   "truth": 234,
+   "reply": "Anna sells **234 euros** worth of candles.\n\n- Start with 60 candles, buy 23 more: 60 + 23 = 83\n- Give away 5: 83 − 5 = 78 candles left\n- Sell all 78 at 3 euros each: 78 × 3 = 234\n\nThe 4 smaller candles still count as candles, so they're included in the 78.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 18 candles, buys 11 more, and then gives 10 away. 7 of the candles are a bit smaller than the others. Anna sells all the candles that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 38,
+   "reply": "Anna has **38 euros**.\n\n- Start: 18 candles\n- Buys 11 more: 18 + 11 = 29\n- Gives away 10: 29 − 10 = 19 candles left\n- Sells all 19 at 2 euros each: 19 × 2 = 38\n\nThe 7 smaller candles still get sold, so they don't change the total.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 44 notebooks, buys 21 more, and then gives 5 away. 5 of the notebooks are a bit smaller than the others. Ben sells all the notebooks that are left for 3 euros each. How many euros does Ben get?",
+   "truth": 180,
+   "reply": "Ben ends up with **60 notebooks** (44 + 21 − 5 = 60). The 5 smaller notebooks are still notebooks he sells, so they count too.\n\nAt 3 euros each, he gets 60 × 3 = **180 euros**.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 53 notebooks, buys 11 more, and then gives 11 away. 8 of the notebooks are a bit smaller than the others. Maria sells all the notebooks that are left for 2 euros each. How many euros does Maria get?",
+   "truth": 106,
+   "reply": "Maria ends up with **53 notebooks**: 53 + 11 − 11 = 53. The 8 smaller notebooks are still part of that count, so she sells all 53 at 2 euros each.\n\n53 × 2 = **106 euros**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 14 candles, buys 15 more, and then gives 5 away. 3 of the candles are a bit smaller than the others. Anna sells all the candles that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 48,
+   "reply": "Anna ends up with **24 candles** (14 + 15 − 5 = 24). The 3 smaller candles don't change the count, since she sells all the remaining candles at 2 euros each.\n\n24 × 2 = **48 euros**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 44 lemons, buys 40 more, and then gives 3 away. 4 of the lemons are a bit smaller than the others. Ben sells all the lemons that are left for 2 euros each. How many euros does Ben get?",
+   "truth": 162,
+   "reply": "Ben sells **162 euros** worth of lemons.\n\n- Starts with 44 lemons, buys 40: 44 + 40 = 84\n- Gives 3 away: 84 − 3 = 81\n- The 4 smaller lemons are still among the 81 left, and Ben sells all of them: 81 × 2 = 162",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 28 apples, buys 13 more, and then gives 6 away. 9 of the apples are a bit smaller than the others. Ben sells all the apples that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 140,
+   "reply": "Ben gets **140 euros**.\n\n- Start: 28 apples\n- Buys 13 more: 28 + 13 = 41 apples\n- Gives 6 away: 41 − 6 = 35 apples\n- The 9 smaller apples are still apples, and Ben sells all the remaining apples, so they count too.\n- Sells 35 apples at 4 euros each: 35 × 4 = 140 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 55 candles, buys 24 more, and then gives 7 away. 9 of the candles are a bit smaller than the others. Maria sells all the candles that are left for 4 euros each. How many euros does Maria get?",
+   "truth": 288,
+   "reply": "Maria gets **288 euros**.\n\n1. Start with 55 candles and buy 24 more: 55 + 24 = 79.\n2. Give away 7: 79 − 7 = 72 candles left.\n3. The 9 smaller candles are still candles, so they sell too. Selling all 72 at 4 euros each: 72 × 4 = 288 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 14 lemons, buys 23 more, and then gives 9 away. 3 of the lemons are a bit smaller than the others. Anna sells all the lemons that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 56,
+   "reply": "Anna gets **56 euros**.\n\n- Start: 14 + 23 = 37 lemons\n- After giving away 9: 37 − 9 = 28 lemons\n- The 3 smaller lemons are still lemons, so they're included in the 28.\n- Selling 28 lemons at 2 euros each: 28 × 2 = 56 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 18 lemons, buys 14 more, and then gives 3 away. 9 of the lemons are a bit smaller than the others. Anna sells all the lemons that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 58,
+   "reply": "Anna has **29 lemons** left (18 + 14 − 3 = 29). Since she sells all of them at 2 euros each, the size difference doesn't affect the price.\n\n29 × 2 = **58 euros**",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 25 apples, buys 11 more, and then gives 11 away. 6 of the apples are a bit smaller than the others. Tom sells all the apples that are left for 4 euros each. How many euros does Tom get?",
+   "truth": 100,
+   "reply": "Tom ends up with **100 euros**.\n\n1. Start with 25 apples and buy 11 more: 25 + 11 = 36.\n2. Give 11 away: 36 − 11 = 25 apples left.\n3. The 6 smaller apples are still apples, so they are included in the 25 he sells.\n4. Sell 25 apples at 4 euros each: 25 × 4 = 100 euros.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 46 candles, buys 31 more, and then gives 9 away. 8 of the candles are a bit smaller than the others. Ben sells all the candles that are left for 2 euros each. How many euros does Ben get?",
+   "truth": 136,
+   "reply": "Ben has **136 euros**.\n\n- Start with 46 candles and buy 31 more: 46 + 31 = 77\n- Give away 9: 77 − 9 = 68 candles left\n- Sell all 68 at 2 euros each: 68 × 2 = 136\n\nThe 8 smaller candles are still among the 68 sold, so they don't change the total.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Tom has 39 notebooks, buys 27 more, and then gives 3 away. 7 of the notebooks are a bit smaller than the others. Tom sells all the notebooks that are left for 4 euros each. How many euros does Tom get?",
+   "truth": 252,
+   "reply": "Tom sells **252 euros** worth of notebooks.\n\n- Start with 39 notebooks, buy 27 more: 39 + 27 = 66\n- Give away 3: 66 − 3 = 63 notebooks left\n- Sell all 63 at 4 euros each: 63 × 4 = 252\n\nThe 7 smaller notebooks are still among the 63 he sells, so they don't change the total.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Anna has 45 notebooks, buys 29 more, and then gives 5 away. 8 of the notebooks are a bit smaller than the others. Anna sells all the notebooks that are left for 2 euros each. How many euros does Anna get?",
+   "truth": 138,
+   "reply": "Anna sells **138 euros** worth of notebooks.\n\n1. Start with 45 notebooks and buy 29 more: 45 + 29 = 74.\n2. Give away 5: 74 − 5 = 69 notebooks left.\n3. Sell all 69 at 2 euros each: 69 × 2 = 138 euros.\n\nThe 8 smaller notebooks are still among the 69 she sells, so they don't change the total.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 13 candles, buys 27 more, and then gives 4 away. 5 of the candles are a bit smaller than the others. Ben sells all the candles that are left for 4 euros each. How many euros does Ben get?",
+   "truth": 144,
+   "reply": "Ben gets **144 euros**.\n\n- Start with 13 candles, then buy 27: 13 + 27 = 40\n- Give away 4: 40 − 4 = 36\n- Sell the 36 remaining candles at 4 euros each: 36 × 4 = 144\n\nThe 5 smaller candles still count as candles he sells, so they don't change the total.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 31 candles, buys 11 more, and then gives 9 away. 3 of the candles are a bit smaller than the others. Maria sells all the candles that are left for 2 euros each. How many euros does Maria get?",
+   "truth": 66,
+   "reply": "Maria gets **66 euros**.\n\n1. Start with 31 candles and buy 11 more: 31 + 11 = 42.\n2. Give 9 away: 42 − 9 = 33.\n3. The 3 smaller candles are still candles, so they count. She sells all 33 left at 2 euros each: 33 × 2 = 66.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Maria has 55 lemons, buys 37 more, and then gives 3 away. 3 of the lemons are a bit smaller than the others. Maria sells all the lemons that are left for 3 euros each. How many euros does Maria get?",
+   "truth": 267,
+   "reply": "Maria ends up with **267 euros**.\n\n1. She starts with 55 lemons and buys 37 more: 55 + 37 = 92.\n2. She gives away 3: 92 − 3 = 89 lemons left.\n3. The 3 smaller lemons still get sold, so all 89 sell at 3 euros each: 89 × 3 = 267.",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  },
+  {
+   "q": "Ben has 41 notebooks, buys 17 more, and then gives 4 away. 5 of the notebooks are a bit smaller than the others. Ben sells all the notebooks that are left for 2 euros each. How many euros does Ben get?",
+   "truth": 108,
+   "reply": "Ben gets **108 euros**.\n\n- Start: 41 + 17 = 58 notebooks\n- After giving 4 away: 58 − 4 = 54 notebooks left\n- The 5 smaller notebooks are still notebooks, so they sell too.\n- Earnings: 54 × 2 = 108 euros",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "ok": true
+  }
+ ]
+}
