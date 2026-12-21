@@ -13,7 +13,8 @@ TTS_DIR = os.path.join(os.path.dirname(__file__), "..", "tts")
 
 sys.path.insert(0, os.getcwd())  # run from a series folder, e.g. how-llms-work/
 video = sys.argv[1]
-sections = importlib.import_module(f"{video}_script").SECTIONS
+script = importlib.import_module(f"{video}_script")
+sections, speed = script.SECTIONS, getattr(script, "SPEED", 1.0)   # SPEED < 1: slower narration
 out = os.path.join("voice", video)
 os.makedirs(out, exist_ok=True)
 
@@ -21,7 +22,7 @@ k = Kokoro(f"{TTS_DIR}/kokoro-v1.0.onnx", f"{TTS_DIR}/voices-v1.0.bin")
 w = WhisperModel("small.en", device="cpu", compute_type="int8")
 meta = []
 for i, text in enumerate(sections, 1):
-    audio, sr = k.create(text, voice=VOICE, speed=1.0, lang="en-us")
+    audio, sr = k.create(text, voice=VOICE, speed=speed, lang="en-us")
     path = os.path.join(out, f"s{i}.wav")
     sf.write(path, audio, sr)
     segs, _ = w.transcribe(path, word_timestamps=True)

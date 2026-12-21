@@ -17,6 +17,7 @@ Source code for animated, narrated explainer videos in the style of 3Blue1Brown,
 | [Evaluating LLMs, Hands-On](evals/) | 14 (E01–E14) | ~26 min | When is a benchmark number real? Error bars, prompt and format sensitivity, answer scoring, multiple choice, contamination, item difficulty, overfitting the benchmark, calibration, LLM judges and their biases, pass@k, agents, and a finale that checks a leaderboard |
 | [Math for Machine Learning, Properly](math-ml/) | 16 (M01–M16) | ~32 min | The math of Foundations one level deeper, with every idea measured on a real model or a real training run, on a CPU |
 | [Train Your Own LLM](train-llm/) | 14 (T01–T14) | ~26 min | One small language model built end to end on one CPU server: data, tokenizer, scaling law, a 25-hour training run, evaluation, instruction tuning, DPO, quantisation. [Download the finished model](https://github.com/luilan/educational-videos/releases/tag/train-llm-v1) |
+| [Can AI Really…?](can-ai-really/) | 17 planned (C01 done) | ~3 min each | For everyone, no technical background needed: one question per episode, both sides, our own tests and named studies, a verdict, and something to try yourself |
 
 Foundations is an optional pre-series: each video ends by pointing to the main episodes that use it.
 

@@ -1,0 +1,6 @@
+ 4 operations, at_once  20 / 20   output tokens max 43
+ 4 operations, working  20 / 20   output tokens max 172
+ 8 operations, at_once  20 / 20   output tokens max 75
+ 8 operations, working  20 / 20   output tokens max 315
+16 operations, at_once  20 / 20   output tokens max 168
+16 operations, working  20 / 20   output tokens max 576

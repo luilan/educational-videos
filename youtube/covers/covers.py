@@ -272,3 +272,18 @@ class TrainCover(Scene):
                     Text("LLM", font_size=84, weight=BOLD, color=YELLOW),
                     Text("From raw text to a chatbot, on one CPU", font_size=28, color=GREY_B)).arrange(DOWN, buff=0.2)
         self.add(fit(tb, art, Text("data · tokenizer · pretraining · scaling · evals · fine-tuning", font_size=22, color=GREY_C)))
+
+
+class CanAICover(Scene):
+    def construct(self):
+        # the series' verdict card: one question, five possible answers
+        opts = [("yes", GREEN_C), ("partly", YELLOW), ("not yet", ORANGE), ("no", RED_C), ("we don't know", GREY_B)]
+        chips = VGroup(*[VGroup(RoundedRectangle(corner_radius=0.18, width=0.38 + 0.2 * len(t), height=0.62, color=c, fill_color=c,
+                                                 fill_opacity=0.25), Text(t, font_size=26, color=c)) for t, c in opts])
+        row1 = VGroup(*chips[:3]).arrange(RIGHT, buff=0.25)
+        row2 = VGroup(*chips[3:]).arrange(RIGHT, buff=0.25)
+        art = VGroup(row1, row2).arrange(DOWN, buff=0.25)
+        q = Text("?", font_size=150, weight=BOLD, color=YELLOW)
+        tb = VGroup(VGroup(Text("Can AI", font_size=72, weight=BOLD), Text("Really…", font_size=72, weight=BOLD, color=YELLOW)
+                           ).arrange(DOWN, buff=0.15), q).arrange(RIGHT, buff=0.4)
+        self.add(fit(tb, Text("Your opinion, built on facts", font_size=30, color=GREY_B), art))

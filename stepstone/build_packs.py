@@ -95,7 +95,12 @@ SERIES = {
                   "requires": ["how-llms-work"], "subject": "Language models",
                   "cover": "youtube/covers/TrainCover.jpg",
                   "description": "One project: data, tokenizer, pretraining, scaling, evaluation, instruction and "
-                                 "preference tuning of our own small LLM on a CPU."}
+                                 "preference tuning of our own small LLM on a CPU."},
+    "can-ai-really": {"prefix": "c", "title": "Can AI Really…?", "order": 13,
+                      "requires": [], "subject": "AI for everyone",
+                      "cover": "youtube/covers/CanAICover.jpg",
+                      "description": "Your opinion, built on facts: what AI can and cannot do, one question at a time, "
+                                     "with evidence, a verdict and something to try yourself."}
 }
 
 

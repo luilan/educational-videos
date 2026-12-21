@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-21",
+ "asked_for": "haiku",
+ "models": [
+  "claude-haiku-5-5"
+ ],
+ "answers": {
+  "What is the capital of France? Answer in one word.": [
+   "Paris",
+   "Paris",
+   "Paris"
+  ],
+  "Suggest one name for a cat that is afraid of mice. Answer with the name only.": [
+   "Chicken",
+   "Chicken",
+   "Chicken"
+  ],
+  "Write a two-sentence story about a cat that is afraid of mice.": [
+   "Whiskers, the fiercest tabby on Maple Street, had faced down dogs, hawks, and the neighbor's wrath, but a single squeak from under the pantry sent him fleeing behind the sofa. \"It's only a mouse,\" his owner laughed, scooping him up, but Whiskers trembled, convinced that somewhere in the walls, a tiny monster was plotting his doom.",
+   "Whiskers puffed up his fur and hissed every time a tiny gray mouse scurried across the kitchen floor, even though he was the biggest cat on the street. One night, he finally realized the mouse had been hiding under the fridge all along, shaking just as much as he was.",
+   "Whiskers, the fiercest tabby on Maple Street, had faced down dogs, hawks, and the neighbor's bulldog, but the tiny squeak of a mouse sent him scrambling under the nearest bed. Every night he vowed to be brave, and every night the sight of a single whisker-twitching mouse proved that courage, like a cat's nine lives, was not something he had to spend all at once."
+  ]
+ }
+}

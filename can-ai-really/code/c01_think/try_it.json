@@ -1,0 +1,1221 @@
+{
+ "date": "2026-12-21",
+ "4": {
+  "at_once": [
+   {
+    "q": "Start with 50, add 86, subtract 85, multiply by 2, multiply by 3. What do you get?",
+    "truth": 306,
+    "reply": "306",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 31,
+    "ok": true
+   },
+   {
+    "q": "Start with 49, subtract 30, add 96, add 49, multiply by 3. What do you get?",
+    "truth": 492,
+    "reply": "492",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 42,
+    "ok": true
+   },
+   {
+    "q": "Start with 32, multiply by 3, add 97, subtract 55, multiply by 2. What do you get?",
+    "truth": 276,
+    "reply": "276",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 37,
+    "ok": true
+   },
+   {
+    "q": "Start with 61, add 80, multiply by 3, multiply by 3, multiply by 2. What do you get?",
+    "truth": 2538,
+    "reply": "2538",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 32,
+    "ok": true
+   },
+   {
+    "q": "Start with 74, subtract 26, add 59, multiply by 2, multiply by 2. What do you get?",
+    "truth": 428,
+    "reply": "428",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 28,
+    "ok": true
+   },
+   {
+    "q": "Start with 57, subtract 44, multiply by 3, add 59, multiply by 3. What do you get?",
+    "truth": 294,
+    "reply": "294",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 28,
+    "ok": true
+   },
+   {
+    "q": "Start with 58, add 66, multiply by 3, multiply by 2, add 70. What do you get?",
+    "truth": 814,
+    "reply": "814",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 28,
+    "ok": true
+   },
+   {
+    "q": "Start with 82, add 13, add 58, add 33, multiply by 3. What do you get?",
+    "truth": 558,
+    "reply": "558",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 27,
+    "ok": true
+   },
+   {
+    "q": "Start with 23, multiply by 2, multiply by 2, multiply by 2, multiply by 2. What do you get?",
+    "truth": 368,
+    "reply": "368",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 43,
+    "ok": true
+   },
+   {
+    "q": "Start with 30, add 54, subtract 39, add 51, subtract 21. What do you get?",
+    "truth": 75,
+    "reply": "75",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 32,
+    "ok": true
+   },
+   {
+    "q": "Start with 73, add 48, add 92, subtract 63, subtract 90. What do you get?",
+    "truth": 60,
+    "reply": "60",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 26,
+    "ok": true
+   },
+   {
+    "q": "Start with 24, add 69, subtract 19, multiply by 2, multiply by 2. What do you get?",
+    "truth": 296,
+    "reply": "296",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 42,
+    "ok": true
+   },
+   {
+    "q": "Start with 50, subtract 13, add 54, subtract 56, multiply by 2. What do you get?",
+    "truth": 70,
+    "reply": "70",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 27,
+    "ok": true
+   },
+   {
+    "q": "Start with 36, multiply by 3, multiply by 3, subtract 11, multiply by 2. What do you get?",
+    "truth": 626,
+    "reply": "626",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 26,
+    "ok": true
+   },
+   {
+    "q": "Start with 31, multiply by 3, add 51, multiply by 3, subtract 65. What do you get?",
+    "truth": 367,
+    "reply": "367",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 26,
+    "ok": true
+   },
+   {
+    "q": "Start with 68, multiply by 2, subtract 88, add 90, multiply by 3. What do you get?",
+    "truth": 414,
+    "reply": "414",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 37,
+    "ok": true
+   },
+   {
+    "q": "Start with 51, add 38, subtract 39, multiply by 3, subtract 26. What do you get?",
+    "truth": 124,
+    "reply": "124",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 27,
+    "ok": true
+   },
+   {
+    "q": "Start with 60, add 83, multiply by 2, add 78, subtract 14. What do you get?",
+    "truth": 350,
+    "reply": "350",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 32,
+    "ok": true
+   },
+   {
+    "q": "Start with 34, add 97, subtract 15, subtract 18, subtract 41. What do you get?",
+    "truth": 57,
+    "reply": "57",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 26,
+    "ok": true
+   },
+   {
+    "q": "Start with 78, add 89, multiply by 3, subtract 41, multiply by 3. What do you get?",
+    "truth": 1380,
+    "reply": "1380",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 35,
+    "ok": true
+   }
+  ],
+  "working": [
+   {
+    "q": "Start with 50, add 86, subtract 85, multiply by 2, multiply by 3. What do you get?",
+    "truth": 306,
+    "reply": "Starting with 50:\n\n1. 50 + 86 = 136\n2. 136 − 85 = 51\n3. 51 × 2 = 102\n4. 102 × 3 = 306\n\nFinal number: **306**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 113,
+    "ok": true
+   },
+   {
+    "q": "Start with 49, subtract 30, add 96, add 49, multiply by 3. What do you get?",
+    "truth": 492,
+    "reply": "Here are the steps:\n\n1. Start with 49.\n2. Subtract 30: 49 − 30 = **19**\n3. Add 96: 19 + 96 = **115**\n4. Add 49: 115 + 49 = **164**\n5. Multiply by 3: 164 × 3 = **492**\n\n**Final number: 492**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 158,
+    "ok": true
+   },
+   {
+    "q": "Start with 32, multiply by 3, add 97, subtract 55, multiply by 2. What do you get?",
+    "truth": 276,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 32.\n2. Multiply by 3: 32 × 3 = 96\n3. Add 97: 96 + 97 = 193\n4. Subtract 55: 193 − 55 = 138\n5. Multiply by 2: 138 × 2 = 276\n\n**Final number: 276**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 139,
+    "ok": true
+   },
+   {
+    "q": "Start with 61, add 80, multiply by 3, multiply by 3, multiply by 2. What do you get?",
+    "truth": 2538,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 61.\n2. Add 80: 61 + 80 = **141**\n3. Multiply by 3: 141 × 3 = **423**\n4. Multiply by 3: 423 × 3 = **1269**\n5. Multiply by 2: 1269 × 2 = **2538**\n\n**Final number: 2538**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 153,
+    "ok": true
+   },
+   {
+    "q": "Start with 74, subtract 26, add 59, multiply by 2, multiply by 2. What do you get?",
+    "truth": 428,
+    "reply": "Here's the step-by-step calculation:\n\n1. Start with 74\n2. Subtract 26: 74 − 26 = 48\n3. Add 59: 48 + 59 = 107\n4. Multiply by 2: 107 × 2 = 214\n5. Multiply by 2: 214 × 2 = 428\n\n**Final number: 428**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 142,
+    "ok": true
+   },
+   {
+    "q": "Start with 57, subtract 44, multiply by 3, add 59, multiply by 3. What do you get?",
+    "truth": 294,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 57.\n2. Subtract 44: 57 − 44 = 13\n3. Multiply by 3: 13 × 3 = 39\n4. Add 59: 39 + 59 = 98\n5. Multiply by 3: 98 × 3 = 294\n\n**Final number: 294**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 150,
+    "ok": true
+   },
+   {
+    "q": "Start with 58, add 66, multiply by 3, multiply by 2, add 70. What do you get?",
+    "truth": 814,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 58.\n2. Add 66: 58 + 66 = **124**\n3. Multiply by 3: 124 × 3 = **372**\n4. Multiply by 2: 372 × 2 = **744**\n5. Add 70: 744 + 70 = **814**\n\n**Final number: 814**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 143,
+    "ok": true
+   },
+   {
+    "q": "Start with 82, add 13, add 58, add 33, multiply by 3. What do you get?",
+    "truth": 558,
+    "reply": "1. Start with 82.\n2. Add 13: 82 + 13 = 95.\n3. Add 58: 95 + 58 = 153.\n4. Add 33: 153 + 33 = 186.\n5. Multiply by 3: 186 × 3 = 558.\n\n**Final number: 558**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 132,
+    "ok": true
+   },
+   {
+    "q": "Start with 23, multiply by 2, multiply by 2, multiply by 2, multiply by 2. What do you get?",
+    "truth": 368,
+    "reply": "1. Start with 23.\n2. 23 × 2 = 46\n3. 46 × 2 = 92\n4. 92 × 2 = 184\n5. 184 × 2 = 368\n\n**Final number: 368**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 118,
+    "ok": true
+   },
+   {
+    "q": "Start with 30, add 54, subtract 39, add 51, subtract 21. What do you get?",
+    "truth": 75,
+    "reply": "Starting from 30:\n\n1. 30 + 54 = 84\n2. 84 − 39 = 45\n3. 45 + 51 = 96\n4. 96 − 21 = 75\n\n**Final number: 75**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 103,
+    "ok": true
+   },
+   {
+    "q": "Start with 73, add 48, add 92, subtract 63, subtract 90. What do you get?",
+    "truth": 60,
+    "reply": "Starting with 73:\n\n1. 73 + 48 = 121\n2. 121 + 92 = 213\n3. 213 − 63 = 150\n4. 150 − 90 = 60\n\n**Final number: 60**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 98,
+    "ok": true
+   },
+   {
+    "q": "Start with 24, add 69, subtract 19, multiply by 2, multiply by 2. What do you get?",
+    "truth": 296,
+    "reply": "Starting with 24:\n\n1. 24 + 69 = 93\n2. 93 - 19 = 74\n3. 74 × 2 = 148\n4. 148 × 2 = 296\n\n**Final number: 296**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 125,
+    "ok": true
+   },
+   {
+    "q": "Start with 50, subtract 13, add 54, subtract 56, multiply by 2. What do you get?",
+    "truth": 70,
+    "reply": "1. Start with 50.\n2. Subtract 13: 50 − 13 = 37\n3. Add 54: 37 + 54 = 91\n4. Subtract 56: 91 − 56 = 35\n5. Multiply by 2: 35 × 2 = 70\n\n**Final number: 70**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 159,
+    "ok": true
+   },
+   {
+    "q": "Start with 36, multiply by 3, multiply by 3, subtract 11, multiply by 2. What do you get?",
+    "truth": 626,
+    "reply": "Starting with 36:\n\n1. 36 × 3 = 108\n2. 108 × 3 = 324\n3. 324 − 11 = 313\n4. 313 × 2 = 626\n\n**Final number: 626**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 115,
+    "ok": true
+   },
+   {
+    "q": "Start with 31, multiply by 3, add 51, multiply by 3, subtract 65. What do you get?",
+    "truth": 367,
+    "reply": "Step by step:\n\n1. Start with 31.\n2. Multiply by 3: 31 × 3 = 93.\n3. Add 51: 93 + 51 = 144.\n4. Multiply by 3: 144 × 3 = 432.\n5. Subtract 65: 432 − 65 = 367.\n\n**Final number: 367**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 137,
+    "ok": true
+   },
+   {
+    "q": "Start with 68, multiply by 2, subtract 88, add 90, multiply by 3. What do you get?",
+    "truth": 414,
+    "reply": "**Step by step:**\n\n1. Start with 68.\n2. Multiply by 2: 68 × 2 = 136.\n3. Subtract 88: 136 − 88 = 48.\n4. Add 90: 48 + 90 = 138.\n5. Multiply by 3: 138 × 3 = 414.\n\n**Final number: 414**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 145,
+    "ok": true
+   },
+   {
+    "q": "Start with 51, add 38, subtract 39, multiply by 3, subtract 26. What do you get?",
+    "truth": 124,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 51\n2. Add 38: 51 + 38 = 89\n3. Subtract 39: 89 - 39 = 50\n4. Multiply by 3: 50 × 3 = 150\n5. Subtract 26: 150 - 26 = 124\n\n**Final number: 124**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 172,
+    "ok": true
+   },
+   {
+    "q": "Start with 60, add 83, multiply by 2, add 78, subtract 14. What do you get?",
+    "truth": 350,
+    "reply": "1. Start with 60.\n2. Add 83: 60 + 83 = 143.\n3. Multiply by 2: 143 × 2 = 286.\n4. Add 78: 286 + 78 = 364.\n5. Subtract 14: 364 − 14 = 350.\n\n**Final number: 350**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 160,
+    "ok": true
+   },
+   {
+    "q": "Start with 34, add 97, subtract 15, subtract 18, subtract 41. What do you get?",
+    "truth": 57,
+    "reply": "Starting from 34:\n\n1. 34 + 97 = 131\n2. 131 − 15 = 116\n3. 116 − 18 = 98\n4. 98 − 41 = 57\n\n**Final number: 57**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 103,
+    "ok": true
+   },
+   {
+    "q": "Start with 78, add 89, multiply by 3, subtract 41, multiply by 3. What do you get?",
+    "truth": 1380,
+    "reply": "Here are the steps:\n\n1. Start with 78.\n2. Add 89: 78 + 89 = **167**\n3. Multiply by 3: 167 × 3 = **501**\n4. Subtract 41: 501 − 41 = **460**\n5. Multiply by 3: 460 × 3 = **1380**\n\n**Final number: 1380**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 144,
+    "ok": true
+   }
+  ]
+ },
+ "8": {
+  "at_once": [
+   {
+    "q": "Start with 39, add 31, multiply by 2, multiply by 3, multiply by 3, multiply by 3, subtract 83, add 72, subtract 37. What do you get?",
+    "truth": 3732,
+    "reply": "3732",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 61,
+    "ok": true
+   },
+   {
+    "q": "Start with 81, multiply by 2, multiply by 2, subtract 35, multiply by 2, multiply by 2, add 21, add 15, add 11. What do you get?",
+    "truth": 1203,
+    "reply": "1203",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 51,
+    "ok": true
+   },
+   {
+    "q": "Start with 68, add 73, multiply by 3, multiply by 3, add 78, add 97, add 24, add 76, subtract 83. What do you get?",
+    "truth": 1461,
+    "reply": "1461",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 75,
+    "ok": true
+   },
+   {
+    "q": "Start with 42, multiply by 3, add 82, add 82, subtract 33, multiply by 3, subtract 45, multiply by 3, subtract 62. What do you get?",
+    "truth": 2116,
+    "reply": "2116",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 54,
+    "ok": true
+   },
+   {
+    "q": "Start with 65, multiply by 2, subtract 25, subtract 64, multiply by 2, add 80, multiply by 3, add 67, add 92. What do you get?",
+    "truth": 645,
+    "reply": "645",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 51,
+    "ok": true
+   },
+   {
+    "q": "Start with 23, multiply by 2, subtract 33, add 78, add 25, subtract 70, add 14, add 74, subtract 55. What do you get?",
+    "truth": 79,
+    "reply": "79",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 51,
+    "ok": true
+   },
+   {
+    "q": "Start with 30, multiply by 2, multiply by 3, subtract 20, subtract 74, add 79, add 49, multiply by 3, add 57. What do you get?",
+    "truth": 699,
+    "reply": "699",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 48,
+    "ok": true
+   },
+   {
+    "q": "Start with 71, add 39, subtract 69, add 13, subtract 14, multiply by 2, multiply by 3, multiply by 3, subtract 14. What do you get?",
+    "truth": 706,
+    "reply": "706",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 49,
+    "ok": true
+   },
+   {
+    "q": "Start with 69, multiply by 2, add 55, multiply by 3, add 82, add 51, subtract 86, subtract 22, add 72. What do you get?",
+    "truth": 676,
+    "reply": "676",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 51,
+    "ok": true
+   },
+   {
+    "q": "Start with 45, multiply by 3, multiply by 3, add 34, multiply by 3, add 81, add 67, add 55, subtract 16. What do you get?",
+    "truth": 1504,
+    "reply": "1504",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 57,
+    "ok": true
+   },
+   {
+    "q": "Start with 79, multiply by 2, subtract 93, multiply by 3, multiply by 3, multiply by 2, subtract 37, subtract 93, subtract 40. What do you get?",
+    "truth": 1000,
+    "reply": "1000",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 56,
+    "ok": true
+   },
+   {
+    "q": "Start with 85, subtract 75, multiply by 2, multiply by 2, multiply by 3, add 98, add 96, multiply by 3, add 25. What do you get?",
+    "truth": 967,
+    "reply": "967",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 51,
+    "ok": true
+   },
+   {
+    "q": "Start with 29, multiply by 2, multiply by 3, multiply by 2, add 18, multiply by 2, add 37, add 58, multiply by 2. What do you get?",
+    "truth": 1654,
+    "reply": "1654",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 53,
+    "ok": true
+   },
+   {
+    "q": "Start with 43, multiply by 2, subtract 71, multiply by 3, multiply by 3, multiply by 3, add 37, multiply by 3, subtract 70. What do you get?",
+    "truth": 1256,
+    "reply": "1256",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 54,
+    "ok": true
+   },
+   {
+    "q": "Start with 66, add 47, subtract 49, subtract 27, multiply by 2, multiply by 2, add 41, add 17, add 44. What do you get?",
+    "truth": 250,
+    "reply": "250",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 51,
+    "ok": true
+   },
+   {
+    "q": "Start with 63, subtract 14, add 83, multiply by 2, multiply by 2, multiply by 3, subtract 34, add 81, add 69. What do you get?",
+    "truth": 1700,
+    "reply": "1700",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 59,
+    "ok": true
+   },
+   {
+    "q": "Start with 87, multiply by 3, add 63, multiply by 2, multiply by 2, add 58, multiply by 3, add 61, add 15. What do you get?",
+    "truth": 4138,
+    "reply": "4138",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 57,
+    "ok": true
+   },
+   {
+    "q": "Start with 56, add 15, multiply by 2, subtract 25, add 47, multiply by 3, subtract 41, add 30, multiply by 2. What do you get?",
+    "truth": 962,
+    "reply": "962",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 54,
+    "ok": true
+   },
+   {
+    "q": "Start with 43, subtract 33, add 29, multiply by 3, subtract 46, add 29, multiply by 2, multiply by 2, add 80. What do you get?",
+    "truth": 480,
+    "reply": "480",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 54,
+    "ok": true
+   },
+   {
+    "q": "Start with 80, add 13, multiply by 3, multiply by 3, add 33, subtract 27, subtract 89, add 31, add 78. What do you get?",
+    "truth": 863,
+    "reply": "863",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 51,
+    "ok": true
+   }
+  ],
+  "working": [
+   {
+    "q": "Start with 39, add 31, multiply by 2, multiply by 3, multiply by 3, multiply by 3, subtract 83, add 72, subtract 37. What do you get?",
+    "truth": 3732,
+    "reply": "Starting with 39:\n\n1. Add 31: 39 + 31 = **70**\n2. Multiply by 2: 70 × 2 = **140**\n3. Multiply by 3: 140 × 3 = **420**\n4. Multiply by 3: 420 × 3 = **1260**\n5. Multiply by 3: 1260 × 3 = **3780**\n6. Subtract 83: 3780 − 83 = **3697**\n7. Add 72: 3697 + 72 = **3769**\n8. Subtract 37: 3769 − 37 = **3732**\n\nFinal number: **3732**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 287,
+    "ok": true
+   },
+   {
+    "q": "Start with 81, multiply by 2, multiply by 2, subtract 35, multiply by 2, multiply by 2, add 21, add 15, add 11. What do you get?",
+    "truth": 1203,
+    "reply": "Here's the calculation step by step:\n\n1. Start: **81**\n2. Multiply by 2: 81 × 2 = **162**\n3. Multiply by 2: 162 × 2 = **324**\n4. Subtract 35: 324 − 35 = **289**\n5. Multiply by 2: 289 × 2 = **578**\n6. Multiply by 2: 578 × 2 = **1156**\n7. Add 21: 1156 + 21 = **1177**\n8. Add 15: 1177 + 15 = **1192**\n9. Add 11: 1192 + 11 = **1203**\n\n**Final number: 1203**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 263,
+    "ok": true
+   },
+   {
+    "q": "Start with 68, add 73, multiply by 3, multiply by 3, add 78, add 97, add 24, add 76, subtract 83. What do you get?",
+    "truth": 1461,
+    "reply": "Starting with 68:\n\n1. 68 + 73 = **141**\n2. 141 × 3 = **423**\n3. 423 × 3 = **1269**\n4. 1269 + 78 = **1347**\n5. 1347 + 97 = **1444**\n6. 1444 + 24 = **1468**\n7. 1468 + 76 = **1544**\n8. 1544 − 83 = **1461**\n\nFinal number: **1461**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 240,
+    "ok": true
+   },
+   {
+    "q": "Start with 42, multiply by 3, add 82, add 82, subtract 33, multiply by 3, subtract 45, multiply by 3, subtract 62. What do you get?",
+    "truth": 2116,
+    "reply": "Here's the calculation step by step:\n\n1. Start with **42**\n2. Multiply by 3: 42 × 3 = **126**\n3. Add 82: 126 + 82 = **208**\n4. Add 82: 208 + 82 = **290**\n5. Subtract 33: 290 − 33 = **257**\n6. Multiply by 3: 257 × 3 = **771**\n7. Subtract 45: 771 − 45 = **726**\n8. Multiply by 3: 726 × 3 = **2178**\n9. Subtract 62: 2178 − 62 = **2116**\n\n**Final number: 2116**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 252,
+    "ok": true
+   },
+   {
+    "q": "Start with 65, multiply by 2, subtract 25, subtract 64, multiply by 2, add 80, multiply by 3, add 67, add 92. What do you get?",
+    "truth": 645,
+    "reply": "Starting with 65:\n\n1. 65 × 2 = 130\n2. 130 − 25 = 105\n3. 105 − 64 = 41\n4. 41 × 2 = 82\n5. 82 + 80 = 162\n6. 162 × 3 = 486\n7. 486 + 67 = 553\n8. 553 + 92 = 645\n\n**Final number: 645**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 182,
+    "ok": true
+   },
+   {
+    "q": "Start with 23, multiply by 2, subtract 33, add 78, add 25, subtract 70, add 14, add 74, subtract 55. What do you get?",
+    "truth": 79,
+    "reply": "Starting from 23:\n\n1. 23 × 2 = 46\n2. 46 − 33 = 13\n3. 13 + 78 = 91\n4. 91 + 25 = 116\n5. 116 − 70 = 46\n6. 46 + 14 = 60\n7. 60 + 74 = 134\n8. 134 − 55 = 79\n\n**Final number: 79**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 188,
+    "ok": true
+   },
+   {
+    "q": "Start with 30, multiply by 2, multiply by 3, subtract 20, subtract 74, add 79, add 49, multiply by 3, add 57. What do you get?",
+    "truth": 699,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 30\n2. Multiply by 2: 30 × 2 = **60**\n3. Multiply by 3: 60 × 3 = **180**\n4. Subtract 20: 180 − 20 = **160**\n5. Subtract 74: 160 − 74 = **86**\n6. Add 79: 86 + 79 = **165**\n7. Add 49: 165 + 49 = **214**\n8. Multiply by 3: 214 × 3 = **642**\n9. Add 57: 642 + 57 = **699**\n\n**Final number: 699**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 263,
+    "ok": true
+   },
+   {
+    "q": "Start with 71, add 39, subtract 69, add 13, subtract 14, multiply by 2, multiply by 3, multiply by 3, subtract 14. What do you get?",
+    "truth": 706,
+    "reply": "Starting number: **71**\n\n1. Add 39: 71 + 39 = **110**\n2. Subtract 69: 110 − 69 = **41**\n3. Add 13: 41 + 13 = **54**\n4. Subtract 14: 54 − 14 = **40**\n5. Multiply by 2: 40 × 2 = **80**\n6. Multiply by 3: 80 × 3 = **240**\n7. Multiply by 3: 240 × 3 = **720**\n8. Subtract 14: 720 − 14 = **706**\n\n**Final number: 706**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 234,
+    "ok": true
+   },
+   {
+    "q": "Start with 69, multiply by 2, add 55, multiply by 3, add 82, add 51, subtract 86, subtract 22, add 72. What do you get?",
+    "truth": 676,
+    "reply": "Starting with 69:\n\n1. 69 × 2 = 138\n2. 138 + 55 = 193\n3. 193 × 3 = 579\n4. 579 + 82 = 661\n5. 661 + 51 = 712\n6. 712 − 86 = 626\n7. 626 − 22 = 604\n8. 604 + 72 = 676\n\n**Final number: 676**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 189,
+    "ok": true
+   },
+   {
+    "q": "Start with 45, multiply by 3, multiply by 3, add 34, multiply by 3, add 81, add 67, add 55, subtract 16. What do you get?",
+    "truth": 1504,
+    "reply": "1. Start with 45.\n2. Multiply by 3: 45 × 3 = **135**\n3. Multiply by 3: 135 × 3 = **405**\n4. Add 34: 405 + 34 = **439**\n5. Multiply by 3: 439 × 3 = **1317**\n6. Add 81: 1317 + 81 = **1398**\n7. Add 67: 1398 + 67 = **1465**\n8. Add 55: 1465 + 55 = **1520**\n9. Subtract 16: 1520 − 16 = **1504**\n\n**Final number: 1504**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 315,
+    "ok": true
+   },
+   {
+    "q": "Start with 79, multiply by 2, subtract 93, multiply by 3, multiply by 3, multiply by 2, subtract 37, subtract 93, subtract 40. What do you get?",
+    "truth": 1000,
+    "reply": "1. Start with 79.\n2. Multiply by 2: 79 × 2 = **158**\n3. Subtract 93: 158 − 93 = **65**\n4. Multiply by 3: 65 × 3 = **195**\n5. Multiply by 3: 195 × 3 = **585**\n6. Multiply by 2: 585 × 2 = **1170**\n7. Subtract 37: 1170 − 37 = **1133**\n8. Subtract 93: 1133 − 93 = **1040**\n9. Subtract 40: 1040 − 40 = **1000**\n\n**Final number: 1000**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 275,
+    "ok": true
+   },
+   {
+    "q": "Start with 85, subtract 75, multiply by 2, multiply by 2, multiply by 3, add 98, add 96, multiply by 3, add 25. What do you get?",
+    "truth": 967,
+    "reply": "**Step by step:**\n\n1. Start: **85**\n2. Subtract 75: 85 − 75 = **10**\n3. Multiply by 2: 10 × 2 = **20**\n4. Multiply by 2: 20 × 2 = **40**\n5. Multiply by 3: 40 × 3 = **120**\n6. Add 98: 120 + 98 = **218**\n7. Add 96: 218 + 96 = **314**\n8. Multiply by 3: 314 × 3 = **942**\n9. Add 25: 942 + 25 = **967**\n\n**Final number: 967**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 245,
+    "ok": true
+   },
+   {
+    "q": "Start with 29, multiply by 2, multiply by 3, multiply by 2, add 18, multiply by 2, add 37, add 58, multiply by 2. What do you get?",
+    "truth": 1654,
+    "reply": "Starting with 29:\n\n1. 29 × 2 = 58\n2. 58 × 3 = 174\n3. 174 × 2 = 348\n4. 348 + 18 = 366\n5. 366 × 2 = 732\n6. 732 + 37 = 769\n7. 769 + 58 = 827\n8. 827 × 2 = 1654\n\n**Final number: 1654**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 203,
+    "ok": true
+   },
+   {
+    "q": "Start with 43, multiply by 2, subtract 71, multiply by 3, multiply by 3, multiply by 3, add 37, multiply by 3, subtract 70. What do you get?",
+    "truth": 1256,
+    "reply": "1. Start with 43.\n2. Multiply by 2: 43 × 2 = **86**\n3. Subtract 71: 86 − 71 = **15**\n4. Multiply by 3: 15 × 3 = **45**\n5. Multiply by 3: 45 × 3 = **135**\n6. Multiply by 3: 135 × 3 = **405**\n7. Add 37: 405 + 37 = **442**\n8. Multiply by 3: 442 × 3 = **1326**\n9. Subtract 70: 1326 − 70 = **1256**\n\n**Final number: 1256**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 314,
+    "ok": true
+   },
+   {
+    "q": "Start with 66, add 47, subtract 49, subtract 27, multiply by 2, multiply by 2, add 41, add 17, add 44. What do you get?",
+    "truth": 250,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 66\n2. Add 47: 66 + 47 = **113**\n3. Subtract 49: 113 − 49 = **64**\n4. Subtract 27: 64 − 27 = **37**\n5. Multiply by 2: 37 × 2 = **74**\n6. Multiply by 2: 74 × 2 = **148**\n7. Add 41: 148 + 41 = **189**\n8. Add 17: 189 + 17 = **206**\n9. Add 44: 206 + 44 = **250**\n\n**Final number: 250**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 240,
+    "ok": true
+   },
+   {
+    "q": "Start with 63, subtract 14, add 83, multiply by 2, multiply by 2, multiply by 3, subtract 34, add 81, add 69. What do you get?",
+    "truth": 1700,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 63\n2. Subtract 14: 63 − 14 = 49\n3. Add 83: 49 + 83 = 132\n4. Multiply by 2: 132 × 2 = 264\n5. Multiply by 2: 264 × 2 = 528\n6. Multiply by 3: 528 × 3 = 1584\n7. Subtract 34: 1584 − 34 = 1550\n8. Add 81: 1550 + 81 = 1631\n9. Add 69: 1631 + 69 = 1700\n\n**Final number: 1700**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 268,
+    "ok": true
+   },
+   {
+    "q": "Start with 87, multiply by 3, add 63, multiply by 2, multiply by 2, add 58, multiply by 3, add 61, add 15. What do you get?",
+    "truth": 4138,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 87\n2. Multiply by 3: 87 × 3 = **261**\n3. Add 63: 261 + 63 = **324**\n4. Multiply by 2: 324 × 2 = **648**\n5. Multiply by 2: 648 × 2 = **1296**\n6. Add 58: 1296 + 58 = **1354**\n7. Multiply by 3: 1354 × 3 = **4062**\n8. Add 61: 4062 + 61 = **4123**\n9. Add 15: 4123 + 15 = **4138**\n\n**Final number: 4138**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 278,
+    "ok": true
+   },
+   {
+    "q": "Start with 56, add 15, multiply by 2, subtract 25, add 47, multiply by 3, subtract 41, add 30, multiply by 2. What do you get?",
+    "truth": 962,
+    "reply": "Here's the calculation step by step:\n\n1. Start with **56**\n2. Add 15: 56 + 15 = **71**\n3. Multiply by 2: 71 × 2 = **142**\n4. Subtract 25: 142 − 25 = **117**\n5. Add 47: 117 + 47 = **164**\n6. Multiply by 3: 164 × 3 = **492**\n7. Subtract 41: 492 − 41 = **451**\n8. Add 30: 451 + 30 = **481**\n9. Multiply by 2: 481 × 2 = **962**\n\n**Final number: 962**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 247,
+    "ok": true
+   },
+   {
+    "q": "Start with 43, subtract 33, add 29, multiply by 3, subtract 46, add 29, multiply by 2, multiply by 2, add 80. What do you get?",
+    "truth": 480,
+    "reply": "Here's the calculation step by step:\n\n1. Start with 43\n2. Subtract 33: 43 − 33 = **10**\n3. Add 29: 10 + 29 = **39**\n4. Multiply by 3: 39 × 3 = **117**\n5. Subtract 46: 117 − 46 = **71**\n6. Add 29: 71 + 29 = **100**\n7. Multiply by 2: 100 × 2 = **200**\n8. Multiply by 2: 200 × 2 = **400**\n9. Add 80: 400 + 80 = **480**\n\n**Final number: 480**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 243,
+    "ok": true
+   },
+   {
+    "q": "Start with 80, add 13, multiply by 3, multiply by 3, add 33, subtract 27, subtract 89, add 31, add 78. What do you get?",
+    "truth": 863,
+    "reply": "1. Start: **80**\n2. Add 13: 80 + 13 = **93**\n3. Multiply by 3: 93 × 3 = **279**\n4. Multiply by 3: 279 × 3 = **837**\n5. Add 33: 837 + 33 = **870**\n6. Subtract 27: 870 − 27 = **843**\n7. Subtract 89: 843 − 89 = **754**\n8. Add 31: 754 + 31 = **785**\n9. Add 78: 785 + 78 = **863**\n\n**Final number: 863**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 313,
+    "ok": true
+   }
+  ]
+ },
+ "16": {
+  "at_once": [
+   {
+    "q": "Start with 61, add 29, add 75, add 86, subtract 49, add 88, add 93, multiply by 3, subtract 78, add 19, multiply by 3, subtract 57, add 26, add 12, subtract 67, add 85, subtract 58. What do you get?",
+    "truth": 3211,
+    "reply": "3211",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 112,
+    "ok": true
+   },
+   {
+    "q": "Start with 37, add 21, add 36, subtract 67, add 67, add 39, subtract 35, multiply by 3, multiply by 3, add 60, subtract 47, subtract 67, subtract 72, subtract 53, subtract 36, subtract 77, multiply by 2. What do you get?",
+    "truth": 1180,
+    "reply": "1180",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 93,
+    "ok": true
+   },
+   {
+    "q": "Start with 88, multiply by 3, multiply by 3, add 85, multiply by 2, multiply by 2, subtract 24, subtract 51, subtract 42, add 41, add 33, subtract 99, add 37, add 83, subtract 96, add 33, add 87. What do you get?",
+    "truth": 3510,
+    "reply": "3510",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 105,
+    "ok": true
+   },
+   {
+    "q": "Start with 27, multiply by 3, add 85, add 98, subtract 62, add 64, add 24, add 91, subtract 16, add 90, add 80, add 12, multiply by 2, subtract 83, add 52, multiply by 3, subtract 81. What do you get?",
+    "truth": 3108,
+    "reply": "3108",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 97,
+    "ok": true
+   },
+   {
+    "q": "Start with 81, subtract 32, add 81, add 61, multiply by 2, add 38, subtract 44, subtract 84, add 42, subtract 23, multiply by 2, multiply by 3, add 58, add 66, subtract 60, subtract 66, add 75. What do you get?",
+    "truth": 1939,
+    "reply": "1939",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 153,
+    "ok": true
+   },
+   {
+    "q": "Start with 65, subtract 26, multiply by 3, multiply by 2, subtract 90, add 23, multiply by 3, add 11, add 32, multiply by 2, add 12, multiply by 3, subtract 55, add 64, add 84, add 14, add 39. What do you get?",
+    "truth": 3446,
+    "reply": "3446",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 100,
+    "ok": true
+   },
+   {
+    "q": "Start with 68, add 95, subtract 33, multiply by 2, multiply by 2, multiply by 2, add 19, multiply by 2, subtract 76, add 55, subtract 49, multiply by 2, subtract 98, subtract 61, subtract 97, add 74, add 21. What do you get?",
+    "truth": 3935,
+    "reply": "3935",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 158,
+    "ok": true
+   },
+   {
+    "q": "Start with 75, add 70, add 72, add 37, multiply by 3, subtract 18, multiply by 2, add 51, add 43, add 59, subtract 61, subtract 40, add 93, add 72, add 89, subtract 82, multiply by 2. What do you get?",
+    "truth": 3424,
+    "reply": "3424",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 106,
+    "ok": true
+   },
+   {
+    "q": "Start with 85, subtract 26, add 48, add 29, subtract 51, add 43, subtract 81, multiply by 2, subtract 39, multiply by 3, add 82, subtract 29, multiply by 2, subtract 38, multiply by 3, subtract 85, multiply by 3. What do you get?",
+    "truth": 3327,
+    "reply": "3327",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 95,
+    "ok": true
+   },
+   {
+    "q": "Start with 33, add 64, subtract 26, multiply by 2, subtract 25, multiply by 3, multiply by 2, add 26, add 59, subtract 57, add 80, multiply by 2, subtract 34, add 95, subtract 21, subtract 53, add 59. What do you get?",
+    "truth": 1666,
+    "reply": "1666",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 115,
+    "ok": true
+   },
+   {
+    "q": "Start with 64, add 73, subtract 81, multiply by 2, subtract 95, multiply by 2, multiply by 3, multiply by 2, add 27, add 96, subtract 47, multiply by 3, add 77, multiply by 3, add 34, subtract 76, add 91. What do you get?",
+    "truth": 2800,
+    "reply": "2800",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 113,
+    "ok": true
+   },
+   {
+    "q": "Start with 76, add 18, subtract 74, add 49, multiply by 2, subtract 84, multiply by 2, subtract 58, add 11, multiply by 3, add 91, subtract 41, multiply by 2, multiply by 3, subtract 32, subtract 76, add 97. What do you get?",
+    "truth": 1387,
+    "reply": "1387",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 96,
+    "ok": true
+   },
+   {
+    "q": "Start with 51, multiply by 3, multiply by 3, add 62, subtract 57, add 23, multiply by 2, add 44, add 63, add 76, multiply by 2, add 11, add 35, add 32, subtract 37, add 37, add 49. What do you get?",
+    "truth": 2441,
+    "reply": "2441",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 102,
+    "ok": true
+   },
+   {
+    "q": "Start with 39, add 93, multiply by 2, subtract 38, multiply by 3, subtract 26, multiply by 3, subtract 90, add 43, multiply by 2, subtract 35, add 18, add 90, subtract 92, add 35, subtract 80, add 46. What do you get?",
+    "truth": 3800,
+    "reply": "3800",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 154,
+    "ok": true
+   },
+   {
+    "q": "Start with 72, subtract 20, multiply by 2, multiply by 2, multiply by 2, subtract 59, add 16, multiply by 2, multiply by 3, subtract 95, add 39, add 97, subtract 56, multiply by 2, subtract 24, subtract 82, add 22. What do you get?",
+    "truth": 4362,
+    "reply": "4362",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 101,
+    "ok": true
+   },
+   {
+    "q": "Start with 50, multiply by 2, multiply by 3, multiply by 2, multiply by 2, add 33, subtract 69, multiply by 2, multiply by 2, add 26, add 91, subtract 43, add 37, subtract 91, add 43, add 60, subtract 42. What do you get?",
+    "truth": 4737,
+    "reply": "4737",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 168,
+    "ok": true
+   },
+   {
+    "q": "Start with 79, add 95, subtract 98, add 75, add 86, multiply by 3, subtract 89, add 60, add 49, add 31, multiply by 3, subtract 48, add 16, subtract 59, add 11, add 42, add 25. What do you get?",
+    "truth": 2273,
+    "reply": "2273",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 99,
+    "ok": true
+   },
+   {
+    "q": "Start with 23, add 50, multiply by 2, subtract 43, multiply by 3, multiply by 2, add 49, subtract 30, subtract 20, add 42, subtract 16, subtract 25, multiply by 3, subtract 82, subtract 21, add 39, subtract 70. What do you get?",
+    "truth": 1720,
+    "reply": "1720",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 143,
+    "ok": true
+   },
+   {
+    "q": "Start with 70, subtract 35, multiply by 2, add 91, subtract 54, subtract 33, multiply by 3, add 69, subtract 84, add 54, multiply by 3, multiply by 2, multiply by 2, add 17, add 11, subtract 88, subtract 51. What do you get?",
+    "truth": 3021,
+    "reply": "3021",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 125,
+    "ok": true
+   },
+   {
+    "q": "Start with 59, multiply by 2, subtract 26, add 28, multiply by 3, multiply by 2, subtract 78, add 75, multiply by 2, add 12, subtract 56, subtract 27, add 64, add 41, subtract 55, add 82, add 93. What do you get?",
+    "truth": 1588,
+    "reply": "1588",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 101,
+    "ok": true
+   }
+  ],
+  "working": [
+   {
+    "q": "Start with 61, add 29, add 75, add 86, subtract 49, add 88, add 93, multiply by 3, subtract 78, add 19, multiply by 3, subtract 57, add 26, add 12, subtract 67, add 85, subtract 58. What do you get?",
+    "truth": 3211,
+    "reply": "Here's each step:\n\n1. Start: **61**\n2. Add 29: 61 + 29 = **90**\n3. Add 75: 90 + 75 = **165**\n4. Add 86: 165 + 86 = **251**\n5. Subtract 49: 251 − 49 = **202**\n6. Add 88: 202 + 88 = **290**\n7. Add 93: 290 + 93 = **383**\n8. Multiply by 3: 383 × 3 = **1149**\n9. Subtract 78: 1149 − 78 = **1071**\n10. Add 19: 1071 + 19 = **1090**\n11. Multiply by 3: 1090 × 3 = **3270**\n12. Subtract 57: 3270 − 57 = **3213**\n13. Add 26: 3213 + 26 = **3239**\n14. Add 12: 3239 + 12 = **3251**\n15. Subtract 67: 3251 − 67 = **3184**\n16. Add 85: 3184 + 85 = **3269**\n17. Subtract 58: 3269 − 58 = **3211**\n\n**Final number: 3211**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 473,
+    "ok": true
+   },
+   {
+    "q": "Start with 37, add 21, add 36, subtract 67, add 67, add 39, subtract 35, multiply by 3, multiply by 3, add 60, subtract 47, subtract 67, subtract 72, subtract 53, subtract 36, subtract 77, multiply by 2. What do you get?",
+    "truth": 1180,
+    "reply": "Starting from 37:\n\n1. Start: **37**\n2. Add 21: 37 + 21 = **58**\n3. Add 36: 58 + 36 = **94**\n4. Subtract 67: 94 − 67 = **27**\n5. Add 67: 27 + 67 = **94**\n6. Add 39: 94 + 39 = **133**\n7. Subtract 35: 133 − 35 = **98**\n8. Multiply by 3: 98 × 3 = **294**\n9. Multiply by 3: 294 × 3 = **882**\n10. Add 60: 882 + 60 = **942**\n11. Subtract 47: 942 − 47 = **895**\n12. Subtract 67: 895 − 67 = **828**\n13. Subtract 72: 828 − 72 = **756**\n14. Subtract 53: 756 − 53 = **703**\n15. Subtract 36: 703 − 36 = **667**\n16. Subtract 77: 667 − 77 = **590**\n17. Multiply by 2: 590 × 2 = **1180**\n\n**Final number: 1180**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 576,
+    "ok": true
+   },
+   {
+    "q": "Start with 88, multiply by 3, multiply by 3, add 85, multiply by 2, multiply by 2, subtract 24, subtract 51, subtract 42, add 41, add 33, subtract 99, add 37, add 83, subtract 96, add 33, add 87. What do you get?",
+    "truth": 3510,
+    "reply": "Starting from 88:\n\n1. 88 × 3 = **264**\n2. 264 × 3 = **792**\n3. 792 + 85 = **877**\n4. 877 × 2 = **1754**\n5. 1754 × 2 = **3508**\n6. 3508 − 24 = **3484**\n7. 3484 − 51 = **3433**\n8. 3433 − 42 = **3391**\n9. 3391 + 41 = **3432**\n10. 3432 + 33 = **3465**\n11. 3465 − 99 = **3366**\n12. 3366 + 37 = **3403**\n13. 3403 + 83 = **3486**\n14. 3486 − 96 = **3390**\n15. 3390 + 33 = **3423**\n16. 3423 + 87 = **3510**\n\n**Final number: 3510**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 415,
+    "ok": true
+   },
+   {
+    "q": "Start with 27, multiply by 3, add 85, add 98, subtract 62, add 64, add 24, add 91, subtract 16, add 90, add 80, add 12, multiply by 2, subtract 83, add 52, multiply by 3, subtract 81. What do you get?",
+    "truth": 3108,
+    "reply": "Here's each step:\n\n1. Start: **27**\n2. Multiply by 3: 27 × 3 = **81**\n3. Add 85: 81 + 85 = **166**\n4. Add 98: 166 + 98 = **264**\n5. Subtract 62: 264 − 62 = **202**\n6. Add 64: 202 + 64 = **266**\n7. Add 24: 266 + 24 = **290**\n8. Add 91: 290 + 91 = **381**\n9. Subtract 16: 381 − 16 = **365**\n10. Add 90: 365 + 90 = **455**\n11. Add 80: 455 + 80 = **535**\n12. Add 12: 535 + 12 = **547**\n13. Multiply by 2: 547 × 2 = **1094**\n14. Subtract 83: 1094 − 83 = **1011**\n15. Add 52: 1011 + 52 = **1063**\n16. Multiply by 3: 1063 × 3 = **3189**\n17. Subtract 81: 3189 − 81 = **3108**\n\n**Final number: 3108**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 493,
+    "ok": true
+   },
+   {
+    "q": "Start with 81, subtract 32, add 81, add 61, multiply by 2, add 38, subtract 44, subtract 84, add 42, subtract 23, multiply by 2, multiply by 3, add 58, add 66, subtract 60, subtract 66, add 75. What do you get?",
+    "truth": 1939,
+    "reply": "Here's each step:\n\n1. Start: **81**\n2. Subtract 32: 81 − 32 = **49**\n3. Add 81: 49 + 81 = **130**\n4. Add 61: 130 + 61 = **191**\n5. Multiply by 2: 191 × 2 = **382**\n6. Add 38: 382 + 38 = **420**\n7. Subtract 44: 420 − 44 = **376**\n8. Subtract 84: 376 − 84 = **292**\n9. Add 42: 292 + 42 = **334**\n10. Subtract 23: 334 − 23 = **311**\n11. Multiply by 2: 311 × 2 = **622**\n12. Multiply by 3: 622 × 3 = **1866**\n13. Add 58: 1866 + 58 = **1924**\n14. Add 66: 1924 + 66 = **1990**\n15. Subtract 60: 1990 − 60 = **1930**\n16. Subtract 66: 1930 − 66 = **1864**\n17. Add 75: 1864 + 75 = **1939**\n\n**Final number: 1939**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 502,
+    "ok": true
+   },
+   {
+    "q": "Start with 65, subtract 26, multiply by 3, multiply by 2, subtract 90, add 23, multiply by 3, add 11, add 32, multiply by 2, add 12, multiply by 3, subtract 55, add 64, add 84, add 14, add 39. What do you get?",
+    "truth": 3446,
+    "reply": "Here's the calculation step by step:\n\n1. Start: 65\n2. Subtract 26: 65 − 26 = **39**\n3. Multiply by 3: 39 × 3 = **117**\n4. Multiply by 2: 117 × 2 = **234**\n5. Subtract 90: 234 − 90 = **144**\n6. Add 23: 144 + 23 = **167**\n7. Multiply by 3: 167 × 3 = **501**\n8. Add 11: 501 + 11 = **512**\n9. Add 32: 512 + 32 = **544**\n10. Multiply by 2: 544 × 2 = **1088**\n11. Add 12: 1088 + 12 = **1100**\n12. Multiply by 3: 1100 × 3 = **3300**\n13. Subtract 55: 3300 − 55 = **3245**\n14. Add 64: 3245 + 64 = **3309**\n15. Add 84: 3309 + 84 = **3393**\n16. Add 14: 3393 + 14 = **3407**\n17. Add 39: 3407 + 39 = **3446**\n\n**Final number: 3446**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 505,
+    "ok": true
+   },
+   {
+    "q": "Start with 68, add 95, subtract 33, multiply by 2, multiply by 2, multiply by 2, add 19, multiply by 2, subtract 76, add 55, subtract 49, multiply by 2, subtract 98, subtract 61, subtract 97, add 74, add 21. What do you get?",
+    "truth": 3935,
+    "reply": "Starting with 68 and applying each operation in order:\n\n1. 68 + 95 = 163\n2. 163 − 33 = 130\n3. 130 × 2 = 260\n4. 260 × 2 = 520\n5. 520 × 2 = 1040\n6. 1040 + 19 = 1059\n7. 1059 × 2 = 2118\n8. 2118 − 76 = 2042\n9. 2042 + 55 = 2097\n10. 2097 − 49 = 2048\n11. 2048 × 2 = 4096\n12. 4096 − 98 = 3998\n13. 3998 − 61 = 3937\n14. 3937 − 97 = 3840\n15. 3840 + 74 = 3914\n16. 3914 + 21 = 3935\n\n**Final number: 3935**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 441,
+    "ok": true
+   },
+   {
+    "q": "Start with 75, add 70, add 72, add 37, multiply by 3, subtract 18, multiply by 2, add 51, add 43, add 59, subtract 61, subtract 40, add 93, add 72, add 89, subtract 82, multiply by 2. What do you get?",
+    "truth": 3424,
+    "reply": "Starting with 75 and applying each operation in order:\n\n1. Start: **75**\n2. Add 70: 75 + 70 = **145**\n3. Add 72: 145 + 72 = **217**\n4. Add 37: 217 + 37 = **254**\n5. Multiply by 3: 254 × 3 = **762**\n6. Subtract 18: 762 − 18 = **744**\n7. Multiply by 2: 744 × 2 = **1488**\n8. Add 51: 1488 + 51 = **1539**\n9. Add 43: 1539 + 43 = **1582**\n10. Add 59: 1582 + 59 = **1641**\n11. Subtract 61: 1641 − 61 = **1580**\n12. Subtract 40: 1580 − 40 = **1540**\n13. Add 93: 1540 + 93 = **1633**\n14. Add 72: 1633 + 72 = **1705**\n15. Add 89: 1705 + 89 = **1794**\n16. Subtract 82: 1794 − 82 = **1712**\n17. Multiply by 2: 1712 × 2 = **3424**\n\n**Final number: 3424**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 537,
+    "ok": true
+   },
+   {
+    "q": "Start with 85, subtract 26, add 48, add 29, subtract 51, add 43, subtract 81, multiply by 2, subtract 39, multiply by 3, add 82, subtract 29, multiply by 2, subtract 38, multiply by 3, subtract 85, multiply by 3. What do you get?",
+    "truth": 3327,
+    "reply": "Here's the calculation, step by step:\n\n1. Start: **85**\n2. Subtract 26: 85 − 26 = **59**\n3. Add 48: 59 + 48 = **107**\n4. Add 29: 107 + 29 = **136**\n5. Subtract 51: 136 − 51 = **85**\n6. Add 43: 85 + 43 = **128**\n7. Subtract 81: 128 − 81 = **47**\n8. Multiply by 2: 47 × 2 = **94**\n9. Subtract 39: 94 − 39 = **55**\n10. Multiply by 3: 55 × 3 = **165**\n11. Add 82: 165 + 82 = **247**\n12. Subtract 29: 247 − 29 = **218**\n13. Multiply by 2: 218 × 2 = **436**\n14. Subtract 38: 436 − 38 = **398**\n15. Multiply by 3: 398 × 3 = **1194**\n16. Subtract 85: 1194 − 85 = **1109**\n17. Multiply by 3: 1109 × 3 = **3327**\n\n**Final answer: 3327**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 509,
+    "ok": true
+   },
+   {
+    "q": "Start with 33, add 64, subtract 26, multiply by 2, subtract 25, multiply by 3, multiply by 2, add 26, add 59, subtract 57, add 80, multiply by 2, subtract 34, add 95, subtract 21, subtract 53, add 59. What do you get?",
+    "truth": 1666,
+    "reply": "Here's each step:\n\n1. Start: 33\n2. Add 64: 33 + 64 = 97\n3. Subtract 26: 97 − 26 = 71\n4. Multiply by 2: 71 × 2 = 142\n5. Subtract 25: 142 − 25 = 117\n6. Multiply by 3: 117 × 3 = 351\n7. Multiply by 2: 351 × 2 = 702\n8. Add 26: 702 + 26 = 728\n9. Add 59: 728 + 59 = 787\n10. Subtract 57: 787 − 57 = 730\n11. Add 80: 730 + 80 = 810\n12. Multiply by 2: 810 × 2 = 1620\n13. Subtract 34: 1620 − 34 = 1586\n14. Add 95: 1586 + 95 = 1681\n15. Subtract 21: 1681 − 21 = 1660\n16. Subtract 53: 1660 − 53 = 1607\n17. Add 59: 1607 + 59 = 1666\n\n**Final number: 1666**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 489,
+    "ok": true
+   },
+   {
+    "q": "Start with 64, add 73, subtract 81, multiply by 2, subtract 95, multiply by 2, multiply by 3, multiply by 2, add 27, add 96, subtract 47, multiply by 3, add 77, multiply by 3, add 34, subtract 76, add 91. What do you get?",
+    "truth": 2800,
+    "reply": "Here's the calculation, one operation at a time:\n\n1. Start: **64**\n2. Add 73: 64 + 73 = **137**\n3. Subtract 81: 137 − 81 = **56**\n4. Multiply by 2: 56 × 2 = **112**\n5. Subtract 95: 112 − 95 = **17**\n6. Multiply by 2: 17 × 2 = **34**\n7. Multiply by 3: 34 × 3 = **102**\n8. Multiply by 2: 102 × 2 = **204**\n9. Add 27: 204 + 27 = **231**\n10. Add 96: 231 + 96 = **327**\n11. Subtract 47: 327 − 47 = **280**\n12. Multiply by 3: 280 × 3 = **840**\n13. Add 77: 840 + 77 = **917**\n14. Multiply by 3: 917 × 3 = **2751**\n15. Add 34: 2751 + 34 = **2785**\n16. Subtract 76: 2785 − 76 = **2709**\n17. Add 91: 2709 + 91 = **2800**\n\n**Final number: 2800**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 513,
+    "ok": true
+   },
+   {
+    "q": "Start with 76, add 18, subtract 74, add 49, multiply by 2, subtract 84, multiply by 2, subtract 58, add 11, multiply by 3, add 91, subtract 41, multiply by 2, multiply by 3, subtract 32, subtract 76, add 97. What do you get?",
+    "truth": 1387,
+    "reply": "Here's each step:\n\n1. Start: 76\n2. Add 18: 94\n3. Subtract 74: 20\n4. Add 49: 69\n5. Multiply by 2: 138\n6. Subtract 84: 54\n7. Multiply by 2: 108\n8. Subtract 58: 50\n9. Add 11: 61\n10. Multiply by 3: 183\n11. Add 91: 274\n12. Subtract 41: 233\n13. Multiply by 2: 466\n14. Multiply by 3: 1398\n15. Subtract 32: 1366\n16. Subtract 76: 1290\n17. Add 97: 1387\n\n**Final number: 1387**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 344,
+    "ok": true
+   },
+   {
+    "q": "Start with 51, multiply by 3, multiply by 3, add 62, subtract 57, add 23, multiply by 2, add 44, add 63, add 76, multiply by 2, add 11, add 35, add 32, subtract 37, add 37, add 49. What do you get?",
+    "truth": 2441,
+    "reply": "Starting with 51:\n\n1. 51 × 3 = **153**\n2. 153 × 3 = **459**\n3. 459 + 62 = **521**\n4. 521 − 57 = **464**\n5. 464 + 23 = **487**\n6. 487 × 2 = **974**\n7. 974 + 44 = **1018**\n8. 1018 + 63 = **1081**\n9. 1081 + 76 = **1157**\n10. 1157 × 2 = **2314**\n11. 2314 + 11 = **2325**\n12. 2325 + 35 = **2360**\n13. 2360 + 32 = **2392**\n14. 2392 − 37 = **2355**\n15. 2355 + 37 = **2392**\n16. 2392 + 49 = **2441**\n\n**Final number: 2441**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 406,
+    "ok": true
+   },
+   {
+    "q": "Start with 39, add 93, multiply by 2, subtract 38, multiply by 3, subtract 26, multiply by 3, subtract 90, add 43, multiply by 2, subtract 35, add 18, add 90, subtract 92, add 35, subtract 80, add 46. What do you get?",
+    "truth": 3800,
+    "reply": "Here's the step-by-step calculation:\n\n1. Start: **39**\n2. Add 93: 39 + 93 = **132**\n3. Multiply by 2: 132 × 2 = **264**\n4. Subtract 38: 264 − 38 = **226**\n5. Multiply by 3: 226 × 3 = **678**\n6. Subtract 26: 678 − 26 = **652**\n7. Multiply by 3: 652 × 3 = **1956**\n8. Subtract 90: 1956 − 90 = **1866**\n9. Add 43: 1866 + 43 = **1909**\n10. Multiply by 2: 1909 × 2 = **3818**\n11. Subtract 35: 3818 − 35 = **3783**\n12. Add 18: 3783 + 18 = **3801**\n13. Add 90: 3801 + 90 = **3891**\n14. Subtract 92: 3891 − 92 = **3799**\n15. Add 35: 3799 + 35 = **3834**\n16. Subtract 80: 3834 − 80 = **3754**\n17. Add 46: 3754 + 46 = **3800**\n\n**Final answer: 3800**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 528,
+    "ok": true
+   },
+   {
+    "q": "Start with 72, subtract 20, multiply by 2, multiply by 2, multiply by 2, subtract 59, add 16, multiply by 2, multiply by 3, subtract 95, add 39, add 97, subtract 56, multiply by 2, subtract 24, subtract 82, add 22. What do you get?",
+    "truth": 4362,
+    "reply": "Here's each step:\n\n1. Start: 72\n2. Subtract 20: 72 − 20 = 52\n3. Multiply by 2: 52 × 2 = 104\n4. Multiply by 2: 104 × 2 = 208\n5. Multiply by 2: 208 × 2 = 416\n6. Subtract 59: 416 − 59 = 357\n7. Add 16: 357 + 16 = 373\n8. Multiply by 2: 373 × 2 = 746\n9. Multiply by 3: 746 × 3 = 2238\n10. Subtract 95: 2238 − 95 = 2143\n11. Add 39: 2143 + 39 = 2182\n12. Add 97: 2182 + 97 = 2279\n13. Subtract 56: 2279 − 56 = 2223\n14. Multiply by 2: 2223 × 2 = 4446\n15. Subtract 24: 4446 − 24 = 4422\n16. Subtract 82: 4422 − 82 = 4340\n17. Add 22: 4340 + 22 = 4362\n\n**Final number: 4362**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 496,
+    "ok": true
+   },
+   {
+    "q": "Start with 50, multiply by 2, multiply by 3, multiply by 2, multiply by 2, add 33, subtract 69, multiply by 2, multiply by 2, add 26, add 91, subtract 43, add 37, subtract 91, add 43, add 60, subtract 42. What do you get?",
+    "truth": 4737,
+    "reply": "Here's each step:\n\n1. Start: **50**\n2. × 2: **100**\n3. × 3: **300**\n4. × 2: **600**\n5. × 2: **1200**\n6. + 33: **1233**\n7. − 69: **1164**\n8. × 2: **2328**\n9. × 2: **4656**\n10. + 26: **4682**\n11. + 91: **4773**\n12. − 43: **4730**\n13. + 37: **4767**\n14. − 91: **4676**\n15. + 43: **4719**\n16. + 60: **4779**\n17. − 42: **4737**\n\n**Final number: 4737**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 358,
+    "ok": true
+   },
+   {
+    "q": "Start with 79, add 95, subtract 98, add 75, add 86, multiply by 3, subtract 89, add 60, add 49, add 31, multiply by 3, subtract 48, add 16, subtract 59, add 11, add 42, add 25. What do you get?",
+    "truth": 2273,
+    "reply": "Here's each step:\n\n1. Start: **79**\n2. Add 95: 79 + 95 = **174**\n3. Subtract 98: 174 − 98 = **76**\n4. Add 75: 76 + 75 = **151**\n5. Add 86: 151 + 86 = **237**\n6. Multiply by 3: 237 × 3 = **711**\n7. Subtract 89: 711 − 89 = **622**\n8. Add 60: 622 + 60 = **682**\n9. Add 49: 682 + 49 = **731**\n10. Add 31: 731 + 31 = **762**\n11. Multiply by 3: 762 × 3 = **2286**\n12. Subtract 48: 2286 − 48 = **2238**\n13. Add 16: 2238 + 16 = **2254**\n14. Subtract 59: 2254 − 59 = **2195**\n15. Add 11: 2195 + 11 = **2206**\n16. Add 42: 2206 + 42 = **2248**\n17. Add 25: 2248 + 25 = **2273**\n\n**Final number: 2273**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 491,
+    "ok": true
+   },
+   {
+    "q": "Start with 23, add 50, multiply by 2, subtract 43, multiply by 3, multiply by 2, add 49, subtract 30, subtract 20, add 42, subtract 16, subtract 25, multiply by 3, subtract 82, subtract 21, add 39, subtract 70. What do you get?",
+    "truth": 1720,
+    "reply": "Starting with 23:\n\n1. Add 50: 23 + 50 = **73**\n2. Multiply by 2: 73 × 2 = **146**\n3. Subtract 43: 146 − 43 = **103**\n4. Multiply by 3: 103 × 3 = **309**\n5. Multiply by 2: 309 × 2 = **618**\n6. Add 49: 618 + 49 = **667**\n7. Subtract 30: 667 − 30 = **637**\n8. Subtract 20: 637 − 20 = **617**\n9. Add 42: 617 + 42 = **659**\n10. Subtract 16: 659 − 16 = **643**\n11. Subtract 25: 643 − 25 = **618**\n12. Multiply by 3: 618 × 3 = **1854**\n13. Subtract 82: 1854 − 82 = **1772**\n14. Subtract 21: 1772 − 21 = **1751**\n15. Add 39: 1751 + 39 = **1790**\n16. Subtract 70: 1790 − 70 = **1720**\n\n**Final number: 1720**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 512,
+    "ok": true
+   },
+   {
+    "q": "Start with 70, subtract 35, multiply by 2, add 91, subtract 54, subtract 33, multiply by 3, add 69, subtract 84, add 54, multiply by 3, multiply by 2, multiply by 2, add 17, add 11, subtract 88, subtract 51. What do you get?",
+    "truth": 3021,
+    "reply": "Here's the calculation, one operation at a time:\n\n1. Start: **70**\n2. Subtract 35: 70 − 35 = **35**\n3. Multiply by 2: 35 × 2 = **70**\n4. Add 91: 70 + 91 = **161**\n5. Subtract 54: 161 − 54 = **107**\n6. Subtract 33: 107 − 33 = **74**\n7. Multiply by 3: 74 × 3 = **222**\n8. Add 69: 222 + 69 = **291**\n9. Subtract 84: 291 − 84 = **207**\n10. Add 54: 207 + 54 = **261**\n11. Multiply by 3: 261 × 3 = **783**\n12. Multiply by 2: 783 × 2 = **1566**\n13. Multiply by 2: 1566 × 2 = **3132**\n14. Add 17: 3132 + 17 = **3149**\n15. Add 11: 3149 + 11 = **3160**\n16. Subtract 88: 3160 − 88 = **3072**\n17. Subtract 51: 3072 − 51 = **3021**\n\n**Final number: 3021**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 517,
+    "ok": true
+   },
+   {
+    "q": "Start with 59, multiply by 2, subtract 26, add 28, multiply by 3, multiply by 2, subtract 78, add 75, multiply by 2, add 12, subtract 56, subtract 27, add 64, add 41, subtract 55, add 82, add 93. What do you get?",
+    "truth": 1588,
+    "reply": "Here's each step:\n\n1. Start: **59**\n2. Multiply by 2: 59 × 2 = **118**\n3. Subtract 26: 118 − 26 = **92**\n4. Add 28: 92 + 28 = **120**\n5. Multiply by 3: 120 × 3 = **360**\n6. Multiply by 2: 360 × 2 = **720**\n7. Subtract 78: 720 − 78 = **642**\n8. Add 75: 642 + 75 = **717**\n9. Multiply by 2: 717 × 2 = **1434**\n10. Add 12: 1434 + 12 = **1446**\n11. Subtract 56: 1446 − 56 = **1390**\n12. Subtract 27: 1390 − 27 = **1363**\n13. Add 64: 1363 + 64 = **1427**\n14. Add 41: 1427 + 41 = **1468**\n15. Subtract 55: 1468 − 55 = **1413**\n16. Add 82: 1413 + 82 = **1495**\n17. Add 93: 1495 + 93 = **1588**\n\n**Final number: 1588**",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "output_tokens": 513,
+    "ok": true
+   }
+  ]
+ }
+}

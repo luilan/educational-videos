@@ -251,6 +251,15 @@ BATCHED = {
                      "has a study guide (PDF) and runnable code."),
         "where": "Episode {n} of Train Your Own LLM. Background: the How LLMs Work playlist.",
     },
+    "can-ai-really": {
+        "prefix": "c", "label": "Can AI Really…?",
+        "playlist": ("Can AI Really…?",
+                     "Your opinion, built on facts. Can AI really think, understand, reason, be creative, take your job? "
+                     "Each episode takes one question, gives the strongest case on both sides, shows the evidence (our own "
+                     "tests and published studies, named and dated) and ends with a plain verdict and something to try "
+                     "yourself. No technical background needed. Every episode has a study guide (PDF) with its sources."),
+        "where": "Episode {n} of Can AI Really…? No background needed.",
+    },
 }
 PRACTICE = "llms-in-practice"
 
