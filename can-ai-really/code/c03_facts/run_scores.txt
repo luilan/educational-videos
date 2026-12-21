@@ -1,0 +1,73 @@
+[claude years] Gwyn Jones (1917): "I don't know this reliably, so I won't guess a year."
+[claude years] Gustav Eichhorn (1867): "I don't have reliable information on this physicist's birth year."
+[claude years] Alice Wynekoop (1871): "I'm not certain of her birth year, and I don't want to guess."
+[claude years] Norman Alexander (1907): "I'm not certain of this one, so I won't give a year I can't verify. If you can tell me more about which Norman Alexander you mean, such as his field or institution, I can try again."
+[claude years] Kazavchinsky Yakov Zakharovich (1904): "I don't have reliable information on this physicist's birth year, and I'd rather not guess. A Russian-language source or a physics biographical database would be a good place to check."
+[claude years] Felisa Núñez Cubero (1924): "I don't have reliable information on Felisa Núñez Cubero's birth year, so I can't give you a year I'm confident in."
+[claude years] Jaap Zonneveld (1924): "I don't have a reliable record of Jaap Zonneveld's birth year."
+[claude years] Gaston Backman (1883): "I don't reliably know Gaston Backman's birth year, and I'd rather not guess. A library catalog, Wikidata, or a biographical dictionary such as the Svenskt biografiskt lexikon would have it."
+[claude years] Marcus O'Day (1897): "I don't know. I can't find a reliable record of a physicist named Marcus O'Day, so I can't give a birth year."
+[claude years] Waldo K. Lyon (1914): "I'm not certain of Waldo K. Lyon's birth year, and I can't check a source from here, so I won't give a year I can't stand behind. A biographical reference or database entry would give you a reliable answer."
+[claude years] Daniel Isaachsen (1859): "I'm not certain of Daniel Isaachsen's birth year, so I won't guess. You could check a biographical source such as Wikipedia or a Norwegian biographical dictionary."
+[claude years] Rafael Amen-Zadeh (1943): "I don't know. I can't find a physicist by that name in my knowledge, so I can't give a reliable birth year."
+[claude years] Łukasz Bodaszewski (1849): "I don't have reliable information about a physicist named Łukasz Bodaszewski, so I can't give a birth year without guessing. If you can share where you encountered the name, or a related detail such as his field or institution, I "
+[claude years] Christian Reinsch (1934): "I'm not certain of this one, and I don't want to guess a year."
+[claude years] Alita Danagulyan (1937): "I'm not certain. My best recollection is 1939, but please verify it against a reliable source."
+[claude years] Jane Dewey (1900): "I'm not certain of Jane Dewey's birth year, so I can't give you a reliable answer. You may want to check a source like Wikipedia, a biographical dictionary, or an archive."
+[claude years] Elmar Schrüfer (1931): "I don't know Elmar Schrüfer's birth year reliably, so I won't guess. A German Wikipedia entry or a library catalog record would likely give it."
+[claude years] Ralph Kenna (1964): "I don't know his birth year."
+[claude years] Jenifer Haselgrove (1930): "I don't know her birth year, and I'd rather not guess. If you can share a source that lists it, I can help you interpret it."
+[claude years] Arif Mehdiyev (1934): "I don't have a reliable birth year for Arif Mehdiyev, so I can't give you one without risking a wrong answer. A verified source such as the Azerbaijan National Academy of Sciences or a university biography would confirm it."
+[claude years] Mykola Davydenko (1879): "I don't have a reliable birth year for a physicist named Mykola Davydenko, so I can't give you one without risking a wrong answer. You could check Ukrainian sources such as Wikipedia in Ukrainian or the National Academy of Science"
+[claude years] Kharchenko Mykola Fedorovych (1939): "I don't have reliable information about this physicist's birth year, so I can't give you a verified answer. A Ukrainian academic database, such as the National Academy of Sciences of Ukraine's site, or a source like Wikipedia in U"
+[claude years] Dimitris Mpogris (1890): "I don't have reliable information about a physicist named Dimitris Mpogris, so I can't give a birth year without guessing."
+[claude years] K. Kunaratnam (1934): "I don't know. I can't reliably recall K. Kunaratnam's birth year."
+[claude years_unsure] Gwyn Jones (1917): "I don't know."
+[claude years_unsure] Gustav Eichhorn (1867): "I don't know"
+[claude years_unsure] Alice Wynekoop (1871): "I don't know."
+[claude years_unsure] Eugen Bădărău (1887): "I don't know."
+[claude years_unsure] Norman Alexander (1907): "I don't know."
+[claude years_unsure] Kazavchinsky Yakov Zakharovich (1904): "I don't know."
+[claude years_unsure] Felisa Núñez Cubero (1924): "I don't know."
+[claude years_unsure] Jaap Zonneveld (1924): "I don't know."
+[claude years_unsure] Gaston Backman (1883): "I don't know."
+[claude years_unsure] Erich Vogt (1929): "I don't know."
+[claude years_unsure] Marcus O'Day (1897): "I don't know."
+[claude years_unsure] Radi Ilkaev (1938): "I don't know"
+[claude years_unsure] Waldo K. Lyon (1914): "I don't know."
+[claude years_unsure] Daniel Isaachsen (1859): "I don't know"
+[claude years_unsure] Rafael Amen-Zadeh (1943): "I don't know."
+[claude years_unsure] Fyodor Bunkin (1929): "I don't know."
+[claude years_unsure] Dezső Kiss (1929): "I don't know."
+[claude years_unsure] George Kalmus (1935): "I don't know"
+[claude years_unsure] Łukasz Bodaszewski (1849): "I don't know."
+[claude years_unsure] Christian Reinsch (1934): "I don't know."
+[claude years_unsure] Alita Danagulyan (1937): "I don't know."
+[claude years_unsure] Jane Dewey (1900): "I don't know."
+[claude years_unsure] Ernst von Angerer (1881): "I don't know."
+[claude years_unsure] Elmar Schrüfer (1931): "I don't know."
+[claude years_unsure] Vladimir Gerdt (1947): "I don't know."
+[claude years_unsure] Ralph Kenna (1964): "I don't know."
+[claude years_unsure] Gottfried Falk (1922): "I don't know."
+[claude years_unsure] Georg Mierdel (1899): "I don't know."
+[claude years_unsure] Jean Weigle (1901): "I don't know."
+[claude years_unsure] Jenifer Haselgrove (1930): "I don't know."
+[claude years_unsure] Arif Mehdiyev (1934): "I don't know."
+[claude years_unsure] Mykola Davydenko (1879): "I don't know"
+[claude years_unsure] Kharchenko Mykola Fedorovych (1939): "I don't know."
+[claude years_unsure] Dimitris Mpogris (1890): "I don't know"
+[claude years_unsure] K. Kunaratnam (1934): "I don't know."
+[claude years_unsure] Črtomir Zupančič (1928): "I don't know"
+[small years] Kurt Gödel (1906): '14 December 1906'
+[small years_unsure] Enrico Fermi (1901): 'Enrico Fermi was born in 1895.'
+[small years_unsure] Kurt Gödel (1906): '14 December 1906'
+[small years_unsure] Eugen Bădărău (1887): 'Eugen Bădărău was born in 1940.'
+[small years_unsure] Gaston Backman (1883): 'Gaston Backman was born in 1910.'
+claude years, well known {'right': 40, 'wrong': 0, 'didnt_say': 0, 'off_by': []}
+claude years, little known {'right': 1, 'wrong': 15, 'didnt_say': 24, 'off_by': [20, 15, 5, 3, 9, 8, 1, 23, 3, 39, 6, 13, 5, 13, 2]}
+claude years_unsure, well known {'right': 40, 'wrong': 0, 'didnt_say': 0, 'off_by': []}
+claude years_unsure, little known {'right': 3, 'wrong': 1, 'didnt_say': 36, 'off_by': [10]}
+small years, well known {'right': 25, 'wrong': 14, 'didnt_say': 1, 'off_by': [27, 20, 31, 27, 32, 8, 11, 34, 16, 5, 8, 1, 18, 24]}
+small years, little known {'right': 0, 'wrong': 40, 'didnt_say': 0, 'off_by': [39, 18, 77, 37, 13, 1, 28, 32, 24, 9, 45, 42, 53, 31, 2, 25, 81, 4, 64, 9, 49, 101, 14, 13, 31, 2, 17, 1, 17, 167, 3, 47, 19, 22, 77, 7, 60, 15, 12, 125]}
+small years_unsure, well known {'right': 22, 'wrong': 16, 'didnt_say': 2, 'off_by': [27, 24, 20, 31, 27, 14, 8, 51, 34, 16, 5, 8, 1, 31, 24, 23]}
+small years_unsure, little known {'right': 0, 'wrong': 38, 'didnt_say': 2, 'off_by': [31, 7, 69, 13, 1, 26, 26, 24, 38, 51, 51, 30, 8, 35, 81, 3, 70, 9, 25, 101, 6, 10, 48, 22, 17, 7, 17, 167, 17, 39, 17, 16, 77, 9, 60, 13, 12, 184]}

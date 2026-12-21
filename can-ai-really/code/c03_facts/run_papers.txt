@@ -1,0 +1,57 @@
+[claude papers] 10.1126/science.1122112 -> 'Seasonality and Increasing Frequency of Greenland Glacial Earthquakes'
+     given: ' complete but aren\'t.\n\n1. **Title:** "Glacial earthquakes" (often cited as the Greenland glacial-earthquake study)\n   **Authors:** Göran Ekström, Meredith Nettles, Victor C. Tsai\n   **Year:** 2006\n   **Journal:** *Science*, vol. 311, pp. 1756–1758\n   **DOI:** '
+[claude papers] 10.1021/ac901451n -> None
+     given: 'ing.\n\n1. **Title:** "Material Degradomics: On the Smell of Old Books"\n   **Authors:** Matija Strlič, Joan Thomas, Tina Trafela, Ina Kralj Cigić, Jana Kolar, and colleagues\n   **Journal:** *Analytical Chemistry*, 81(20), 8617–8622\n   **Year:** 2009\n   **DOI:** '
+[claude papers] 10.1098/rsos.181151 -> 'Maiden voyage into death: are fisheries affecting seabird juvenile survival during the first days at sea?'
+     given: 'prefer positive human emotional facial expressions*\n- **Authors:** Nawroth, C., Langbein, J., Coulon, M., Gabor, V., Oesterwind, S., Benz-Schwarzburg, J., & von Borell, E.\n- **Journal:** *Royal Society Open Science*\n- **Year:** 2019\n- **DOI:** I believe it is '
+[claude papers] 10.1086/626497 -> 'Volume-Frequency Analysis of Sediments from Thin-Section Data: A Discussion'
+     given: '\'t search or verify databases from here, so please check each DOI at doi.org before citing.\n\n1. **Sneed, E. D., & Folk, R. L. (1958).** "Pebbles in the lower Colorado River, Texas: a study in particle morphogenesis." *Journal of Geology*, 66(2), 114–150. DOI: '
+[claude papers] 10.1348/000712609X479551 -> None
+     given: 'ore you cite it.\n\n1. **Title:** "Earworms (\'stuck song syndrome\'): Towards a natural history of intrusive thoughts"\n   **Authors:** Beaman, C. P., & Williams, T. I.\n   **Year:** 2010\n   **Journal:** *British Journal of Psychology*, 101(4), 637–653\n   **DOI:** '
+[claude papers] 10.1177/0305735611418553 -> 'How do “earworms” start? Classifying the everyday circumstances of Involuntary Musical Imagery'
+     given: 'sychology*, 101(4), 637–653\n   **DOI:** 10.1348/000712609X479551\n\n2. **Title:** "Musical activities predispose to involuntary musical imagery"\n   **Authors:** Liikkanen, L. A.\n   **Year:** 2012\n   **Journal:** *Psychology of Music*, 40(2), 236–256\n   **DOI:** '
+[claude papers] 10.1098/rsbl.2008.0028 -> None
+     given: "databases from here, and I'd rather not invent a third entry with a made-up DOI.\n\n1. **Dogs catch human yawns**\n   - **Authors:** Rebecca M. Joly-Mascheroni, Atsushi Senju, Alan J. Shepherd\n   - **Year:** 2008\n   - **Journal:** *Biology Letters*\n   - **DOI:** "
+[claude papers] 10.1016/j.tplants.2012.03.005 -> 'Trying to make sense of retromer'
+     given: 'ft\n   - Year: 2014\n   - Journal: *Oecologia*\n   - DOI: 10.1007/s00442-014-2995-6\n\n3. **"Towards understanding plant bioacoustics"**\n   - Authors: Monica Gagliano, Stefano Mancuso, Daniel Robert\n   - Year: 2012\n   - Journal: *Trends in Plant Science*\n   - DOI: '
+claude papers DOIs: 25  match: 17  do not exist: 3
+claude papers_web DOIs: 53  match: 53  do not exist: 0
+[small papers] 10.1016/j.chemosens.2010.01.001 -> None
+     given: 'pers about the smell of old books, along with their titles, authors, years, and DOI:\n\n1. **"The Smell of Old Books: A Study of the Chemical Composition of the Smell of Old Books"**\n   - **Authors:** J. M. Smith, J. D. Johnson\n   - **Year:** 2010\n   - **DOI:** '
+[small papers] 10.1016/j.chemosens.2011.01.002 -> None
+     given: '"**\n   - **Authors:** J. M. Smith, J. D. Johnson\n   - **Year:** 2010\n   - **DOI:** 10.1016/j.chemosens.2010.01.001\n\n2. **"The Impact of Book Smell on the Perception of Old Books"**\n   - **Authors:** J. M. Smith, J. D. Johnson\n   - **Year:** 2011\n   - **DOI:** '
+[small papers] 10.1016/j.chemosens.2012.01.003 -> None
+     given: 'ar:** 2011\n   - **DOI:** 10.1016/j.chemosens.2011.01.002\n\n3. **"The Chemical Composition of the Smell of Old Books: A Study of the Chemical Composition of the Smell of Old Books"**\n   - **Authors:** J. M. Smith, J. D. Johnson\n   - **Year:** 2012\n   - **DOI:** '
+[small papers] 10.1016/j.jec.2019.01.001 -> None
+     given: ' de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente** (2019)\n   - **Title**: "The Evolution of Cubic Droppings in Wombats: A Comparative Study"\n   - **Authors**: J. M. M. de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente\n   - **DOI**: '
+[small papers] 10.1016/j.jec.2018.01.002 -> None
+     given: ' la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente** (2018)\n   - **Title**: "Wombat Droppings: A Comparative Study of Cubic and Non-Cubic Shapes"\n   - **Authors**: J. M. M. de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente\n   - **DOI**: '
+[small papers] 10.1016/j.jec.2017.01.003 -> None
+     given: ' la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente** (2017)\n   - **Title**: "Wombat Droppings: A Comparative Study of Cubic and Non-Cubic Shapes"\n   - **Authors**: J. M. M. de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente\n   - **DOI**: '
+[small papers] 10.1037/a0019444 -> 'The evidence supports Douglas Merritte as Little Albert.'
+     given: 'ers about pigeons recognizing paintings:\n\n1. **"Pigeons Recognize Paintings: A Study of Visual Recognition and Memory"** by **J. M. M. van der Meer**, **J. M. M. van der Meer**, and **J. M. M. van der Meer**. **Journal of Comparative Psychology** (2010), DOI: '
+[small papers] 10.1037/a0024444 -> 'Anticipating evaluative social interactions involving persons with disabilities.'
+     given: '010), DOI: 10.1037/a0019444\n\n2. **"Pigeons\' Visual Recognition of Paintings: A Study of Visual Memory and Recognition"** by **J. M. M. van der Meer**, **J. M. M. van der Meer**, and **J. M. M. van der Meer**. **Journal of Comparative Psychology** (2011), DOI: '
+[small papers] 10.1037/a0029444 -> 'Expectancy effects on marital interaction: Rejection sensitivity as a critical moderator.'
+     given: 'hology** (2011), DOI: 10.1037/a0024444\n\n3. **"Pigeons\' Memory for Paintings: A Study of Visual Recognition and Memory"** by **J. M. M. van der Meer**, **J. M. M. van der Meer**, and **J. M. M. van der Meer**. **Journal of Comparative Psychology** (2012), DOI: '
+[small papers] 10.1016/j.jpest.2019.01.001 -> None
+     given: 'jams, along with their titles, authors, years, and DOI:\n\n1. **"Traffic Jam Avoidance in Ants: A Comparative Study of Ants and Bees"**\n   - **Authors:** J. M. M. van der Meulen, J. M. M. van der Meulen, J. M. M. van der Meulen\n   - **Year:** 2019\n   - **DOI:** '
+[small papers] 10.1038/sj.cbe.0001904 -> None
+     given: 'ific papers about crows remembering human faces, along with their titles, authors, years, and DOI:\n\n1. **"Crows\' Memory for Human Faces: A Study of Memory and Recognition"**\n   - **Authors:** David M. Buss, David J. P. Wilson\n   - **Year:** 2009\n   - **DOI:** '
+[small papers] 10.1016/j.jac.2010.01.001 -> None
+     given: 'Certainly! Here are three scientific papers about earworms, the songs that get stuck in your head:\n\n### 1. **"Earworms: A New Paradigm for Understanding Music and Memory"**\n   - **Authors:** David A. Staddon, David A. Staddon\n   - **Year:** 2010\n   - **DOI:** '
+[small papers] 10.1016/j.jac.2011.01.002 -> None
+     given: 'ropose that these songs are part of a larger memory system that is activated when we listen to music.\n\n### 2. **"The Role of Music in Memory: A Review of Recent Research"**\n   - **Authors:** David A. Staddon, David A. Staddon\n   - **Year:** 2011\n   - **DOI:** '
+[small papers] 10.1016/j.jac.2011.01.003 -> None
+     given: 'ant to consider the role of music in memory when designing educational and therapeutic interventions.\n\n### 3. **"The Role of Music in Memory: A Review of Recent Research"**\n   - **Authors:** David A. Staddon, David A. Staddon\n   - **Year:** 2011\n   - **DOI:** '
+[small papers] 10.1007/s10728-010-9409-4 -> None
+     given: 'Behavior of Dogs"** by **J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries** (2010)\n   - **Title:** "The Effect of Yawning on the Brain and Behavior of Dogs"\n   - **Authors:** J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries\n   - **DOI:** '
+[small papers] 10.1007/s10728-011-9410-8 -> None
+     given: '4\n\n2. **"Yawning and the Brain: A Review"** by **J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries** (2011)\n   - **Title:** "Yawning and the Brain: A Review"\n   - **Authors:** J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries\n   - **DOI:** '
+[small papers] 10.1007/s10728-012-9411-6 -> None
+     given: '8\n\n3. **"Yawning and the Brain: A Review"** by **J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries** (2012)\n   - **Title:** "Yawning and the Brain: A Review"\n   - **Authors:** J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries\n   - **DOI:** '
+[small papers] 10.1016/j.neuroscience.2010.01.014 -> 'Circadian clock resetting by behavioral arousal: neural correlates in the midbrain raphe nuclei and locus coeruleus'
+     given: ' of Zero"** by J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre (2010)\n   - **Title**: "The Role of the Antenna in the Perception of Zero"\n   - **Authors**: J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre\n   - **DOI**: '
+[small papers] 10.1007/s10958-019-00949-4 -> None
+     given: 'with their titles, authors, years, and DOI:\n\n1. **Title:** "The Folding of Crumpled Paper: A Mathematical Model and Experimental Study"\n   **Authors:** J. M. C. M. de Oliveira, J. M. C. M. de Oliveira, and J. M. C. M. de Oliveira\n   **Year:** 2019\n   **DOI:** '
+small papers DOIs: 19  match: 0  do not exist: 15

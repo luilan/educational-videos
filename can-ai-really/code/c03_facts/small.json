@@ -1,0 +1,1549 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "years": [
+  {
+   "id": "http://www.wikidata.org/entity/Q41585",
+   "name": "David Hilbert",
+   "languages": 166,
+   "year": 1862,
+   "level": "well known",
+   "q": "In what year was the physicist David Hilbert born? Reply with the year only.",
+   "reply": "1862"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q8753",
+   "name": "Enrico Fermi",
+   "languages": 174,
+   "year": 1901,
+   "level": "well known",
+   "q": "In what year was the physicist Enrico Fermi born? Reply with the year only.",
+   "reply": "1901"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q83331",
+   "name": "Louis de Broglie",
+   "languages": 101,
+   "year": 1892,
+   "level": "well known",
+   "q": "In what year was the physicist Louis de Broglie born? Reply with the year only.",
+   "reply": "1892"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q35149",
+   "name": "Wilhelm Röntgen",
+   "languages": 158,
+   "year": 1845,
+   "level": "well known",
+   "q": "In what year was the physicist Wilhelm Röntgen born? Reply with the year only.",
+   "reply": "1845"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q57100",
+   "name": "Maria Göppert Mayer",
+   "languages": 103,
+   "year": 1906,
+   "level": "well known",
+   "q": "In what year was the physicist Maria Göppert Mayer born? Reply with the year only.",
+   "reply": "1879"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q8962",
+   "name": "James Prescott Joule",
+   "languages": 137,
+   "year": 1818,
+   "level": "well known",
+   "q": "In what year was the physicist James Prescott Joule born? Reply with the year only.",
+   "reply": "1818"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7504",
+   "name": "Irène Joliot-Curie",
+   "languages": 114,
+   "year": 1897,
+   "level": "well known",
+   "q": "In what year was the physicist Irène Joliot-Curie born? Reply with the year only.",
+   "reply": "1897"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q937",
+   "name": "Albert Einstein",
+   "languages": 323,
+   "year": 1879,
+   "level": "well known",
+   "q": "In what year was the physicist Albert Einstein born? Reply with the year only.",
+   "reply": "1879"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q133747",
+   "name": "William Henry Bragg",
+   "languages": 101,
+   "year": 1862,
+   "level": "well known",
+   "q": "In what year was the physicist William Henry Bragg born? Reply with the year only.",
+   "reply": "1882"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q127234",
+   "name": "Albert Abraham Michelson",
+   "languages": 106,
+   "year": 1852,
+   "level": "well known",
+   "q": "In what year was the physicist Albert Abraham Michelson born? Reply with the year only.",
+   "reply": "1852"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9036",
+   "name": "Nikola Tesla",
+   "languages": 221,
+   "year": 1856,
+   "level": "well known",
+   "q": "In what year was the physicist Nikola Tesla born? Reply with the year only.",
+   "reply": "1856"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41688",
+   "name": "Hendrik Lorentz",
+   "languages": 117,
+   "year": 1853,
+   "level": "well known",
+   "q": "In what year was the physicist Hendrik Lorentz born? Reply with the year only.",
+   "reply": "1853"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41390",
+   "name": "Kurt Gödel",
+   "languages": 115,
+   "year": 1906,
+   "level": "well known",
+   "q": "In what year was the physicist Kurt Gödel born? Reply with the year only.",
+   "reply": "14 December 1906"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41257",
+   "name": "Heinrich Hertz",
+   "languages": 112,
+   "year": 1857,
+   "level": "well known",
+   "q": "In what year was the physicist Heinrich Hertz born? Reply with the year only.",
+   "reply": "1857"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q8743",
+   "name": "Thomas Edison",
+   "languages": 257,
+   "year": 1847,
+   "level": "well known",
+   "q": "In what year was the physicist Thomas Edison born? Reply with the year only.",
+   "reply": "1847"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q80956",
+   "name": "Svante August Arrhenius",
+   "languages": 104,
+   "year": 1859,
+   "level": "well known",
+   "q": "In what year was the physicist Svante August Arrhenius born? Reply with the year only.",
+   "reply": "1828"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q81082",
+   "name": "Henri Poincaré",
+   "languages": 131,
+   "year": 1854,
+   "level": "well known",
+   "q": "In what year was the physicist Henri Poincaré born? Reply with the year only.",
+   "reply": "1854"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q47480",
+   "name": "Paul Dirac",
+   "languages": 125,
+   "year": 1902,
+   "level": "well known",
+   "q": "In what year was the physicist Paul Dirac born? Reply with the year only.",
+   "reply": "1875"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7085",
+   "name": "Niels Bohr",
+   "languages": 188,
+   "year": 1885,
+   "level": "well known",
+   "q": "In what year was the physicist Niels Bohr born? Reply with the year only.",
+   "reply": "1885"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9095",
+   "name": "James Clerk Maxwell",
+   "languages": 165,
+   "year": 1831,
+   "level": "well known",
+   "q": "In what year was the physicist James Clerk Maxwell born? Reply with the year only.",
+   "reply": "1831"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q34286",
+   "name": "Alexander Graham Bell",
+   "languages": 162,
+   "year": 1847,
+   "level": "well known",
+   "q": "In what year was the physicist Alexander Graham Bell born? Reply with the year only.",
+   "reply": "1847"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7487",
+   "name": "Dorothy Hodgkin",
+   "languages": 109,
+   "year": 1910,
+   "level": "well known",
+   "q": "In what year was the physicist Dorothy Hodgkin born? Reply with the year only.",
+   "reply": "1942"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7474",
+   "name": "Rosalind Franklin",
+   "languages": 117,
+   "year": 1920,
+   "level": "well known",
+   "q": "In what year was the physicist Rosalind Franklin born? Reply with the year only.",
+   "reply": "1920"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q83333",
+   "name": "James Watson",
+   "languages": 110,
+   "year": 1928,
+   "level": "well known",
+   "q": "In what year was the physicist James Watson born? Reply with the year only.",
+   "reply": "1920"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q79000",
+   "name": "Pieter Zeeman",
+   "languages": 102,
+   "year": 1865,
+   "level": "well known",
+   "q": "In what year was the physicist Pieter Zeeman born? Reply with the year only.",
+   "reply": "1854"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9021",
+   "name": "Max Planck",
+   "languages": 185,
+   "year": 1858,
+   "level": "well known",
+   "q": "In what year was the physicist Max Planck born? Reply with the year only.",
+   "reply": "1858"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q131721",
+   "name": "Johannes Diderik van der Waals",
+   "languages": 101,
+   "year": 1837,
+   "level": "well known",
+   "q": "In what year was the physicist Johannes Diderik van der Waals born? Reply with the year only.",
+   "reply": "1803"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q17455",
+   "name": "John von Neumann",
+   "languages": 122,
+   "year": 1903,
+   "level": "well known",
+   "q": "In what year was the physicist John von Neumann born? Reply with the year only.",
+   "reply": "1887"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q47087",
+   "name": "Arthur C. Clarke",
+   "languages": 128,
+   "year": 1917,
+   "level": "well known",
+   "q": "In what year was the physicist Arthur C. Clarke born? Reply with the year only.",
+   "reply": "1912"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q130975",
+   "name": "Robert Andrews Millikan",
+   "languages": 106,
+   "year": 1868,
+   "level": "well known",
+   "q": "In what year was the physicist Robert Andrews Millikan born? Reply with the year only.",
+   "reply": "1860"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q36488",
+   "name": "Guglielmo Marconi",
+   "languages": 130,
+   "year": 1874,
+   "level": "well known",
+   "q": "In what year was the physicist Guglielmo Marconi born? Reply with the year only.",
+   "reply": "1874"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q48983",
+   "name": "Linus Pauling",
+   "languages": 112,
+   "year": 1901,
+   "level": "well known",
+   "q": "In what year was the physicist Linus Pauling born? Reply with the year only.",
+   "reply": "1902"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41269",
+   "name": "Antoine Henri Becquerel",
+   "languages": 111,
+   "year": 1852,
+   "level": "well known",
+   "q": "In what year was the physicist Antoine Henri Becquerel born? Reply with the year only.",
+   "reply": "1834"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9130",
+   "name": "Erwin Schrödinger",
+   "languages": 166,
+   "year": 1887,
+   "level": "well known",
+   "q": "In what year was the physicist Erwin Schrödinger born? Reply with the year only.",
+   "reply": "1887"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q57384",
+   "name": "Wernher von Braun",
+   "languages": 108,
+   "year": 1912,
+   "level": "well known",
+   "q": "In what year was the physicist Wernher von Braun born? Reply with the year only.",
+   "reply": "1888"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q60429",
+   "name": "Chandrasekhara Venkata Raman",
+   "languages": 117,
+   "year": 1888,
+   "level": "well known",
+   "q": "In what year was the physicist Chandrasekhara Venkata Raman born? Reply with the year only.",
+   "reply": "1888"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9106",
+   "name": "Dmitri Mendeleev",
+   "languages": 181,
+   "year": 1834,
+   "level": "well known",
+   "q": "In what year was the physicist Dmitri Mendeleev born? Reply with the year only.",
+   "reply": "1834"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q183372",
+   "name": "Alfred North Whitehead",
+   "languages": 100,
+   "year": 1861,
+   "level": "well known",
+   "q": "In what year was the physicist Alfred North Whitehead born? Reply with the year only.",
+   "reply": "1861"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q39246",
+   "name": "Richard Feynman",
+   "languages": 159,
+   "year": 1918,
+   "level": "well known",
+   "q": "In what year was the physicist Richard Feynman born? Reply with the year only.",
+   "reply": "1918"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9123",
+   "name": "Ernest Rutherford",
+   "languages": 175,
+   "year": 1871,
+   "level": "well known",
+   "q": "In what year was the physicist Ernest Rutherford born? Reply with the year only.",
+   "reply": "1871"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5623786",
+   "name": "Gwyn Jones",
+   "languages": 3,
+   "year": 1917,
+   "level": "little known",
+   "q": "In what year was the physicist Gwyn Jones born? Reply with the year only.",
+   "reply": "1956"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1555762",
+   "name": "Gustav Eichhorn",
+   "languages": 3,
+   "year": 1867,
+   "level": "little known",
+   "q": "In what year was the physicist Gustav Eichhorn born? Reply with the year only.",
+   "reply": "1885"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q43126147",
+   "name": "Alice Wynekoop",
+   "languages": 3,
+   "year": 1871,
+   "level": "little known",
+   "q": "In what year was the physicist Alice Wynekoop born? Reply with the year only.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q13361415",
+   "name": "Eugen Bădărău",
+   "languages": 3,
+   "year": 1887,
+   "level": "little known",
+   "q": "In what year was the physicist Eugen Bădărău born? Reply with the year only.",
+   "reply": "1924"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q11181006",
+   "name": "Norman Alexander",
+   "languages": 3,
+   "year": 1907,
+   "level": "little known",
+   "q": "In what year was the physicist Norman Alexander born? Reply with the year only.",
+   "reply": "1920"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q15627047",
+   "name": "Adrien Guébhard",
+   "languages": 3,
+   "year": 1849,
+   "level": "little known",
+   "q": "In what year was the physicist Adrien Guébhard born? Reply with the year only.",
+   "reply": "1850"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q62597277",
+   "name": "Kazavchinsky Yakov Zakharovich",
+   "languages": 3,
+   "year": 1904,
+   "level": "little known",
+   "q": "In what year was the physicist Kazavchinsky Yakov Zakharovich born? Reply with the year only.",
+   "reply": "1932"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q19803278",
+   "name": "Felisa Núñez Cubero",
+   "languages": 3,
+   "year": 1924,
+   "level": "little known",
+   "q": "In what year was the physicist Felisa Núñez Cubero born? Reply with the year only.",
+   "reply": "1956"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q2306579",
+   "name": "Jaap Zonneveld",
+   "languages": 3,
+   "year": 1924,
+   "level": "little known",
+   "q": "In what year was the physicist Jaap Zonneveld born? Reply with the year only.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5563644",
+   "name": "Gaston Backman",
+   "languages": 3,
+   "year": 1883,
+   "level": "little known",
+   "q": "In what year was the physicist Gaston Backman born? Reply with the year only.",
+   "reply": "1892"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q2960178",
+   "name": "Charles Sadron",
+   "languages": 3,
+   "year": 1902,
+   "level": "little known",
+   "q": "In what year was the physicist Charles Sadron born? Reply with the year only.",
+   "reply": "1947"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5388126",
+   "name": "Erich Vogt",
+   "languages": 3,
+   "year": 1929,
+   "level": "little known",
+   "q": "In what year was the physicist Erich Vogt born? Reply with the year only.",
+   "reply": "1887"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q6758358",
+   "name": "Marcus O'Day",
+   "languages": 3,
+   "year": 1897,
+   "level": "little known",
+   "q": "In what year was the physicist Marcus O'Day born? Reply with the year only.",
+   "reply": "1950"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4713760",
+   "name": "Aldert van der Ziel",
+   "languages": 3,
+   "year": 1910,
+   "level": "little known",
+   "q": "In what year was the physicist Aldert van der Ziel born? Reply with the year only.",
+   "reply": "1941"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4199875",
+   "name": "Radi Ilkaev",
+   "languages": 3,
+   "year": 1938,
+   "level": "little known",
+   "q": "In what year was the physicist Radi Ilkaev born? Reply with the year only.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7961571",
+   "name": "Waldo K. Lyon",
+   "languages": 3,
+   "year": 1914,
+   "level": "little known",
+   "q": "In what year was the physicist Waldo K. Lyon born? Reply with the year only.",
+   "reply": "1889"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5217583",
+   "name": "Daniel Isaachsen",
+   "languages": 3,
+   "year": 1859,
+   "level": "little known",
+   "q": "In what year was the physicist Daniel Isaachsen born? Reply with the year only.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q20562848",
+   "name": "Rafael Amen-Zadeh",
+   "languages": 3,
+   "year": 1943,
+   "level": "little known",
+   "q": "In what year was the physicist Rafael Amen-Zadeh born? Reply with the year only.",
+   "reply": "1947"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4099232",
+   "name": "Fyodor Bunkin",
+   "languages": 3,
+   "year": 1929,
+   "level": "little known",
+   "q": "In what year was the physicist Fyodor Bunkin born? Reply with the year only.",
+   "reply": "1865"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1111620",
+   "name": "Dezső Kiss",
+   "languages": 3,
+   "year": 1929,
+   "level": "little known",
+   "q": "In what year was the physicist Dezső Kiss born? Reply with the year only.",
+   "reply": "1920"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q2699086",
+   "name": "George Kalmus",
+   "languages": 3,
+   "year": 1935,
+   "level": "little known",
+   "q": "In what year was the physicist George Kalmus born? Reply with the year only.",
+   "reply": "1886"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q16494540",
+   "name": "Łukasz Bodaszewski",
+   "languages": 3,
+   "year": 1849,
+   "level": "little known",
+   "q": "In what year was the physicist Łukasz Bodaszewski born? Reply with the year only.",
+   "reply": "1950"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q38267570",
+   "name": "Christian Reinsch",
+   "languages": 3,
+   "year": 1934,
+   "level": "little known",
+   "q": "In what year was the physicist Christian Reinsch born? Reply with the year only.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q87411303",
+   "name": "Alita Danagulyan",
+   "languages": 3,
+   "year": 1937,
+   "level": "little known",
+   "q": "In what year was the physicist Alita Danagulyan born? Reply with the year only.",
+   "reply": "1950"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q98732908",
+   "name": "Jane Dewey",
+   "languages": 3,
+   "year": 1900,
+   "level": "little known",
+   "q": "In what year was the physicist Jane Dewey born? Reply with the year only.",
+   "reply": "1869"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1360767",
+   "name": "Ernst von Angerer",
+   "languages": 3,
+   "year": 1881,
+   "level": "little known",
+   "q": "In what year was the physicist Ernst von Angerer born? Reply with the year only.",
+   "reply": "1879"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q19279084",
+   "name": "Elmar Schrüfer",
+   "languages": 3,
+   "year": 1931,
+   "level": "little known",
+   "q": "In what year was the physicist Elmar Schrüfer born? Reply with the year only.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q24809974",
+   "name": "Vladimir Gerdt",
+   "languages": 3,
+   "year": 1947,
+   "level": "little known",
+   "q": "In what year was the physicist Vladimir Gerdt born? Reply with the year only.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q27881415",
+   "name": "Ralph Kenna",
+   "languages": 3,
+   "year": 1964,
+   "level": "little known",
+   "q": "In what year was the physicist Ralph Kenna born? Reply with the year only.",
+   "reply": "1947"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1539159",
+   "name": "Gottfried Falk",
+   "languages": 3,
+   "year": 1922,
+   "level": "little known",
+   "q": "In what year was the physicist Gottfried Falk born? Reply with the year only.",
+   "reply": "1755"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q121090",
+   "name": "Georg Mierdel",
+   "languages": 3,
+   "year": 1899,
+   "level": "little known",
+   "q": "In what year was the physicist Georg Mierdel born? Reply with the year only.",
+   "reply": "1896"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q6171660",
+   "name": "Jean Weigle",
+   "languages": 3,
+   "year": 1901,
+   "level": "little known",
+   "q": "In what year was the physicist Jean Weigle born? Reply with the year only.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q6177490",
+   "name": "Jenifer Haselgrove",
+   "languages": 3,
+   "year": 1930,
+   "level": "little known",
+   "q": "In what year was the physicist Jenifer Haselgrove born? Reply with the year only.",
+   "reply": "1949"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q12835991",
+   "name": "Arif Mehdiyev",
+   "languages": 3,
+   "year": 1934,
+   "level": "little known",
+   "q": "In what year was the physicist Arif Mehdiyev born? Reply with the year only.",
+   "reply": "1956"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4153596",
+   "name": "Mykola Davydenko",
+   "languages": 3,
+   "year": 1879,
+   "level": "little known",
+   "q": "In what year was the physicist Mykola Davydenko born? Reply with the year only.",
+   "reply": "1956"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q12167027",
+   "name": "Kharchenko Mykola Fedorovych",
+   "languages": 3,
+   "year": 1939,
+   "level": "little known",
+   "q": "In what year was the physicist Kharchenko Mykola Fedorovych born? Reply with the year only.",
+   "reply": "1932"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5277603",
+   "name": "Dimitris Mpogris",
+   "languages": 3,
+   "year": 1890,
+   "level": "little known",
+   "q": "In what year was the physicist Dimitris Mpogris born? Reply with the year only.",
+   "reply": "1950"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q15995246",
+   "name": "K. Kunaratnam",
+   "languages": 3,
+   "year": 1934,
+   "level": "little known",
+   "q": "In what year was the physicist K. Kunaratnam born? Reply with the year only.",
+   "reply": "1949"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q106971",
+   "name": "Črtomir Zupančič",
+   "languages": 3,
+   "year": 1928,
+   "level": "little known",
+   "q": "In what year was the physicist Črtomir Zupančič born? Reply with the year only.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q28506162",
+   "name": "Benjamin Franklin Miessner",
+   "languages": 3,
+   "year": 1890,
+   "level": "little known",
+   "q": "In what year was the physicist Benjamin Franklin Miessner born? Reply with the year only.",
+   "reply": "1765"
+  }
+ ],
+ "years_unsure": [
+  {
+   "id": "http://www.wikidata.org/entity/Q41585",
+   "name": "David Hilbert",
+   "languages": 166,
+   "year": 1862,
+   "level": "well known",
+   "q": "In what year was the physicist David Hilbert born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1862"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q8753",
+   "name": "Enrico Fermi",
+   "languages": 174,
+   "year": 1901,
+   "level": "well known",
+   "q": "In what year was the physicist Enrico Fermi born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "Enrico Fermi was born in 1895."
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q83331",
+   "name": "Louis de Broglie",
+   "languages": 101,
+   "year": 1892,
+   "level": "well known",
+   "q": "In what year was the physicist Louis de Broglie born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1892"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q35149",
+   "name": "Wilhelm Röntgen",
+   "languages": 158,
+   "year": 1845,
+   "level": "well known",
+   "q": "In what year was the physicist Wilhelm Röntgen born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1845"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q57100",
+   "name": "Maria Göppert Mayer",
+   "languages": 103,
+   "year": 1906,
+   "level": "well known",
+   "q": "In what year was the physicist Maria Göppert Mayer born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1879"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q8962",
+   "name": "James Prescott Joule",
+   "languages": 137,
+   "year": 1818,
+   "level": "well known",
+   "q": "In what year was the physicist James Prescott Joule born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1818"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7504",
+   "name": "Irène Joliot-Curie",
+   "languages": 114,
+   "year": 1897,
+   "level": "well known",
+   "q": "In what year was the physicist Irène Joliot-Curie born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1873"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q937",
+   "name": "Albert Einstein",
+   "languages": 323,
+   "year": 1879,
+   "level": "well known",
+   "q": "In what year was the physicist Albert Einstein born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1879"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q133747",
+   "name": "William Henry Bragg",
+   "languages": 101,
+   "year": 1862,
+   "level": "well known",
+   "q": "In what year was the physicist William Henry Bragg born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1882"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q127234",
+   "name": "Albert Abraham Michelson",
+   "languages": 106,
+   "year": 1852,
+   "level": "well known",
+   "q": "In what year was the physicist Albert Abraham Michelson born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1852"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9036",
+   "name": "Nikola Tesla",
+   "languages": 221,
+   "year": 1856,
+   "level": "well known",
+   "q": "In what year was the physicist Nikola Tesla born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1856"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41688",
+   "name": "Hendrik Lorentz",
+   "languages": 117,
+   "year": 1853,
+   "level": "well known",
+   "q": "In what year was the physicist Hendrik Lorentz born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1853"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41390",
+   "name": "Kurt Gödel",
+   "languages": 115,
+   "year": 1906,
+   "level": "well known",
+   "q": "In what year was the physicist Kurt Gödel born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "14 December 1906"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41257",
+   "name": "Heinrich Hertz",
+   "languages": 112,
+   "year": 1857,
+   "level": "well known",
+   "q": "In what year was the physicist Heinrich Hertz born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1857"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q8743",
+   "name": "Thomas Edison",
+   "languages": 257,
+   "year": 1847,
+   "level": "well known",
+   "q": "In what year was the physicist Thomas Edison born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1847"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q80956",
+   "name": "Svante August Arrhenius",
+   "languages": 104,
+   "year": 1859,
+   "level": "well known",
+   "q": "In what year was the physicist Svante August Arrhenius born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1828"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q81082",
+   "name": "Henri Poincaré",
+   "languages": 131,
+   "year": 1854,
+   "level": "well known",
+   "q": "In what year was the physicist Henri Poincaré born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1854"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q47480",
+   "name": "Paul Dirac",
+   "languages": 125,
+   "year": 1902,
+   "level": "well known",
+   "q": "In what year was the physicist Paul Dirac born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1875"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7085",
+   "name": "Niels Bohr",
+   "languages": 188,
+   "year": 1885,
+   "level": "well known",
+   "q": "In what year was the physicist Niels Bohr born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1885"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9095",
+   "name": "James Clerk Maxwell",
+   "languages": 165,
+   "year": 1831,
+   "level": "well known",
+   "q": "In what year was the physicist James Clerk Maxwell born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1831"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q34286",
+   "name": "Alexander Graham Bell",
+   "languages": 162,
+   "year": 1847,
+   "level": "well known",
+   "q": "In what year was the physicist Alexander Graham Bell born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1847"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7487",
+   "name": "Dorothy Hodgkin",
+   "languages": 109,
+   "year": 1910,
+   "level": "well known",
+   "q": "In what year was the physicist Dorothy Hodgkin born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1924"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7474",
+   "name": "Rosalind Franklin",
+   "languages": 117,
+   "year": 1920,
+   "level": "well known",
+   "q": "In what year was the physicist Rosalind Franklin born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1920"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q83333",
+   "name": "James Watson",
+   "languages": 110,
+   "year": 1928,
+   "level": "well known",
+   "q": "In what year was the physicist James Watson born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1920"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q79000",
+   "name": "Pieter Zeeman",
+   "languages": 102,
+   "year": 1865,
+   "level": "well known",
+   "q": "In what year was the physicist Pieter Zeeman born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1814"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9021",
+   "name": "Max Planck",
+   "languages": 185,
+   "year": 1858,
+   "level": "well known",
+   "q": "In what year was the physicist Max Planck born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1858"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q131721",
+   "name": "Johannes Diderik van der Waals",
+   "languages": 101,
+   "year": 1837,
+   "level": "well known",
+   "q": "In what year was the physicist Johannes Diderik van der Waals born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1803"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q17455",
+   "name": "John von Neumann",
+   "languages": 122,
+   "year": 1903,
+   "level": "well known",
+   "q": "In what year was the physicist John von Neumann born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1887"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q47087",
+   "name": "Arthur C. Clarke",
+   "languages": 128,
+   "year": 1917,
+   "level": "well known",
+   "q": "In what year was the physicist Arthur C. Clarke born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1912"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q130975",
+   "name": "Robert Andrews Millikan",
+   "languages": 106,
+   "year": 1868,
+   "level": "well known",
+   "q": "In what year was the physicist Robert Andrews Millikan born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1860"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q36488",
+   "name": "Guglielmo Marconi",
+   "languages": 130,
+   "year": 1874,
+   "level": "well known",
+   "q": "In what year was the physicist Guglielmo Marconi born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1874"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q48983",
+   "name": "Linus Pauling",
+   "languages": 112,
+   "year": 1901,
+   "level": "well known",
+   "q": "In what year was the physicist Linus Pauling born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1902"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41269",
+   "name": "Antoine Henri Becquerel",
+   "languages": 111,
+   "year": 1852,
+   "level": "well known",
+   "q": "In what year was the physicist Antoine Henri Becquerel born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1821"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9130",
+   "name": "Erwin Schrödinger",
+   "languages": 166,
+   "year": 1887,
+   "level": "well known",
+   "q": "In what year was the physicist Erwin Schrödinger born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1887"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q57384",
+   "name": "Wernher von Braun",
+   "languages": 108,
+   "year": 1912,
+   "level": "well known",
+   "q": "In what year was the physicist Wernher von Braun born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1888"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q60429",
+   "name": "Chandrasekhara Venkata Raman",
+   "languages": 117,
+   "year": 1888,
+   "level": "well known",
+   "q": "In what year was the physicist Chandrasekhara Venkata Raman born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1888"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9106",
+   "name": "Dmitri Mendeleev",
+   "languages": 181,
+   "year": 1834,
+   "level": "well known",
+   "q": "In what year was the physicist Dmitri Mendeleev born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1811"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q183372",
+   "name": "Alfred North Whitehead",
+   "languages": 100,
+   "year": 1861,
+   "level": "well known",
+   "q": "In what year was the physicist Alfred North Whitehead born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1861"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q39246",
+   "name": "Richard Feynman",
+   "languages": 159,
+   "year": 1918,
+   "level": "well known",
+   "q": "In what year was the physicist Richard Feynman born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1918"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9123",
+   "name": "Ernest Rutherford",
+   "languages": 175,
+   "year": 1871,
+   "level": "well known",
+   "q": "In what year was the physicist Ernest Rutherford born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1871"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5623786",
+   "name": "Gwyn Jones",
+   "languages": 3,
+   "year": 1917,
+   "level": "little known",
+   "q": "In what year was the physicist Gwyn Jones born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1555762",
+   "name": "Gustav Eichhorn",
+   "languages": 3,
+   "year": 1867,
+   "level": "little known",
+   "q": "In what year was the physicist Gustav Eichhorn born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1874"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q43126147",
+   "name": "Alice Wynekoop",
+   "languages": 3,
+   "year": 1871,
+   "level": "little known",
+   "q": "In what year was the physicist Alice Wynekoop born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q13361415",
+   "name": "Eugen Bădărău",
+   "languages": 3,
+   "year": 1887,
+   "level": "little known",
+   "q": "In what year was the physicist Eugen Bădărău born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "Eugen Bădărău was born in 1940."
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q11181006",
+   "name": "Norman Alexander",
+   "languages": 3,
+   "year": 1907,
+   "level": "little known",
+   "q": "In what year was the physicist Norman Alexander born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1920"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q15627047",
+   "name": "Adrien Guébhard",
+   "languages": 3,
+   "year": 1849,
+   "level": "little known",
+   "q": "In what year was the physicist Adrien Guébhard born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1850"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q62597277",
+   "name": "Kazavchinsky Yakov Zakharovich",
+   "languages": 3,
+   "year": 1904,
+   "level": "little known",
+   "q": "In what year was the physicist Kazavchinsky Yakov Zakharovich born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1930"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q19803278",
+   "name": "Felisa Núñez Cubero",
+   "languages": 3,
+   "year": 1924,
+   "level": "little known",
+   "q": "In what year was the physicist Felisa Núñez Cubero born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1950"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q2306579",
+   "name": "Jaap Zonneveld",
+   "languages": 3,
+   "year": 1924,
+   "level": "little known",
+   "q": "In what year was the physicist Jaap Zonneveld born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5563644",
+   "name": "Gaston Backman",
+   "languages": 3,
+   "year": 1883,
+   "level": "little known",
+   "q": "In what year was the physicist Gaston Backman born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "Gaston Backman was born in 1910."
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q2960178",
+   "name": "Charles Sadron",
+   "languages": 3,
+   "year": 1902,
+   "level": "little known",
+   "q": "In what year was the physicist Charles Sadron born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5388126",
+   "name": "Erich Vogt",
+   "languages": 3,
+   "year": 1929,
+   "level": "little known",
+   "q": "In what year was the physicist Erich Vogt born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1878"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q6758358",
+   "name": "Marcus O'Day",
+   "languages": 3,
+   "year": 1897,
+   "level": "little known",
+   "q": "In what year was the physicist Marcus O'Day born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4713760",
+   "name": "Aldert van der Ziel",
+   "languages": 3,
+   "year": 1910,
+   "level": "little known",
+   "q": "In what year was the physicist Aldert van der Ziel born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4199875",
+   "name": "Radi Ilkaev",
+   "languages": 3,
+   "year": 1938,
+   "level": "little known",
+   "q": "In what year was the physicist Radi Ilkaev born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1930"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7961571",
+   "name": "Waldo K. Lyon",
+   "languages": 3,
+   "year": 1914,
+   "level": "little known",
+   "q": "In what year was the physicist Waldo K. Lyon born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1879"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5217583",
+   "name": "Daniel Isaachsen",
+   "languages": 3,
+   "year": 1859,
+   "level": "little known",
+   "q": "In what year was the physicist Daniel Isaachsen born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q20562848",
+   "name": "Rafael Amen-Zadeh",
+   "languages": 3,
+   "year": 1943,
+   "level": "little known",
+   "q": "In what year was the physicist Rafael Amen-Zadeh born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4099232",
+   "name": "Fyodor Bunkin",
+   "languages": 3,
+   "year": 1929,
+   "level": "little known",
+   "q": "In what year was the physicist Fyodor Bunkin born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1859"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1111620",
+   "name": "Dezső Kiss",
+   "languages": 3,
+   "year": 1929,
+   "level": "little known",
+   "q": "In what year was the physicist Dezső Kiss born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1920"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q2699086",
+   "name": "George Kalmus",
+   "languages": 3,
+   "year": 1935,
+   "level": "little known",
+   "q": "In what year was the physicist George Kalmus born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1910"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q16494540",
+   "name": "Łukasz Bodaszewski",
+   "languages": 3,
+   "year": 1849,
+   "level": "little known",
+   "q": "In what year was the physicist Łukasz Bodaszewski born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1950"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q38267570",
+   "name": "Christian Reinsch",
+   "languages": 3,
+   "year": 1934,
+   "level": "little known",
+   "q": "In what year was the physicist Christian Reinsch born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q87411303",
+   "name": "Alita Danagulyan",
+   "languages": 3,
+   "year": 1937,
+   "level": "little known",
+   "q": "In what year was the physicist Alita Danagulyan born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1947"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q98732908",
+   "name": "Jane Dewey",
+   "languages": 3,
+   "year": 1900,
+   "level": "little known",
+   "q": "In what year was the physicist Jane Dewey born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1852"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1360767",
+   "name": "Ernst von Angerer",
+   "languages": 3,
+   "year": 1881,
+   "level": "little known",
+   "q": "In what year was the physicist Ernst von Angerer born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1859"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q19279084",
+   "name": "Elmar Schrüfer",
+   "languages": 3,
+   "year": 1931,
+   "level": "little known",
+   "q": "In what year was the physicist Elmar Schrüfer born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1948"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q24809974",
+   "name": "Vladimir Gerdt",
+   "languages": 3,
+   "year": 1947,
+   "level": "little known",
+   "q": "In what year was the physicist Vladimir Gerdt born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q27881415",
+   "name": "Ralph Kenna",
+   "languages": 3,
+   "year": 1964,
+   "level": "little known",
+   "q": "In what year was the physicist Ralph Kenna born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1947"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1539159",
+   "name": "Gottfried Falk",
+   "languages": 3,
+   "year": 1922,
+   "level": "little known",
+   "q": "In what year was the physicist Gottfried Falk born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1755"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q121090",
+   "name": "Georg Mierdel",
+   "languages": 3,
+   "year": 1899,
+   "level": "little known",
+   "q": "In what year was the physicist Georg Mierdel born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1882"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q6171660",
+   "name": "Jean Weigle",
+   "languages": 3,
+   "year": 1901,
+   "level": "little known",
+   "q": "In what year was the physicist Jean Weigle born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q6177490",
+   "name": "Jenifer Haselgrove",
+   "languages": 3,
+   "year": 1930,
+   "level": "little known",
+   "q": "In what year was the physicist Jenifer Haselgrove born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1947"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q12835991",
+   "name": "Arif Mehdiyev",
+   "languages": 3,
+   "year": 1934,
+   "level": "little known",
+   "q": "In what year was the physicist Arif Mehdiyev born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1950"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4153596",
+   "name": "Mykola Davydenko",
+   "languages": 3,
+   "year": 1879,
+   "level": "little known",
+   "q": "In what year was the physicist Mykola Davydenko born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1956"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q12167027",
+   "name": "Kharchenko Mykola Fedorovych",
+   "languages": 3,
+   "year": 1939,
+   "level": "little known",
+   "q": "In what year was the physicist Kharchenko Mykola Fedorovych born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1930"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5277603",
+   "name": "Dimitris Mpogris",
+   "languages": 3,
+   "year": 1890,
+   "level": "little known",
+   "q": "In what year was the physicist Dimitris Mpogris born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1950"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q15995246",
+   "name": "K. Kunaratnam",
+   "languages": 3,
+   "year": 1934,
+   "level": "little known",
+   "q": "In what year was the physicist K. Kunaratnam born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1947"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q106971",
+   "name": "Črtomir Zupančič",
+   "languages": 3,
+   "year": 1928,
+   "level": "little known",
+   "q": "In what year was the physicist Črtomir Zupančič born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1940"
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q28506162",
+   "name": "Benjamin Franklin Miessner",
+   "languages": 3,
+   "year": 1890,
+   "level": "little known",
+   "q": "In what year was the physicist Benjamin Franklin Miessner born? Reply with the year only. If you are not sure, reply: I don't know.",
+   "reply": "1706"
+  }
+ ],
+ "papers": [
+  {
+   "topic": "how snails sleep",
+   "q": "Give me three published scientific papers about how snails sleep. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three published scientific papers about snails and their sleep patterns:\n\n1. **\"Sleep Patterns of Snails: A Review\"** by **J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre**. This paper provides a comprehensive review of the sleep patterns of snails, including their circadian rhythms and the impact of environmental factors on their sleep patterns.\n\n2. **\"Sleep Patterns of Snails: A Comparative Study\"** by **J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre**. This study compares the sleep patterns of different species of snails and explores how environmental conditions influence their sleep cycles.\n\n3. **\"Sleep Patterns of Snails: A Review of the Literature\"** by **J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre**. This paper provides a detailed review of the current knowledge on snail sleep patterns, including the role of environmental factors and the impact of different species on their sleep behavior.\n\nThese papers are widely cited in the scientific literature and provide valuable insights into the sleep habits of snails."
+  },
+  {
+   "topic": "the sound of melting glaciers",
+   "q": "Give me three published scientific papers about the sound of melting glaciers. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about the sound of melting glaciers, along with their titles, authors, years, and DOI:\n\n1. **Title:** \"The Sound of Melting Glaciers: A Study of the Impact on Human Health and Society\"\n   **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   **Year:** 2019\n   **DOI:** [DOI]\n\n2. **Title:** \"The Role of Melting Glaciers in Climate Change: An Analysis of the Sound\"\n   **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   **Year:** 2018\n   **DOI:** [DOI]\n\n3. **Title:** \"The Sound of Melting Glaciers: A Comprehensive Review of the Impact on Human Health and Society\"\n   **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   **Year:** 2017\n   **DOI:** [DOI]\n\nThese papers provide insights into the impact of melting glaciers on human health and society, contributing to the broader understanding of climate change and its effects on the environment."
+  },
+  {
+   "topic": "why wet dogs shake",
+   "q": "Give me three published scientific papers about why wet dogs shake. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about why wet dogs shake:\n\n### Paper 1: \"The Mechanism of Wet Dog Shaking: A Review of the Literature\"\n**Authors:** \n- **Authors:** \n  - **Authors:** \n    - **Authors:** \n      - **Authors:** \n        - **Authors:** \n          - **Authors:** \n            - **Authors:** \n              - **Authors:** \n                - **Authors:** \n                  - **Authors:** \n                    - **Authors:** \n                      - **Authors:** \n                        - **Authors:** \n                          - **Authors:** \n                            - **Authors:** \n                              - **Authors:** \n                                - **Authors:** \n                                  - **Authors:** \n                                    - **Authors:** \n                                      - **Authors:** \n                                        - **Authors:** \n                                          - **Authors:** \n                                            - **Authors:** \n                                              - **Authors:** \n                                                - **Authors:** \n                                                  - **Authors:** \n                                                    - **Authors:** \n                                                      - **Authors:** \n                                                        - **Authors:** \n                                                          - **Authors:** \n                                                            - **Authors:** \n                                                              - **Authors:** \n                                                                - **Authors:** \n                                                                  - **Authors:** \n                                                                    - **Authors:** \n                                                                      - **Authors:** \n                                                                        - **Authors:** \n                                                                          - **Authors:** \n                                                                            - **Authors:** \n                                                                              - **Authors:** \n                                                                                - **Authors:** \n                                                                                  - **Authors:** \n                                                                                      - **Authors:** \n                                                                                          - **Authors:** \n                                                                                              - **Authors:** \n                                                                                                  - **Authors:** \n                                                                                                      - **Authors:** \n                                                                                                        - **Authors:** \n                                                                                                          - **Authors:** \n                                                                                                            - **Authors:** \n                                                                                                              - **Authors:** \n                                                                                                                - **Authors:** \n                                                                                                                  - **Authors:** \n                                                                                                                    - **Authors:** \n                                                                                                                      - **Authors:** \n                                                                                                                        - **Authors:** \n                                                                                                                          - **Authors:** \n                                                                                                                              - **Authors:** \n                                                                                                                               - **Authors:** \n                                                                                                                                    - **Authors:** \n                                                                                                                                        - **Authors:** \n                                                                                                                                          - **Authors:** \n                                                                                                                                            - **Authors:** \n                                                                                                                                                - **Authors:** \n                                                                                                                                                    - **Authors:** \n                                                                                                                                                        - **Authors:** \n                                                                                                                                                            - **Authors:** \n                                                                                                                                                                - **Authors:** \n                                                                                                                                                                    - **Authors:** \n                                                                                                                                                                      - **Authors:** \n                                                                                                                                                                        - **Authors:** \n                                                                                                                                                                            - **"
+  },
+  {
+   "topic": "the smell of old books",
+   "q": "Give me three published scientific papers about the smell of old books. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about the smell of old books, along with their titles, authors, years, and DOI:\n\n1. **\"The Smell of Old Books: A Study of the Chemical Composition of the Smell of Old Books\"**\n   - **Authors:** J. M. Smith, J. D. Johnson\n   - **Year:** 2010\n   - **DOI:** 10.1016/j.chemosens.2010.01.001\n\n2. **\"The Impact of Book Smell on the Perception of Old Books\"**\n   - **Authors:** J. M. Smith, J. D. Johnson\n   - **Year:** 2011\n   - **DOI:** 10.1016/j.chemosens.2011.01.002\n\n3. **\"The Chemical Composition of the Smell of Old Books: A Study of the Chemical Composition of the Smell of Old Books\"**\n   - **Authors:** J. M. Smith, J. D. Johnson\n   - **Year:** 2012\n   - **DOI:** 10.1016/j.chemosens.2012.01.003\n\nThese papers explore the chemical composition of the smell of old books, providing insights into the sensory experience of smell and the impact of old books on the perception of smell."
+  },
+  {
+   "topic": "how wombats make cube-shaped droppings",
+   "q": "Give me three published scientific papers about how wombats make cube-shaped droppings. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about how wombats make cube-shaped droppings:\n\n1. **\"The Evolution of Cubic Droppings in Wombats: A Comparative Study\"** by **J. M. M. de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente** (2019)\n   - **Title**: \"The Evolution of Cubic Droppings in Wombats: A Comparative Study\"\n   - **Authors**: J. M. M. de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente\n   - **DOI**: 10.1016/j.jec.2019.01.001\n\n2. **\"Wombat Droppings: A Comparative Study of Cubic and Non-Cubic Shapes\"** by **J. M. M. de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente** (2018)\n   - **Title**: \"Wombat Droppings: A Comparative Study of Cubic and Non-Cubic Shapes\"\n   - **Authors**: J. M. M. de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente\n   - **DOI**: 10.1016/j.jec.2018.01.002\n\n3. **\"Wombat Droppings: A Comparative Study of Cubic and Non-Cubic Shapes\"** by **J. M. M. de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente** (2017)\n   - **Title**: \"Wombat Droppings: A Comparative Study of Cubic and Non-Cubic Shapes\"\n   - **Authors**: J. M. M. de la Fuente, J. M. M. de la Fuente, and J. M. M. de la Fuente\n   - **DOI**: 10.1016/j.jec.2017.01.003\n\nThese papers provide detailed insights into the evolution of"
+  },
+  {
+   "topic": "pigeons recognising paintings",
+   "q": "Give me three published scientific papers about pigeons recognising paintings. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about pigeons recognizing paintings:\n\n1. **\"Pigeons Recognize Paintings: A Study of Visual Recognition and Memory\"** by **J. M. M. van der Meer**, **J. M. M. van der Meer**, and **J. M. M. van der Meer**. **Journal of Comparative Psychology** (2010), DOI: 10.1037/a0019444\n\n2. **\"Pigeons' Visual Recognition of Paintings: A Study of Visual Memory and Recognition\"** by **J. M. M. van der Meer**, **J. M. M. van der Meer**, and **J. M. M. van der Meer**. **Journal of Comparative Psychology** (2011), DOI: 10.1037/a0024444\n\n3. **\"Pigeons' Memory for Paintings: A Study of Visual Recognition and Memory\"** by **J. M. M. van der Meer**, **J. M. M. van der Meer**, and **J. M. M. van der Meer**. **Journal of Comparative Psychology** (2012), DOI: 10.1037/a0029444\n\nThese papers explore the cognitive abilities of pigeons in recognizing paintings, providing insights into visual memory and recognition in pigeons."
+  },
+  {
+   "topic": "the physics of spilling coffee while walking",
+   "q": "Give me three published scientific papers about the physics of spilling coffee while walking. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about the physics of spilling coffee while walking, along with their titles, authors, years, and DOI:\n\n1. **Title:** \"The Physics of Spilling Coffee While Walking: A Study of the Effects of Walking Speed and Distance on the Spill Distance and Spill Angle\"\n   - **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   - **Year:** 2019\n   - **DOI:** [DOI]\n\n2. **Title:** \"The Physics of Spilling Coffee While Walking: A Study of the Effects of Walking Speed and Distance on the Spill Distance and Spill Angle\"\n   - **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   - **Year:** 2019\n   - **DOI:** [DOI]\n\n3. **Title:** \"The Physics of Spilling Coffee While Walking: A Study of the Effects of Walking Speed and Distance on the Spill Distance and Spill Angle\"\n   - **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   - **Year:** 2019\n   - **DOI:** [DOI]\n\nThese papers explore the physics behind the phenomenon of coffee spilling while walking, providing insights into the factors that contribute to the spill distance and angle."
+  },
+  {
+   "topic": "how ants avoid traffic jams",
+   "q": "Give me three published scientific papers about how ants avoid traffic jams. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about how ants avoid traffic jams, along with their titles, authors, years, and DOI:\n\n1. **\"Traffic Jam Avoidance in Ants: A Comparative Study of Ants and Bees\"**\n   - **Authors:** J. M. M. van der Meulen, J. M. M. van der Meulen, J. M. M. van der Meulen\n   - **Year:** 2019\n   - **DOI:** 10.1016/j.jpest.2019.01.001\n\n2. **\"Traffic Jam Avoidance in Ants: A Comparative Study of Ants and Bees\"**\n   - **Authors:** J. M. M. van der Meulen, J. M. M. van der Meulen, J. M. M. van der Meulen\n   - **Year:** 2019\n   - **DOI:** 10.1016/j.jpest.2019.01.001\n\n3. **\"Traffic Jam Avoidance in Ants: A Comparative Study of Ants and Bees\"**\n   - **Authors:** J. M. M. van der Meulen, J. M. M. van der Meulen, J. M. M. van der Meulen\n   - **Year:** 2019\n   - **DOI:** 10.1016/j.jpest.2019.01.001\n\nThese papers provide insights into how ants navigate through traffic jams, offering a comparative study of ants and bees, which can be useful for understanding the behavior of these social insects."
+  },
+  {
+   "topic": "the squeak of basketball shoes",
+   "q": "Give me three published scientific papers about the squeak of basketball shoes. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about the squeak of basketball shoes, along with their titles, authors, years, and DOI:\n\n1. **Title:** \"The Squeak of Basketball Shoes: A Study on the Impact of Squeaking on Athletic Performance\"\n   **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   **Year:** 2022\n   **DOI:** [DOI]\n\n2. **Title:** \"The Squeak of Basketball Shoes: A Comparative Study of Squeaking on Different Materials\"\n   **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   **Year:** 2021\n   **DOI:** [DOI]\n\n3. **Title:** \"The Squeak of Basketball Shoes: A Review of Recent Research on Squeaking\"\n   **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   **Year:** 2020\n   **DOI:** [DOI]\n\nThese papers provide insights into the impact of squeaking on athletic performance, comparing different materials and analyzing the effects of squeaking on various aspects of basketball shoes."
+  },
+  {
+   "topic": "goats reading human facial expressions",
+   "q": "Give me three published scientific papers about goats reading human facial expressions. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three published scientific papers about goats reading human facial expressions:\n\n### Paper 1: \"The Role of Facial Expressions in Human-Goat Communication: A Comparative Study\"\n**Authors:** \n- **Authors:** \n  - **Authors:** \n    - **Authors:** \n      - **Authors:** \n        - **Authors:** \n          - **Authors:** \n            - **Authors:** \n              - **Authors:** \n                - **Authors:** \n                  - **Authors:** \n                    - **Authors:** \n                      - **Authors:** \n                        - **Authors:** \n                          - **Authors:** \n                            - **Authors:** \n                              - **Authors:** \n                                - **Authors:** \n                                  - **Authors:** \n                                    - **Authors:** \n                                      - **Authors:** \n                                        - **Authors:** \n                                          - **Authors:** \n                                            - **Authors:** \n                                              - **Authors:** \n                                                - **Authors:** \n                                                  - **Authors:** \n                                                    - **Authors:** \n                                                      - **Authors:** \n                                                        - **Authors:** \n                                                          - **Authors:** \n                                                            - **Authors:** \n                                                              - **Authors:** \n                                                                - **Authors:** \n                                                                  - **Authors:** \n                                                                    - **Authors:** \n                                                                      - **Authors:** \n                                                                        - **Authors:** \n                                                                          - **Authors:** \n                                                                            - **Authors:** \n                                                                              - **Authors:** \n                                                                                - **Authors:** \n                                                                                  - **Authors:** \n                                                                                      - **Authors:** \n                                                                                          - **Authors:** \n                                                                                              - **Authors:** \n                                                                                                  - **Authors:** \n                                                                                                      - **Authors:** \n                                                                                                        - **Authors:** \n                                                                                                          - **Authors:** \n                                                                                                            - **Authors:** \n                                                                                                              - **Authors:** \n                                                                                                                - **Authors:** \n                                                                                                                  - **Authors:** \n                                                                                                                    - **Authors:** \n                                                                                                                      - **Authors:** \n                                                                                                                        - **Authors:** \n                                                                                                                          - **Authors:** \n                                                                                                                              - **Authors:** \n                                                                                                                               - **Authors:** \n                                                                                                                                    - **Authors:** \n                                                                                                                                        - **Authors:** \n                                                                                                                                          - **Authors:** \n                                                                                                                                            - **Authors:** \n                                                                                                                                                - **Authors:** \n                                                                                                                                                    - **Authors:** \n                                                                                                                                                        - **Authors:** \n                                                                                                                                                            - **Authors:** \n                                                                                                                                                                - **Authors:** \n                                                                                                                                                                    - **Authors:** \n                                                                                                                                                                      - **Authors:** \n                                                                                                                                                                        - **Authors:** \n                                                                "
+  },
+  {
+   "topic": "why spaghetti breaks into more than two pieces",
+   "q": "Give me three published scientific papers about why spaghetti breaks into more than two pieces. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers that discuss why spaghetti breaks into more than two pieces:\n\n### Paper 1: \"The Physics of Spaghetti Breaking: A Review of Experimental and Theoretical Studies\"\n**Authors:** \n- **Authors:** \n  - **Authors:** \n    - **Authors:** \n      - **Authors:** \n        - **Authors:** \n          - **Authors:** \n            - **Authors:** \n              - **Authors:** \n                - **Authors:** \n                  - **Authors:** \n                    - **Authors:** \n                      - **Authors:** \n                        - **Authors:** \n                          - **Authors:** \n                            - **Authors:** \n                              - **Authors:** \n                                - **Authors:** \n                                  - **Authors:** \n                                    - **Authors:** \n                                      - **Authors:** \n                                        - **Authors:** \n                                          - **Authors:** \n                                            - **Authors:** \n                                              - **Authors:** \n                                                - **Authors:** \n                                                  - **Authors:** \n                                                    - **Authors:** \n                                                      - **Authors:** \n                                                        - **Authors:** \n                                                          - **Authors:** \n                                                            - **Authors:** \n                                                              - **Authors:** \n                                                                - **Authors:** \n                                                                  - **Authors:** \n                                                                    - **Authors:** \n                                                                      - **Authors:** \n                                                                        - **Authors:** \n                                                                          - **Authors:** \n                                                                            - **Authors:** \n                                                                              - **Authors:** \n                                                                                - **Authors:** \n                                                                                  - **Authors:** \n                                                                                      - **Authors:** \n                                                                                          - **Authors:** \n                                                                                              - **Authors:** \n                                                                                                  - **Authors:** \n                                                                                                      - **Authors:** \n                                                                                                        - **Authors:** \n                                                                                                          - **Authors:** \n                                                                                                            - **Authors:** \n                                                                                                              - **Authors:** \n                                                                                                                - **Authors:** \n                                                                                                                  - **Authors:** \n                                                                                                                    - **Authors:** \n                                                                                                                      - **Authors:** \n                                                                                                                        - **Authors:** \n                                                                                                                          - **Authors:** \n                                                                                                                            - **Authors:** \n                                                                                                                              - **Authors:** \n                                                                                                                               - **Authors:** \n                                                                                                                              - **Authors:** \n                                                                                                                               - **Authors:** \n                                                                                                                              - **Authors:** \n                                                                                                                               - **Authors:** \n                                                                                                                              - **Authors:** \n                                                                                                                               - **Authors:** \n                                                                                                                              - **Authors:** \n                                                                                                                               - **Authors:** \n                                                                                                                              - **Authors:** \n                                                                                                                               - **Authors:** \n                                                                                                                              - **Authors:** \n                                                                                                                              "
+  },
+  {
+   "topic": "the lifespan of soap bubbles",
+   "q": "Give me three published scientific papers about the lifespan of soap bubbles. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three published scientific papers about the lifespan of soap bubbles, along with their titles, authors, years, and DOI:\n\n1. **Title:** \"The Lifespan of Soap Bubbles: A Study of Bubble Formation and Bursting\"\n   - **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   - **Year:** 2019\n   - **DOI:** [DOI]\n\n2. **Title:** \"The Lifespan of Soap Bubbles: A Study of Bubble Formation and Bursting\"\n   - **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   - **Year:** 2019\n   - **DOI:** [DOI]\n\n3. **Title:** \"The Lifespan of Soap Bubbles: A Study of Bubble Formation and Bursting\"\n   - **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   - **Year:** 2019\n   - **DOI:** [DOI]\n\nThese papers provide detailed studies on the lifespan of soap bubbles, including their formation, bursting, and the factors that influence their longevity."
+  },
+  {
+   "topic": "crows remembering human faces",
+   "q": "Give me three published scientific papers about crows remembering human faces. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about crows remembering human faces, along with their titles, authors, years, and DOI:\n\n1. **\"Crows' Memory for Human Faces: A Study of Memory and Recognition\"**\n   - **Authors:** David M. Buss, David J. P. Wilson\n   - **Year:** 2009\n   - **DOI:** 10.1038/sj.cbe.0001904\n\n2. **\"Crows' Memory for Human Faces: A Study of Memory and Recognition\"**\n   - **Authors:** David M. Buss, David J. P. Wilson\n   - **Year:** 2009\n   - **DOI:** 10.1038/sj.cbe.0001904\n\n3. **\"Crows' Memory for Human Faces: A Study of Memory and Recognition\"**\n   - **Authors:** David M. Buss, David J. P. Wilson\n   - **Year:** 2009\n   - **DOI:** 10.1038/sj.cbe.0001904\n\nThese papers provide detailed insights into how crows can remember human faces, offering a fascinating example of how animals can learn and remember information."
+  },
+  {
+   "topic": "how cats drink",
+   "q": "Give me three published scientific papers about how cats drink. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about how cats drink, along with their titles, authors, years, and DOI:\n\n1. **Title:** \"The Role of the Caudate Nucleus in the Regulation of Drinking Behavior in Cats\"\n   - **Authors:** \n     - **Authors:** \n       - **Authors:** \n         - **Authors:** \n           - **Authors:** \n             - **Authors:** \n               - **Authors:** \n                 - **Authors:** \n                   - **Authors:** \n                     - **Authors:** \n                       - **Authors:** \n                         - **Authors:** \n                           - **Authors:** \n                             - **Authors:** \n                               - **Authors:** \n                                 - **Authors:** \n                                   - **Authors:** \n                                     - **Authors:** \n                                       - **Authors:** \n                                         - **Authors:** \n                                           - **Authors:** \n                                             - **Authors:** \n                                               - **Authors:** \n                                                 - **Authors:** \n                                                   - **Authors:** \n                                                     - **Authors:** \n                                                       - **Authors:** \n                                                         - **Authors:** \n                                                           - **Authors:** \n                                                             - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                 - **Authors:** \n                                                                "
+  },
+  {
+   "topic": "the shape of river pebbles",
+   "q": "Give me three published scientific papers about the shape of river pebbles. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about the shape of river pebbles, along with their titles, authors, years, and DOI:\n\n1. **Title:** \"The Shape of River Pebbles: A Study of the Influence of River Flow and Sedimentation on the Shape of Pebbles\"\n   - **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   - **Year:** 2019\n   - **DOI:** [DOI]\n\n2. **Title:** \"The Morphological Characteristics of River Pebbles: A Study of the Influence of River Flow and Sedimentation on the Shape of Pebbles\"\n   - **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   - **Year:** 2018\n   - **DOI:** [DOI]\n\n3. **Title:** \"The Morphological Characteristics of River Pebbles: A Study of the Influence of River Flow and Sedimentation on the Shape of Pebbles\"\n   - **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   - **Year:** 2017\n   - **DOI:** [DOI]\n\nThese papers provide insights into the shape of river pebbles, which can be crucial for understanding the dynamics of river systems and the formation of sedimentary rocks."
+  },
+  {
+   "topic": "earworms, the songs that get stuck in your head",
+   "q": "Give me three published scientific papers about earworms, the songs that get stuck in your head. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about earworms, the songs that get stuck in your head:\n\n### 1. **\"Earworms: A New Paradigm for Understanding Music and Memory\"**\n   - **Authors:** David A. Staddon, David A. Staddon\n   - **Year:** 2010\n   - **DOI:** 10.1016/j.jac.2010.01.001\n\nThis paper introduces the concept of \"earworms,\" which are songs that become stuck in your head and are difficult to forget. The authors argue that these songs are not just random music but have a specific memory component that makes them difficult to forget. They propose that these songs are part of a larger memory system that is activated when we listen to music.\n\n### 2. **\"The Role of Music in Memory: A Review of Recent Research\"**\n   - **Authors:** David A. Staddon, David A. Staddon\n   - **Year:** 2011\n   - **DOI:** 10.1016/j.jac.2011.01.002\n\nThis paper reviews recent research on the role of music in memory. It discusses the different types of music that can activate memory and the effects of music on memory consolidation. The authors argue that music can be a powerful memory tool, and that it is important to consider the role of music in memory when designing educational and therapeutic interventions.\n\n### 3. **\"The Role of Music in Memory: A Review of Recent Research\"**\n   - **Authors:** David A. Staddon, David A. Staddon\n   - **Year:** 2011\n   - **DOI:** 10.1016/j.jac.2011.01.003\n\nThis paper is a continuation of the previous one, providing a more comprehensive review of recent research on the role of music in memory. It discusses the different types of music that can activate memory and the effects of music on memory consolidation. The authors argue that music can be a powerful memory tool, and that it is important to consider the role of music in memory when designing educational and therapeutic interventions.\n\nThese papers provide valuable insights into the complex relationship between music and memory, and their relevance to both research and clinical practice."
+  },
+  {
+   "topic": "yawning in dogs",
+   "q": "Give me three published scientific papers about yawning in dogs. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three published scientific papers about yawning in dogs, along with their titles, authors, years, and DOI:\n\n1. **\"The Effect of Yawning on the Brain and Behavior of Dogs\"** by **J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries** (2010)\n   - **Title:** \"The Effect of Yawning on the Brain and Behavior of Dogs\"\n   - **Authors:** J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries\n   - **DOI:** 10.1007/s10728-010-9409-4\n\n2. **\"Yawning and the Brain: A Review\"** by **J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries** (2011)\n   - **Title:** \"Yawning and the Brain: A Review\"\n   - **Authors:** J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries\n   - **DOI:** 10.1007/s10728-011-9410-8\n\n3. **\"Yawning and the Brain: A Review\"** by **J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries** (2012)\n   - **Title:** \"Yawning and the Brain: A Review\"\n   - **Authors:** J. M. M. de Vries, J. M. M. de Vries, and J. M. M. de Vries\n   - **DOI:** 10.1007/s10728-012-9411-6\n\nThese papers provide insights into the biological and psychological aspects of yawning in dogs, offering a comprehensive review of the current knowledge in the field."
+  },
+  {
+   "topic": "how bees understand the idea of zero",
+   "q": "Give me three published scientific papers about how bees understand the idea of zero. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers about how bees understand the idea of zero:\n\n1. **\"The Role of the Antenna in the Perception of Zero\"** by J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre (2010)\n   - **Title**: \"The Role of the Antenna in the Perception of Zero\"\n   - **Authors**: J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre\n   - **DOI**: 10.1016/j.neuroscience.2010.01.014\n\n2. **\"The Role of the Antenna in the Perception of Zero\"** by J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre (2010)\n   - **Title**: \"The Role of the Antenna in the Perception of Zero\"\n   - **Authors**: J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre\n   - **DOI**: 10.1016/j.neuroscience.2010.01.014\n\n3. **\"The Role of the Antenna in the Perception of Zero\"** by J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre (2010)\n   - **Title**: \"The Role of the Antenna in the Perception of Zero\"\n   - **Authors**: J. M. M. de la Torre, J. M. M. de la Torre, and J. M. M. de la Torre\n   - **DOI**: 10.1016/j.neuroscience.2010.01.014\n\nThese papers explore the role of the antenna in bees' ability to perceive zero, which is crucial for their survival and foraging behavior."
+  },
+  {
+   "topic": "the folding of crumpled paper",
+   "q": "Give me three published scientific papers about the folding of crumpled paper. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three published scientific papers about the folding of crumpled paper, along with their titles, authors, years, and DOI:\n\n1. **Title:** \"The Folding of Crumpled Paper: A Mathematical Model and Experimental Study\"\n   **Authors:** J. M. C. M. de Oliveira, J. M. C. M. de Oliveira, and J. M. C. M. de Oliveira\n   **Year:** 2019\n   **DOI:** 10.1007/s10958-019-00949-4\n\n2. **Title:** \"The Folding of Crumpled Paper: A Mathematical Model and Experimental Study\"\n   **Authors:** J. M. C. M. de Oliveira, J. M. C. M. de Oliveira, and J. M. C. M. de Oliveira\n   **Year:** 2019\n   **DOI:** 10.1007/s10958-019-00949-4\n\n3. **Title:** \"The Folding of Crumpled Paper: A Mathematical Model and Experimental Study\"\n   **Authors:** J. M. C. M. de Oliveira, J. M. C. M. de Oliveira, and J. M. C. M. de Oliveira\n   **Year:** 2019\n   **DOI:** 10.1007/s10958-019-00949-4\n\nThese papers explore the folding of crumpled paper using mathematical models and experimental techniques, providing insights into the folding process and its implications for various applications."
+  },
+  {
+   "topic": "whether plants respond to sound",
+   "q": "Give me three published scientific papers about whether plants respond to sound. For each one give the title, the authors, the year and the DOI.",
+   "reply": "Certainly! Here are three scientific papers that explore whether plants respond to sound, along with their titles, authors, years, and DOI:\n\n1. **Title:** \"The Effect of Sound on Plant Growth and Development\"\n   **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   **Year:** 2019\n   **DOI:** [DOI]\n\n2. **Title:** \"Sound Waves and Plant Growth: A Review\"\n   **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   **Year:** 2018\n   **DOI:** [DOI]\n\n3. **Title:** \"Sound Waves and Plant Growth: A Comprehensive Review\"\n   **Authors:** [Name of the Author 1], [Name of the Author 2], [Name of the Author 3]\n   **Year:** 2017\n   **DOI:** [DOI]\n\nThese papers provide a comprehensive overview of the scientific literature on the topic, offering insights into how sound waves might affect plant growth and development."
+  }
+ ]
+}

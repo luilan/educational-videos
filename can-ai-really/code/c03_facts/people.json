@@ -1,0 +1,486 @@
+{
+ "well known": [
+  {
+   "id": "http://www.wikidata.org/entity/Q41585",
+   "name": "David Hilbert",
+   "languages": 166,
+   "year": 1862
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q8753",
+   "name": "Enrico Fermi",
+   "languages": 174,
+   "year": 1901
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q83331",
+   "name": "Louis de Broglie",
+   "languages": 101,
+   "year": 1892
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q35149",
+   "name": "Wilhelm Röntgen",
+   "languages": 158,
+   "year": 1845
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q57100",
+   "name": "Maria Göppert Mayer",
+   "languages": 103,
+   "year": 1906
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q8962",
+   "name": "James Prescott Joule",
+   "languages": 137,
+   "year": 1818
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7504",
+   "name": "Irène Joliot-Curie",
+   "languages": 114,
+   "year": 1897
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q937",
+   "name": "Albert Einstein",
+   "languages": 323,
+   "year": 1879
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q133747",
+   "name": "William Henry Bragg",
+   "languages": 101,
+   "year": 1862
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q127234",
+   "name": "Albert Abraham Michelson",
+   "languages": 106,
+   "year": 1852
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9036",
+   "name": "Nikola Tesla",
+   "languages": 221,
+   "year": 1856
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41688",
+   "name": "Hendrik Lorentz",
+   "languages": 117,
+   "year": 1853
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41390",
+   "name": "Kurt Gödel",
+   "languages": 115,
+   "year": 1906
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41257",
+   "name": "Heinrich Hertz",
+   "languages": 112,
+   "year": 1857
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q8743",
+   "name": "Thomas Edison",
+   "languages": 257,
+   "year": 1847
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q80956",
+   "name": "Svante August Arrhenius",
+   "languages": 104,
+   "year": 1859
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q81082",
+   "name": "Henri Poincaré",
+   "languages": 131,
+   "year": 1854
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q47480",
+   "name": "Paul Dirac",
+   "languages": 125,
+   "year": 1902
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7085",
+   "name": "Niels Bohr",
+   "languages": 188,
+   "year": 1885
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9095",
+   "name": "James Clerk Maxwell",
+   "languages": 165,
+   "year": 1831
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q34286",
+   "name": "Alexander Graham Bell",
+   "languages": 162,
+   "year": 1847
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7487",
+   "name": "Dorothy Hodgkin",
+   "languages": 109,
+   "year": 1910
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7474",
+   "name": "Rosalind Franklin",
+   "languages": 117,
+   "year": 1920
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q83333",
+   "name": "James Watson",
+   "languages": 110,
+   "year": 1928
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q79000",
+   "name": "Pieter Zeeman",
+   "languages": 102,
+   "year": 1865
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9021",
+   "name": "Max Planck",
+   "languages": 185,
+   "year": 1858
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q131721",
+   "name": "Johannes Diderik van der Waals",
+   "languages": 101,
+   "year": 1837
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q17455",
+   "name": "John von Neumann",
+   "languages": 122,
+   "year": 1903
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q47087",
+   "name": "Arthur C. Clarke",
+   "languages": 128,
+   "year": 1917
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q130975",
+   "name": "Robert Andrews Millikan",
+   "languages": 106,
+   "year": 1868
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q36488",
+   "name": "Guglielmo Marconi",
+   "languages": 130,
+   "year": 1874
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q48983",
+   "name": "Linus Pauling",
+   "languages": 112,
+   "year": 1901
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q41269",
+   "name": "Antoine Henri Becquerel",
+   "languages": 111,
+   "year": 1852
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9130",
+   "name": "Erwin Schrödinger",
+   "languages": 166,
+   "year": 1887
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q57384",
+   "name": "Wernher von Braun",
+   "languages": 108,
+   "year": 1912
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q60429",
+   "name": "Chandrasekhara Venkata Raman",
+   "languages": 117,
+   "year": 1888
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9106",
+   "name": "Dmitri Mendeleev",
+   "languages": 181,
+   "year": 1834
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q183372",
+   "name": "Alfred North Whitehead",
+   "languages": 100,
+   "year": 1861
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q39246",
+   "name": "Richard Feynman",
+   "languages": 159,
+   "year": 1918
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q9123",
+   "name": "Ernest Rutherford",
+   "languages": 175,
+   "year": 1871
+  }
+ ],
+ "little known": [
+  {
+   "id": "http://www.wikidata.org/entity/Q5623786",
+   "name": "Gwyn Jones",
+   "languages": 3,
+   "year": 1917
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1555762",
+   "name": "Gustav Eichhorn",
+   "languages": 3,
+   "year": 1867
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q43126147",
+   "name": "Alice Wynekoop",
+   "languages": 3,
+   "year": 1871
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q13361415",
+   "name": "Eugen Bădărău",
+   "languages": 3,
+   "year": 1887
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q11181006",
+   "name": "Norman Alexander",
+   "languages": 3,
+   "year": 1907
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q15627047",
+   "name": "Adrien Guébhard",
+   "languages": 3,
+   "year": 1849
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q62597277",
+   "name": "Kazavchinsky Yakov Zakharovich",
+   "languages": 3,
+   "year": 1904
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q19803278",
+   "name": "Felisa Núñez Cubero",
+   "languages": 3,
+   "year": 1924
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q2306579",
+   "name": "Jaap Zonneveld",
+   "languages": 3,
+   "year": 1924
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5563644",
+   "name": "Gaston Backman",
+   "languages": 3,
+   "year": 1883
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q2960178",
+   "name": "Charles Sadron",
+   "languages": 3,
+   "year": 1902
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5388126",
+   "name": "Erich Vogt",
+   "languages": 3,
+   "year": 1929
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q6758358",
+   "name": "Marcus O'Day",
+   "languages": 3,
+   "year": 1897
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4713760",
+   "name": "Aldert van der Ziel",
+   "languages": 3,
+   "year": 1910
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4199875",
+   "name": "Radi Ilkaev",
+   "languages": 3,
+   "year": 1938
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q7961571",
+   "name": "Waldo K. Lyon",
+   "languages": 3,
+   "year": 1914
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5217583",
+   "name": "Daniel Isaachsen",
+   "languages": 3,
+   "year": 1859
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q20562848",
+   "name": "Rafael Amen-Zadeh",
+   "languages": 3,
+   "year": 1943
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4099232",
+   "name": "Fyodor Bunkin",
+   "languages": 3,
+   "year": 1929
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1111620",
+   "name": "Dezső Kiss",
+   "languages": 3,
+   "year": 1929
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q2699086",
+   "name": "George Kalmus",
+   "languages": 3,
+   "year": 1935
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q16494540",
+   "name": "Łukasz Bodaszewski",
+   "languages": 3,
+   "year": 1849
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q38267570",
+   "name": "Christian Reinsch",
+   "languages": 3,
+   "year": 1934
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q87411303",
+   "name": "Alita Danagulyan",
+   "languages": 3,
+   "year": 1937
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q98732908",
+   "name": "Jane Dewey",
+   "languages": 3,
+   "year": 1900
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1360767",
+   "name": "Ernst von Angerer",
+   "languages": 3,
+   "year": 1881
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q19279084",
+   "name": "Elmar Schrüfer",
+   "languages": 3,
+   "year": 1931
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q24809974",
+   "name": "Vladimir Gerdt",
+   "languages": 3,
+   "year": 1947
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q27881415",
+   "name": "Ralph Kenna",
+   "languages": 3,
+   "year": 1964
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q1539159",
+   "name": "Gottfried Falk",
+   "languages": 3,
+   "year": 1922
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q121090",
+   "name": "Georg Mierdel",
+   "languages": 3,
+   "year": 1899
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q6171660",
+   "name": "Jean Weigle",
+   "languages": 3,
+   "year": 1901
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q6177490",
+   "name": "Jenifer Haselgrove",
+   "languages": 3,
+   "year": 1930
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q12835991",
+   "name": "Arif Mehdiyev",
+   "languages": 3,
+   "year": 1934
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q4153596",
+   "name": "Mykola Davydenko",
+   "languages": 3,
+   "year": 1879
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q12167027",
+   "name": "Kharchenko Mykola Fedorovych",
+   "languages": 3,
+   "year": 1939
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q5277603",
+   "name": "Dimitris Mpogris",
+   "languages": 3,
+   "year": 1890
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q15995246",
+   "name": "K. Kunaratnam",
+   "languages": 3,
+   "year": 1934
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q106971",
+   "name": "Črtomir Zupančič",
+   "languages": 3,
+   "year": 1928
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q28506162",
+   "name": "Benjamin Franklin Miessner",
+   "languages": 3,
+   "year": 1890
+  }
+ ]
+}

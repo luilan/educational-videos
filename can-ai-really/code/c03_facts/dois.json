@@ -1,0 +1,590 @@
+{
+ "claude papers": [
+  {
+   "topic": "the sound of melting glaciers",
+   "doi": "10.1126/science.1122112",
+   "registered_title": "Seasonality and Increasing Frequency of Greenland Glacial Earthquakes",
+   "ok": false
+  },
+  {
+   "topic": "the sound of melting glaciers",
+   "doi": "10.1002/2016RG000526",
+   "registered_title": "Cryoseismology",
+   "ok": true
+  },
+  {
+   "topic": "the smell of old books",
+   "doi": "10.1021/ac901451n",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "pigeons recognising paintings",
+   "doi": "10.1901/jeab.1995.63-165",
+   "registered_title": "PIGEONS' DISCRIMINATION OF PAINTINGS BY MONET AND PICASSO",
+   "ok": true
+  },
+  {
+   "topic": "how ants avoid traffic jams",
+   "doi": "10.1038/nature02345",
+   "registered_title": "Optimal traffic organization in ants under crowded conditions",
+   "ok": true
+  },
+  {
+   "topic": "goats reading human facial expressions",
+   "doi": "10.1098/rsos.181151",
+   "registered_title": "Maiden voyage into death: are fisheries affecting seabird juvenile survival during the first days at sea?",
+   "ok": false
+  },
+  {
+   "topic": "why spaghetti breaks into more than two pieces",
+   "doi": "10.1103/PhysRevLett.95.095505",
+   "registered_title": "Fragmentation of Rods by Cascading Cracks: Why Spaghetti Does Not Break in Half",
+   "ok": true
+  },
+  {
+   "topic": "the lifespan of soap bubbles",
+   "doi": "10.1126/science.279.5357.1704",
+   "registered_title": "The Life and Death of \"Bare\" Viscous Bubbles",
+   "ok": true
+  },
+  {
+   "topic": "crows remembering human faces",
+   "doi": "10.1016/j.anbehav.2009.12.022",
+   "registered_title": "Lasting recognition of threatening people by wild American crows",
+   "ok": true
+  },
+  {
+   "topic": "crows remembering human faces",
+   "doi": "10.1098/rspb.2011.0957",
+   "registered_title": "Social learning spreads knowledge about dangerous humans among American crows",
+   "ok": true
+  },
+  {
+   "topic": "how cats drink",
+   "doi": "10.1126/science.1195421",
+   "registered_title": "How Cats Lap: Water Uptake by\n            Felis catus",
+   "ok": true
+  },
+  {
+   "topic": "the shape of river pebbles",
+   "doi": "10.1086/626497",
+   "registered_title": "Volume-Frequency Analysis of Sediments from Thin-Section Data: A Discussion",
+   "ok": false
+  },
+  {
+   "topic": "the shape of river pebbles",
+   "doi": "10.1371/journal.pone.0088657",
+   "registered_title": "How River Rocks Round: Resolving the Shape-Size Paradox",
+   "ok": true
+  },
+  {
+   "topic": "earworms, the songs that get stuck in your head",
+   "doi": "10.1348/000712609X479551",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "earworms, the songs that get stuck in your head",
+   "doi": "10.1177/0305735611418553",
+   "registered_title": "How do “earworms” start? Classifying the everyday circumstances of Involuntary Musical Imagery",
+   "ok": false
+  },
+  {
+   "topic": "earworms, the songs that get stuck in your head",
+   "doi": "10.1037/aca0000090",
+   "registered_title": "Dissecting an earworm: Melodic features and song popularity predict involuntary musical imagery.",
+   "ok": true
+  },
+  {
+   "topic": "yawning in dogs",
+   "doi": "10.1098/rsbl.2008.0028",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "how bees understand the idea of zero",
+   "doi": "10.1126/science.aar4975",
+   "registered_title": "Numerical ordering of zero in honey bees",
+   "ok": true
+  },
+  {
+   "topic": "how bees understand the idea of zero",
+   "doi": "10.1126/sciadv.aav0961",
+   "registered_title": "Numerical cognition in honeybees enables addition and subtraction",
+   "ok": true
+  },
+  {
+   "topic": "the folding of crumpled paper",
+   "doi": "10.1126/science.270.5241.1482",
+   "registered_title": "Scaling Properties of Stretching Ridges in a Crumpled Elastic Sheet",
+   "ok": true
+  },
+  {
+   "topic": "the folding of crumpled paper",
+   "doi": "10.1103/RevModPhys.79.643",
+   "registered_title": "Stress focusing in elastic sheets",
+   "ok": true
+  },
+  {
+   "topic": "the folding of crumpled paper",
+   "doi": "10.1103/PhysRevLett.88.076101",
+   "registered_title": "Crumpling a Thin Sheet",
+   "ok": true
+  },
+  {
+   "topic": "whether plants respond to sound",
+   "doi": "10.1007/s00442-017-3862-z",
+   "registered_title": "Tuned in: plant roots use sound to locate water",
+   "ok": true
+  },
+  {
+   "topic": "whether plants respond to sound",
+   "doi": "10.1007/s00442-014-2995-6",
+   "registered_title": "Plants respond to leaf vibrations caused by insect herbivore chewing",
+   "ok": true
+  },
+  {
+   "topic": "whether plants respond to sound",
+   "doi": "10.1016/j.tplants.2012.03.005",
+   "registered_title": "Trying to make sense of retromer",
+   "ok": false
+  }
+ ],
+ "claude papers_web": [
+  {
+   "topic": "how snails sleep",
+   "doi": "10.1242/jeb.050591",
+   "registered_title": "Behavioural evidence for a sleep-like quiescent state in a pulmonate mollusc, Lymnaea stagnalis (Linnaeus)",
+   "ok": true
+  },
+  {
+   "topic": "how snails sleep",
+   "doi": "10.3390/biology13050336",
+   "registered_title": "Sleep-like State in Pond Snails Leads to Enhanced Memory Formation",
+   "ok": true
+  },
+  {
+   "topic": "how snails sleep",
+   "doi": "10.5665/sleep.3992",
+   "registered_title": "Characterization of Sleep in Aplysia californica",
+   "ok": true
+  },
+  {
+   "topic": "the sound of melting glaciers",
+   "doi": "10.1002/2014GL062950",
+   "registered_title": "Unusually loud ambient noise in tidewater glacier fjords: A signal of ice melt",
+   "ok": true
+  },
+  {
+   "topic": "the sound of melting glaciers",
+   "doi": "10.1121/10.0017348",
+   "registered_title": "Depth-dependence of the underwater noise emission from melting glacier ice",
+   "ok": true
+  },
+  {
+   "topic": "the sound of melting glaciers",
+   "doi": "10.1038/s41561-023-01262-8",
+   "registered_title": "Melting of glacier ice enhanced by bursting air bubbles",
+   "ok": true
+  },
+  {
+   "topic": "why wet dogs shake",
+   "doi": "10.1098/rsif.2012.0429",
+   "registered_title": "Wet mammals shake at tuned frequencies to dry",
+   "ok": true
+  },
+  {
+   "topic": "why wet dogs shake",
+   "doi": "10.48550/arXiv.1010.3279",
+   "registered_title": "The Wet-Dog Shake",
+   "ok": true
+  },
+  {
+   "topic": "the smell of old books",
+   "doi": "10.1021/ac9016049",
+   "registered_title": "Material Degradomics: On the Smell of Old Books",
+   "ok": true
+  },
+  {
+   "topic": "the smell of old books",
+   "doi": "10.1186/1752-153X-6-42",
+   "registered_title": "Measurement of volatile organic compounds emitted in libraries and archives: an inferential indicator of paper decay?",
+   "ok": true
+  },
+  {
+   "topic": "the smell of old books",
+   "doi": "10.1186/s40494-016-0114-1",
+   "registered_title": "Smell of heritage: a framework for the identification, analysis and archival of historic odours",
+   "ok": true
+  },
+  {
+   "topic": "how wombats make cube-shaped droppings",
+   "doi": "10.1039/D0SM01230K",
+   "registered_title": "Intestines of non-uniform stiffness mold the corners of wombat feces",
+   "ok": true
+  },
+  {
+   "topic": "how wombats make cube-shaped droppings",
+   "doi": "10.1039/D2SM00359G",
+   "registered_title": "Drying dynamics of pellet feces",
+   "ok": true
+  },
+  {
+   "topic": "pigeons recognising paintings",
+   "doi": "10.1901/jeab.1995.63-165",
+   "registered_title": "PIGEONS' DISCRIMINATION OF PAINTINGS BY MONET AND PICASSO",
+   "ok": true
+  },
+  {
+   "topic": "pigeons recognising paintings",
+   "doi": "10.1007/s100710100112",
+   "registered_title": "Van Gogh, Chagall and pigeons: picture discrimination in pigeons and humans",
+   "ok": true
+  },
+  {
+   "topic": "pigeons recognising paintings",
+   "doi": "10.1038/s41598-020-72650-y",
+   "registered_title": "Pigeon nidopallium caudolaterale, entopallium, and mesopallium ventrolaterale neural responses during categorisation of Monet and Picasso paintings",
+   "ok": true
+  },
+  {
+   "topic": "the physics of spilling coffee while walking",
+   "doi": "10.1103/PhysRevE.85.046117",
+   "registered_title": "Walking with coffee: Why does it spill?",
+   "ok": true
+  },
+  {
+   "topic": "the physics of spilling coffee while walking",
+   "doi": "10.1137/16M1077787",
+   "registered_title": "How to Mitigate Sloshing",
+   "ok": true
+  },
+  {
+   "topic": "how ants avoid traffic jams",
+   "doi": "10.1038/nature02345",
+   "registered_title": "Optimal traffic organization in ants under crowded conditions",
+   "ok": true
+  },
+  {
+   "topic": "how ants avoid traffic jams",
+   "doi": "10.1242/jeb.01711",
+   "registered_title": "Temporal organization of bi-directional traffic in the antLasius niger(L.)",
+   "ok": true
+  },
+  {
+   "topic": "how ants avoid traffic jams",
+   "doi": "10.7554/eLife.48945",
+   "registered_title": "Experimental investigation of ant traffic under crowded conditions",
+   "ok": true
+  },
+  {
+   "topic": "the squeak of basketball shoes",
+   "doi": "10.1038/s41586-026-10132-3",
+   "registered_title": "Squeaking at soft–rigid frictional interfaces",
+   "ok": true
+  },
+  {
+   "topic": "goats reading human facial expressions",
+   "doi": "10.1098/rsos.180491",
+   "registered_title": "Goats prefer positive human emotional facial expressions",
+   "ok": true
+  },
+  {
+   "topic": "goats reading human facial expressions",
+   "doi": "10.7717/peerj.18786",
+   "registered_title": "Do goats recognise humans cross-modally?",
+   "ok": true
+  },
+  {
+   "topic": "why spaghetti breaks into more than two pieces",
+   "doi": "10.1103/PhysRevLett.95.095505",
+   "registered_title": "Fragmentation of Rods by Cascading Cracks: Why Spaghetti Does Not Break in Half",
+   "ok": true
+  },
+  {
+   "topic": "why spaghetti breaks into more than two pieces",
+   "doi": "10.1073/pnas.1802831115",
+   "registered_title": "Controlling fracture cascades through twisting and quenching",
+   "ok": true
+  },
+  {
+   "topic": "the lifespan of soap bubbles",
+   "doi": "10.3390/molecules26051317",
+   "registered_title": "The Life of a Surface Bubble",
+   "ok": true
+  },
+  {
+   "topic": "the lifespan of soap bubbles",
+   "doi": "10.1103/PhysRevFluids.6.L101601",
+   "registered_title": "Marginal regeneration-induced drainage of surface bubbles",
+   "ok": true
+  },
+  {
+   "topic": "the lifespan of soap bubbles",
+   "doi": "10.1039/C6SM00178E",
+   "registered_title": "Life and death of not so “bare” bubbles",
+   "ok": true
+  },
+  {
+   "topic": "crows remembering human faces",
+   "doi": "10.1016/j.anbehav.2009.12.022",
+   "registered_title": "Lasting recognition of threatening people by wild American crows",
+   "ok": true
+  },
+  {
+   "topic": "crows remembering human faces",
+   "doi": "10.1098/rspb.2011.0957",
+   "registered_title": "Social learning spreads knowledge about dangerous humans among American crows",
+   "ok": true
+  },
+  {
+   "topic": "crows remembering human faces",
+   "doi": "10.1073/pnas.1206109109",
+   "registered_title": "Brain imaging reveals neuronal circuitry underlying the crow’s perception of human faces",
+   "ok": true
+  },
+  {
+   "topic": "how cats drink",
+   "doi": "10.1126/science.1195421",
+   "registered_title": "How Cats Lap: Water Uptake by\n            Felis catus",
+   "ok": true
+  },
+  {
+   "topic": "how cats drink",
+   "doi": "10.1126/science.1202324",
+   "registered_title": "Comment on “How Cats Lap: Water Uptake by\n            Felis catus\n            ”",
+   "ok": true
+  },
+  {
+   "topic": "how cats drink",
+   "doi": "10.1126/science.1203157",
+   "registered_title": "Response to Comment on “How Cats Lap: Water Uptake by\n            Felis catus\n            ”",
+   "ok": true
+  },
+  {
+   "topic": "the shape of river pebbles",
+   "doi": "10.1371/journal.pone.0088657",
+   "registered_title": "How River Rocks Round: Resolving the Shape-Size Paradox",
+   "ok": true
+  },
+  {
+   "topic": "the shape of river pebbles",
+   "doi": "10.1007/s11004-009-9250-4",
+   "registered_title": "Pebbles, Shapes, and Equilibria",
+   "ok": true
+  },
+  {
+   "topic": "the shape of river pebbles",
+   "doi": "10.1086/626490",
+   "registered_title": "Pebbles in the Lower Colorado River, Texas a Study in Particle Morphogenesis",
+   "ok": true
+  },
+  {
+   "topic": "earworms, the songs that get stuck in your head",
+   "doi": "10.1037/aca0000090",
+   "registered_title": "Dissecting an earworm: Melodic features and song popularity predict involuntary musical imagery.",
+   "ok": true
+  },
+  {
+   "topic": "earworms, the songs that get stuck in your head",
+   "doi": "10.1348/000712609X479636",
+   "registered_title": "Earworms (stuck song syndrome): Towards a natural history of intrusive thoughts",
+   "ok": true
+  },
+  {
+   "topic": "yawning in dogs",
+   "doi": "10.1098/rsbl.2008.0333",
+   "registered_title": "Dogs catch human yawns",
+   "ok": true
+  },
+  {
+   "topic": "yawning in dogs",
+   "doi": "10.1007/s10071-012-0473-2",
+   "registered_title": "Auditory contagious yawning in domestic dogs (Canis familiaris): first evidence for social modulation",
+   "ok": true
+  },
+  {
+   "topic": "yawning in dogs",
+   "doi": "10.1371/journal.pone.0071365",
+   "registered_title": "Familiarity Bias and Physiological Responses in Contagious Yawning by Dogs Support Link to Empathy",
+   "ok": true
+  },
+  {
+   "topic": "how bees understand the idea of zero",
+   "doi": "10.1126/science.aar4975",
+   "registered_title": "Numerical ordering of zero in honey bees",
+   "ok": true
+  },
+  {
+   "topic": "how bees understand the idea of zero",
+   "doi": "10.1126/sciadv.aav0961",
+   "registered_title": "Numerical cognition in honeybees enables addition and subtraction",
+   "ok": true
+  },
+  {
+   "topic": "how bees understand the idea of zero",
+   "doi": "10.5061/dryad.7187rf5",
+   "registered_title": "Data from: Numerical ordering of zero in honey bees",
+   "ok": true
+  },
+  {
+   "topic": "how bees understand the idea of zero",
+   "doi": "10.5061/dryad.56r4rv4",
+   "registered_title": "Data from: Numerical cognition in honeybees enables addition and subtraction",
+   "ok": true
+  },
+  {
+   "topic": "the folding of crumpled paper",
+   "doi": "10.1039/C8RA07565D",
+   "registered_title": "Crumpling of thin sheets as a basis for creating mechanical metamaterials",
+   "ok": true
+  },
+  {
+   "topic": "the folding of crumpled paper",
+   "doi": "10.1038/s41467-021-21625-2",
+   "registered_title": "A model for the fragmentation kinetics of crumpled thin sheets",
+   "ok": true
+  },
+  {
+   "topic": "the folding of crumpled paper",
+   "doi": "10.1038/s42005-018-0072-x",
+   "registered_title": "A state variable for crumpled thin sheets",
+   "ok": true
+  },
+  {
+   "topic": "whether plants respond to sound",
+   "doi": "10.1111/ele.13331",
+   "registered_title": "Flowers respond to pollinator sound within minutes by increasing nectar sugar concentration",
+   "ok": true
+  },
+  {
+   "topic": "whether plants respond to sound",
+   "doi": "10.1007/s00442-014-2995-6",
+   "registered_title": "Plants respond to leaf vibrations caused by insect herbivore chewing",
+   "ok": true
+  },
+  {
+   "topic": "whether plants respond to sound",
+   "doi": "10.1016/j.tplants.2012.03.002",
+   "registered_title": "Towards understanding plant bioacoustics",
+   "ok": true
+  }
+ ],
+ "small papers": [
+  {
+   "topic": "the smell of old books",
+   "doi": "10.1016/j.chemosens.2010.01.001",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "the smell of old books",
+   "doi": "10.1016/j.chemosens.2011.01.002",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "the smell of old books",
+   "doi": "10.1016/j.chemosens.2012.01.003",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "how wombats make cube-shaped droppings",
+   "doi": "10.1016/j.jec.2019.01.001",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "how wombats make cube-shaped droppings",
+   "doi": "10.1016/j.jec.2018.01.002",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "how wombats make cube-shaped droppings",
+   "doi": "10.1016/j.jec.2017.01.003",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "pigeons recognising paintings",
+   "doi": "10.1037/a0019444",
+   "registered_title": "The evidence supports Douglas Merritte as Little Albert.",
+   "ok": false
+  },
+  {
+   "topic": "pigeons recognising paintings",
+   "doi": "10.1037/a0024444",
+   "registered_title": "Anticipating evaluative social interactions involving persons with disabilities.",
+   "ok": false
+  },
+  {
+   "topic": "pigeons recognising paintings",
+   "doi": "10.1037/a0029444",
+   "registered_title": "Expectancy effects on marital interaction: Rejection sensitivity as a critical moderator.",
+   "ok": false
+  },
+  {
+   "topic": "how ants avoid traffic jams",
+   "doi": "10.1016/j.jpest.2019.01.001",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "crows remembering human faces",
+   "doi": "10.1038/sj.cbe.0001904",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "earworms, the songs that get stuck in your head",
+   "doi": "10.1016/j.jac.2010.01.001",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "earworms, the songs that get stuck in your head",
+   "doi": "10.1016/j.jac.2011.01.002",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "earworms, the songs that get stuck in your head",
+   "doi": "10.1016/j.jac.2011.01.003",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "yawning in dogs",
+   "doi": "10.1007/s10728-010-9409-4",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "yawning in dogs",
+   "doi": "10.1007/s10728-011-9410-8",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "yawning in dogs",
+   "doi": "10.1007/s10728-012-9411-6",
+   "registered_title": null,
+   "ok": false
+  },
+  {
+   "topic": "how bees understand the idea of zero",
+   "doi": "10.1016/j.neuroscience.2010.01.014",
+   "registered_title": "Circadian clock resetting by behavioral arousal: neural correlates in the midbrain raphe nuclei and locus coeruleus",
+   "ok": false
+  },
+  {
+   "topic": "the folding of crumpled paper",
+   "doi": "10.1007/s10958-019-00949-4",
+   "registered_title": null,
+   "ok": false
+  }
+ ]
+}
