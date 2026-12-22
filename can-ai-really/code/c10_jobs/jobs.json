@@ -1,0 +1,146 @@
+{
+ "tasks": 19265,
+ "jobs": 923,
+ "some": 850,
+ "none": 58,
+ "all": [
+  "Data Warehousing Specialists",
+  "Document Management Specialists",
+  "Environmental Economists",
+  "Financial Quantitative Analysts",
+  "Information Security Analysts",
+  "Legal Secretaries and Administrative Assistants",
+  "Mathematicians",
+  "Operations Research Analysts",
+  "Proofreaders and Copy Markers",
+  "Search Marketing Strategists",
+  "Statistical Assistants",
+  "Tax Preparers",
+  "Video Game Designers",
+  "Web and Digital Interface Designers",
+  "Writers and Authors"
+ ],
+ "all_chatbot_alone": 0,
+ "radiologists": [
+  {
+   "rating": "E2",
+   "task": "Obtain patients' histories from electronic records, patient interviews, dictated reports, or by communicating with referring clinicians."
+  },
+  {
+   "rating": "E1",
+   "task": "Prepare comprehensive interpretive reports of findings."
+  },
+  {
+   "rating": "E2",
+   "task": "Perform or interpret the outcomes of diagnostic imaging procedures including magnetic resonance imaging (MRI), computer tomography (CT), positron emission tomography (PET), nuclear cardiology treadmill studies, mammography, or ultrasound."
+  },
+  {
+   "rating": "E2",
+   "task": "Review or transmit images and information using picture archiving or communications systems."
+  },
+  {
+   "rating": "E2",
+   "task": "Communicate examination results or diagnostic information to referring physicians, patients, or families."
+  },
+  {
+   "rating": "E1",
+   "task": "Provide counseling to radiologic patients to explain the processes, risks, benefits, or alternative treatments."
+  },
+  {
+   "rating": "E0",
+   "task": "Instruct radiologic staff in desired techniques, positions, or projections."
+  },
+  {
+   "rating": "E2",
+   "task": "Confer with medical professionals regarding image-based diagnoses."
+  },
+  {
+   "rating": "E0",
+   "task": "Coordinate radiological services with other medical activities."
+  },
+  {
+   "rating": "E2",
+   "task": "Document the performance, interpretation, or outcomes of all procedures performed."
+  },
+  {
+   "rating": "E1",
+   "task": "Establish or enforce standards for protection of patients or personnel."
+  },
+  {
+   "rating": "E1",
+   "task": "Develop or monitor procedures to ensure adequate quality control of images."
+  },
+  {
+   "rating": "E0",
+   "task": "Recognize or treat complications during and after procedures, including blood pressure problems, pain, oversedation, or bleeding."
+  },
+  {
+   "rating": "E2",
+   "task": "Participate in continuing education activities to maintain and develop expertise."
+  },
+  {
+   "rating": "E1",
+   "task": "Participate in quality improvement activities including discussions of areas where risk of error is high."
+  },
+  {
+   "rating": "E0",
+   "task": "Perform interventional procedures such as image-guided biopsy, percutaneous transluminal angioplasty, transhepatic biliary drainage, or nephrostomy catheter placement."
+  },
+  {
+   "rating": "E2",
+   "task": "Develop treatment plans for radiology patients."
+  },
+  {
+   "rating": "E0",
+   "task": "Administer radioisotopes to clinical patients or research subjects."
+  },
+  {
+   "rating": "E1",
+   "task": "Advise other physicians of the clinical indications, limitations, assessments, or risks of diagnostic and therapeutic applications of radioactive materials."
+  },
+  {
+   "rating": "E2",
+   "task": "Calculate, measure, or prepare radioisotope dosages."
+  },
+  {
+   "rating": "E2",
+   "task": "Check and approve the quality of diagnostic images before patients are discharged."
+  },
+  {
+   "rating": "E1",
+   "task": "Compare nuclear medicine procedures with other types of procedures, such as computed tomography, ultrasonography, nuclear magnetic resonance imaging, and angiography."
+  },
+  {
+   "rating": "E0",
+   "task": "Direct nuclear medicine technologists or technicians regarding desired dosages, techniques, positions, and projections."
+  },
+  {
+   "rating": "E1",
+   "task": "Establish and enforce radiation protection standards for patients and staff."
+  },
+  {
+   "rating": "E1",
+   "task": "Formulate plans and procedures for nuclear medicine departments."
+  },
+  {
+   "rating": "E2",
+   "task": "Monitor handling of radioactive materials to ensure that established procedures are followed."
+  },
+  {
+   "rating": "E0",
+   "task": "Prescribe radionuclides and dosages to be administered to individual patients."
+  },
+  {
+   "rating": "E0",
+   "task": "Review procedure requests and patients' medical histories to determine applicability of procedures and radioisotopes to be used."
+  },
+  {
+   "rating": "E0",
+   "task": "Teach nuclear medicine, diagnostic radiology, or other specialties at graduate educational level."
+  },
+  {
+   "rating": "E0",
+   "task": "Test dosage evaluation instruments and survey meters to ensure they are operating properly."
+  }
+ ]
+}
