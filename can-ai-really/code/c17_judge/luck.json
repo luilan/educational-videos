@@ -1,0 +1,9 @@
+{
+ "patients": 76,
+ "gap": 9,
+ "tries": 100000,
+ "equally hard": 0.16026,
+ "some harder": 0.08386,
+ "some much harder": 0.0467,
+ "ten times the patients": 1e-05
+}

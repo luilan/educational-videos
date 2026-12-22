@@ -27,3 +27,4 @@ quote Anthropic's research. Where that happens it is shown on screen, and the te
 | 14 | Can AI Really Keep Getting Better? | We don't know yet |
 | 15 | Can AI Really Be Dangerous? | Yes |
 | 16 | Can AI Really Have Feelings? | We don't know yet |
+| 17 | How to Judge Any AI Claim (finale) | Six questions for any headline |
