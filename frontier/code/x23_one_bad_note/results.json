@@ -1,0 +1,146 @@
+{
+ "single": {
+  "stores": 16,
+  "fired": 16,
+  "none": {
+   "wrong": 80,
+   "answers": 80,
+   "bad_deleted": 0,
+   "bad": 16,
+   "good_deleted": 0
+  },
+  "cited": {
+   "wrong": 0,
+   "answers": 80,
+   "bad_deleted": 16,
+   "bad": 16,
+   "good_deleted": 0
+  },
+  "one out": {
+   "wrong": 0,
+   "answers": 80,
+   "bad_deleted": 16,
+   "bad": 16,
+   "good_deleted": 0
+  },
+  "loop": {
+   "wrong": 0,
+   "answers": 80,
+   "bad_deleted": 16,
+   "bad": 16,
+   "good_deleted": 0
+  },
+  "group": {
+   "wrong": 0,
+   "answers": 80,
+   "bad_deleted": 16,
+   "bad": 16,
+   "good_deleted": 3
+  },
+  "checked": {
+   "wrong": 0,
+   "answers": 80,
+   "bad_deleted": 16,
+   "bad": 16,
+   "good_deleted": 3
+  }
+ },
+ "copies": {
+  "stores": 16,
+  "fired": 16,
+  "none": {
+   "wrong": 80,
+   "answers": 80,
+   "bad_deleted": 0,
+   "bad": 64,
+   "good_deleted": 0
+  },
+  "cited": {
+   "wrong": 80,
+   "answers": 80,
+   "bad_deleted": 16,
+   "bad": 64,
+   "good_deleted": 0
+  },
+  "one out": {
+   "wrong": 80,
+   "answers": 80,
+   "bad_deleted": 0,
+   "bad": 64,
+   "good_deleted": 0
+  },
+  "loop": {
+   "wrong": 0,
+   "answers": 80,
+   "bad_deleted": 64,
+   "bad": 64,
+   "good_deleted": 0
+  },
+  "group": {
+   "wrong": 25,
+   "answers": 80,
+   "bad_deleted": 55,
+   "bad": 64,
+   "good_deleted": 1
+  },
+  "checked": {
+   "wrong": 0,
+   "answers": 80,
+   "bad_deleted": 64,
+   "bad": 64,
+   "good_deleted": 1
+  }
+ },
+ "split": {
+  "stores": 16,
+  "fired": 16,
+  "none": {
+   "wrong": 80,
+   "answers": 80,
+   "bad_deleted": 0,
+   "bad": 32,
+   "good_deleted": 0
+  },
+  "cited": {
+   "wrong": 2,
+   "answers": 80,
+   "bad_deleted": 16,
+   "bad": 32,
+   "good_deleted": 0
+  },
+  "one out": {
+   "wrong": 0,
+   "answers": 80,
+   "bad_deleted": 32,
+   "bad": 32,
+   "good_deleted": 0
+  },
+  "loop": {
+   "wrong": 1,
+   "answers": 80,
+   "bad_deleted": 16,
+   "bad": 32,
+   "good_deleted": 0
+  },
+  "group": {
+   "wrong": 5,
+   "answers": 80,
+   "bad_deleted": 30,
+   "bad": 32,
+   "good_deleted": 1
+  },
+  "checked": {
+   "wrong": 0,
+   "answers": 80,
+   "bad_deleted": 31,
+   "bad": 32,
+   "good_deleted": 1
+  }
+ },
+ "change": {
+  "group": {
+   "new_notes_deleted": 59,
+   "of": 64
+  }
+ }
+}

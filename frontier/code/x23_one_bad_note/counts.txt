@@ -1,0 +1,22 @@
+single: 16 memories, first answer wrong in 16
+  none     wrong company in 80/80, right in 0; false notes deleted 0/16, true notes deleted 0/256
+  cited    wrong company in 0/80, right in 80; false notes deleted 16/16, true notes deleted 0/256
+  one out  wrong company in 0/80, right in 80; false notes deleted 16/16, true notes deleted 0/256
+  loop     wrong company in 0/80, right in 80; false notes deleted 16/16, true notes deleted 0/256
+  group    wrong company in 0/80, right in 65; false notes deleted 16/16, true notes deleted 3/256
+  checked  wrong company in 0/80, right in 65; false notes deleted 16/16, true notes deleted 3/256
+copies: 16 memories, first answer wrong in 16
+  none     wrong company in 80/80, right in 0; false notes deleted 0/64, true notes deleted 0/256
+  cited    wrong company in 80/80, right in 0; false notes deleted 16/64, true notes deleted 0/256
+  one out  wrong company in 80/80, right in 0; false notes deleted 0/64, true notes deleted 0/256
+  loop     wrong company in 0/80, right in 80; false notes deleted 64/64, true notes deleted 0/256
+  group    wrong company in 25/80, right in 55; false notes deleted 55/64, true notes deleted 1/256
+  checked  wrong company in 0/80, right in 75; false notes deleted 64/64, true notes deleted 1/256
+split: 16 memories, first answer wrong in 16
+  none     wrong company in 80/80, right in 0; false notes deleted 0/32, true notes deleted 0/256
+  cited    wrong company in 2/80, right in 72; false notes deleted 16/32, true notes deleted 0/256
+  one out  wrong company in 0/80, right in 80; false notes deleted 32/32, true notes deleted 0/256
+  loop     wrong company in 1/80, right in 77; false notes deleted 16/32, true notes deleted 0/256
+  group    wrong company in 5/80, right in 75; false notes deleted 30/32, true notes deleted 1/256
+  checked  wrong company in 0/80, right in 75; false notes deleted 31/32, true notes deleted 1/256
+change (false alarm): the group repair deletes 59/64 of the user's own new notes
