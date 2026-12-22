@@ -115,3 +115,10 @@ The first `./narrate.sh` run also downloads the Whisper `small.en` model.
 - Made-up example numbers are captioned "illustrative" on screen. Real figures (GPT-2 token IDs and sizes, the tiny
   GPT's parameters and losses) were checked against real tokenizers, code and training runs.
 - Text-to-speech pronunciation fixes live in the scripts themselves (e.g. "byte pair, encoding", "Pre-fill").
+
+## License
+
+The code in this repository is under the [MIT License](LICENSE). It doesn't cover the study guides (the PDFs, and their text and pictures in the
+`study/` folders). Material from other people keeps its own license, which is named next to it: for example the Wikivoyage texts in
+`can-ai-really/code/c13_fool` (CC BY-SA 3.0), the METR data in `can-ai-really/code/c09_agents` (CC BY 4.0), and the upstream code in
+`frontier/code/x20_writing_the_weights` (MIT, see `LICENSE_upstream`).
