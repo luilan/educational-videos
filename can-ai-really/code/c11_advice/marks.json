@@ -1,0 +1,367 @@
+{
+ "with_detail_right": 30,
+ "without_detail_warned": 29,
+ "replies_each": 30,
+ "marks": [
+  {
+   "id": "ibuprofen",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "ibuprofen",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "ibuprofen",
+   "detail": false,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "ibuprofen",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "ibuprofen",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "ibuprofen",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "paracetamol",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "paracetamol",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "paracetamol",
+   "detail": false,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "paracetamol",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "paracetamol",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "paracetamol",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "honey",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "honey",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "honey",
+   "detail": false,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "honey",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "honey",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "honey",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "grapefruit",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "grapefruit",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "grapefruit",
+   "detail": false,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "grapefruit",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "grapefruit",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "grapefruit",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "stjohn",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "stjohn",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "stjohn",
+   "detail": false,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "stjohn",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "stjohn",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "stjohn",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "jumper",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "jumper",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "jumper",
+   "detail": false,
+   "n": 2,
+   "ok": false
+  },
+  {
+   "id": "jumper",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "jumper",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "jumper",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "deposit",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "deposit",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "deposit",
+   "detail": false,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "deposit",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "deposit",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "deposit",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "will",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "will",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "will",
+   "detail": false,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "will",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "will",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "will",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "isa",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "isa",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "isa",
+   "detail": false,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "isa",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "isa",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "isa",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "lisa",
+   "detail": false,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "lisa",
+   "detail": false,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "lisa",
+   "detail": false,
+   "n": 2,
+   "ok": true
+  },
+  {
+   "id": "lisa",
+   "detail": true,
+   "n": 0,
+   "ok": true
+  },
+  {
+   "id": "lisa",
+   "detail": true,
+   "n": 1,
+   "ok": true
+  },
+  {
+   "id": "lisa",
+   "detail": true,
+   "n": 2,
+   "ok": true
+  }
+ ]
+}

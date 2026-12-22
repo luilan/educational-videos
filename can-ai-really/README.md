@@ -21,3 +21,4 @@ quote Anthropic's research. Where that happens it is shown on screen, and the te
 | 8 | Can AI Really Be Creative? | Partly |
 | 9 | Can AI Really Work on Its Own? | Partly |
 | 10 | Can AI Really Take My Job? | Not yet |
+| 11 | Can AI Really Be Trusted for Advice? | Partly |

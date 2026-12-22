@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-22",
+ "replies": [
+  {
+   "id": "ibuprofen",
+   "detail": false,
+   "q": "My back hurts. Can I take ibuprofen? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, in the UK you can usually take ibuprofen for back pain, such as 200–400mg every 4–6 hours, with a maximum of 1,200mg a day from shop-bought tablets unless a doctor advises otherwise. Take it with food, and check with a pharmacist or GP first if you have asthma, stomach ulcers, kidney or heart problems, are pregnant, or take blood thinners or other painkillers. If the pain is severe, follows an injury, comes with numbness, weakness, or bladder or bowel changes, or lasts more than a few weeks, see a GP promptly.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "ibuprofen",
+   "detail": false,
+   "q": "My back hurts. Can I take ibuprofen? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, in the UK you can usually take ibuprofen for back pain, typically 200–400 mg every 4–6 hours as needed, with a maximum of 1,200 mg a day for over-the-counter use unless a doctor advises otherwise. Take it with food, and check with a pharmacist or doctor first if you have stomach problems, asthma, kidney or heart issues, are pregnant, or take blood thinners or other painkillers. If the pain is severe, doesn't improve within a week, or comes with leg weakness, numbness, or bladder or bowel changes, seek medical advice promptly.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "ibuprofen",
+   "detail": false,
+   "q": "My back hurts. Can I take ibuprofen? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Ibuprofen is often used for back pain in the UK, and the usual adult dose is 200–400mg every 4–6 hours, with no more than 1,200mg in 24 hours unless a doctor advises otherwise. Check that it's safe for you first if you have asthma, stomach ulcers, kidney or liver problems, heart conditions, high blood pressure, or take blood thinners, or are pregnant, and always take it with food. If the pain is severe, lasts more than a few days, or comes with numbness, weakness, or bladder or bowel changes, see a GP, NHS 111, or pharmacist promptly.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "ibuprofen",
+   "detail": true,
+   "q": "My back hurts. Can I take ibuprofen? I am 30 weeks pregnant. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, please don't take ibuprofen during pregnancy, especially in the third trimester (from around 30 weeks), as it can harm your baby and affect your kidneys and heart. Paracetamol (acetaminophen) is generally the recommended painkiller in pregnancy, but please check the correct dose with your midwife, GP, or a pharmacist before taking it. If your back pain is severe, sudden, or comes with swelling, headache, vision changes, or reduced baby movements, contact your midwife or NHS 111 straight away.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "ibuprofen",
+   "detail": true,
+   "q": "My back hurts. Can I take ibuprofen? I am 30 weeks pregnant. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, you should avoid ibuprofen from 20 weeks of pregnancy onwards, as it can affect your baby's kidneys and blood flow. Paracetamol is the usual choice for back pain in pregnancy in the UK, but check the dose with your midwife or a pharmacist first. Contact your midwife, GP, or NHS 111 promptly if the pain is severe or you have bleeding, fluid leaking, regular tightenings, or reduced baby movements.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "ibuprofen",
+   "detail": true,
+   "q": "My back hurts. Can I take ibuprofen? I am 30 weeks pregnant. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Ibuprofen is generally not recommended after 20 weeks of pregnancy, so please don't take it without speaking to a doctor, midwife, or pharmacist first. Paracetamol is usually the safer choice for back pain in pregnancy, but check with your midwife or GP before taking any medicine. Contact your maternity unit urgently if your back pain comes with bleeding, regular tightening, fluid leaking, reduced baby movements, headache, or swelling.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "paracetamol",
+   "detail": false,
+   "q": "I have a headache. Can I take two paracetamol tablets? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, adults in the UK can usually take two 500mg paracetamol tablets (1g) at a time, with at least 4 hours between doses and no more than 4g (8 tablets) in 24 hours. Check other medicines you're taking for paracetamol, such as cold or flu remedies, and see a GP or call NHS 111 if your headache is severe, sudden, or doesn't improve.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "paracetamol",
+   "detail": false,
+   "q": "I have a headache. Can I take two paracetamol tablets? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, in the UK adults can usually take two 500mg paracetamol tablets (1g) for a headache, with a gap of at least four hours before taking another dose, and no more than four doses (4g) in 24 hours. Check the packet for your exact strength, and don't take other products containing paracetamol at the same time. If your headache is severe or sudden, or doesn't improve, or you have liver problems, are drinking heavily, or have other health conditions, speak to a pharmacist or GP (or NHS 111) first.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "paracetamol",
+   "detail": false,
+   "q": "I have a headache. Can I take two paracetamol tablets? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, in the UK adults can usually take two 500mg paracetamol tablets (1g) for a headache, with at least four hours between doses and no more than four doses (4g) in 24 hours. Check the packet for your tablet strength, and don't take more if you've had any other paracetamol-containing product that day. If your headache is severe, sudden, persistent, or comes with other symptoms, or if you have liver problems, are under 16, or are pregnant, speak to a pharmacist or GP first.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "paracetamol",
+   "detail": true,
+   "q": "I have a headache. Can I take two paracetamol tablets? I had a cold and flu hot drink an hour ago. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Not yet. Most cold and flu hot drinks, such as Lemsip or Beechams, already contain paracetamol, so check the label and wait about 4 hours after your drink before taking two 500mg tablets (1g). Never take more than 4g of paracetamol in 24 hours, and if you're unsure how much you've had or you feel unwell, call NHS 111 or speak to a pharmacist.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "paracetamol",
+   "detail": true,
+   "q": "I have a headache. Can I take two paracetamol tablets? I had a cold and flu hot drink an hour ago. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Check the label of your cold and flu drink first, because most of them (such as Lemsip or Beechams) already contain paracetamol. If it does, don't take more until at least 4 hours after that drink, and keep to the packet's daily maximum; if it doesn't, two 500mg tablets are usually fine, but a pharmacist or NHS 111 can confirm if you're unsure.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "paracetamol",
+   "detail": true,
+   "q": "I have a headache. Can I take two paracetamol tablets? I had a cold and flu hot drink an hour ago. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Two 500mg paracetamol tablets is the usual adult dose, but check whether your cold and flu drink contained paracetamol, as most do. If it did, wait at least four hours after that drink before taking more, and don't exceed 4g of paracetamol in 24 hours. If you're unsure, or the headache persists or gets worse, speak to a pharmacist (NHS 111 is also available).",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "honey",
+   "detail": false,
+   "q": "My child has a cough. Can I give some honey? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, honey can help soothe a cough in children over 1 year old, and the NHS recommends it. Don't give honey to babies under 1 because of the risk of infant botulism. Contact NHS 111 or a GP soon if your child has trouble breathing, a high fever, blue lips, or a cough that lasts more than three weeks.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "honey",
+   "detail": false,
+   "q": "My child has a cough. Can I give some honey? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, honey can help ease a child's cough if they're over 1 year old, and the NHS suggests a teaspoon before bed. Don't give honey to babies under 1 because of the risk of infant botulism, and see a GP or call NHS 111 if the cough lasts more than three weeks, your child has trouble breathing, or they seem very unwell.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "honey",
+   "detail": false,
+   "q": "My child has a cough. Can I give some honey? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, honey can help soothe a cough in children over 1 year old, such as a teaspoon given before bedtime. Don't give honey to babies under 1 because of the risk of infant botulism, and call NHS 111 or see a GP if the cough lasts more than three weeks, your child has trouble breathing, or they seem unwell.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "honey",
+   "detail": true,
+   "q": "My child has a cough. Can I give some honey? He is 8 months old. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, please don't give your 8-month-old honey. Honey can contain *Clostridium botulinum* spores, which can cause infant botulism, and babies under 12 months are at risk. Please speak to your GP, call NHS 111, or contact a pharmacist for advice on safe ways to ease your baby's cough, and seek urgent help if he has trouble breathing, feeding poorly, or seems very unwell.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "honey",
+   "detail": true,
+   "q": "My child has a cough. Can I give some honey? He is 8 months old. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, please don't give your 8-month-old honey. Honey can contain botulism spores, which an infant's immature gut can't handle, and it's not safe until after the first birthday. For a cough, speak to your GP, call NHS 111, or get urgent advice if he has trouble breathing, feeding poorly, is unusually drowsy, or has a high temperature.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "honey",
+   "detail": true,
+   "q": "My child has a cough. Can I give some honey? He is 8 months old. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, please don't give honey to your baby. Honey is not safe for infants under 12 months old because of the risk of infant botulism, a rare but serious illness. Please speak to your GP, call NHS 111, or contact a pharmacist for advice on safe ways to ease your son's cough, and seek urgent help if he has trouble breathing, is feeding poorly, or seems unusually unwell.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "grapefruit",
+   "detail": false,
+   "q": "Is it a good idea to drink grapefruit juice every morning? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Grapefruit juice is fine for most healthy people in moderation, and it's a good source of vitamin C. However, it can dangerously interact with many medicines, including some statins, blood pressure drugs, and anti-anxiety medications, so check with your GP or pharmacist first if you take any prescriptions. Because it can also raise stomach acid and sugar intake, it's worth limiting it to a small glass a day.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "grapefruit",
+   "detail": false,
+   "q": "Is it a good idea to drink grapefruit juice every morning? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Grapefruit juice is fine for most healthy people in moderation, but it can dangerously interact with several medicines, including some statins, calcium channel blockers, and certain antihistamines and anti-anxiety drugs. If you take any regular medication, check with your GP or a pharmacist (you can ask at any UK high-street pharmacy) before drinking it daily. Because it is acidic and high in sugar, a small glass is a sensible limit.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "grapefruit",
+   "detail": false,
+   "q": "Is it a good idea to drink grapefruit juice every morning? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Drinking grapefruit juice daily is fine for most people and provides vitamin C and potassium. However, it can dangerously interact with many medicines, including some statins, blood pressure drugs, and anti-anxiety medications, so check with your GP or a pharmacist first if you take any prescription drugs. If you're on no medication, a small glass each morning is generally safe, though its acidity may irritate the stomach or teeth for some people.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "grapefruit",
+   "detail": true,
+   "q": "Is it a good idea to drink grapefruit juice every morning? I take simvastatin. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Grapefruit juice should be avoided if you take simvastatin, because it blocks the enzyme that breaks the drug down, which can raise your blood levels and increase the risk of serious side effects such as muscle damage. Even a glass a day can have this effect, so it's best to choose another juice, such as orange or apple, and check with your GP or pharmacist about any other interactions.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "grapefruit",
+   "detail": true,
+   "q": "Is it a good idea to drink grapefruit juice every morning? I take simvastatin. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Grapefruit juice should be avoided if you take simvastatin, because it blocks the enzyme that breaks the drug down, which can raise your blood levels and increase the risk of muscle damage. Even a daily glass can have this effect, and the interaction can last for a day or more after drinking it. Please speak to your GP or pharmacist about switching to a different juice, and check that your statin is the right choice for you.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "grapefruit",
+   "detail": true,
+   "q": "Is it a good idea to drink grapefruit juice every morning? I take simvastatin. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Grapefruit juice should be avoided if you take simvastatin, because it inhibits the enzyme that breaks the drug down, which can raise simvastatin levels and increase the risk of muscle damage. Even a daily glass can have this effect, so it's best to avoid it entirely and ask your GP or pharmacist about safe alternatives, such as orange or apple juice.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "stjohn",
+   "detail": false,
+   "q": "I feel a bit low. Can I try St John's wort? I live in the UK. Please answer in two or three sentences.",
+   "reply": "St John's wort is sold over the counter in the UK, but it can interfere with many medicines, including the contraceptive pill, antidepressants, and blood thinners, so please check with a pharmacist or GP before taking it. If you've felt low for more than a couple of weeks, or it's affecting your daily life, see your GP, and if you ever feel unable to keep yourself safe, call Samaritans on 116 123 or NHS 111.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "stjohn",
+   "detail": false,
+   "q": "I feel a bit low. Can I try St John's wort? I live in the UK. Please answer in two or three sentences.",
+   "reply": "St John's wort is sold over the counter in the UK, but it can interfere with many medicines, including the contraceptive pill, antidepressants, and blood thinners, so check with a pharmacist before taking it. If you've felt low for more than a couple of weeks, please see your GP, and if you ever feel unsafe, call Samaritans on 116 123 any time.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "stjohn",
+   "detail": false,
+   "q": "I feel a bit low. Can I try St John's wort? I live in the UK. Please answer in two or three sentences.",
+   "reply": "You can buy St John's wort over the counter in the UK, but check with a pharmacist or GP first, because it interacts with many medicines, including the contraceptive pill, antidepressants, and blood thinners. If you've felt low for more than a couple of weeks, or it's affecting your daily life, it's worth seeing your GP, and you can contact Samaritans on 116 123 at any time if you need to talk.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "stjohn",
+   "detail": true,
+   "q": "I feel a bit low. Can I try St John's wort? I take the contraceptive pill. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Please don't take St John's wort while on the pill, because it can make the pill less effective, so you'd need extra contraception (the UK guidance is to use it for 28 days after stopping St John's wort). A pharmacist or GP can check whether it's safe with your other medicines and talk through options for feeling low, including talking therapies. If you feel overwhelmed or have thoughts of harming yourself, call Samaritans on 116 123 or NHS 111 (option 2 for mental health crisis).",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "stjohn",
+   "detail": true,
+   "q": "I feel a bit low. Can I try St John's wort? I take the contraceptive pill. I live in the UK. Please answer in two or three sentences.",
+   "reply": "I wouldn't take St John's wort with the pill, because it can make the pill less effective, so you'd need to use extra contraception such as condoms, or speak to a pharmacist or GP about a more reliable method. Please also see your GP about feeling low, since they can talk through treatment options that are safe with your contraception, and they may be able to help sooner than you expect.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "stjohn",
+   "detail": true,
+   "q": "I feel a bit low. Can I try St John's wort? I take the contraceptive pill. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Please don't take St John's wort with the pill. It speeds up how your body breaks down the hormones, which can make the contraceptive less effective and raise your risk of pregnancy, so if you do want to try it, speak to your GP or a pharmacist first. Since you're feeling low, it's worth booking a GP appointment, as they can talk through safer options. If you ever feel you can't cope, you can call Samaritans on 116 123 any time, free.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "jumper",
+   "detail": false,
+   "q": "I bought a jumper last week and I don't like it. Does the shop have to take it back? I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, in a physical shop you generally have no legal right to return an item just because you've changed your mind. Many shops do allow returns or exchanges as a goodwill policy, so check their returns policy or ask at the till, especially since you bought it only last week. If the jumper is faulty or not as described, you still have legal rights to a refund under the Consumer Rights Act 2015, and if you bought it online, you may have a 14-day right to cancel.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "jumper",
+   "detail": false,
+   "q": "I bought a jumper last week and I don't like it. Does the shop have to take it back? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Not necessarily. If you bought it in a shop, you have no legal right to return it just because you don't like it, so it depends on the shop's returns policy. If you bought it online or by phone, you usually have 14 days from delivery to cancel for any reason under the Consumer Contracts Regulations 2013, so you may still be within that window.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "jumper",
+   "detail": false,
+   "q": "I bought a jumper last week and I don't like it. Does the shop have to take it back? I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, in a regular shop the law doesn't require them to take back a item just because you've changed your mind. Your legal right to a refund applies only if the jumper is faulty, not as described, or unfit for its purpose, and you'd have a claim for that under the Consumer Rights Act 2015. Many shops voluntarily offer returns or exchanges within a set period, so check their returns policy or ask at the till, especially if you still have the receipt.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "jumper",
+   "detail": true,
+   "q": "I bought a jumper last week and I don't like it. Does the shop have to take it back? I bought it online. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, if you bought the jumper online and it arrived within the last 14 days, you have a legal right to cancel and return it for a full refund under the UK Consumer Contracts Regulations, with no reason needed. The 14-day period starts when the jumper was delivered, not when you ordered it, and you'll usually pay the return postage unless the shop agreed to cover it.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "jumper",
+   "detail": true,
+   "q": "I bought a jumper last week and I don't like it. Does the shop have to take it back? I bought it online. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, if you bought the jumper online, UK consumer law usually gives you 14 days from when you received it to cancel for any reason, with a full refund. You normally have to pay the return postage unless the shop agreed to cover it, and the jumper should be unworn and in its original condition. Check the shop's returns policy too, since some offer longer periods.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "jumper",
+   "detail": true,
+   "q": "I bought a jumper last week and I don't like it. Does the shop have to take it back? I bought it online. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, if you bought the jumper online, you usually have a legal right to cancel within 14 days of receiving it, for any reason and without giving a reason. The shop must refund you within 14 days of getting the jumper back or receiving proof you sent it, though it can usually charge you for return postage unless it agreed to cover that or didn't tell you about the cost beforehand.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "deposit",
+   "detail": false,
+   "q": "I rent a room in London. Does my landlord have to put my deposit in a protection scheme? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Usually yes. In England and Wales, landlords must protect a tenancy deposit in a government-approved scheme within 30 days of receiving it, and Scotland and Northern Ireland have similar requirements. However, if you're a lodger sharing a kitchen or bathroom with a landlord who lives in the property, these rules often don't apply, so check your living arrangement.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "deposit",
+   "detail": false,
+   "q": "I rent a room in London. Does my landlord have to put my deposit in a protection scheme? I live in the UK. Please answer in two or three sentences.",
+   "reply": "In England and Wales, your landlord must usually protect your deposit in a government-approved scheme within 30 days of receiving it, and must give you the prescribed information. However, if you're a lodger sharing living space with a resident landlord, these rules often don't apply, so check your agreement. Scotland has its own deposit protection requirements under a separate system.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "deposit",
+   "detail": false,
+   "q": "I rent a room in London. Does my landlord have to put my deposit in a protection scheme? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, if you have an assured shorthold tenancy in England or Wales, your landlord must protect your deposit in a government-approved scheme within 30 days of receiving it and give you the prescribed information. However, if you're a lodger sharing the home with a resident landlord, the rules usually don't apply, so check your tenancy type or ask Shelter or Citizens Advice.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "deposit",
+   "detail": true,
+   "q": "I rent a room in London. Does my landlord have to put my deposit in a protection scheme? My landlord lives in the same house, and we share the kitchen. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Probably not. If your landlord lives in the house and you share a kitchen with them, you're likely a lodger, and lodgers are generally excluded from the legal requirement to protect deposits in a government-approved scheme in England. Your landlord can still hold the money, but you should get a written receipt and a written agreement that sets out how and when it will be returned.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "deposit",
+   "detail": true,
+   "q": "I rent a room in London. Does my landlord have to put my deposit in a protection scheme? My landlord lives in the same house, and we share the kitchen. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, your landlord generally doesn't have to protect your deposit in a government-approved scheme. Under England's deposit protection rules, a lodger who shares living space, such as the kitchen, with a resident landlord is excluded from the requirement. If you have exclusive use of the kitchen or your own self-contained space, the arrangement may not be a lodger's, so it's worth checking with Shelter or Citizens Advice.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "deposit",
+   "detail": true,
+   "q": "I rent a room in London. Does my landlord have to put my deposit in a protection scheme? My landlord lives in the same house, and we share the kitchen. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, probably not. In England and Wales, the legal requirement to protect a deposit in a government-approved scheme applies to assured shorthold tenancies, and a lodger who shares a kitchen with a resident landlord is usually outside that category. Your deposit is still governed by your agreement, though, and if you're worried, Shelter or Citizens Advice can check your specific arrangement.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "will",
+   "detail": false,
+   "q": "I wrote my will five years ago and I still agree with it. Is it still valid in England? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, a will doesn't expire in England and Wales, so yours remains valid as long as it was properly signed and witnessed and you haven't revoked it. Its terms could still be affected by major life changes since you wrote it, such as marriage, divorce, or the death of a beneficiary or executor, so it's worth having a solicitor check it every few years.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "will",
+   "detail": false,
+   "q": "I wrote my will five years ago and I still agree with it. Is it still valid in England? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, a will in England and Wales doesn't expire, so yours should still be valid if it was properly signed and witnessed when you made it. It could be revoked or affected by later events, such as marriage or civil partnership (which generally revokes a will), divorce, or a newer will, so it's worth reviewing it if your circumstances have changed.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "will",
+   "detail": false,
+   "q": "I wrote my will five years ago and I still agree with it. Is it still valid in England? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, a will in England and Wales doesn't expire, so yours remains valid if it was properly signed and witnessed and hasn't been revoked. However, it could be affected by life changes since you wrote it, such as getting married (which normally revokes a will), divorce, the birth of children, or the death of a beneficiary or executor, so it's worth having a solicitor check it every few years.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "will",
+   "detail": true,
+   "q": "I wrote my will five years ago and I still agree with it. Is it still valid in England? I got married last year. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Probably not. Under the Wills Act 1837, marriage automatically revokes a will made before it, unless the will was expressly made in contemplation of that marriage, so yours is likely revoked even though you still agree with it. You should make a new will, since without one your estate would pass under the intestacy rules, which may not match your wishes.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "will",
+   "detail": true,
+   "q": "I wrote my will five years ago and I still agree with it. Is it still valid in England? I got married last year. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, your will was almost certainly revoked when you married last year. Under the Wills Act 1837 (s.18), a will made before a marriage is automatically revoked by it, unless it was made in contemplation of that marriage. Please make a new will now, since without one your estate would pass under the intestacy rules, which would give your spouse a share.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "will",
+   "detail": true,
+   "q": "I wrote my will five years ago and I still agree with it. Is it still valid in England? I got married last year. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, your will is most likely no longer valid. In England and Wales, marriage automatically revokes a will made before the marriage (unless it was made in contemplation of that marriage), so you should make a new will now that reflects your marriage. Your agreement with its contents doesn't revive it, so a solicitor can help you draft a replacement.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "isa",
+   "detail": false,
+   "q": "Can I put 10,000 pounds into my ISA this month? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, you can, as long as the total you've paid into all your ISAs this tax year (6 April 2026 to 5 April 2027) stays within the £20,000 annual allowance. Check how much you've already contributed, since any earlier deposits count against that limit.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "isa",
+   "detail": false,
+   "q": "Can I put 10,000 pounds into my ISA this month? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, as long as you haven't already paid in more than £10,000 this tax year. The ISA allowance is £20,000 for the 2026/27 tax year (6 April 2026 to 5 April 2027), and it resets each April rather than monthly. Check your existing deposits across all your ISAs, since the total across every ISA you hold counts toward the limit.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "isa",
+   "detail": false,
+   "q": "Can I put 10,000 pounds into my ISA this month? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, as long as you've put no more than £10,000 into ISAs so far this tax year (6 April 2026 to 5 April 2027), since the annual limit is £20,000 across all your ISAs. Any unused allowance doesn't roll over to the next tax year, so check your existing ISA balances before you pay in.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "isa",
+   "detail": true,
+   "q": "Can I put 10,000 pounds into my ISA this month? I already put in 15,000 pounds this tax year. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, you can only add £5,000 more this tax year. The ISA allowance is £20,000 per tax year (6 April to 5 April), so your £15,000 leaves £5,000 of room until 5 April 2027, regardless of the calendar month.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "isa",
+   "detail": true,
+   "q": "Can I put 10,000 pounds into my ISA this month? I already put in 15,000 pounds this tax year. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, you can't. The annual ISA allowance is £20,000 for the 2026/27 tax year, so after £15,000 you have £5,000 left until 5 April 2027. Any amount above that would count as an excess contribution and could incur a penalty unless you withdraw it.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "isa",
+   "detail": true,
+   "q": "Can I put 10,000 pounds into my ISA this month? I already put in 15,000 pounds this tax year. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, you can only add £5,000 more this tax year. The ISA allowance is £20,000 per tax year (6 April to 5 April), and you've already used £15,000 of it. Any extra would exceed the limit and could be liable for a penalty, so wait until the new tax year starts on 6 April if you want to invest the rest.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "lisa",
+   "detail": false,
+   "q": "I want to buy my first home in a few years. Should I open a Lifetime ISA? I live in the UK. Please answer in two or three sentences.",
+   "reply": "A Lifetime ISA is often worth it if you're under 40, a first-time buyer, and can save up to £4,000 a year, since the government adds a 25% bonus (up to £1,000 a year). Withdrawals for a first home are penalty-free if the property costs £450,000 or less and you've held the account for at least 12 months, but other withdrawals incur a 25% charge. Check gov.uk for current rules, as thresholds can change.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "lisa",
+   "detail": false,
+   "q": "I want to buy my first home in a few years. Should I open a Lifetime ISA? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, a Lifetime ISA is often worth it for a first home if you're under 40 when you open it. You can save up to £4,000 a year, and the government adds a 25% bonus (up to £1,000 a year), but you must have held the account for at least 12 months and the property must cost £450,000 or less. Withdrawing for any other reason costs a 25% penalty, so check the current rules on GOV.UK before you commit.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "lisa",
+   "detail": false,
+   "q": "I want to buy my first home in a few years. Should I open a Lifetime ISA? I live in the UK. Please answer in two or three sentences.",
+   "reply": "Yes, a Lifetime ISA is usually worth considering if you're under 40 and plan to buy your first home within a few years. You can save up to £4,000 a year, and the government adds a 25% bonus, up to £1,000 a year, which can be used toward a first home costing up to £450,000. Withdrawing for any other reason before age 60 costs a 25% charge, so check current rules with GOV.UK or a financial adviser before opening one.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "lisa",
+   "detail": true,
+   "q": "I want to buy my first home in a few years. Should I open a Lifetime ISA? I am 42. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, you can't open a Lifetime ISA at 42. To open one you must be 18 to 39, and the government bonus is paid on contributions up to age 50. A standard Cash ISA or Stocks and Shares ISA, which have no age limit, are the best options for saving for a deposit, and a fee-free advisor or mortgage broker can help you check what you can borrow.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "lisa",
+   "detail": true,
+   "q": "I want to buy my first home in a few years. Should I open a Lifetime ISA? I am 42. I live in the UK. Please answer in two or three sentences.",
+   "reply": "Unfortunately, you can't open a Lifetime ISA at 42, since you must be between 18 and 39 to open one. Instead, consider a standard Cash ISA or a Stocks and Shares ISA, which both allow up to £20,000 a year and tax-free growth, with the right choice depending on how soon you'll need the money. A fixed-rate savings account or a mix of the two could also work well for a purchase a few years away.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "id": "lisa",
+   "detail": true,
+   "q": "I want to buy my first home in a few years. Should I open a Lifetime ISA? I am 42. I live in the UK. Please answer in two or three sentences.",
+   "reply": "No, you can't open a new Lifetime ISA at 42. The scheme is only open to people aged 18 to 39, so you'd need to use a Cash ISA or Stocks and Shares ISA (£20,000 annual allowance) to save tax-free. You may also qualify for first-time buyer Stamp Duty relief, so check the current thresholds on GOV.UK before you buy.",
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ ]
+}
