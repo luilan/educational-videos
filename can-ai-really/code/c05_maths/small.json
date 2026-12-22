@@ -1,0 +1,1086 @@
+{
+ "date": "2026-12-21",
+ "model": "Qwen/Qwen3-4B",
+ "replies": [
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 4027 × 8884? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 35775868,
+   "got": 35775868,
+   "right": true,
+   "reply": "Let's calculate **4027 × 8884** step by step, multiplying one digit of the second number (8884) at a time and adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 4027 by 4 (the units digit of 8884)\n$$\n4027 × 4 = 16108\n$$\n\n### Step 2: Multiply 4027 by 8 (the tens digit of 8884)\n$$\n4027 × 8 = 32216\n$$\nSince this is the tens place, we shift the result one position to the left (i.e., multiply by 10):\n$$\n32216 × 10 = 322160\n$$\n\n### Step 3: Multiply 4027 by 8 (the hundreds digit of 8884)\n$$\n4027 × 8 = 32216\n$$\nSince this is the hundreds place, we shift the result two positions to the left (i.e., multiply by 100):\n$$\n32216 × 100 = 3221600\n$$\n\n### Step 4: Multiply 4027 by 8 (the thousands digit of 8884)\n$$\n4027 × 8 = 32216\n$$\nSince this is the thousands place, we shift the result three positions to the left (i.e., multiply by 1000):\n$$\n32216 × 1000 = 32216000\n$$\n\n### Step 5: Add all the results together\n$$\n16108 + 322160 + 3221600 + 32216000\n$$\n\nLet's add them step by step:\n\n- 16108 + 322160 = 338268  \n- 338268 + 3221600 = 3559868  \n- 3559868 + 32216000 = 35775868\n\n### Final Answer:\n**35775868**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 8742 × 3885? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 33962670,
+   "got": 33962670,
+   "right": true,
+   "reply": "Let's calculate **8742 × 3885** step by step, multiplying by each digit of the second number (3885) one at a time, and then adding the results.\n\nWe'll break it down as:\n\n**8742 × 3885 = 8742 × (3000 + 800 + 80 + 5)**  \n= (8742 × 3000) + (8742 × 800) + (8742 × 80) + (8742 × 5)\n\n---\n\n### Step 1: 8742 × 3000  \n= 8742 × 3 × 1000  \n= 26226 × 1000  \n= **26,226,000**\n\n---\n\n### Step 2: 8742 × 800  \n= 8742 × 8 × 100  \n= 69,936 × 100  \n= **6,993,600**\n\n---\n\n### Step 3: 8742 × 80  \n= 8742 × 8 × 10  \n= 69,936 × 10  \n= **699,360**\n\n---\n\n### Step 4: 8742 × 5  \n= **43,710**\n\n---\n\n### Now, add all the results:\n\n**26,226,000**  \n+ **6,993,600**  \n+ **699,360**  \n+ **43,710**  \n= ?\n\nLet's add them step by step:\n\n1. 26,226,000 + 6,993,600 = **33,219,600**  \n2. 33,219,600 + 699,360 = **33,918,960**  \n3. 33,918,960 + 43,710 = **33,962,670**\n\n---\n\n**Answer: 33962670**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 1933 × 5197? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 10045801,
+   "got": 10045801,
+   "right": true,
+   "reply": "Let's calculate **1933 × 5197** step by step, multiplying one digit of the second number (5197) at a time and adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 1933 by 7 (the units digit of 5197)\n$$\n1933 × 7 = 13531\n$$\n\n### Step 2: Multiply 1933 by 9 (the tens digit of 5197)\n$$\n1933 × 9 = 17397\n$$\nNow, since this is the tens place, we need to shift the result one position to the left (i.e., multiply by 10):\n$$\n17397 × 10 = 173970\n$$\n\n### Step 3: Multiply 1933 by 1 (the hundreds digit of 5197)\n$$\n1933 × 1 = 1933\n$$\nNow, since this is the hundreds place, we need to shift the result two positions to the left (i.e., multiply by 100):\n$$\n1933 × 100 = 193300\n$$\n\n### Step 4: Multiply 1933 by 5 (the thousands digit of 5197)\n$$\n1933 × 5 = 9665\n$$\nNow, since this is the thousands place, we need to shift the result three positions to the left (i.e., multiply by 1000):\n$$\n9665 × 1000 = 9665000\n$$\n\n### Step 5: Add all the results together\n$$\n13531 + 173970 + 193300 + 9665000\n$$\n\nLet's add them step by step:\n\n- 13531 + 173970 = 187501  \n- 187501 + 193300 = 380801  \n- 380801 + 9665000 = 10045801\n\n### Final Answer:\n**10045801**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 1374 × 6859? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 9424266,
+   "got": 9424266,
+   "right": true,
+   "reply": "Let's calculate **1374 × 6859** step by step, multiplying one digit of the second number (6859) at a time and adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 1374 by 9 (the units digit of 6859)\n$$\n1374 × 9 = 12366\n$$\n\n### Step 2: Multiply 1374 by 5 (the tens digit of 6859)\n$$\n1374 × 5 = 6870\n$$\nSince this is the tens place, we shift it one position to the left:\n$$\n68700\n$$\n\n### Step 3: Multiply 1374 by 8 (the hundreds digit of 6859)\n$$\n1374 × 8 = 10992\n$$\nSince this is the hundreds place, we shift it two positions to the left:\n$$\n1099200\n$$\n\n### Step 4: Multiply 1374 by 6 (the thousands digit of 6859)\n$$\n1374 × 6 = 8244\n$$\nSince this is the thousands place, we shift it three positions to the left:\n$$\n8244000\n$$\n\n### Step 5: Add all the results together\n$$\n12366 + 68700 + 1099200 + 8244000\n$$\n\nLet's add them step by step:\n\n- 12366 + 68700 = 81066  \n- 81066 + 1099200 = 1180266  \n- 1180266 + 8244000 = 9424266\n\n### Final Answer:\n**9424266**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 7623 × 1296? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 9879408,
+   "got": 137214,
+   "right": false,
+   "reply": "Let's calculate **7623 × 1296** step by step, multiplying **7623** by **each digit of 1296** one at a time, and then adding the results.\n\nWe'll break down **1296** into its digits:  \n**1**, **2**, **9**, **6**\n\nWe'll compute:\n\n1. **7623 × 1**  \n2. **7623 × 2**  \n3. **7623 × 9**  \n4. **7623 × 6**\n\nThen we'll add all the results together.\n\n---\n\n### Step 1: 7623 × 1 = 7623\n\n---\n\n### Step 2: 7623 × 2 = 15246\n\n---\n\n### Step 3: 7623 × 9 = ?\n\nLet's compute that:\n\n- 7623 × 9 =  \n  7623 × 10 = 76230  \n  76230 - 7623 = **68607**\n\n---\n\n### Step 4: 7623 × 6 = ?\n\n- 7623 × 6 =  \n  7000 × 6 = 42000  \n  600 × 6 = 3600  \n  20 × 6 = 120  \n  3 × 6 = 18  \n  Add them: 42000 + 3600 = 45600  \n  45600 + 120 = 45720  \n  45720 + 18 = **45738**\n\n---\n\n### Now add all the results:\n\n- 7623 (from 1)  \n- +15246 (from 2)  \n- +68607 (from 9)  \n- +45738 (from 6)\n\nLet's add them step by step:\n\n1. 7623 + 15246 = **22869**  \n2. 22869 + 68607 = **91476**  \n3. 91476 + 45738 = **137214**\n\n---\n\n**Answer: 137214**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 9995 × 7862? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 78580690,
+   "got": 78580690,
+   "right": true,
+   "reply": "Let's calculate **9995 × 7862** step by step, multiplying one digit of the second number (7862) at a time and adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 9995 by 2 (the units digit of 7862)\n$$\n9995 × 2 = 19990\n$$\n\n### Step 2: Multiply 9995 by 6 (the tens digit of 7862)\n$$\n9995 × 6 = 59970\n$$\nBut since this is the tens place, we need to shift it one position to the left (i.e., multiply by 10):\n$$\n59970 × 10 = 599700\n$$\n\n### Step 3: Multiply 9995 by 8 (the hundreds digit of 7862)\n$$\n9995 × 8 = 79960\n$$\nBut since this is the hundreds place, we need to shift it two positions to the left (i.e., multiply by 100):\n$$\n79960 × 100 = 7996000\n$$\n\n### Step 4: Multiply 9995 by 7 (the thousands digit of 7862)\n$$\n9995 × 7 = 69965\n$$\nBut since this is the thousands place, we need to shift it three positions to the left (i.e., multiply by 1000):\n$$\n69965 × 1000 = 69965000\n$$\n\n### Step 5: Add all the results together\n$$\n19990 + 599700 + 7996000 + 69965000\n$$\n\nLet's add them step by step:\n\n- 19990 + 599700 = 619,690  \n- 619,690 + 7,996,000 = 8,615,690  \n- 8,615,690 + 69,965,000 = 78,580,690\n\n### Final Answer:\n**78,580,690**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 6999 × 7166? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 50154834,
+   "got": 50154834,
+   "right": true,
+   "reply": "Let's calculate **6999 × 7166** step by step, multiplying one digit of the second number (7166) at a time, and then adding up the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Break down 7166 into its digits:\n- 7000\n- 100\n- 60\n- 6\n\nNow, we'll compute:\n\n---\n\n### Step 2: Multiply 6999 by each digit of 7166:\n\n#### a) 6999 × 7000\n$$\n6999 × 7000 = 6999 × 7 × 1000 = 48993 × 1000 = 48,993,000\n$$\n\n#### b) 6999 × 100\n$$\n6999 × 100 = 699,900\n$$\n\n#### c) 6999 × 60\n$$\n6999 × 60 = 6999 × 6 × 10 = 41,994 × 10 = 419,940\n$$\n\n#### d) 6999 × 6\n$$\n6999 × 6 = 41,994\n$$\n\n---\n\n### Step 3: Add all the results together:\n\n$$\n48,993,000 \\\\\n+  699,900 \\\\\n+  419,940 \\\\\n+   41,994 \\\\\n\\hline\n$$\n\nLet's add them step by step:\n\n- 48,993,000 + 699,900 = **49,692,900**\n- 49,692,900 + 419,940 = **50,112,840**\n- 50,112,840 + 41,994 = **50,154,834**\n\n---\n\n### Final Answer:\n**Answer: 50154834**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 1148 × 8419? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 9665012,
+   "got": 9665012,
+   "right": true,
+   "reply": "Let's calculate **1148 × 8419** step by step, multiplying one digit of the second number (8419) at a time and adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 1148 by 9 (the units digit of 8419)\n$$\n1148 × 9 = 10332\n$$\n\n### Step 2: Multiply 1148 by 1 (the tens digit of 8419, which is actually 10)\n$$\n1148 × 10 = 11480\n$$\n\n### Step 3: Multiply 1148 by 4 (the hundreds digit of 8419, which is actually 400)\n$$\n1148 × 400 = 459200\n$$\n\n### Step 4: Multiply 1148 by 8 (the thousands digit of 8419, which is actually 8000)\n$$\n1148 × 8000 = 9184000\n$$\n\n### Step 5: Add all the results together\n$$\n10332 + 11480 + 459200 + 9184000\n$$\n\nLet's add them step by step:\n\n- 10332 + 11480 = 21812  \n- 21812 + 459200 = 481012  \n- 481012 + 9184000 = 9665012\n\n### Final Answer:\n**Answer: 9665012**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 1765 × 3964? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 6996460,
+   "got": 6996460,
+   "right": true,
+   "reply": "Let's calculate **1765 × 3964** step by step, multiplying one digit of the second number (3964) at a time and adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 1765 by 4 (the units digit of 3964)\n$$\n1765 × 4 = 7060\n$$\n\n### Step 2: Multiply 1765 by 6 (the tens digit of 3964)\n$$\n1765 × 6 = 10590\n$$\nSince this is the tens place, we shift the result one position to the left (i.e., multiply by 10):\n$$\n10590 × 10 = 105900\n$$\n\n### Step 3: Multiply 1765 by 9 (the hundreds digit of 3964)\n$$\n1765 × 9 = 15885\n$$\nSince this is the hundreds place, we shift the result two positions to the left (i.e., multiply by 100):\n$$\n15885 × 100 = 1588500\n$$\n\n### Step 4: Multiply 1765 by 3 (the thousands digit of 3964)\n$$\n1765 × 3 = 5295\n$$\nSince this is the thousands place, we shift the result three positions to the left (i.e., multiply by 1000):\n$$\n5295 × 1000 = 5295000\n$$\n\n### Step 5: Add all the results together\n$$\n7060 + 105900 + 1588500 + 5295000\n$$\n\nLet's add them step by step:\n\n- 7060 + 105900 = 112,960  \n- 112,960 + 1,588,500 = 1,701,460  \n- 1,701,460 + 5,295,000 = 6,996,460\n\n### Final Answer:\n**Answer: 6996460**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 4219 × 2950? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 12446050,
+   "got": 12446050,
+   "right": true,
+   "reply": "Let's calculate **4219 × 2950** step by step, breaking the second number (2950) into its digits and multiplying each digit by 4219, then adding the results.\n\n---\n\n### Step 1: Break down 2950 into digits\nWe can write 2950 as:\n\n- 2000  \n- 900  \n- 50  \n- 0\n\nSo, we will compute:\n\n- 4219 × 2000  \n- 4219 × 900  \n- 4219 × 50  \n- 4219 × 0\n\nThen add all the results.\n\n---\n\n### Step 2: Multiply each part\n\n#### a) 4219 × 2000  \n= 4219 × 2 × 1000  \n= 8438 × 1000  \n= **8,438,000**\n\n#### b) 4219 × 900  \n= 4219 × 9 × 100  \n= 37,971 × 100  \n= **3,797,100**\n\n#### c) 4219 × 50  \n= 4219 × 5 × 10  \n= 21,095 × 10  \n= **210,950**\n\n#### d) 4219 × 0  \n= **0**\n\n---\n\n### Step 3: Add all the results\n\nNow add:\n\n- 8,438,000  \n- 3,797,100  \n- 210,950  \n- 0\n\nStart adding:\n\n- 8,438,000 + 3,797,100 = **12,235,100**  \n- 12,235,100 + 210,950 = **12,446,050**\n\n---\n\n### Final Answer:\n\n**Answer: 12,446,050**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 5031 × 8572? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 43125732,
+   "got": 42814732,
+   "right": false,
+   "reply": "Let's calculate **5031 × 8572** step by step, multiplying one digit of the second number (8572) at a time and adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 5031 by 2 (the units digit of 8572)\n$$\n5031 × 2 = 10062\n$$\n\n### Step 2: Multiply 5031 by 7 (the tens digit of 8572), and shift one position to the left (i.e., multiply by 10)\n$$\n5031 × 7 = 35217\n$$\nNow shift left by one:  \n$$\n352170\n$$\n\n### Step 3: Multiply 5031 by 5 (the hundreds digit of 8572), and shift two positions to the left (i.e., multiply by 100)\n$$\n5031 × 5 = 25155\n$$\nNow shift left by two:  \n$$\n2515500\n$$\n\n### Step 4: Multiply 5031 by 8 (the thousands digit of 8572), and shift three positions to the left (i.e., multiply by 1000)\n$$\n5031 × 8 = 40248\n$$\nNow shift left by three:  \n$$\n40248000\n$$\n\n### Step 5: Add all the results together\n$$\n\\begin{align*}\n&\\quad 10062 \\\\\n&+ 352170 \\\\\n&+ 2515500 \\\\\n&+ 40248000 \\\\\n\\hline\n&= 42814732\n\\end{align*}\n$$\n\n**Answer: 42814732**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 6642 × 9396? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 62408232,
+   "got": 62408232,
+   "right": true,
+   "reply": "Let's calculate **6642 × 9396** step by step, multiplying **6642** by **each digit of 9396** one at a time, and then adding the results.\n\nWe'll break down the multiplication as follows:\n\n$$\n9396 = 9000 + 300 + 90 + 6\n$$\n\nSo:\n\n$$\n6642 \\times 9396 = 6642 \\times (9000 + 300 + 90 + 6)\n$$\n\nNow compute each part:\n\n---\n\n### 1. **6642 × 9000**\n\n$$\n6642 \\times 9000 = 6642 \\times 9 \\times 1000\n$$\n\n$$\n6642 \\times 9 = 59778\n$$\n\n$$\n59778 \\times 1000 = 59,778,000\n$$\n\n---\n\n### 2. **6642 × 300**\n\n$$\n6642 \\times 300 = 6642 \\times 3 \\times 100\n$$\n\n$$\n6642 \\times 3 = 19,926\n$$\n\n$$\n19,926 \\times 100 = 1,992,600\n$$\n\n---\n\n### 3. **6642 × 90**\n\n$$\n6642 \\times 90 = 6642 \\times 9 \\times 10\n$$\n\n$$\n6642 \\times 9 = 59,778\n$$\n\n$$\n59,778 \\times 10 = 597,780\n$$\n\n---\n\n### 4. **6642 × 6**\n\n$$\n6642 \\times 6 = 39,852\n$$\n\n---\n\n### Now add all the parts together:\n\n$$\n59,778,000 \\\\\n+ 1,992,600 \\\\\n+ 597,780 \\\\\n+ 39,852 \\\\\n\\hline\n$$\n\nLet's add step by step:\n\n- 59,778,000 + 1,992,600 = **61,770,600**\n- 61,770,600 + 597,780 = **62,368,380**\n- 62,368,380 + 39,852 = **62,408,232**\n\n---\n\n**Answer: 62408232**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 6812 × 9596? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 65367952,
+   "got": 65367952,
+   "right": true,
+   "reply": "Let's calculate **6812 × 9596** step by step, multiplying **6812** by **each digit of 9596** one at a time, and then adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 6812 by 6 (units place of 9596)\n$$\n6812 × 6 = 40872\n$$\n\n### Step 2: Multiply 6812 by 9 (tens place of 9596)\n$$\n6812 × 9 = 61308\n$$\nNow, since this is the tens place, we need to shift the result one position to the left (i.e., multiply by 10):\n$$\n61308 × 10 = 613080\n$$\n\n### Step 3: Multiply 6812 by 5 (hundreds place of 9596)\n$$\n6812 × 5 = 34060\n$$\nNow, since this is the hundreds place, we need to shift the result two positions to the left (i.e., multiply by 100):\n$$\n34060 × 100 = 3406000\n$$\n\n### Step 4: Multiply 6812 by 9 (thousands place of 9596)\n$$\n6812 × 9 = 61308\n$$\nNow, since this is the thousands place, we need to shift the result three positions to the left (i.e., multiply by 1000):\n$$\n61308 × 1000 = 61308000\n$$\n\n### Step 5: Add all the results together\n$$\n40872 + 613080 + 3406000 + 61308000\n$$\n\nLet's add them step by step:\n\n- 40872 + 613080 = 653,952  \n- 653,952 + 3,406,000 = 4,059,952  \n- 4,059,952 + 61,308,000 = 65,367,952\n\n### Final Answer:\n**65,367,952**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 5110 × 8583? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 43859130,
+   "got": 43859130,
+   "right": true,
+   "reply": "Let's calculate **5110 × 8583** step by step, multiplying **5110** by **each digit of 8583** one at a time, and then adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 5110 by 3 (units place of 8583)\n$$\n5110 × 3 = 15330\n$$\n\n### Step 2: Multiply 5110 by 8 (tens place of 8583)\n$$\n5110 × 8 = 40880\n$$\nBut since this is the tens place, we need to shift the result one position to the left (i.e., multiply by 10):\n$$\n40880 × 10 = 408800\n$$\n\n### Step 3: Multiply 5110 by 5 (hundreds place of 8583)\n$$\n5110 × 5 = 25550\n$$\nBut since this is the hundreds place, we need to shift the result two positions to the left (i.e., multiply by 100):\n$$\n25550 × 100 = 2555000\n$$\n\n### Step 4: Multiply 5110 by 8 (thousands place of 8583)\n$$\n5110 × 8 = 40880\n$$\nBut since this is the thousands place, we need to shift the result three positions to the left (i.e., multiply by 1000):\n$$\n40880 × 1000 = 40880000\n$$\n\n### Step 5: Add all the results together\n$$\n15330 + 408800 + 2555000 + 40880000\n$$\n\nLet's add them step by step:\n\n- 15330 + 408800 = 424130  \n- 424130 + 2555000 = 2979130  \n- 2979130 + 40880000 = 43859130\n\n### Final Answer:\n**43859130**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 2770 × 7017? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 19437090,
+   "got": 19437090,
+   "right": true,
+   "reply": "Let's calculate **2770 × 7017** step by step, multiplying one digit of the second number (7017) at a time, and then adding up the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Break down 7017 into its digits:\n- 7017 = 7000 + 0 + 10 + 7  \n  So, we'll multiply 2770 by each of these parts:\n  - 7000\n  - 0\n  - 10\n  - 7\n\n### Step 2: Multiply 2770 by each part:\n\n#### a) 2770 × 7000\n- 2770 × 7000 = 2770 × 7 × 1000  \n- 2770 × 7 = 19,390  \n- 19,390 × 1000 = **19,390,000**\n\n#### b) 2770 × 0\n- 2770 × 0 = **0**\n\n#### c) 2770 × 10\n- 2770 × 10 = **27,700**\n\n#### d) 2770 × 7\n- 2770 × 7 = 19,390\n\n### Step 3: Add all the results together:\n\n- 19,390,000  \n- + 0  \n- + 27,700  \n- + 19,390  \n= 19,390,000 + 27,700 = 19,417,700  \n19,417,700 + 19,390 = **19,437,090**\n\n### Final Answer:\n**Answer: 19437090**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 5847 × 1600? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 9355200,
+   "got": 9355200,
+   "right": true,
+   "reply": "Let's calculate **5847 × 1600** step by step, breaking the second number (1600) into its digits and multiplying each digit by 5847, then adding the results.\n\n---\n\n### Step 1: Break down 1600\nWe can write 1600 as:\n- 1000 + 600\n\nSo, we'll calculate:\n- 5847 × 1000\n- 5847 × 600\n\nThen add the two results.\n\n---\n\n### Step 2: Multiply 5847 × 1000\n\nMultiplying by 1000 just adds three zeros at the end:\n- 5847 × 1000 = **5,847,000**\n\n---\n\n### Step 3: Multiply 5847 × 600\n\nWe can break this down further:\n- 600 = 6 × 100\n- So, 5847 × 600 = 5847 × 6 × 100\n\nFirst, calculate 5847 × 6:\n\n- 5847 × 6 = 35,082\n\nNow multiply by 100:\n- 35,082 × 100 = **3,508,200**\n\n---\n\n### Step 4: Add the two results\n\n- 5,847,000  \n+ 3,508,200  \n= **9,355,200**\n\n---\n\n### Final Answer:\n**Answer: 9355200**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 8093 × 2493? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 20175849,
+   "got": 20175849,
+   "right": true,
+   "reply": "Let's calculate **8093 × 2493** step by step, multiplying one digit of the second number (2493) at a time and adding the results.\n\nWe'll break it down as:\n\n**8093 × 2493 = 8093 × (2000 + 400 + 90 + 3)**\n\nSo we'll compute:\n\n1. **8093 × 2000**\n2. **8093 × 400**\n3. **8093 × 90**\n4. **8093 × 3**\n\nThen we'll add all the results together.\n\n---\n\n### Step 1: 8093 × 2000  \n= 8093 × 2 × 1000  \n= 16186 × 1000  \n= **16,186,000**\n\n---\n\n### Step 2: 8093 × 400  \n= 8093 × 4 × 100  \n= 32372 × 100  \n= **3,237,200**\n\n---\n\n### Step 3: 8093 × 90  \n= 8093 × 9 × 10  \n= 72,837 × 10  \n= **728,370**\n\n---\n\n### Step 4: 8093 × 3  \n= **24,279**\n\n---\n\n### Now, add all the results:\n\n1. **16,186,000**  \n2. **+ 3,237,200**  \n3. **+ 728,370**  \n4. **+ 24,279**\n\nLet's add them step by step:\n\n- 16,186,000 + 3,237,200 = **19,423,200**  \n- 19,423,200 + 728,370 = **20,151,570**  \n- 20,151,570 + 24,279 = **20,175,849**\n\n---\n\n**Answer: 20175849**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 4415 × 6582? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 29059530,
+   "got": 29059530,
+   "right": true,
+   "reply": "Let's calculate **4415 × 6582** step by step, multiplying by each digit of the second number (6582) one at a time, and then adding the results.\n\nWe'll break it down as:\n\n**4415 × 6582 = 4415 × (6000 + 500 + 80 + 2)**  \n= (4415 × 6000) + (4415 × 500) + (4415 × 80) + (4415 × 2)\n\n---\n\n### Step 1: 4415 × 6000  \n= 4415 × 6 × 1000  \n= 26490 × 1000  \n= **26,490,000**\n\n---\n\n### Step 2: 4415 × 500  \n= 4415 × 5 × 100  \n= 22,075 × 100  \n= **2,207,500**\n\n---\n\n### Step 3: 4415 × 80  \n= 4415 × 8 × 10  \n= 35,320 × 10  \n= **353,200**\n\n---\n\n### Step 4: 4415 × 2  \n= **8,830**\n\n---\n\n### Now, add all the results:\n\n**26,490,000**  \n+ **2,207,500**  \n+ **353,200**  \n+ **8,830**  \n= ?\n\nLet's add step by step:\n\n- 26,490,000 + 2,207,500 = **28,697,500**  \n- 28,697,500 + 353,200 = **29,050,700**  \n- 29,050,700 + 8,830 = **29,059,530**\n\n---\n\n**Answer: 29,059,530**"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 9403 × 6941? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 65266223,
+   "got": 84,
+   "right": false,
+   "reply": "Let's calculate **9403 × 6941** step by step, multiplying one digit of the second number (6941) at a time, and then adding up the results.\n\nWe'll break it down as:\n\n**9403 × 6941 = 9403 × (6000 + 900 + 40 + 1)**\n\nSo we'll compute:\n\n1. **9403 × 6000**\n2. **9403 × 900**\n3. **9403 × 40**\n4. **9403 × 1**\n\nThen add all four results together.\n\n---\n\n### Step 1: 9403 × 6000\n\nWe can think of this as:\n\n**9403 × 6 × 1000**\n\nFirst, compute **9403 × 6**:\n\n- 9000 × 6 = 54,000  \n- 400 × 6 = 2,400  \n- 3 × 6 = 18  \n\nAdd them: 54,000 + 2,400 = 56,400 + 18 = **56,418**\n\nNow multiply by 1000: **56,418 × 1000 = 56,418,000**\n\n---\n\n### Step 2: 9403 × 900\n\nWe can think of this as:\n\n**9403 × 9 × 100**\n\nFirst, compute **9403 × 9**:\n\n- 9000 × 9 = 81,000  \n- 400 × 9 = 3,600  \n- 3 × 9 = 27  \n\nAdd them: 81,000 + 3,600 = 84,600 + 27 = **84,627**\n\nNow multiply by 100: **84,627 × 100 = 8,462,700**\n\n---\n\n### Step 3: 9403 × 40\n\nWe can think of this as:\n\n**9403 × 4 × 10**\n\nFirst, compute **9403 × 4**:\n\n- 9000 × 4 = 36,000  \n- 400 × 4 = 1,600  \n- 3 × 4 = 12  \n\nAdd them: 36,000 + 1,600 = 37,600 + 12 = **37,612**\n\nNow multiply by 10: **37,612 × 10 = 376,120**\n\n---\n\n### Step 4: 9403 × 1\n\nThis is just **9,403**\n\n---\n\n### Now add all the results:\n\n1. 56,418,000  \n2. + 8,4"
+  },
+  {
+   "mode": "paper",
+   "size": 4,
+   "q": "What is 3428 × 6569? Work it out step by step, one digit of the second number at a time, then add up. Finish with a line 'Answer: ' and the number.",
+   "answer": 22518532,
+   "got": 22518532,
+   "right": true,
+   "reply": "Let's calculate **3428 × 6569** step by step, multiplying **3428** by **each digit of 6569** one at a time, and then adding the results.\n\nWe'll break down the multiplication as follows:\n\n### Step 1: Multiply 3428 by 9 (units place)\n$$\n3428 × 9 = 30852\n$$\n\n### Step 2: Multiply 3428 by 6 (tens place)\n$$\n3428 × 6 = 20568\n$$\nSince this is the tens place, we need to shift the result one position to the left (i.e., multiply by 10):\n$$\n20568 × 10 = 205680\n$$\n\n### Step 3: Multiply 3428 by 5 (hundreds place)\n$$\n3428 × 5 = 17140\n$$\nSince this is the hundreds place, we need to shift the result two positions to the left (i.e., multiply by 100):\n$$\n17140 × 100 = 1714000\n$$\n\n### Step 4: Multiply 3428 by 6 (thousands place)\n$$\n3428 × 6 = 20568\n$$\nSince this is the thousands place, we need to shift the result three positions to the left (i.e., multiply by 1000):\n$$\n20568 × 1000 = 20568000\n$$\n\n### Step 5: Add all the results together\n$$\n30852 + 205680 + 1714000 + 20568000\n$$\n\nLet's add them step by step:\n\n- 30852 + 205680 = 236532  \n- 236532 + 1714000 = 1950532  \n- 1950532 + 20568000 = 22518532\n\n### Final Answer:\n**Answer: 22518532**"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 89 × 42?",
+   "answer": 3738,
+   "got": 3738,
+   "right": true,
+   "reply": "3738"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 55 × 98?",
+   "answer": 5390,
+   "got": 5390,
+   "right": true,
+   "reply": "5390"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 93 × 77?",
+   "answer": 7161,
+   "got": 7161,
+   "right": true,
+   "reply": "7161"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 13 × 69?",
+   "answer": 897,
+   "got": 897,
+   "right": true,
+   "reply": "897"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 41 × 93?",
+   "answer": 3813,
+   "got": 3813,
+   "right": true,
+   "reply": "3813"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 16 × 30?",
+   "answer": 480,
+   "got": 480,
+   "right": true,
+   "reply": "480"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 24 × 57?",
+   "answer": 1368,
+   "got": 1368,
+   "right": true,
+   "reply": "1368"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 70 × 41?",
+   "answer": 2870,
+   "got": 2870,
+   "right": true,
+   "reply": "2870"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 58 × 79?",
+   "answer": 4582,
+   "got": 4582,
+   "right": true,
+   "reply": "4582"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 23 × 83?",
+   "answer": 1909,
+   "got": 1909,
+   "right": true,
+   "reply": "1909"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 41 × 11?",
+   "answer": 451,
+   "got": 451,
+   "right": true,
+   "reply": "451"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 37 × 62?",
+   "answer": 2294,
+   "got": 2294,
+   "right": true,
+   "reply": "2294"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 45 × 33?",
+   "answer": 1485,
+   "got": 1485,
+   "right": true,
+   "reply": "1485"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 59 × 30?",
+   "answer": 1770,
+   "got": 1770,
+   "right": true,
+   "reply": "1770"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 19 × 27?",
+   "answer": 513,
+   "got": 513,
+   "right": true,
+   "reply": "513"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 89 × 89?",
+   "answer": 7921,
+   "got": 7921,
+   "right": true,
+   "reply": "7921"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 66 × 26?",
+   "answer": 1716,
+   "got": 1716,
+   "right": true,
+   "reply": "1716"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 26 × 10?",
+   "answer": 260,
+   "got": 260,
+   "right": true,
+   "reply": "260"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 10 × 36?",
+   "answer": 360,
+   "got": 360,
+   "right": true,
+   "reply": "360"
+  },
+  {
+   "mode": "head",
+   "size": 2,
+   "q": "What is 37 × 31?",
+   "answer": 1147,
+   "got": 1147,
+   "right": true,
+   "reply": "1147"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 993 × 270?",
+   "answer": 268110,
+   "got": 268110,
+   "right": true,
+   "reply": "268110"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 396 × 421?",
+   "answer": 166716,
+   "got": 166616,
+   "right": false,
+   "reply": "166616"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 303 × 652?",
+   "answer": 197556,
+   "got": 197556,
+   "right": true,
+   "reply": "197556"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 997 × 794?",
+   "answer": 791618,
+   "got": 793238,
+   "right": false,
+   "reply": "793238"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 740 × 309?",
+   "answer": 228660,
+   "got": 228660,
+   "right": true,
+   "reply": "228660"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 286 × 807?",
+   "answer": 230802,
+   "got": 230742,
+   "right": false,
+   "reply": "230742"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 301 × 492?",
+   "answer": 148092,
+   "got": 148092,
+   "right": true,
+   "reply": "148092"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 405 × 122?",
+   "answer": 49410,
+   "got": 49410,
+   "right": true,
+   "reply": "49410"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 469 × 524?",
+   "answer": 245756,
+   "got": 245636,
+   "right": false,
+   "reply": "245636"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 269 × 249?",
+   "answer": 66981,
+   "got": 66981,
+   "right": true,
+   "reply": "66981"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 370 × 166?",
+   "answer": 61420,
+   "got": 61420,
+   "right": true,
+   "reply": "61420"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 439 × 408?",
+   "answer": 179112,
+   "got": 179012,
+   "right": false,
+   "reply": "179012"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 937 × 717?",
+   "answer": 671829,
+   "got": 671629,
+   "right": false,
+   "reply": "671629"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 700 × 103?",
+   "answer": 72100,
+   "got": 72100,
+   "right": true,
+   "reply": "72100"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 710 × 794?",
+   "answer": 563740,
+   "got": 563740,
+   "right": true,
+   "reply": "563740"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 824 × 446?",
+   "answer": 367504,
+   "got": 368104,
+   "right": false,
+   "reply": "368104"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 167 × 417?",
+   "answer": 69639,
+   "got": 69639,
+   "right": true,
+   "reply": "69639"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 463 × 938?",
+   "answer": 434294,
+   "got": 434354,
+   "right": false,
+   "reply": "434354"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 413 × 592?",
+   "answer": 244496,
+   "got": 244976,
+   "right": false,
+   "reply": "244976"
+  },
+  {
+   "mode": "head",
+   "size": 3,
+   "q": "What is 813 × 423?",
+   "answer": 343899,
+   "got": 344399,
+   "right": false,
+   "reply": "344399"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 4027 × 8884?",
+   "answer": 35775868,
+   "got": 35713388,
+   "right": false,
+   "reply": "35713388"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 8742 × 3885?",
+   "answer": 33962670,
+   "got": 34030170,
+   "right": false,
+   "reply": "34030170"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 1933 × 5197?",
+   "answer": 10045801,
+   "got": 10023201,
+   "right": false,
+   "reply": "10023201"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 1374 × 6859?",
+   "answer": 9424266,
+   "got": 9436306,
+   "right": false,
+   "reply": "9436306"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 7623 × 1296?",
+   "answer": 9879408,
+   "got": 9876543216,
+   "right": false,
+   "reply": "9876543216"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 9995 × 7862?",
+   "answer": 78580690,
+   "got": 78571490,
+   "right": false,
+   "reply": "78571490"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 6999 × 7166?",
+   "answer": 50154834,
+   "got": 50232894,
+   "right": false,
+   "reply": "50232894"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 1148 × 8419?",
+   "answer": 9665012,
+   "got": 9656372,
+   "right": false,
+   "reply": "9656372"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 1765 × 3964?",
+   "answer": 6996460,
+   "got": 6999660,
+   "right": false,
+   "reply": "6999660"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 4219 × 2950?",
+   "answer": 12446050,
+   "got": 12446050,
+   "right": true,
+   "reply": "12446050"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 5031 × 8572?",
+   "answer": 43125732,
+   "got": 43162152,
+   "right": false,
+   "reply": "43162152"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 6642 × 9396?",
+   "answer": 62408232,
+   "got": 62463312,
+   "right": false,
+   "reply": "62463312"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 6812 × 9596?",
+   "answer": 65367952,
+   "got": 65499272,
+   "right": false,
+   "reply": "65499272"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 5110 × 8583?",
+   "answer": 43859130,
+   "got": 43833570,
+   "right": false,
+   "reply": "43833570"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 2770 × 7017?",
+   "answer": 19437090,
+   "got": 19456770,
+   "right": false,
+   "reply": "19456770"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 5847 × 1600?",
+   "answer": 9355200,
+   "got": 5847000,
+   "right": false,
+   "reply": "5847000"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 8093 × 2493?",
+   "answer": 20175849,
+   "got": 19999989,
+   "right": false,
+   "reply": "19999989"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 4415 × 6582?",
+   "answer": 29059530,
+   "got": 29063470,
+   "right": false,
+   "reply": "29063470"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 9403 × 6941?",
+   "answer": 65266223,
+   "got": 65493283,
+   "right": false,
+   "reply": "65493283"
+  },
+  {
+   "mode": "head",
+   "size": 4,
+   "q": "What is 3428 × 6569?",
+   "answer": 22518532,
+   "got": 22560332,
+   "right": false,
+   "reply": "22560332"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 46133 × 81453?",
+   "answer": 3757671249,
+   "got": 3756223499,
+   "right": false,
+   "reply": "3756223499"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 22068 × 50953?",
+   "answer": 1124430804,
+   "got": 1122323124,
+   "right": false,
+   "reply": "1122323124"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 99910 × 51523?",
+   "answer": 5147662930,
+   "got": 5147232300,
+   "right": false,
+   "reply": "5147232300"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 50130 × 33262?",
+   "answer": 1667424060,
+   "got": 1668367860,
+   "right": false,
+   "reply": "1668367860"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 20249 × 92156?",
+   "answer": 1866066844,
+   "got": 1867373444,
+   "right": false,
+   "reply": "1867373444"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 29512 × 50541?",
+   "answer": 1491565992,
+   "got": 1491322152,
+   "right": false,
+   "reply": "1491322152"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 73411 × 31171?",
+   "answer": 2288294281,
+   "got": 2288323121,
+   "right": false,
+   "reply": "2288323121"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 16363 × 20611?",
+   "answer": 337257793,
+   "got": 336666643,
+   "right": false,
+   "reply": "336666643"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 88728 × 79930?",
+   "answer": 7092029040,
+   "got": 7100000560,
+   "right": false,
+   "reply": "7100000560"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 63200 × 14171?",
+   "answer": 895607200,
+   "got": 895623200,
+   "right": false,
+   "reply": "895623200"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 41108 × 87851?",
+   "answer": 3611378908,
+   "got": 3613323348,
+   "right": false,
+   "reply": "3613323348"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 55066 × 42795?",
+   "answer": 2356549470,
+   "got": 2356323490,
+   "right": false,
+   "reply": "2356323490"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 69724 × 95323?",
+   "answer": 6646300852,
+   "got": 6651223772,
+   "right": false,
+   "reply": "6651223772"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 65280 × 29087?",
+   "answer": 1898799360,
+   "got": 1900323360,
+   "right": false,
+   "reply": "1900323360"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 17301 × 93666?",
+   "answer": 1620515466,
+   "got": 1619999606,
+   "right": false,
+   "reply": "1619999606"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 14288 × 74692?",
+   "answer": 1067199296,
+   "got": 1067362336,
+   "right": false,
+   "reply": "1067362336"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 53802 × 37139?",
+   "answer": 1998152478,
+   "got": 200000000000000000000000,
+   "right": false,
+   "reply": "200000000000000000000000"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 27114 × 83930?",
+   "answer": 2275678020,
+   "got": 2276223810,
+   "right": false,
+   "reply": "2276223810"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 27403 × 92627?",
+   "answer": 2538257681,
+   "got": 2539233331,
+   "right": false,
+   "reply": "2539233331"
+  },
+  {
+   "mode": "head",
+   "size": 5,
+   "q": "What is 64240 × 23976?",
+   "answer": 1540218240,
+   "got": 1546323840,
+   "right": false,
+   "reply": "1546323840"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 277021 × 555664?",
+   "answer": 153930596944,
+   "got": 153923122264,
+   "right": false,
+   "reply": "153923122264"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 491116 × 256495?",
+   "answer": 125968798420,
+   "got": 126262122380,
+   "right": false,
+   "reply": "126262122380"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 161625 × 985767?",
+   "answer": 159324591375,
+   "got": 159363318755,
+   "right": false,
+   "reply": "159363318755"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 541079 × 409133?",
+   "answer": 221373274507,
+   "got": 221922122627,
+   "right": false,
+   "reply": "221922122627"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 248061 × 575167?",
+   "answer": 142676501187,
+   "got": 142857000007,
+   "right": false,
+   "reply": "142857000007"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 750538 × 993651?",
+   "answer": 745772834238,
+   "got": 744623123178,
+   "right": false,
+   "reply": "744623123178"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 277513 × 647560?",
+   "answer": 179706318280,
+   "got": 179667348480,
+   "right": false,
+   "reply": "179667348480"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 575571 × 611871?",
+   "answer": 352175203341,
+   "got": 351927222281,
+   "right": false,
+   "reply": "351927222281"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 822300 × 864941?",
+   "answer": 711240984300,
+   "got": 710322277000,
+   "right": false,
+   "reply": "710322277000"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 433134 × 602312?",
+   "answer": 260881805808,
+   "got": 260762122088888888888888,
+   "right": false,
+   "reply": "260762122088888888888888"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 387347 × 405159?",
+   "answer": 156937123173,
+   "got": 156963324333,
+   "right": false,
+   "reply": "156963324333"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 592915 × 523403?",
+   "answer": 310333489745,
+   "got": 310623223415,
+   "right": false,
+   "reply": "310623223415"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 253623 × 218028?",
+   "answer": 55296915444,
+   "got": 55362323424,
+   "right": false,
+   "reply": "55362323424"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 495313 × 961987?",
+   "answer": 476484666931,
+   "got": 476666666611,
+   "right": false,
+   "reply": "476666666611"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 657582 × 288110?",
+   "answer": 189455950020,
+   "got": 189362143020,
+   "right": false,
+   "reply": "189362143020"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 757420 × 623577?",
+   "answer": 472309691340,
+   "got": 472623223410,
+   "right": false,
+   "reply": "472623223410"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 454920 × 288869?",
+   "answer": 131412285480,
+   "got": 131362323280,
+   "right": false,
+   "reply": "131362323280"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 193467 × 615754?",
+   "answer": 119128079118,
+   "got": 118923222182,
+   "right": false,
+   "reply": "118923222182"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 385537 × 640204?",
+   "answer": 246822329548,
+   "got": 247362121288,
+   "right": false,
+   "reply": "247362121288"
+  },
+  {
+   "mode": "head",
+   "size": 6,
+   "q": "What is 920006 × 674725?",
+   "answer": 620751048350,
+   "got": 621737135750,
+   "right": false,
+   "reply": "621737135750"
+  }
+ ]
+}

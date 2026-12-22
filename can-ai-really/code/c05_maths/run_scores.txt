@@ -1,0 +1,43 @@
+haiku       all                        170/170 504
+haiku       times 2                     20/20  44
+haiku       times 3                     20/20  70
+haiku       times 4                     20/20  136
+haiku       times 5                     20/20  255
+haiku       times 6                     20/20  384
+haiku       times 8                     20/20  874
+haiku       times 10                    20/20  1267
+haiku       list 10                     10/10  212
+haiku       list 30                     10/10  791
+haiku       list 60                     10/10  1509
+haiku_tool  all                        170/170 142
+haiku_tool  times 2                     20/20  110
+haiku_tool  times 3                     20/20  111
+haiku_tool  times 4                     20/20  118
+haiku_tool  times 5                     20/20  119
+haiku_tool  times 6                     20/20  119
+haiku_tool  times 8                     20/20  125
+haiku_tool  times 10                    20/20  129
+haiku_tool  list 10                     10/10  150
+haiku_tool  list 30                     10/10  241
+haiku_tool  list 60                     10/10  358
+sonnet      all                        170/170 331
+sonnet      times 2                     20/20  35
+sonnet      times 3                     20/20  50
+sonnet      times 4                     20/20  106
+sonnet      times 5                     20/20  176
+sonnet      times 6                     20/20  256
+sonnet      times 8                     20/20  570
+sonnet      times 10                    20/20  964
+sonnet      list 10                     10/10  135
+sonnet      list 30                     10/10  357
+sonnet      list 60                     10/10  821
+long        15 digits, no tool           9/10  2920
+long        15 digits, calculator       10/10  135
+long        20 digits, no tool          10/10  4821
+long        20 digits, calculator       10/10  142
+small       paper 4                     17/20  
+small       head 2                      20/20  
+small       head 3                      10/20  
+small       head 4                       1/20  
+small       head 5                       0/20  
+small       head 6                       0/20  

@@ -1,0 +1,221 @@
+{
+ "haiku": {
+  "all": {
+   "right": 170,
+   "of": 170,
+   "tokens_written": 504
+  },
+  "times 2": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 44
+  },
+  "times 3": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 70
+  },
+  "times 4": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 136
+  },
+  "times 5": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 255
+  },
+  "times 6": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 384
+  },
+  "times 8": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 874
+  },
+  "times 10": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 1267
+  },
+  "list 10": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 212
+  },
+  "list 30": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 791
+  },
+  "list 60": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 1509
+  }
+ },
+ "haiku_tool": {
+  "all": {
+   "right": 170,
+   "of": 170,
+   "tokens_written": 142
+  },
+  "times 2": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 110
+  },
+  "times 3": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 111
+  },
+  "times 4": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 118
+  },
+  "times 5": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 119
+  },
+  "times 6": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 119
+  },
+  "times 8": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 125
+  },
+  "times 10": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 129
+  },
+  "list 10": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 150
+  },
+  "list 30": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 241
+  },
+  "list 60": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 358
+  }
+ },
+ "sonnet": {
+  "all": {
+   "right": 170,
+   "of": 170,
+   "tokens_written": 331
+  },
+  "times 2": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 35
+  },
+  "times 3": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 50
+  },
+  "times 4": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 106
+  },
+  "times 5": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 176
+  },
+  "times 6": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 256
+  },
+  "times 8": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 570
+  },
+  "times 10": {
+   "right": 20,
+   "of": 20,
+   "tokens_written": 964
+  },
+  "list 10": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 135
+  },
+  "list 30": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 357
+  },
+  "list 60": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 821
+  }
+ },
+ "long": {
+  "15 digits, no tool": {
+   "right": 9,
+   "of": 10,
+   "tokens_written": 2920
+  },
+  "15 digits, calculator": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 135
+  },
+  "20 digits, no tool": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 4821
+  },
+  "20 digits, calculator": {
+   "right": 10,
+   "of": 10,
+   "tokens_written": 142
+  }
+ },
+ "small": {
+  "paper 4": {
+   "right": 17,
+   "of": 20
+  },
+  "head 2": {
+   "right": 20,
+   "of": 20
+  },
+  "head 3": {
+   "right": 10,
+   "of": 20
+  },
+  "head 4": {
+   "right": 1,
+   "of": 20
+  },
+  "head 5": {
+   "right": 0,
+   "of": 20
+  },
+  "head 6": {
+   "right": 0,
+   "of": 20
+  }
+ }
+}

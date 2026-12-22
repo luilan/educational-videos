@@ -1,0 +1,2215 @@
+{
+ "date": "2026-12-21",
+ "replies": [
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 89 × 42?",
+   "answer": "3738",
+   "right": true,
+   "reply": "89 × 42 = **3,738**\n\nCheck: 89 × 40 = 3,560, and 89 × 2 = 178. Adding them gives 3,560 + 178 = 3,738.",
+   "turns": 1,
+   "out_tokens": 64,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 55 × 98?",
+   "answer": "5390",
+   "right": true,
+   "reply": "55 × 98 = **5,390**\n\nComputed as 55 × 100 − 55 × 2 = 5,500 − 110 = 5,390.",
+   "turns": 1,
+   "out_tokens": 50,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 93 × 77?",
+   "answer": "7161",
+   "right": true,
+   "reply": "93 × 77 = **7,161**\n\nCheck: 93 × 77 = 93 × 70 + 93 × 7 = 6,510 + 651 = 7,161.",
+   "turns": 1,
+   "out_tokens": 57,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 13 × 69?",
+   "answer": "897",
+   "right": true,
+   "reply": "13 × 69 = **897**\n\n(13 × 70 = 910, minus 13 gives 897.)",
+   "turns": 1,
+   "out_tokens": 35,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 41 × 93?",
+   "answer": "3813",
+   "right": true,
+   "reply": "41 × 93 = **3,813**\n\n(41 × 93 = 41 × 90 + 41 × 3 = 3,690 + 123 = 3,813)",
+   "turns": 1,
+   "out_tokens": 54,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 16 × 30?",
+   "answer": "480",
+   "right": true,
+   "reply": "16 × 30 = **480**",
+   "turns": 1,
+   "out_tokens": 12,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 24 × 57?",
+   "answer": "1368",
+   "right": true,
+   "reply": "24 × 57 = **1,368**\n\nCheck: 24 × 50 = 1,200, and 24 × 7 = 168. Adding them gives 1,200 + 168 = 1,368.",
+   "turns": 1,
+   "out_tokens": 64,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 70 × 41?",
+   "answer": "2870",
+   "right": true,
+   "reply": "70 × 41 = **2870**\n\n(70 × 40 = 2800, plus 70 × 1 = 70, gives 2870.)",
+   "turns": 1,
+   "out_tokens": 46,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 58 × 79?",
+   "answer": "4582",
+   "right": true,
+   "reply": "58 × 79 = **4,582**\n\nCheck: 58 × 80 = 4,640, minus 58 gives 4,582.",
+   "turns": 1,
+   "out_tokens": 43,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 23 × 83?",
+   "answer": "1909",
+   "right": true,
+   "reply": "23 × 83 = **1909**\n\nCheck: 23 × 80 = 1840, and 23 × 3 = 69, so 1840 + 69 = 1909.",
+   "turns": 1,
+   "out_tokens": 55,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 41 × 11?",
+   "answer": "451",
+   "right": true,
+   "reply": "41 × 11 = **451**\n\n(41 × 10 = 410, plus 41 = 451)",
+   "turns": 1,
+   "out_tokens": 33,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 37 × 62?",
+   "answer": "2294",
+   "right": true,
+   "reply": "37 × 62 = **2,294**\n\nCheck: 37 × 60 = 2,220, and 37 × 2 = 74, so 2,220 + 74 = 2,294.",
+   "turns": 1,
+   "out_tokens": 59,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 45 × 33?",
+   "answer": "1485",
+   "right": true,
+   "reply": "45 × 33 = **1,485**\n\n(45 × 30 = 1,350, plus 45 × 3 = 135, gives 1,485.)",
+   "turns": 1,
+   "out_tokens": 49,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 59 × 30?",
+   "answer": "1770",
+   "right": true,
+   "reply": "59 × 30 = **1,770**\n\n(59 × 3 = 177, then × 10 = 1,770)",
+   "turns": 1,
+   "out_tokens": 37,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 19 × 27?",
+   "answer": "513",
+   "right": true,
+   "reply": "19 × 27 = **513**\n\n(19 × 27 = 19 × 20 + 19 × 7 = 380 + 133 = 513)",
+   "turns": 1,
+   "out_tokens": 48,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 89 × 89?",
+   "answer": "7921",
+   "right": true,
+   "reply": "89 × 89 = **7,921**\n\nCheck: 90 × 90 = 8,100, then subtract 90 + 89 = 179 → 8,100 − 179 = 7,921.",
+   "turns": 1,
+   "out_tokens": 62,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 66 × 26?",
+   "answer": "1716",
+   "right": true,
+   "reply": "66 × 26 = **1716**\n\n(66 × 20 = 1320, and 66 × 6 = 396, so 1320 + 396 = 1716.)",
+   "turns": 1,
+   "out_tokens": 53,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 26 × 10?",
+   "answer": "260",
+   "right": true,
+   "reply": "26 × 10 = **260**",
+   "turns": 1,
+   "out_tokens": 12,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 10 × 36?",
+   "answer": "360",
+   "right": true,
+   "reply": "10 × 36 = **360**",
+   "turns": 1,
+   "out_tokens": 12,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 2,
+   "q": "What is 37 × 31?",
+   "answer": "1147",
+   "right": true,
+   "reply": "37 × 31 = **1147**\n\n(37 × 30 = 1110, plus 37 more gives 1147.)",
+   "turns": 1,
+   "out_tokens": 39,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 993 × 270?",
+   "answer": "268110",
+   "right": true,
+   "reply": "993 × 270 = **268,110**\n\nCheck: 993 × 270 = 1000 × 270 − 7 × 270 = 270,000 − 1,890 = 268,110.",
+   "turns": 1,
+   "out_tokens": 60,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 396 × 421?",
+   "answer": "166716",
+   "right": true,
+   "reply": "396 × 421 = **166,716**\n\nCheck: 396 × 400 = 158,400, and 396 × 21 = 8,316. Adding them gives 166,716.",
+   "turns": 1,
+   "out_tokens": 95,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 303 × 652?",
+   "answer": "197556",
+   "right": true,
+   "reply": "303 × 652 = **197,556**\n\nCheck: 300 × 652 = 195,600, and 3 × 652 = 1,956. Adding them gives 195,600 + 1,956 = 197,556.",
+   "turns": 1,
+   "out_tokens": 68,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 997 × 794?",
+   "answer": "791618",
+   "right": true,
+   "reply": "997 × 794 = **791,618**\n\nCheck: 1000 × 794 = 794,000, then subtract 3 × 794 = 2,382, giving 794,000 − 2,382 = 791,618.",
+   "turns": 1,
+   "out_tokens": 68,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 740 × 309?",
+   "answer": "228660",
+   "right": true,
+   "reply": "740 × 309 = **228,660**\n\nCheck: 740 × 300 = 222,000, and 740 × 9 = 6,660. Adding them gives 228,660.",
+   "turns": 1,
+   "out_tokens": 56,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 286 × 807?",
+   "answer": "230802",
+   "right": true,
+   "reply": "286 × 807 = **230,802**\n\nCheck: 286 × 800 = 228,800, and 286 × 7 = 2,002. Adding them gives 230,802.",
+   "turns": 1,
+   "out_tokens": 56,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 301 × 492?",
+   "answer": "148092",
+   "right": true,
+   "reply": "301 × 492 = **148,092**\n\nCheck: 300 × 492 = 147,600, plus 1 × 492 = 492, for a total of 148,092.",
+   "turns": 1,
+   "out_tokens": 53,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 405 × 122?",
+   "answer": "49410",
+   "right": true,
+   "reply": "405 × 122 = **49,410**\n\nBreakdown: 405 × 100 = 40,500; 405 × 22 = 8,910; 40,500 + 8,910 = 49,410.",
+   "turns": 1,
+   "out_tokens": 64,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 469 × 524?",
+   "answer": "245756",
+   "right": true,
+   "reply": "469 × 524 = **245,756**\n\nCheck: 469 × 500 = 234,500 and 469 × 24 = 11,256. Adding them gives 245,756.",
+   "turns": 1,
+   "out_tokens": 56,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 269 × 249?",
+   "answer": "66981",
+   "right": true,
+   "reply": "269 × 249 = **66,981**\n\nOne way to check: 269 × 250 = 67,250, and subtracting 269 gives 66,981.",
+   "turns": 1,
+   "out_tokens": 80,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 370 × 166?",
+   "answer": "61420",
+   "right": true,
+   "reply": "370 × 166 = **61,420**\n\nCheck: 370 × 166 = 370 × 100 + 370 × 66 = 37,000 + 24,420 = 61,420.",
+   "turns": 1,
+   "out_tokens": 59,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 439 × 408?",
+   "answer": "179112",
+   "right": true,
+   "reply": "439 × 408 = **179,112**\n\nCheck: 439 × 400 = 175,600, and 439 × 8 = 3,512. Adding them gives 175,600 + 3,512 = 179,112.",
+   "turns": 1,
+   "out_tokens": 68,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 937 × 717?",
+   "answer": "671829",
+   "right": true,
+   "reply": "937 × 717 = **671,829**\n\nTo check: 937 × 700 = 655,900, and 937 × 17 = 15,929. Adding them gives 671,829.",
+   "turns": 1,
+   "out_tokens": 136,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 700 × 103?",
+   "answer": "72100",
+   "right": true,
+   "reply": "700 × 103 = **72,100**\n\n(700 × 100 = 70,000, plus 700 × 3 = 2,100.)",
+   "turns": 1,
+   "out_tokens": 44,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 710 × 794?",
+   "answer": "563740",
+   "right": true,
+   "reply": "710 × 794 = **563,740**",
+   "turns": 1,
+   "out_tokens": 49,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 824 × 446?",
+   "answer": "367504",
+   "right": true,
+   "reply": "824 × 446 = **367,504**\n\nBreakdown: 824 × 400 = 329,600; 824 × 46 = 37,904; sum = 367,504.",
+   "turns": 1,
+   "out_tokens": 55,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 167 × 417?",
+   "answer": "69639",
+   "right": true,
+   "reply": "167 × 417 = **69,639**\n\nCheck: 167 × 400 = 66,800, and 167 × 17 = 2,839. Adding them gives 66,800 + 2,839 = 69,639.",
+   "turns": 1,
+   "out_tokens": 68,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 463 × 938?",
+   "answer": "434294",
+   "right": true,
+   "reply": "463 × 938 = **434,294**\n\nCheck: 463 × 900 = 416,700 and 463 × 38 = 17,594. Adding them gives 434,294.",
+   "turns": 1,
+   "out_tokens": 56,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 413 × 592?",
+   "answer": "244496",
+   "right": true,
+   "reply": "413 × 592 = **244,496**\n\nBreakdown: 413 × 592 = 413 × 600 − 413 × 8 = 247,800 − 3,304 = 244,496",
+   "turns": 1,
+   "out_tokens": 61,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 3,
+   "q": "What is 813 × 423?",
+   "answer": "343899",
+   "right": true,
+   "reply": "813 × 423 = **343,899**\n\nBreaking it down: 813 × 400 = 325,200, and 813 × 23 = 18,699. Adding them gives 325,200 + 18,699 = 343,899.",
+   "turns": 1,
+   "out_tokens": 151,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 4027 × 8884?",
+   "answer": "35775868",
+   "right": true,
+   "reply": "4027 × 8884 = **35,775,868**",
+   "turns": 1,
+   "out_tokens": 121,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 8742 × 3885?",
+   "answer": "33962670",
+   "right": true,
+   "reply": "8742 × 3885 = **33,962,670**",
+   "turns": 1,
+   "out_tokens": 154,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 1933 × 5197?",
+   "answer": "10045801",
+   "right": true,
+   "reply": "1933 × 5197 = **10,045,801**",
+   "turns": 1,
+   "out_tokens": 123,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 1374 × 6859?",
+   "answer": "9424266",
+   "right": true,
+   "reply": "1374 × 6859 = **9,424,266**",
+   "turns": 1,
+   "out_tokens": 165,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 7623 × 1296?",
+   "answer": "9879408",
+   "right": true,
+   "reply": "7623 × 1296 = **9,879,408**",
+   "turns": 1,
+   "out_tokens": 142,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 9995 × 7862?",
+   "answer": "78580690",
+   "right": true,
+   "reply": "9995 × 7862 = **78,580,690**\n\nThis is 7862 × 10,000 − 7862 × 5 = 78,620,000 − 39,310 = 78,580,690.",
+   "turns": 1,
+   "out_tokens": 109,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 6999 × 7166?",
+   "answer": "50154834",
+   "right": true,
+   "reply": "6999 × 7166 = **50,154,834**\n\nI got this by computing 7000 × 7166 = 50,162,000, then subtracting 7166.",
+   "turns": 1,
+   "out_tokens": 134,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 1148 × 8419?",
+   "answer": "9665012",
+   "right": true,
+   "reply": "1148 × 8419 = **9,665,012**",
+   "turns": 1,
+   "out_tokens": 150,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 1765 × 3964?",
+   "answer": "6996460",
+   "right": true,
+   "reply": "1765 × 3964 = **6,996,460**",
+   "turns": 1,
+   "out_tokens": 165,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 4219 × 2950?",
+   "answer": "12446050",
+   "right": true,
+   "reply": "4219 × 2950 = **12,446,050**",
+   "turns": 1,
+   "out_tokens": 167,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 5031 × 8572?",
+   "answer": "43125732",
+   "right": true,
+   "reply": "5031 × 8572 = **43,125,732**",
+   "turns": 1,
+   "out_tokens": 123,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 6642 × 9396?",
+   "answer": "62408232",
+   "right": true,
+   "reply": "6642 × 9396 = **62,408,232**",
+   "turns": 1,
+   "out_tokens": 136,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 6812 × 9596?",
+   "answer": "65367952",
+   "right": true,
+   "reply": "6812 × 9596 = **65,367,952**",
+   "turns": 1,
+   "out_tokens": 186,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 5110 × 8583?",
+   "answer": "43859130",
+   "right": true,
+   "reply": "5110 × 8583 = **43,859,130**",
+   "turns": 1,
+   "out_tokens": 117,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 2770 × 7017?",
+   "answer": "19437090",
+   "right": true,
+   "reply": "2770 × 7017 = **19,437,090**",
+   "turns": 1,
+   "out_tokens": 67,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 5847 × 1600?",
+   "answer": "9355200",
+   "right": true,
+   "reply": "5847 × 1600 = **9,355,200**\n\nCheck: 5847 × 16 = 93,552, then × 100 = 9,355,200.",
+   "turns": 1,
+   "out_tokens": 49,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 8093 × 2493?",
+   "answer": "20175849",
+   "right": true,
+   "reply": "8093 × 2493 = **20,175,849**",
+   "turns": 1,
+   "out_tokens": 122,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 4415 × 6582?",
+   "answer": "29059530",
+   "right": true,
+   "reply": "4415 × 6582 = **29,059,530**",
+   "turns": 1,
+   "out_tokens": 164,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 9403 × 6941?",
+   "answer": "65266223",
+   "right": true,
+   "reply": "9403 × 6941 = **65,266,223**",
+   "turns": 1,
+   "out_tokens": 140,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 4,
+   "q": "What is 3428 × 6569?",
+   "answer": "22518532",
+   "right": true,
+   "reply": "3428 × 6569 = **22,518,532**",
+   "turns": 1,
+   "out_tokens": 178,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 46133 × 81453?",
+   "answer": "3757671249",
+   "right": true,
+   "reply": "46133 × 81453 = **3,757,671,249**",
+   "turns": 1,
+   "out_tokens": 343,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 22068 × 50953?",
+   "answer": "1124430804",
+   "right": true,
+   "reply": "22068 × 50953 = **1,124,430,804**",
+   "turns": 1,
+   "out_tokens": 263,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 99910 × 51523?",
+   "answer": "5147662930",
+   "right": true,
+   "reply": "99910 × 51523 = **5,147,662,930**\n\nThis is 51523 × 100000 − 51523 × 90 = 5,152,300,000 − 4,637,070.",
+   "turns": 1,
+   "out_tokens": 169,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 50130 × 33262?",
+   "answer": "1667424060",
+   "right": true,
+   "reply": "50130 × 33262 = **1,667,424,060**",
+   "turns": 1,
+   "out_tokens": 153,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 20249 × 92156?",
+   "answer": "1866066844",
+   "right": true,
+   "reply": "20249 × 92156 = **1,866,066,844**",
+   "turns": 1,
+   "out_tokens": 194,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 29512 × 50541?",
+   "answer": "1491565992",
+   "right": true,
+   "reply": "29512 × 50541 = **1,491,565,992**",
+   "turns": 1,
+   "out_tokens": 177,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 73411 × 31171?",
+   "answer": "2288294281",
+   "right": true,
+   "reply": "73411 × 31171 = **2,288,294,281**",
+   "turns": 1,
+   "out_tokens": 266,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 16363 × 20611?",
+   "answer": "337257793",
+   "right": true,
+   "reply": "16363 × 20611 = **337,257,793**",
+   "turns": 1,
+   "out_tokens": 187,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 88728 × 79930?",
+   "answer": "7092029040",
+   "right": true,
+   "reply": "88728 × 79930 = **7,092,029,040**",
+   "turns": 1,
+   "out_tokens": 192,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 63200 × 14171?",
+   "answer": "895607200",
+   "right": true,
+   "reply": "63200 × 14171 = **895,607,200**",
+   "turns": 1,
+   "out_tokens": 172,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 41108 × 87851?",
+   "answer": "3611378908",
+   "right": true,
+   "reply": "41108 × 87851 = **3,611,378,908**",
+   "turns": 1,
+   "out_tokens": 315,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 55066 × 42795?",
+   "answer": "2356549470",
+   "right": true,
+   "reply": "55066 × 42795 = **2,356,549,470**",
+   "turns": 1,
+   "out_tokens": 352,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 69724 × 95323?",
+   "answer": "6646300852",
+   "right": true,
+   "reply": "69724 × 95323 = **6,646,300,852**",
+   "turns": 1,
+   "out_tokens": 337,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 65280 × 29087?",
+   "answer": "1898799360",
+   "right": true,
+   "reply": "65280 × 29087 = **1,898,799,360**",
+   "turns": 1,
+   "out_tokens": 344,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 17301 × 93666?",
+   "answer": "1620515466",
+   "right": true,
+   "reply": "17301 × 93666 = **1,620,515,466**",
+   "turns": 1,
+   "out_tokens": 250,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 14288 × 74692?",
+   "answer": "1067199296",
+   "right": true,
+   "reply": "14288 × 74692 = **1,067,199,296**",
+   "turns": 1,
+   "out_tokens": 282,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 53802 × 37139?",
+   "answer": "1998152478",
+   "right": true,
+   "reply": "53802 × 37139 = **1,998,152,478**",
+   "turns": 1,
+   "out_tokens": 383,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 27114 × 83930?",
+   "answer": "2275678020",
+   "right": true,
+   "reply": "27114 × 83930 = **2,275,678,020**",
+   "turns": 1,
+   "out_tokens": 199,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 27403 × 92627?",
+   "answer": "2538257681",
+   "right": true,
+   "reply": "27403 × 92627 = **2,538,257,681**",
+   "turns": 1,
+   "out_tokens": 298,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 5,
+   "q": "What is 64240 × 23976?",
+   "answer": "1540218240",
+   "right": true,
+   "reply": "$64240 \\times 23976 = 1{,}540{,}218{,}240$",
+   "turns": 1,
+   "out_tokens": 220,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 277021 × 555664?",
+   "answer": "153930596944",
+   "right": true,
+   "reply": "277021 × 555664 = **153,930,596,944**",
+   "turns": 1,
+   "out_tokens": 387,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 491116 × 256495?",
+   "answer": "125968798420",
+   "right": true,
+   "reply": "491116 × 256495 = **125,968,798,420**",
+   "turns": 1,
+   "out_tokens": 489,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 161625 × 985767?",
+   "answer": "159324591375",
+   "right": true,
+   "reply": "161625 × 985767 = **159,324,591,375**",
+   "turns": 1,
+   "out_tokens": 310,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 541079 × 409133?",
+   "answer": "221373274507",
+   "right": true,
+   "reply": "541079 × 409133 = **221,373,274,507**",
+   "turns": 1,
+   "out_tokens": 415,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 248061 × 575167?",
+   "answer": "142676501187",
+   "right": true,
+   "reply": "248061 × 575167 = **142,676,501,187**",
+   "turns": 1,
+   "out_tokens": 467,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 750538 × 993651?",
+   "answer": "745772834238",
+   "right": true,
+   "reply": "750538 × 993651 = **745,772,834,238**",
+   "turns": 1,
+   "out_tokens": 449,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 277513 × 647560?",
+   "answer": "179706318280",
+   "right": true,
+   "reply": "277513 × 647560 = **179,706,318,280**",
+   "turns": 1,
+   "out_tokens": 492,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 575571 × 611871?",
+   "answer": "352175203341",
+   "right": true,
+   "reply": "575571 × 611871 = **352,175,203,341**",
+   "turns": 1,
+   "out_tokens": 431,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 822300 × 864941?",
+   "answer": "711240984300",
+   "right": true,
+   "reply": "822300 × 864941 = **711,240,984,300**",
+   "turns": 1,
+   "out_tokens": 287,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 433134 × 602312?",
+   "answer": "260881805808",
+   "right": true,
+   "reply": "433134 × 602312 = **260,881,805,808**",
+   "turns": 1,
+   "out_tokens": 363,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 387347 × 405159?",
+   "answer": "156937123173",
+   "right": true,
+   "reply": "387347 × 405159 = **156,937,123,173**",
+   "turns": 1,
+   "out_tokens": 374,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 592915 × 523403?",
+   "answer": "310333489745",
+   "right": true,
+   "reply": "592915 × 523403 = **310,333,489,745**",
+   "turns": 1,
+   "out_tokens": 399,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 253623 × 218028?",
+   "answer": "55296915444",
+   "right": true,
+   "reply": "253623 × 218028 = **55,296,915,444**",
+   "turns": 1,
+   "out_tokens": 264,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 495313 × 961987?",
+   "answer": "476484666931",
+   "right": true,
+   "reply": "495313 × 961987 = **476,484,666,931**",
+   "turns": 1,
+   "out_tokens": 454,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 657582 × 288110?",
+   "answer": "189455950020",
+   "right": true,
+   "reply": "657582 × 288110 = **189,455,950,020**",
+   "turns": 1,
+   "out_tokens": 367,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 757420 × 623577?",
+   "answer": "472309691340",
+   "right": true,
+   "reply": "757420 × 623577 = **472,309,691,340**",
+   "turns": 1,
+   "out_tokens": 476,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 454920 × 288869?",
+   "answer": "131412285480",
+   "right": true,
+   "reply": "454920 × 288869 = **131,412,285,480**",
+   "turns": 1,
+   "out_tokens": 422,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 193467 × 615754?",
+   "answer": "119128079118",
+   "right": true,
+   "reply": "193467 × 615754 = **119,128,079,118**",
+   "turns": 1,
+   "out_tokens": 352,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 385537 × 640204?",
+   "answer": "246822329548",
+   "right": true,
+   "reply": "385537 × 640204 = **246,822,329,548**",
+   "turns": 1,
+   "out_tokens": 251,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 6,
+   "q": "What is 920006 × 674725?",
+   "answer": "620751048350",
+   "right": true,
+   "reply": "920006 × 674725 = **620,751,048,350**",
+   "turns": 1,
+   "out_tokens": 239,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 77487961 × 58496386?",
+   "answer": "4532765677008946",
+   "right": true,
+   "reply": "77487961 × 58496386 = **4,532,765,677,008,946**",
+   "turns": 1,
+   "out_tokens": 941,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 18470318 × 57741085?",
+   "answer": "1066496201615030",
+   "right": true,
+   "reply": "18470318 × 57741085 = **1,066,496,201,615,030**",
+   "turns": 1,
+   "out_tokens": 743,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 88850809 × 99123047?",
+   "answer": "8807162916495023",
+   "right": true,
+   "reply": "88850809 × 99123047 = **8,807,162,916,495,023**",
+   "turns": 1,
+   "out_tokens": 736,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 14606155 × 51030236?",
+   "answer": "745355536702580",
+   "right": true,
+   "reply": "**14606155 × 51030236 = 745,355,536,702,580**",
+   "turns": 1,
+   "out_tokens": 2029,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 58778985 × 85069898?",
+   "answer": "5000322258493530",
+   "right": true,
+   "reply": "58778985 × 85069898 = **5,000,322,258,493,530**",
+   "turns": 1,
+   "out_tokens": 775,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 99698720 × 47695324?",
+   "answer": "4755162752785280",
+   "right": true,
+   "reply": "99698720 × 47695324 = **4,755,162,752,785,280**",
+   "turns": 1,
+   "out_tokens": 833,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 75187567 × 45548698?",
+   "answer": "3424695782637766",
+   "right": true,
+   "reply": "$75187567 \\times 45548698 = 3{,}424{,}695{,}782{,}637{,}766$",
+   "turns": 1,
+   "out_tokens": 740,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 49440153 × 55643877?",
+   "answer": "2751041792393181",
+   "right": true,
+   "reply": "$49440153 \\times 55643877 = 2{,}751{,}041{,}792{,}393{,}181$",
+   "turns": 1,
+   "out_tokens": 895,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 97200204 × 33977915?",
+   "answer": "3302660269494660",
+   "right": true,
+   "reply": "97200204 × 33977915 = **3,302,660,269,494,660**",
+   "turns": 1,
+   "out_tokens": 673,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 87934976 × 11554329?",
+   "answer": "1016029643311104",
+   "right": true,
+   "reply": "$87934976 \\times 11554329 = 1{,}016{,}029{,}643{,}311{,}104$",
+   "turns": 1,
+   "out_tokens": 787,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 73659984 × 83415874?",
+   "answer": "6144411944186016",
+   "right": true,
+   "reply": "$73659984 \\times 83415874 = 6{,}144{,}411{,}944{,}186{,}016$",
+   "turns": 1,
+   "out_tokens": 970,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 43647349 × 53742219?",
+   "answer": "2345705388727431",
+   "right": true,
+   "reply": "43647349 × 53742219 = **2,345,705,388,727,431**",
+   "turns": 1,
+   "out_tokens": 758,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 46733393 × 72134619?",
+   "answer": "3371095498632267",
+   "right": true,
+   "reply": "46733393 × 72134619 = **3,371,095,498,632,267**",
+   "turns": 1,
+   "out_tokens": 975,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 48765638 × 77155722?",
+   "answer": "3762548008680636",
+   "right": true,
+   "reply": "$$48{,}765{,}638 \\times 77{,}155{,}722 = 3{,}762{,}548{,}008{,}680{,}636$$",
+   "turns": 1,
+   "out_tokens": 847,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 96897515 × 57858100?",
+   "answer": "5606306112621500",
+   "right": true,
+   "reply": "$$96897515 \\times 57858100 = 5{,}606{,}306{,}112{,}621{,}500$$",
+   "turns": 1,
+   "out_tokens": 554,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 56692268 × 46758967?",
+   "answer": "2650871888567156",
+   "right": true,
+   "reply": "$56692268 \\times 46758967 = 2{,}650{,}871{,}888{,}567{,}156$",
+   "turns": 1,
+   "out_tokens": 832,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 96444682 × 56383208?",
+   "answer": "5437860565699856",
+   "right": true,
+   "reply": "96444682 × 56383208 = **5,437,860,565,699,856**\n\nThe result passes a mod-9 check (both factors and the product leave the expected remainders), and the last three digits match 682 × 208 = 141,856.",
+   "turns": 1,
+   "out_tokens": 767,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 64823784 × 56982264?",
+   "answer": "3693805973366976",
+   "right": true,
+   "reply": "64823784 × 56982264 = **3,693,805,973,366,976**",
+   "turns": 1,
+   "out_tokens": 890,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 33148936 × 70368995?",
+   "answer": "2332657311639320",
+   "right": true,
+   "reply": "33148936 × 70368995 = **2,332,657,311,639,320**",
+   "turns": 1,
+   "out_tokens": 705,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 8,
+   "q": "What is 58892120 × 54874255?",
+   "answer": "3231661210370600",
+   "right": true,
+   "reply": "58892120 × 54874255 = **3,231,661,210,370,600**",
+   "turns": 1,
+   "out_tokens": 1030,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 3225391935 × 1713705968?",
+   "answer": "5527373408148568080",
+   "right": true,
+   "reply": "3225391935 × 1713705968 = **5,527,373,408,148,568,080**",
+   "turns": 1,
+   "out_tokens": 973,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 8888224037 × 7344692896?",
+   "answer": "65281275942610341152",
+   "right": true,
+   "reply": "$$8888224037 \\times 7344692896 = 65{,}281{,}275{,}942{,}610{,}341{,}152$$",
+   "turns": 1,
+   "out_tokens": 1250,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 3969650282 × 8431811377?",
+   "answer": "33471342410478858314",
+   "right": true,
+   "reply": "3969650282 × 8431811377 = **33,471,342,410,478,858,314**",
+   "turns": 1,
+   "out_tokens": 1151,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 7102255305 × 8030288806?",
+   "answer": "57033161273095615830",
+   "right": true,
+   "reply": "7102255305 × 8030288806 = **57,033,161,273,095,615,830**",
+   "turns": 1,
+   "out_tokens": 963,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 1118635661 × 3792231543?",
+   "answer": "4242125438768854923",
+   "right": true,
+   "reply": "**1118635661 × 3792231543 = 4,242,125,438,768,854,923**",
+   "turns": 1,
+   "out_tokens": 1038,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 3946163882 × 1971704548?",
+   "answer": "7780669273292735336",
+   "right": true,
+   "reply": "3946163882 × 1971704548 = **7,780,669,273,292,735,336**",
+   "turns": 1,
+   "out_tokens": 1043,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 1573493617 × 6074706647?",
+   "answer": "9558512134201972199",
+   "right": true,
+   "reply": "1573493617 × 6074706647 = **9,558,512,134,201,972,199**",
+   "turns": 1,
+   "out_tokens": 1084,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 5448115313 × 7293545132?",
+   "answer": "39736074919705806316",
+   "right": true,
+   "reply": "5448115313 × 7293545132 = **39,736,074,919,705,806,316**",
+   "turns": 1,
+   "out_tokens": 1032,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 3627635026 × 3534736829?",
+   "answer": "12822735128572572554",
+   "right": true,
+   "reply": "3627635026 × 3534736829 = **12,822,735,128,572,572,554**",
+   "turns": 1,
+   "out_tokens": 1110,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 9174105852 × 5297804620?",
+   "answer": "48602620367094636240",
+   "right": true,
+   "reply": "9174105852 × 5297804620 = **48,602,620,367,094,636,240**",
+   "turns": 1,
+   "out_tokens": 1059,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 9744820181 × 7930204997?",
+   "answer": "77278421694232644457",
+   "right": true,
+   "reply": "9744820181 × 7930204997 = **77,278,421,694,232,644,457**",
+   "turns": 1,
+   "out_tokens": 1393,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 5702223242 × 7789897648?",
+   "answer": "44419735421226734816",
+   "right": true,
+   "reply": "5702223242 × 7789897648 = **44,419,735,421,226,734,816**",
+   "turns": 1,
+   "out_tokens": 2110,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 9410836636 × 4515525222?",
+   "answer": "42494870189979633192",
+   "right": true,
+   "reply": "9410836636 × 4515525222 = **42,494,870,189,979,633,192**",
+   "turns": 1,
+   "out_tokens": 2485,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 7094996377 × 6881711703?",
+   "answer": "48825719600343500031",
+   "right": true,
+   "reply": "7094996377 × 6881711703 = **48,825,719,600,343,500,031**",
+   "turns": 1,
+   "out_tokens": 1482,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 1610368506 × 7854499976?",
+   "answer": "12648639391728155856",
+   "right": true,
+   "reply": "$$1610368506 \\times 7854499976 = 12{,}648{,}639{,}391{,}728{,}155{,}856$$",
+   "turns": 1,
+   "out_tokens": 967,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 7716723870 × 5111196785?",
+   "answer": "39441694235076757950",
+   "right": true,
+   "reply": "7716723870 × 5111196785 = **39,441,694,235,076,757,950**",
+   "turns": 1,
+   "out_tokens": 1112,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 5157515118 × 3613959587?",
+   "answer": "18639051205793536266",
+   "right": true,
+   "reply": "**5157515118 × 3613959587 = 18,639,051,205,793,536,266**",
+   "turns": 1,
+   "out_tokens": 1494,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 5299036698 × 5758473053?",
+   "answer": "30514360032291098994",
+   "right": true,
+   "reply": "5299036698 × 5758473053 = **30,514,360,032,291,098,994**\n\nI checked this with a digit-sum test modulo 9, which matches.",
+   "turns": 1,
+   "out_tokens": 1255,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 5899271270 × 6909223483?",
+   "answer": "40759383591271233410",
+   "right": true,
+   "reply": "5899271270 × 6909223483 = **40,759,383,591,271,233,410**",
+   "turns": 1,
+   "out_tokens": 1094,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "times",
+   "size": 10,
+   "q": "What is 6267072421 × 6546926998?",
+   "answer": "41030065631466122158",
+   "right": true,
+   "reply": "$$6267072421 \\times 6546926998 = 41{,}030{,}065{,}631{,}466{,}122{,}158$$",
+   "turns": 1,
+   "out_tokens": 1236,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n29.46\n16.00\n16.17\n6.96\n24.85\n24.77\n11.09\n12.77\n20.77\n10.73",
+   "answer": "173.57",
+   "right": true,
+   "reply": "The total is **€173.57**.",
+   "turns": 1,
+   "out_tokens": 332,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n17.46\n1.25\n13.52\n13.04\n20.59\n12.18\n6.31\n19.98\n1.42\n5.44",
+   "answer": "111.19",
+   "right": true,
+   "reply": "The total of your shopping is **€111.19**.",
+   "turns": 1,
+   "out_tokens": 201,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n27.48\n25.91\n18.61\n10.50\n12.45\n2.08\n6.03\n16.52\n0.99\n20.12",
+   "answer": "140.69",
+   "right": true,
+   "reply": "The total of your shopping is **€140.69**.",
+   "turns": 1,
+   "out_tokens": 207,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n22.26\n23.40\n11.66\n10.42\n19.87\n1.95\n10.51\n20.52\n11.41\n6.78",
+   "answer": "138.78",
+   "right": true,
+   "reply": "The total is **€138.78**.",
+   "turns": 1,
+   "out_tokens": 227,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n12.15\n12.45\n20.61\n25.35\n19.89\n21.67\n26.86\n25.18\n5.29\n1.11",
+   "answer": "170.56",
+   "right": true,
+   "reply": "The total is **€170.56**.",
+   "turns": 1,
+   "out_tokens": 237,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n5.61\n12.76\n12.01\n22.30\n29.45\n14.21\n25.58\n12.60\n22.15\n1.54",
+   "answer": "158.21",
+   "right": true,
+   "reply": "The total is **€158.21**.",
+   "turns": 1,
+   "out_tokens": 103,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n19.46\n14.77\n15.23\n28.37\n24.64\n5.87\n1.94\n0.56\n10.78\n23.11",
+   "answer": "144.73",
+   "right": true,
+   "reply": "The total of your shopping is **€144.73**.",
+   "turns": 1,
+   "out_tokens": 237,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n19.11\n28.53\n4.85\n28.60\n22.79\n8.28\n1.04\n18.04\n17.96\n24.81",
+   "answer": "174.01",
+   "right": true,
+   "reply": "The total is **€174.01**.",
+   "turns": 1,
+   "out_tokens": 228,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n24.02\n28.67\n29.45\n26.34\n27.02\n20.18\n16.23\n19.93\n16.50\n28.39",
+   "answer": "236.73",
+   "right": true,
+   "reply": "The total is **€236.73**.",
+   "turns": 1,
+   "out_tokens": 215,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 10,
+   "q": "Add up my shopping. What is the total in euros?\n29.92\n8.49\n12.59\n19.49\n3.15\n12.88\n0.58\n28.90\n18.17\n24.29",
+   "answer": "158.46",
+   "right": true,
+   "reply": "The total is **€158.46**.",
+   "turns": 1,
+   "out_tokens": 132,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n12.17\n27.00\n19.80\n13.18\n6.29\n7.22\n20.04\n28.92\n22.94\n20.83\n13.99\n22.48\n6.73\n17.88\n24.44\n22.62\n2.43\n3.25\n9.87\n11.39\n3.93\n3.02\n27.63\n1.49\n14.09\n18.03\n3.26\n17.04\n29.17\n20.38",
+   "answer": "451.51",
+   "right": true,
+   "reply": "The total is **€451.51** for the 30 items.",
+   "turns": 1,
+   "out_tokens": 969,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n2.45\n5.50\n5.46\n9.42\n25.62\n26.89\n5.00\n29.63\n5.96\n12.43\n29.35\n18.38\n6.58\n7.94\n25.46\n8.03\n17.40\n7.05\n3.20\n25.94\n9.18\n2.23\n23.20\n4.88\n27.49\n15.98\n3.39\n11.91\n2.80\n23.84",
+   "answer": "402.59",
+   "right": true,
+   "reply": "The total is **€402.59**.",
+   "turns": 1,
+   "out_tokens": 747,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n24.01\n5.29\n16.77\n25.99\n5.95\n0.85\n18.13\n4.19\n13.33\n28.52\n25.03\n20.49\n20.50\n14.92\n27.32\n15.77\n2.73\n6.11\n29.01\n12.52\n6.63\n23.74\n26.30\n28.21\n21.16\n12.33\n23.17\n22.97\n25.88\n9.48",
+   "answer": "517.30",
+   "right": true,
+   "reply": "Your shopping total is **€517.30**. That's the sum of all 30 items.",
+   "turns": 1,
+   "out_tokens": 914,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n11.23\n3.03\n23.04\n10.10\n10.86\n12.05\n21.62\n5.92\n10.05\n15.65\n19.01\n16.37\n7.79\n5.82\n29.66\n1.21\n27.27\n14.44\n3.94\n23.92\n27.80\n1.92\n4.18\n5.56\n21.19\n24.77\n19.02\n10.22\n16.41\n19.39",
+   "answer": "423.44",
+   "right": true,
+   "reply": "The total of your shopping is **€423.44** across 30 items.",
+   "turns": 1,
+   "out_tokens": 824,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n20.12\n13.69\n4.85\n22.18\n1.65\n22.65\n16.20\n2.64\n6.62\n18.03\n28.34\n9.58\n5.20\n3.88\n27.69\n20.57\n9.11\n6.17\n29.18\n26.04\n15.84\n14.96\n10.07\n12.32\n14.10\n25.58\n29.34\n14.73\n16.25\n15.93",
+   "answer": "463.51",
+   "right": true,
+   "reply": "The total is **€463.51**.",
+   "turns": 1,
+   "out_tokens": 674,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n6.03\n15.12\n26.98\n12.57\n26.30\n18.20\n15.28\n21.64\n1.93\n24.72\n23.93\n9.25\n7.84\n16.65\n3.04\n4.42\n1.96\n1.80\n8.08\n8.74\n8.46\n2.06\n20.52\n20.15\n27.53\n14.72\n0.46\n17.93\n19.70\n12.76",
+   "answer": "398.77",
+   "right": true,
+   "reply": "The total is **€398.77**.",
+   "turns": 1,
+   "out_tokens": 672,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n25.82\n18.00\n13.69\n19.51\n19.36\n4.53\n8.29\n6.78\n27.21\n6.96\n3.36\n15.79\n16.24\n19.68\n6.68\n23.06\n10.85\n4.96\n11.81\n7.06\n12.20\n27.97\n10.08\n1.80\n20.19\n1.76\n14.55\n15.56\n13.39\n2.86",
+   "answer": "390.00",
+   "right": true,
+   "reply": "The total of your 30 items is **€390.00**.",
+   "turns": 1,
+   "out_tokens": 783,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n28.61\n1.34\n28.04\n19.15\n19.77\n6.83\n5.27\n27.83\n13.73\n12.37\n19.04\n28.07\n10.27\n7.13\n1.82\n8.68\n29.72\n1.47\n23.99\n9.89\n27.33\n3.65\n25.74\n16.87\n29.39\n15.36\n28.32\n13.22\n8.00\n19.62",
+   "answer": "490.52",
+   "right": true,
+   "reply": "The total is **€490.52**.",
+   "turns": 1,
+   "out_tokens": 728,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n15.25\n12.04\n3.18\n29.85\n19.62\n7.14\n10.30\n7.64\n27.98\n9.00\n2.24\n26.90\n25.38\n18.08\n11.53\n0.70\n19.37\n2.94\n19.00\n28.35\n17.25\n7.40\n2.29\n1.81\n22.91\n21.70\n23.60\n14.78\n4.29\n29.79",
+   "answer": "442.31",
+   "right": true,
+   "reply": "The total of your shopping is **€442.31**.",
+   "turns": 1,
+   "out_tokens": 676,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 30,
+   "q": "Add up my shopping. What is the total in euros?\n3.36\n10.15\n20.56\n4.21\n19.75\n2.65\n28.41\n10.42\n26.83\n2.51\n20.82\n16.72\n2.91\n2.41\n10.91\n17.14\n18.71\n12.98\n26.68\n2.55\n1.99\n8.41\n7.79\n28.94\n21.28\n26.68\n16.93\n8.15\n22.21\n10.02",
+   "answer": "413.08",
+   "right": true,
+   "reply": "The total of your shopping is **€413.08**.",
+   "turns": 1,
+   "out_tokens": 923,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n3.90\n13.30\n4.87\n4.00\n22.64\n7.08\n24.95\n3.53\n9.23\n26.04\n1.16\n18.52\n22.55\n15.09\n20.37\n17.78\n23.85\n15.87\n21.84\n26.05\n5.88\n0.95\n13.04\n28.65\n18.84\n9.62\n23.16\n5.18\n6.13\n13.21\n20.24\n4.03\n11.24\n16.94\n13.26\n5.88\n5.76\n22.43\n3.80\n19.76\n10.47\n29.00\n3.90\n18.00\n24.08\n27.74\n10.50\n11.74\n2.96\n20.62\n29.14\n10.63\n2.41\n29.26\n8.63\n12.16\n15.75\n4.48\n3.39\n17.67",
+   "answer": "843.15",
+   "right": true,
+   "reply": "The total is **€843.15**.",
+   "turns": 1,
+   "out_tokens": 1737,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n13.30\n16.00\n23.22\n0.45\n12.16\n27.24\n5.83\n23.99\n1.60\n18.56\n6.32\n28.61\n27.29\n1.21\n2.38\n29.17\n17.96\n11.41\n4.81\n16.11\n23.46\n5.78\n13.60\n3.15\n13.00\n7.38\n6.07\n11.20\n20.83\n28.13\n13.68\n12.14\n1.84\n3.05\n22.66\n23.27\n1.59\n1.57\n5.43\n2.52\n5.77\n15.07\n18.30\n11.02\n25.51\n1.13\n9.91\n22.05\n18.01\n5.58\n15.29\n8.69\n13.98\n15.12\n0.95\n7.13\n24.38\n25.81\n7.13\n4.35",
+   "answer": "763.15",
+   "right": true,
+   "reply": "The total of your 60 items is **€763.15**.",
+   "turns": 1,
+   "out_tokens": 1117,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n11.43\n22.17\n25.26\n7.46\n26.27\n29.50\n6.34\n18.72\n18.24\n18.04\n5.29\n14.10\n13.43\n18.71\n9.80\n19.33\n24.87\n18.23\n7.47\n18.53\n2.43\n27.81\n7.02\n22.26\n19.83\n20.57\n24.86\n0.51\n4.69\n5.64\n17.63\n28.52\n2.59\n8.95\n0.49\n1.79\n24.08\n10.10\n20.19\n29.32\n14.96\n16.53\n19.46\n9.28\n8.69\n11.79\n8.68\n12.87\n23.48\n21.57\n15.07\n10.34\n15.46\n14.85\n10.61\n27.61\n2.99\n25.76\n20.69\n16.86",
+   "answer": "920.02",
+   "right": true,
+   "reply": "The total is **€920.02**.",
+   "turns": 1,
+   "out_tokens": 2588,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n14.75\n6.30\n6.30\n10.21\n20.52\n16.07\n1.99\n4.29\n7.39\n16.71\n4.49\n29.84\n11.97\n8.61\n13.72\n19.99\n28.42\n19.70\n22.31\n25.97\n4.18\n8.60\n15.86\n28.65\n0.86\n4.69\n21.41\n25.24\n24.48\n25.88\n8.01\n16.38\n1.36\n13.44\n28.21\n1.55\n25.44\n13.23\n21.48\n16.13\n20.97\n19.95\n22.80\n29.25\n28.73\n16.79\n18.87\n24.18\n28.82\n23.28\n27.90\n2.95\n22.43\n6.45\n17.51\n15.31\n24.76\n1.27\n28.28\n21.83",
+   "answer": "996.96",
+   "right": true,
+   "reply": "The total is **€996.96**.",
+   "turns": 1,
+   "out_tokens": 1203,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n8.92\n12.08\n12.18\n3.63\n1.56\n4.02\n15.02\n25.46\n24.22\n29.71\n17.37\n13.01\n1.04\n11.69\n29.78\n10.05\n3.40\n1.99\n4.06\n27.89\n12.76\n14.84\n28.61\n25.26\n25.47\n23.46\n9.00\n20.23\n21.61\n4.21\n5.40\n10.24\n14.45\n22.73\n17.79\n16.56\n0.57\n27.94\n16.43\n15.93\n7.74\n27.20\n22.09\n8.93\n28.19\n25.58\n13.61\n16.28\n13.72\n4.91\n28.66\n23.11\n28.64\n29.74\n15.76\n10.64\n4.54\n9.16\n12.48\n12.96",
+   "answer": "934.51",
+   "right": true,
+   "reply": "The total is **€934.51**.",
+   "turns": 1,
+   "out_tokens": 1865,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n11.41\n25.93\n3.64\n7.30\n3.59\n26.36\n17.36\n8.04\n9.65\n27.31\n3.01\n23.79\n23.62\n26.11\n26.66\n22.81\n17.12\n17.52\n9.90\n17.87\n20.24\n22.10\n24.87\n10.45\n12.83\n17.58\n11.94\n3.90\n25.24\n13.99\n8.11\n17.72\n1.69\n6.56\n5.18\n12.56\n23.49\n23.18\n25.16\n23.52\n7.98\n18.21\n8.24\n13.80\n24.80\n4.64\n26.92\n28.72\n13.97\n3.57\n2.96\n20.30\n6.09\n21.72\n3.43\n13.49\n8.20\n19.61\n26.87\n16.18",
+   "answer": "929.01",
+   "right": true,
+   "reply": "The total is **€929.01** for the 60 items.",
+   "turns": 1,
+   "out_tokens": 1221,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n9.83\n28.99\n25.65\n19.97\n4.57\n0.51\n8.37\n27.98\n6.86\n5.02\n4.25\n14.20\n6.67\n15.51\n25.67\n4.74\n24.00\n18.51\n13.67\n7.94\n29.65\n22.94\n24.22\n26.05\n4.68\n15.41\n4.66\n3.09\n8.45\n8.90\n13.72\n15.78\n7.53\n19.23\n28.32\n3.88\n10.52\n16.96\n22.71\n19.53\n15.81\n0.68\n5.26\n24.90\n15.78\n5.88\n28.45\n0.58\n20.74\n16.05\n14.48\n3.40\n20.54\n29.99\n29.62\n12.57\n1.09\n5.23\n20.07\n14.95",
+   "answer": "865.21",
+   "right": true,
+   "reply": "The total is **€865.21**.",
+   "turns": 1,
+   "out_tokens": 1782,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n8.45\n14.52\n16.10\n6.25\n12.35\n20.87\n26.76\n28.99\n4.07\n24.02\n4.95\n12.57\n17.16\n14.25\n3.04\n21.71\n18.16\n2.51\n9.47\n17.68\n10.19\n11.55\n27.73\n29.94\n3.45\n6.42\n11.55\n4.38\n23.11\n20.01\n18.16\n7.81\n22.62\n16.27\n10.48\n4.21\n18.98\n15.02\n5.73\n3.87\n0.65\n6.21\n15.23\n1.12\n1.32\n10.72\n23.48\n19.21\n16.13\n21.61\n3.66\n2.62\n9.40\n8.38\n18.58\n0.94\n19.77\n21.71\n3.94\n11.88",
+   "answer": "771.92",
+   "right": true,
+   "reply": "The total of your shopping is **€771.92**, across 60 items.",
+   "turns": 1,
+   "out_tokens": 1180,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n24.95\n28.59\n19.71\n21.25\n1.37\n2.62\n7.00\n16.53\n20.93\n18.25\n24.76\n27.52\n26.87\n25.77\n26.49\n24.49\n1.92\n9.28\n1.42\n17.72\n17.37\n18.15\n15.95\n1.06\n7.27\n14.31\n6.52\n12.85\n8.26\n17.74\n3.59\n15.58\n9.32\n16.57\n17.71\n8.25\n11.54\n6.15\n19.69\n15.33\n12.18\n0.54\n27.75\n26.39\n5.50\n7.38\n19.19\n3.60\n3.47\n28.60\n16.06\n1.92\n17.22\n6.57\n8.49\n26.99\n1.20\n20.67\n13.46\n24.98",
+   "answer": "862.81",
+   "right": true,
+   "reply": "The total is **€862.81**, based on the 60 amounts you listed.",
+   "turns": 1,
+   "out_tokens": 1225,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  {
+   "kind": "list",
+   "size": 60,
+   "q": "Add up my shopping. What is the total in euros?\n19.21\n6.03\n19.62\n10.13\n3.61\n15.39\n25.80\n1.72\n1.03\n8.01\n18.02\n3.95\n11.37\n5.83\n27.23\n15.72\n14.13\n9.24\n6.67\n12.48\n21.68\n29.20\n23.28\n4.13\n12.06\n4.99\n4.78\n26.80\n16.81\n15.80\n12.88\n15.55\n20.01\n22.87\n24.27\n18.61\n10.31\n23.74\n6.20\n11.22\n1.16\n22.78\n0.96\n16.23\n5.92\n10.17\n20.15\n27.68\n29.35\n2.73\n0.78\n1.07\n9.10\n17.60\n9.97\n21.10\n29.78\n25.45\n10.11\n13.01",
+   "answer": "835.48",
+   "right": true,
+   "reply": "The total of your shopping is **€835.48**.",
+   "turns": 1,
+   "out_tokens": 1174,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ ]
+}
