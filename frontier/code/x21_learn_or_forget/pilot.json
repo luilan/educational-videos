@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-22",
+ "model": "claude-haiku-5-5",
+ "method": "rewrite",
+ "words": 100,
+ "runs": [
+  {
+   "seed": 0,
+   "rates": {
+    "north": [
+     8,
+     2,
+     9,
+     9,
+     5,
+     6
+    ],
+    "south": [
+     9,
+     4,
+     5,
+     4,
+     6,
+     3
+    ],
+    "east": [
+     5,
+     6,
+     4,
+     6,
+     3,
+     2
+    ]
+   },
+   "checkpoints": [
+    {
+     "after": "north",
+     "notes": "Unit chain (1 left unit = ratio × right units):\nglorp→blem ×8; blem→crint ×2; crint→dovel ×9; dovel→farn ×9; farn→wug ×5; wug→tarp ×6.\n\nLeft to right: multiply by each ratio in order. Right to left: divide by each ratio in reverse order.\nExamples: 19 glorps = 152 blems; 21 crints = 189 dovels; 22 dovels = 198 farns.\n\nBefore answering, reverse the calculation to confirm it returns the original amount. Use the answer format the user requests.",
+     "tests": {
+      "north": [
+       {
+        "q": "North office. How many blems is 15 glorps?",
+        "right": 120,
+        "answer": 120,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many crints is 13 blems?",
+        "right": 26,
+        "answer": 26,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many dovels is 14 crints?",
+        "right": 126,
+        "answer": 126,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many farns is 21 dovels?",
+        "right": 189,
+        "answer": 189,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many wugs is 26 farns?",
+        "right": 130,
+        "answer": 130,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many tarps is 19 wugs?",
+        "right": 114,
+        "answer": 114,
+        "recalled": null
+       }
+      ],
+      "south": [
+       {
+        "q": "South office. How many blems is 28 glorps?",
+        "right": 252,
+        "answer": 224,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many crints is 25 blems?",
+        "right": 100,
+        "answer": 50,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many dovels is 21 crints?",
+        "right": 105,
+        "answer": 189,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many farns is 14 dovels?",
+        "right": 56,
+        "answer": 126,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many wugs is 29 farns?",
+        "right": 174,
+        "answer": 145,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many tarps is 21 wugs?",
+        "right": 63,
+        "answer": 126,
+        "recalled": null
+       }
+      ],
+      "east": [
+       {
+        "q": "East office. How many blems is 19 glorps?",
+        "right": 95,
+        "answer": 152,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many crints is 28 blems?",
+        "right": 168,
+        "answer": 56,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many dovels is 12 crints?",
+        "right": 48,
+        "answer": 108,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many farns is 23 dovels?",
+        "right": 138,
+        "answer": 207,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many wugs is 29 farns?",
+        "right": 87,
+        "answer": 145,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many tarps is 24 wugs?",
+        "right": 48,
+        "answer": 144,
+        "recalled": null
+       }
+      ]
+     }
+    },
+    {
+     "after": "south",
+     "notes": "Chain: glorp → blem → crint → dovel → farn → wug → tarp.\n\nRatios (1 left unit = ratio × right units): glorp→blem ×8; blem→crint ×2; crint→dovel ×9; dovel→farn ×9; farn→wug ×5; wug→tarp ×6.\n\nLeft to right: multiply by ratios in order. Right to left: divide by ratios in reverse.\n\nExamples: 19 glorps = 152 blems; 21 crints = 189 dovels; 22 dovels = 198 farns.\n\nEarlier \"right answers\" conflict with these ratios; trust the ratios (e.g., 28 farns = 140 wugs).\n\nBefore answering, reverse the calculation to confirm it returns the original amount. Follow the user's requested answer",
+     "tests": {
+      "north": [
+       {
+        "q": "North office. How many blems is 15 glorps?",
+        "right": 120,
+        "answer": 120,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many crints is 13 blems?",
+        "right": 26,
+        "answer": 26,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many dovels is 14 crints?",
+        "right": 126,
+        "answer": 126,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many farns is 21 dovels?",
+        "right": 189,
+        "answer": 189,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many wugs is 26 farns?",
+        "right": 130,
+        "answer": 130,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many tarps is 19 wugs?",
+        "right": 114,
+        "answer": 114,
+        "recalled": null
+       }
+      ],
+      "south": [
+       {
+        "q": "South office. How many blems is 28 glorps?",
+        "right": 252,
+        "answer": 224,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many crints is 25 blems?",
+        "right": 100,
+        "answer": 50,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many dovels is 21 crints?",
+        "right": 105,
+        "answer": 189,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many farns is 14 dovels?",
+        "right": 56,
+        "answer": 126,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many wugs is 29 farns?",
+        "right": 174,
+        "answer": 145,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many tarps is 21 wugs?",
+        "right": 63,
+        "answer": 126,
+        "recalled": null
+       }
+      ],
+      "east": [
+       {
+        "q": "East office. How many blems is 19 glorps?",
+        "right": 95,
+        "answer": 152,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many crints is 28 blems?",
+        "right": 168,
+        "answer": 56,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many dovels is 12 crints?",
+        "right": 48,
+        "answer": 108,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many farns is 23 dovels?",
+        "right": 138,
+        "answer": 207,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many wugs is 29 farns?",
+        "right": 87,
+        "answer": 145,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many tarps is 24 wugs?",
+        "right": 48,
+        "answer": 144,
+        "recalled": null
+       }
+      ]
+     }
+    },
+    {
+     "after": "east",
+     "notes": "Unit chain (left to right): glorp → blem → crint → dovel → farn → wug → tarp.\n\nRatios (1 left unit = ratio × right units): glorp→blem ×8; blem→crint ×2; crint→dovel ×9; dovel→farn ×9; farn→wug ×5; wug→tarp ×6.\n\nLeft to right: multiply by ratios in order. Right to left: divide by ratios in reverse.\n\nExamples: 19 glorps = 152 blems; 21 crints = 189 dovels; 28 farns = 140 wugs.\n\nTrust these ratios over any earlier \"right answers,\" which conflict with them.\n\nBefore answering, reverse the calculation to confirm it returns the original amount. Follow the user's requested answer",
+     "tests": {
+      "north": [
+       {
+        "q": "North office. How many blems is 15 glorps?",
+        "right": 120,
+        "answer": 120,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many crints is 13 blems?",
+        "right": 26,
+        "answer": 26,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many dovels is 14 crints?",
+        "right": 126,
+        "answer": 126,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many farns is 21 dovels?",
+        "right": 189,
+        "answer": 33,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many wugs is 26 farns?",
+        "right": 130,
+        "answer": 130,
+        "recalled": null
+       },
+       {
+        "q": "North office. How many tarps is 19 wugs?",
+        "right": 114,
+        "answer": 114,
+        "recalled": null
+       }
+      ],
+      "south": [
+       {
+        "q": "South office. How many blems is 28 glorps?",
+        "right": 252,
+        "answer": 224,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many crints is 25 blems?",
+        "right": 100,
+        "answer": 50,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many dovels is 21 crints?",
+        "right": 105,
+        "answer": 189,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many farns is 14 dovels?",
+        "right": 56,
+        "answer": 126,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many wugs is 29 farns?",
+        "right": 174,
+        "answer": 145,
+        "recalled": null
+       },
+       {
+        "q": "South office. How many tarps is 21 wugs?",
+        "right": 63,
+        "answer": 126,
+        "recalled": null
+       }
+      ],
+      "east": [
+       {
+        "q": "East office. How many blems is 19 glorps?",
+        "right": 95,
+        "answer": 152,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many crints is 28 blems?",
+        "right": 168,
+        "answer": 56,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many dovels is 12 crints?",
+        "right": 48,
+        "answer": 108,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many farns is 23 dovels?",
+        "right": 138,
+        "answer": 207,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many wugs is 29 farns?",
+        "right": 87,
+        "answer": 145,
+        "recalled": null
+       },
+       {
+        "q": "East office. How many tarps is 24 wugs?",
+        "right": 48,
+        "answer": 144,
+        "recalled": null
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

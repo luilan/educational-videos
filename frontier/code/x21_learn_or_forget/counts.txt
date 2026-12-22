@@ -1,0 +1,22 @@
+rewrite: 10 runs, final 67.2%, learned 92.2%, lost 37.5%, north still known in 4 runs
+   after north north 100%  south   0%  east   0%
+   after south north  62%  south  87%  east   2%
+   after east  north  42%  south  70%  east  90%
+keep: 10 runs, final 95.6%, learned 95.0%, lost -0.8%, north still known in 10 runs
+   after north north  98%  south   0%  east   0%
+   after south north 100%  south  93%  east   7%
+   after east  north 100%  south  93%  east  93%
+retrieve: 10 runs, final 88.3%, learned 93.3%, lost 7.5%, north still known in 10 runs
+   after north north 100%  south   0%  east   0%
+   after south north  95%  south  93%  east   0%
+   after east  north  88%  south  90%  east  87%
+   at the end: line from another office [21, 180] · wrong answers with such a line [21, 21]
+   e.g. {'q': 'North office. How many crints is 13 blems?', 'right': 26, 'answer': 78, 'recalled': 'East office. How many crints is 13 blems? The right answer was 78.'}
+labelled: 10 runs, final 99.4%, learned 99.4%, lost 0.0%, north still known in 10 runs
+   after north north 100%  south   2%  east   5%
+   after south north 100%  south 100%  east   2%
+   after east  north 100%  south 100%  east  98%
+none: 2 runs, final 0.0%, learned 2.8%, lost 4.2%, north still known in 0 runs
+   after north north   0%  south   0%  east   0%
+   after south north   8%  south   8%  east   8%
+   after east  north   0%  south   0%  east   0%
