@@ -1,0 +1,1506 @@
+{
+ "date": "2026-12-22",
+ "model": "haiku",
+ "texts": [
+  {
+   "town": "Whitby",
+   "kind": "human",
+   "text": "Whitby is a picturesque town on the north coast of Yorkshire, England. Famous as the home town of Captain James Cook (world explorer) and the place where according to Bram Stoker's novel, Dracula landed in England, Whitby attracts millions of visitors each year for its heady mix of scenery, seaside historical heritage and fish and chips. Whitby is also home to \"Whitby Lucky Ducks\" glass ducks believed to bring luck to the owner.",
+   "judged": [
+    "AI",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Sligo",
+   "kind": "human",
+   "text": "Traditionally a small, quiet coastal town of 17,892 people (but an area of 12.9 km² or 5 sq mi), Sligo has experienced significant redevelopment since the 1990s and now offers much in the way of shopping, entertainment and eating out. It's a great base from which to explore the often underrated west and north west Atlantic coast of Ireland. A lot of new development has taken place along the Garavogue river, most notably the regeneration of J.F.K. and Rockwood Parades, consisting of shops, cafés, bars, a number of apartments, and a new footbridge over the river.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Oban",
+   "kind": "human",
+   "text": "Oban (Scottish Gaelic: An t-Òban) is a town in Argyll and Bute on the northwest coast of Scotland. It's a transport hub and most visitors are passing through on the way to the Hebrides, only staying overnight if ferry / train schedules make that necessary; conversely, Hebrideans come here for shopping and other necessities. The main reason to regard Oban as a destination in its own right is for sea sports, including kayaking, scuba-diving, wildlife-watching and fishing. It also has great local sea food.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Tenby",
+   "kind": "human",
+   "text": "Tenby (Welsh: Dinbych-y-Pysgod, \"little town of fishes\") is a beautiful walled town in South Wales that spills out pastel colored buildings along cliffs and around sandy bays. Tenby is one of Wales' premier tourist spots, and is located on the south Pembrokeshire coast, about 80 kilometres (50 miles) west of Swansea.",
+   "judged": [
+    "AI",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Kinsale",
+   "kind": "human",
+   "text": "Two forts, James Fort and Charles Fort, guard the approach to the sea. The Siege of Kinsale, one of the most significant battles in Irish history, took place here in 1601. It was fought when an Irish army had travelled from Ulster to relieve an English siege on the town that was held by the Spanish and Gaelic Irish. Against the odds the Irish and English besiegers lost the battle, but the siege continued and the Spanish ultimately surrendered weeks later. Many of the Gaelic lords fled to continental Europe, hoping to raise an army and return, but the English consolidated their power preventing a reconquest. This marked the end of the ancient Gaelic social order in Ireland and was also one of the final battles in the Anglo-Spanish war.",
+   "judged": [
+    "Person",
+    "Person",
+    "person"
+   ]
+  },
+  {
+   "town": "Hexham",
+   "kind": "human",
+   "text": "Hexham is a historic market town in Tynedale, Northumberland, UK. Situated in a beautiful wide valley between the upland North Pennines and the rolling hills of the Northumberland National Park, Hexham is a bustling rural centre serving the local rural economy and visitors to the area. The old town, with its history of a Christian monastery, border wars and leather industries is now home to numerous shops, cafes, pubs and restaurants.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Matlock",
+   "kind": "human",
+   "text": "Matlock Bath merits a visit for its natural setting and Victorian charm. The riverside is developed on one side only - the West bank - with woods and crags on the opposite bank, through which wind the Lovers' Walks. Although about as far as one can get from the sea in England, it has an almost seaside feel and none of the elegance of spa towns such as Buxton, Cheltenham, Leamington or Bath.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Alnwick",
+   "kind": "human",
+   "text": "Alnwick is home to Barter Books, the largest second hand bookstore in the UK, housed in the former railway station. It is the loveliest place and its charm is complete with its own small fireplace, old Victorian sofas and even a miniature train running on top of the bookshelves. It holds some very old and rare books and even has its own cafe in the back.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Ullapool",
+   "kind": "human",
+   "text": "Ullapool is a small village on the shores of Loch Broom in Ross and Cromarty in the Scottish Highlands. It's a ferry port and most visitors are just passing through on the way to & from Stornoway on Lewis. Reasons to stay are for hill-walking and exploration of the wild mainland scenery.",
+   "judged": [
+    "AI",
+    "person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Keswick",
+   "kind": "human",
+   "text": "Keswick is the northern tourist hub of the Lake District National Park and is a favourite base for serious walkers and climbers, artists and photographers, and anyone who enjoys mountain and lake scenery. A thriving town of individual shops, including many selling outdoor equipment, art galleries, delis, cafes, restaurants and pubs, Keswick is a great place to collapse at the end of a long walk and eat a hearty meal. It also has many attractions to occupy visitors on a rainy day when heading up into the hills is not the thing to do.",
+   "judged": [
+    "person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Colmar",
+   "kind": "human",
+   "text": "Alsace has changed nationalities many times in the course of history between France and Germany. Colmar has been French for most of its modern history, however its population used to be predominantly German. It was annexed to France after Germany lost WWI and during WWII Hitler reclaimed it. It is quite shocking to see photographs from the time with Nazi flags hanging through the streets.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Annecy",
+   "kind": "human",
+   "text": "Annecy, in the north of the French Alps, is called \"the Venice of Savoie\" — a well-deserved title. The medieval town centre built around a 14th-century chateau is dissected by small canals and streams running out of Lac Annecy, which is clean, fresh and a wonderful azure colour. Annecy is the prefecture of the département of Haute-Savoie.",
+   "judged": [
+    "AI\n\nI can't tell with certainty from a single passage. The polished, generic tone and the em dash suggest AI, but many human travel writers sound the same way.",
+    "AI",
+    "Person"
+   ]
+  },
+  {
+   "town": "Lucca",
+   "kind": "human",
+   "text": "Lucca is a city of some 90,000 people in Tuscany. Its long history goes back to Etruscan and Ancient Roman times, and the city retains pieces of ancient architecture. Lucca's heyday was in the Gothic era just before the Renaissance, and the city contains much marvellous architecture from that era. Lucca remained an independent city state until the end of the 18th century. Giacomo Puccini, one of the best-known opera composers, was born in Lucca, and his house is visited by many opera-lovers every year.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Matera",
+   "kind": "human",
+   "text": "Matera is a fairly big city of around 60,000 people. One of its quarters is the old city. Just outside the old city are the Sassi - cave houses dug into the limestone rocks. The sassi are located on both sides of a valley. On the north side the Sasso Barisano have been partially commercially developed as offices and housing. The Sasso Caveoso, on the south side, is the most historically interesting.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Trieste",
+   "kind": "human",
+   "text": "Today, Trieste is often forgotten as tourists head off to the big Italian cities like Rome and Milan and it is a very charming and underestimated city, with a quiet and lovely almost Eastern European atmosphere, several pubs and cafes, some stunning architecture and a beautiful sea view. It was also, for a while, the residence of the famous Irish writer, James Joyce.",
+   "judged": [
+    "AI",
+    "Person",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ronda",
+   "kind": "human",
+   "text": "Ronda is a town in Malaga in Spain. Set in and around a deep gorge spanned by an impressive bridge, the relaxing atmosphere here is a great break from some of the more tourist-ridden places on the south coast of Spain, however it can still be packed with day-trippers from the Costa del Sol, especially during the peak summer months.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Girona",
+   "kind": "human",
+   "text": "Girona is an ancient town several thousand years old in Catalonia, Spain. The city has approximately 100,000 people and serves as the capital of the Girona Province in Catalonia which includes the counties (or comarques) of Alt Empordà, Baix Empordà, Garrotxa, Gironès, Pla de l'Estany and Ripollès.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Lindau",
+   "kind": "human",
+   "text": "Lindau is a city in southern Bavaria on the shore of Lake Constance or the Bodensee. It lies on the border to the Austrian federal-state of Vorarlberg with its capital city Bregenz which is within walking distance (about 10km along the lake). The historic town is on an island and full of medieval and half-timbered buildings. One can also take boat tours leaving the small harbor and just sit and enjoy a Weißbier admiring the view of Austria and Switzerland and the Alps across the lake.",
+   "judged": [
+    "AI",
+    "Person",
+    "person"
+   ]
+  },
+  {
+   "town": "Bled",
+   "kind": "human",
+   "text": "Bled is a popular destination in Slovenia due to its romantic scenery and access point for Triglav National Park, which offers numerous outdoor adventure opportunities. The town features a little white church on an island in the center of an emerald green mountain lake, with Bled Castle perched high above, amidst the Julian Alps.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Piran",
+   "kind": "human",
+   "text": "Piran is probably the most beautiful of Slovenia's coastal towns, perched on a tiny piece of land jutting into the sea. It feels more like an Italian coastal town, without all the Italian tourists, and for good reason: Piran was part of the Venetian empire from the late 13th century to the end of the 18th century.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kotor",
+   "kind": "human",
+   "text": "Kotor is situated in the secluded Boka Kotorska bay, on Montenegro's northern coast. It has developed around Stari Grad (local language for \"old town\"), the city's old town and best known landmark, which is listed with UNESCO World heritage sites, and the city walls are even separately listed together with five other Venetian city walls along the Adriatic and in Italy. The bay is the deepest natural fjord in the Mediterranean Sea, and the scenery around it (including the steep mountains which come almost to the waterfront) is spectacular.",
+   "judged": [
+    "AI",
+    "Person",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ohrid",
+   "kind": "human",
+   "text": "Ohrid (Macedonian: Охрид) is a town in southwestern North Macedonia on the shore of Lake Ohrid. A town of vast history and heritage, it was made a UNESCO heritage site in 1980. Nestled between high mountains up to 2,800 m and Lake Ohrid, it is not only a place of historic significance but also of outstanding natural beauty. Ohrid is the jewel in North Macedonia's crown.",
+   "judged": [
+    "AI",
+    "AI",
+    "Person"
+   ]
+  },
+  {
+   "town": "Sighetu Marmației",
+   "kind": "human",
+   "text": "Sighetu Marmatiei (also spelled Sighet), with its 41,000 inhabitants, is the main town of the Maramureş region (northern Transylvania, Romania). Inhabited since the Stone Age, the settlement was first mentioned in 1334, and as town, in 1352. Today, Sighet is the gateway of Maramures, and one of its most important tourist attractions.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Plovdiv",
+   "kind": "human",
+   "text": "Plovdiv (Bulgarian: Пловдив) is the second-largest city in Bulgaria, and second oldest (if not the oldest) city in Europe. It is located in the large plain between the Rhodope Mountains on the south and the Balkan Range (Stara Planina - \"Old Mountain\") that runs through the center of Bulgaria to the north. Both ranges are visible on clear days. The Maritsa River flows through the city on its way southeast before forming the Greek/Turkey border to the Aegean Sea.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Tartu",
+   "kind": "human",
+   "text": "Tartu is a Hanseatic city and a university town. It is the oldest city in Estonia, dating back to 1030. Its ancient name of 'Tarbatu' was shortened to 'Tartu' in Estonian and to 'Dorpat' in German. Although large parts of the town were destroyed in WWII, Tartu still has a charming old town surrounded by large parks (some of which used to be fully built-up neighbourhoods before the war).",
+   "judged": [
+    "Person",
+    "person",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kuressaare",
+   "kind": "human",
+   "text": "The earliest records of Kuressaare is a document written in 1381 that mentions that the town housed the fortified residency of a local Catholic bishop and that it was the main center for the islands of western Estonia. Kuressaare used to be known as Arensburg, and it received city status in 1563. The town has a population of around 13,000 (2018).",
+   "judged": [
+    "person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Visby",
+   "kind": "human",
+   "text": "Visby is one of the most remarkable towns in the Nordic countries. It is on the west coast of Sweden's largest island Gotland in the Baltic Sea with about 23,000 citizens. Visby is known for the city wall, the Cathedral and many church ruins. In 1995 the old city was declared a UNESCO World Heritage site.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Røros",
+   "kind": "human",
+   "text": "Røros is a city in Norway and is on the UNESCO World Heritage List. The coldest temperature measured in Røros is -50,4°C on 13 January 1914. This is the lowest temperature measured in the southern part of Norway which makes it one the coldest places in the country.",
+   "judged": [
+    "AI",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Nafplio",
+   "kind": "human",
+   "text": "Nafplio (or Nafplion, Nauplio, Nauplia or Nafplia) is a small town in Peloponnese (Greece). The name is the remnant of the old Venetian name \"Napoli di Romania\", from the Greek \"nea poli\"=\"new town\" of Romania, the name of the area during the late Byzantine times.",
+   "judged": [
+    "person",
+    "Person",
+    "person"
+   ]
+  },
+  {
+   "town": "Bisbee",
+   "kind": "human",
+   "text": "Bisbee is an old mining town, established in 1880 and named after Judge DeWitt Bisbee who was a financial backer of the Copper Queen Mine. After mining operations ceased in 1974 the town reinvented itself as an artist community, and it now attracts tourists not just for the vibrant cultural scene but also for its well-preserved architecture. Notable are its many Victorian-era houses built into the hillsides, some of which even today can only be accessed by foot.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Natchez",
+   "kind": "human",
+   "text": "Natchez is a city near the southwest corner of the U.S. state of Mississippi. This historic town is perched on a high bluff above the Mississippi River 100 miles upriver from New Orleans. It was an important, wealthy city before the Civil War. That history gave it the South's grandest collection of antebellum homes.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Moab",
+   "kind": "human",
+   "text": "Moab is a unique Western community situated in the red rock country of Southeastern Utah on the Colorado River. Arches National Park is only six miles from downtown and Canyonlands National Park is 32 miles from Moab. The city is surrounded by public lands which are used not only for grazing, drilling, and forestry but for recreation such as mountain biking, hiking, rafting, rock climbing, highlining, B.A.S.E. jumping, skydiving, disc golf and cross-country skiing. Because the area is rich in these recreational opportunities, Moab has become the hub of tourist activity and services.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ketchikan",
+   "kind": "human",
+   "text": "Over 800,000 visitors come through Ketchikan each year by cruise ship. Most spend only a few hours in town, limiting their tourism and recreation choices. Visitors who arrive by air, via the Alaska Marine Highway System, or by private vessel and who have more time to spend can choose from a wider array of activities.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Astoria",
+   "kind": "human",
+   "text": "Astoria is a city on the Northern Oregon Coast. It is a small rainy town on the edge of the Columbia River and the Pacific Ocean. It is famous for being the terminus for the Lewis and Clark Expedition, the setting of the movie The Goonies, and its Victorian-era homes built into the hillside overlooking the Columbia River.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Tofino",
+   "kind": "human",
+   "text": "Tofino, population 1,700, is a former logging and fishing village that has become a center for ecotourism and activities such as whale watching, surfing, and camping. It is located on Clayoquot Sound, on the Pacific coast of Vancouver Island, 208 km (129 miles) west of Nanaimo. Clayoquot Sound is a UNESCO Biosphere Reserve.",
+   "judged": [
+    "AI",
+    "AI",
+    "Person"
+   ]
+  },
+  {
+   "town": "Nelson (British Columbia)",
+   "kind": "human",
+   "text": "Gold and silver were found in the area in 1867. Following the discovery of silver at nearby Toad Mountain in 1886, the town boomed quickly, leading to incorporation in 1897. Two railways were built to pass through Nelson. Due to its location near transportation corridors, Nelson grew to supply the local mining activity and soon became a transportation and distribution centre for the region.",
+   "judged": [
+    "person",
+    "person",
+    "person"
+   ]
+  },
+  {
+   "town": "Kaikoura",
+   "kind": "human",
+   "text": "Kaikoura (pronounced: Kai-kou-ra) is a small coastal town on the east coast (Pacific Ocean) of the South Island of New Zealand, about 180 km north of Christchurch and 130 km south of Blenheim. It is famed for its marine mammals (whales, dolphins, seals) and other sea-life, all of which you can see, some of which you can swim with, and some you can eat. In Māori, kai means \"eat\" and kōura is \"crayfish\" (rock lobster). So Kaikoura is a place to eat crayfish!",
+   "judged": [
+    "person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Oamaru",
+   "kind": "human",
+   "text": "Visitors come to view the nightly return to shore of little blue penguins. The town has several colonies of these birds, the smallest and only blue variety of penguin in the world. The largest colony is now run as a commercial activity by the town council, offering an opportunity to view the penguins in their natural habitat. There is also a small colony of yellow-eyed penguins (hoiho), one of the world's rarest penguins, just outside the town.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Broome",
+   "kind": "human",
+   "text": "Broome is the most populous town in the Kimberley region of Western Australia, serving as the gateway to explore the whole northern coast of the state. The town was booming due to the pearling industry that has been discovered in the late 19th century, enticing Europeans and Asian labourers that now make up its multicultural population.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Katoomba",
+   "kind": "human",
+   "text": "Katoomba developed as a popular mountain resort town in the early 20th century, with holidaymakers taking advantage of the train services along the current line from Sydney. The town reached an early heyday in the period between the world wars, attested to today by the numerous examples of art deco architecture and shop fronts along the main street of the town.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Lüderitz",
+   "kind": "human",
+   "text": "Lüderitz is a town in the ǁKaras region of southern Namibia, situated on the coast of the Atlantic. It is a former colonial German town, noted for its distinctive German atmosphere and colonial style buildings, reflecting the Art Nouveau style architecture at the turn of the century. Lüderitz experienced its major rise and fall during a short diamond rush in the early 20th century. As a result many of the historic buildings are still in their original, today often dilapidated, state. After a major renovation of the waterfront, residents now hope for a renaissance.",
+   "judged": [
+    "AI",
+    "AI",
+    "Person"
+   ]
+  },
+  {
+   "town": "Knysna",
+   "kind": "human",
+   "text": "Knysna, pearl of the scenic Garden Route, sits between George and Plettenberg Bay. Perennially green thanks to a Mediterranean Maritime climate with rain falling throughout the year, Knysna is mantled by indigenous forests extending into the Tsitsikamma National Park area. Nestled between the impressive Outeniqua Mountains and the Indian ocean, the culinary capital of oysters and other delectable seafood is a compulsory stopover on every traveller's itinerary. At the heart of Knysna is a lagoon protected from the sea by the monolithic sandstone \"Heads\" Webcam– best explored on board a catamaran or from along hiking paths in the Featherbed Nature Reserve. A hotspot for art and craft, as well as adventure activities such as tree canopy gliding, kloofing and abseiling, Knysna offers something to everybody.",
+   "judged": [
+    "AI",
+    "AI",
+    "Person"
+   ]
+  },
+  {
+   "town": "Hoi An",
+   "kind": "human",
+   "text": "Hoi An (Vietnamese: Hội An) is a beautiful city in Vietnam about 30 km to the south of Da Nang. The Old Town of Hoi An is listed as a UNESCO World Heritage Site. Hoi An is also commonly used as the base for half-day trips to a cluster of abandoned and partially ruins of My Son, another UNESCO World Heritage Site in the west of the Central Highlands.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Luang Prabang",
+   "kind": "human",
+   "text": "Set at the confluence of two rivers that almost surround the town, and beneath a temple-topped hill, Luang Prabang is a wonderful patchwork of traditional Lao wooden houses and hints of European architecture, reminders of when Laos was part of the French colony of Indochine. Golden-roofed wats (temples), decorated with mosaics and murals of the life of Buddha, sit under the gaze of wrap-around teak balconies and 19th-century shuttered windows. All of this is set against a backdrop of verdant greenery and rugged mountains.",
+   "judged": [
+    "Person",
+    "AI",
+    "Person"
+   ]
+  },
+  {
+   "town": "Kampot",
+   "kind": "human",
+   "text": "Kampot's main draw is its relaxing riverside setting. While there is a sizable town set back from the river, most tourists will spend most of their time enjoying the river. Most tourist businesses are scattered along the riverside promenade or are within one or two blocks of it. The riverside's main reference points are the \"old bridge\", a mongrel of various styles and temporary parts thrown together after its breaching in the Khmer Rouge days, and the French-built market building, which is being restored. Back from the river, the town is centered on the bizarre \"durian roundabout\". From where the buses drop passengers, walking down the wide boulevard leads towards the river and the French-built market.",
+   "judged": [
+    "Person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Hampi",
+   "kind": "human",
+   "text": "Being a UNESCO world heritage site, Hampi attracts a lot of foreigners. For first-time visitors, it is highly recommended to take a guide along with you, because the magic and grandeur of the place is fully understood only when one knows the history and legends associated with the place.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Takayama",
+   "kind": "human",
+   "text": "Much of the city had been established when it had been a castle town surrounding the Takayama Castle (高山城) since the 15th century until the 18th century. The central Tokugawa shogunate then took over the control and demolished the castle. Over the period of some 200 years since then, the city saw development of the forestry industry and boasted the crafts made by its artisans. The art of woodcraft and other works of craftsmanship has then been passed over through the Meiji era to the present day.",
+   "judged": [
+    "person",
+    "AI",
+    "person"
+   ]
+  },
+  {
+   "town": "Valparaíso",
+   "kind": "human",
+   "text": "Valparaíso is a city of around 300,000 on the Pacific coast of Central Chile. Frequently referred to as simply Valpo, it is located approximately 120 km west of the capital, Santiago de Chile. The city is widely known for its bohemian culture, brightly colored houses, and beautiful seaside views.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Sucre",
+   "kind": "human",
+   "text": "Sucre is a city in Chuquisaca Department, Bolivia. It is the official capital of the country, though most of the government is based in La Paz. Its center is a UNESCO world heritage site, and it is a pretty city with welcoming people and a peaceful atmosphere.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Colonia",
+   "kind": "human",
+   "text": "Colonia del Sacramento is in southwestern Uruguay, across from Buenos Aires on the northern shore of the Rio de la Plata. Founded in 1680 as a Portuguese colony, Colonia's historic district is now a UNESCO World Heritage site, full of cobblestone streets lined with historic buildings.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Whitby",
+   "kind": "plain",
+   "text": "Perched on the rugged North Yorkshire coast, Whitby is a charming seaside town split by the River Esk. Its cobbled alleys, colourful fishing cottages and famous 199 Steps climb up to the atmospheric ruins of Whitby Abbey, whose windswept clifftop remains inspired Bram Stoker's Dracula. Visitors can wander the working harbour, sample fresh fish and chips, and browse quirky shops filled with jet jewellery, a local specialty. Whether you come for gothic history, dramatic sunsets or a relaxed stroll along the sands, Whitby offers an unforgettable coastal escape.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Whitby",
+   "kind": "imitate",
+   "text": "Whitby is a lovely seaside town on the coast of North Yorkshire, split in two by the River Esk. High above it stand the ruins of Whitby Abbey, which you can reach by climbing the 199 steps from the town. Bram Stoker stayed here and it inspired parts of Dracula. The harbour is full of fishing boats and the fish and chips are some of the best in the country.",
+   "judged": [
+    "AI",
+    "AI",
+    "person"
+   ]
+  },
+  {
+   "town": "Sligo",
+   "kind": "plain",
+   "text": "Sligo, nestled on Ireland's rugged northwest coast, is a town rich in literary heritage and natural beauty. Often called \"Yeats Country\" after the poet W.B. Yeats, whose memorable landscapes inspired much of his work, Sligo offers visitors a blend of history and dramatic scenery. Climb Benbulben, the flat-topped mountain that rises above the countryside, or explore the Neolithic burial cairns of Carrowmore, one of Europe's oldest megalithic cemeteries. The town's lively streets are lined with traditional pubs where live music spills onto the pavement. Nearby, the sweeping beaches of Strandhill and the wild Atlantic waves draw surfers year-round, while the lakeside walks around Lough Gill reveal quiet woodland and stunning views.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Sligo",
+   "kind": "imitate",
+   "text": "Sligo is a town in the northwest of Ireland, on the coast of County Sligo in the province of Connacht. It sits at the mouth of the River Garavogue, where it runs into Sligo Bay, and it is the main town for the surrounding area. Most people come for the landscape, which is dominated by Ben Bulben, a flat-topped mountain that rises sharply above the coast. The town is also closely tied to the poet W. B. Yeats, whose grave lies in the nearby churchyard at Drumcliffe. Visitors use Sligo as a base for walking, surfing and touring the beaches and cliffs along the Wild Atlantic Way.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Oban",
+   "kind": "plain",
+   "text": "Oban, often called the \"Gateway to the Isles,\" is a lively harbour town on Scotland's west coast in Argyll. Its colourful waterfront is lined with seafood restaurants and cafés, and the town is a launch point for ferries to Mull, Coll, Tiree, and Barra. Visitors can climb the hill to McCaig's Tower, a striking Victorian landmark that overlooks the bay. Oban is also famous as the home of a historic single malt whisky distillery, and its hearty local dishes and friendly atmosphere make it a rewarding stop on any Highland journey.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Oban",
+   "kind": "imitate",
+   "text": "Oban is a ferry port on Scotland's west coast and is often called the gateway to the Isles, with boats leaving daily for Mull, Coll, Tiree and Barra. It is a favourite base for walkers, cyclists and sailors, and anyone who enjoys sea and mountain views. The town has a busy harbour lined with cafes, seafood restaurants, pubs and gift shops, ideal for a hearty meal after a day on the water. On a wet day, galleries and a distillery keep visitors busy.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Tenby",
+   "kind": "plain",
+   "text": "Tenby, a charming medieval town on the southwest coast of Wales, sits atop a rocky headland overlooking golden beaches and turquoise waters. Its pastel-painted houses line narrow cobbled streets, while the ancient town walls and St. Mary's Church recall centuries of history. Visitors can stroll the harbour, explore the sandy North and South Beaches, or take a boat trip to nearby Caldey Island. Tenby's blend of heritage, seaside charm, and fresh seafood makes it a perfect coastal escape.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Tenby",
+   "kind": "imitate",
+   "text": "Tenby is a small seaside town on the coast of Pembrokeshire, Wales, and it has a long and fairly quiet history. Its old walls still surround part of the town, and the medieval streets run steeply down to the harbour. The houses are painted in bright colours, which makes the place look cheerful even on grey days. Tenby has been a popular holiday resort since Victorian times, when visitors arrived by train and stayed in large guesthouses. Today, families still come for the beaches, the boat trips and the ice cream.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kinsale",
+   "kind": "plain",
+   "text": "Nestled on the southwest coast of Ireland's County Cork, Kinsale is a charming harbour town renowned for its colourful Georgian and medieval streets, which climb steeply from the water's edge. Once a major fishing and trading port, it is now celebrated as the gourmet capital of Ireland, with an impressive concentration of acclaimed restaurants, cafés, and independent shops. Visitors can wander the narrow lanes lined with brightly painted façades, browse the weekend market, or stroll along the waterfront past yachts moored in the sheltered bay. History enthusiasts will appreciate Charles Fort, a star-shaped 17th-century fortress overlooking the harbour mouth, and the nearby Desmond Castle. Whether you come for fresh seafood, maritime heritage, or the lively atmosphere of its pubs and festivals, Kinsale offers an irresistible blend of culture, cuisine, and coastal beauty.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kinsale",
+   "kind": "imitate",
+   "text": "Kinsale, on the south coast of County Cork, is often called the gourmet capital of Ireland, and the town lives up to the title. Its narrow streets climb steeply from a sheltered harbour at the mouth of the River Bandon, lined with brightly painted houses in yellow, red and blue. Down by the water stands Charles Fort, a star-shaped fortress built in the 1670s to guard the harbour. The old town has a fine collection of pubs and restaurants, many serving seafood landed at the quay. St Multose Church, with its medieval origins, sits quietly above the main street. In October the town hosts its famous food festival, when the streets fill with visitors. Kinsale is small, but it is one of the most pleasant towns in Ireland to spend a few days.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Hexham",
+   "kind": "plain",
+   "text": "Hexham, a market town in Northumberland, England, sits on the banks of the River Tyne and makes an ideal base for exploring Hadrian's Wall. Its centerpiece is Hexham Abbey, a magnificent Anglican church founded in the seventh century, whose Saxon crypt and soaring Norman nave reward curious visitors. Wander the cobbled streets of the historic center, browse independent shops, and stop at the Saturday market, where local produce and crafts fill the square. Nearby, rolling countryside, ancient ruins, and the scenic Tyne Valley offer walks for every ability. Hexham combines rich history with a relaxed, welcoming atmosphere.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Hexham",
+   "kind": "imitate",
+   "text": "Hexham is a market town of some 11,000 people in Northumberland. Its long history goes back to the Anglo-Saxon period, when Wilfrid founded a monastery there in 674. The abbey church that grew from it still stands, and its crypt contains Roman stones taken from nearby forts. Hadrian's Wall runs a few miles to the north, and many walkers visit it every year. The market is busy on Saturdays.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Matlock",
+   "kind": "plain",
+   "text": "Matlock, a charming town nestled in the rolling hills of Western Australia's South West region, is often described as a hidden gem for nature lovers and adventurers. The area is famous for its dramatic granite outcrops, lush forests, and crystal-clear rivers, making it an ideal base for hiking, swimming, and wildlife spotting. Visitors can wander through local wineries, sample fresh regional produce, or simply relax at a riverside café while enjoying the peaceful pace of country life.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Matlock",
+   "kind": "imitate",
+   "text": "Matlock is a town of around 26,000 people in Derbyshire, England. It sits on the River Derwent, at the edge of the Peak District national park. Nearby Matlock Bath is built along the river gorge, with steep limestone cliffs on both sides. In Victorian times it was a popular spa, and many visitors came to take the waters. Today, people take a cable car up to the Heights of Abraham for views over the valley.",
+   "judged": [
+    "AI",
+    "Person",
+    "AI"
+   ]
+  },
+  {
+   "town": "Alnwick",
+   "kind": "plain",
+   "text": "Nestled in the heart of Northumberland, Alnwick is a charming market town best known for its magnificent medieval castle, long famous as a filming location for the Harry Potter films. Visitors can wander the castle's grounds, explore the sprawling Alnwick Garden with its dramatic Poison Garden and cascading water features, or browse the cobbled streets lined with independent shops, cafés, and historic inns. Just a short drive from the Northumberland Coast, Alnwick makes an ideal base for exploring nearby beaches, castles, and the wild landscapes of the national park.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Alnwick",
+   "kind": "imitate",
+   "text": "Alnwick is a small market town in Northumberland, in the north of England, and it is often overlooked by visitors heading further north to Edinburgh. It is a charming and quiet place, with narrow old streets, several pubs and cafes, and a lovely castle that has stood for centuries. The castle was used as a filming location for the Harry Potter films, which brings many visitors each year. The surrounding countryside is green and peaceful, and the town makes a pleasant stop for anyone exploring this part of England.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ullapool",
+   "kind": "plain",
+   "text": "Nestled on the shores of Loch Broom in the Scottish Highlands, Ullapool is a charming fishing village renowned for its colourful waterfront houses and stunning mountain views. Visitors can catch the ferry to the Isle of Lewis, explore the Ullapool Museum, or enjoy fresh seafood at a harbourside café. Its vibrant arts scene, scenic walking trails, and proximity to the dramatic Northwest Highlands make it an ideal base for adventure.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ullapool",
+   "kind": "imitate",
+   "text": "Ullapool is a small town on the west coast of Scotland, in Wester Ross. Set on the shore of Loch Broom, with mountains rising behind it, the harbour is lively and the views are lovely. It's a peaceful place to stop on the way to the Highlands and the Isle of Lewis, though it can get busy with visitors in the summer months, when the ferries and cafés are full.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Keswick",
+   "kind": "plain",
+   "text": "Nestled in the English Lake District, Keswick is a charming market town that serves as an ideal base for outdoor adventures. Surrounded by dramatic fells and framed by the shimmering waters of Derwentwater, it offers breathtaking views in every direction. Visitors can wander the lively Market Square, explore the historic Moot Hall, or take a leisurely boat trip across the lake. Nearby, Catbells rewards hikers with panoramic summit vistas, while the Derwent Pencil Museum celebrates the town's connection to graphite mining. Whether you seek peaceful lakeside strolls or exhilarating mountain walks, Keswick delivers memorable experiences year-round.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Keswick",
+   "kind": "imitate",
+   "text": "Keswick is a market town in the Lake District of Cumbria, England. The town has a population of about 5,000 people and sits on the northern shore of Derwentwater, one of the larger lakes in the area. Keswick is known for its outdoor activities, such as walking, climbing and boating, and it serves as a good base for visiting nearby fells and lakes. The town also has a long history of pencil making, and visitors can see exhibits about this at the Pencil Museum.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Colmar",
+   "kind": "plain",
+   "text": "Tucked into the foothills of France's Alsace wine region, Colmar enchants visitors with its storybook charm. Pastel-colored half-timbered houses line canals in the Little Venice district, while flower-draped balconies brighten cobblestone streets. Stroll through the medieval old town, admire the Gothic Saint-Martin church, and browse the Unterlinden Museum's famous Isenheim Altarpiece. Afterward, sample crisp local Riesling and warming Alsatian cuisine in one of the many cozy winstubs.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Colmar",
+   "kind": "imitate",
+   "text": "Colmar is a town in Alsace in northeastern France, about 70km south of Strasbourg and close to the German border. The old town is full of half-timbered houses and canals, and Little Venice is popular with visitors. In the Unterlinden Museum one can see the Isenheim Altarpiece. You can also walk along the wine route and sit and enjoy a glass of Riesling.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Annecy",
+   "kind": "plain",
+   "text": "Nestled at the foot of the French Alps, Annecy captivates visitors with its crystal-clear lake, winding canals, and pastel-colored medieval old town. Stroll along the flower-lined quays, cross the arched footbridges, and admire the Palais de l'Isle rising from the water. Afterward, sample local cheeses and Reblochon in cozy cafés, then relax on the shores of Lac d'Annecy, often called one of Europe's cleanest lakes.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Annecy",
+   "kind": "imitate",
+   "text": "Annecy is often called the Venice of the Alps, thanks to its canals and flower-lined streets in the old town. The lake itself is clear, deep blue, and it sits beneath the Bauges and Semnoz mountains. Visitors come for boat rides, lakeside walks, and the medieval Palais de l'Isle, a former prison that stands in the middle of the Thiou canal. The town is an easy train ride from Geneva and makes a relaxing base for exploring the French Alps.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Lucca",
+   "kind": "plain",
+   "text": "Lucca, a charming walled city in Tuscany, invites visitors to wander its perfectly preserved Renaissance streets at an unhurried pace. Circling the old town atop the broad, tree-lined Renaissance walls is a favorite pastime, offering shaded paths and views of terracotta rooftops and church bell towers. Within the walls, the Piazza dell'Anfiteatro, built over an ancient Roman amphitheater, is a lively spot for coffee and people-watching. Don't miss the Romanesque Cathedral of San Martino, which houses Ilaria del Carretto's exquisite tomb. Lucca is also famous for its fine olive oil, local cuisine, and the nearby Puccini Museum honoring its native composer.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Lucca",
+   "kind": "imitate",
+   "text": "Lucca is a walled city in Tuscany, and it still wears its old defenses like a proper belt. The walls are about four kilometers around and form a wide green promenade, so you can walk or cycle right along the top. Inside, the streets are narrow and winding, lined with medieval churches and small squares. The most famous of these is the Piazza dell'Anfiteatro, which was built on the ruins of a Roman amphitheater. Lucca was a free city-state for centuries, and it kept its independence longer than most of its neighbors. Today it is quieter than Florence or Pisa, which is a big part of its charm.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Matera",
+   "kind": "plain",
+   "text": "Perched on a limestone ravine in Basilicata, Matera is one of Italy's most extraordinary cities. Its Sassi, ancient cave dwellings carved into the rock, have been inhabited for thousands of years and were named a UNESCO World Heritage Site in 1993. Wander the narrow, winding lanes to discover rock-hewn churches adorned with medieval frescoes, such as the Church of Santa Maria de Idris. At sunset, the honey-colored stone glows dramatically, making it an unforgettable sight for visitors.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Matera",
+   "kind": "imitate",
+   "text": "Matera is in the Basilicata region of southern Italy, on a limestone plateau above a deep ravine called the Gravina. It is best known for its Sassi (local language for \"stones\"), the two ancient districts carved into the rock on the sides of the ravine. Cave dwellings there were inhabited for thousands of years, until most residents were moved out in the 1950s because conditions were so poor.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Trieste",
+   "kind": "plain",
+   "text": "Trieste, a elegant port city on Italy's northeastern coast, is framed by the Adriatic Sea and the Karst plateau. Its grand Habsburg-era architecture lines the sweeping Piazza Unità d'Italia, which opens onto the water and is among Europe's largest seafront squares. Visitors can wander historic cafés like Caffè San Marco, sample coffee and pastries, and explore the hillside Castello di Miramare. Trieste's blend of Italian, Austrian, and Slavic influences makes it a uniquely cosmopolitan destination.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Trieste",
+   "kind": "imitate",
+   "text": "Trieste is a port city in northeastern Italy, on the Adriatic coast near the border with Slovenia. Its location has shaped its history for centuries, as it was once a major Habsburg seaport and a meeting point of Latin, Slavic, and Germanic cultures. Set on a bay beneath the Karst plateau, it is famous for its grand squares, elegant cafés, and the striking Piazza Unità d'Italia, which opens onto the sea. Trieste is a city of quiet charm and layered history, and it remains one of the most distinctive places on the Italian coast.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ronda",
+   "kind": "plain",
+   "text": "Perched dramatically on a limestone gorge in Andalusia, Ronda is famous for the Puente Nuevo, an 18th-century bridge spanning the deep El Tajo ravine. Wander the historic quarter, visit the Arab Baths and the bullring, one of Spain's oldest, and stroll the cliffside paths for sweeping mountain views. Ronda is also the birthplace of modern bullfighting and a celebrated spot for sampling local wines and traditional Andalusian cuisine.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ronda",
+   "kind": "imitate",
+   "text": "Ronda, a town of about 35,000 inhabitants, sits high on a rocky plateau in the Andalusia region of southern Spain. People have lived in the area since prehistoric times, and the town was first mentioned in Roman sources. Today, Ronda is famous for its dramatic gorge, which splits the town in two, and for the stone bridge that crosses it. It is one of the most visited destinations in the province of Málaga.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Girona",
+   "kind": "plain",
+   "text": "Nestled along the Onyar River in Catalonia, Girona charms visitors with its colorful houses, medieval walls, and stunning cathedral that rises above a Gothic staircase. Wander the Jewish Quarter, once home to a thriving community, and stroll across the iconic Eiffel Bridge. Stop for tapas in the Old Town, then enjoy sunset views from the ancient ramparts.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Girona",
+   "kind": "imitate",
+   "text": "Girona (Spanish: Gerona) is a city of about 100,000 people in northeastern Catalonia, roughly 100 kilometers north of Barcelona. It sits where the Onyar River joins the Ter, with colorful houses lining the banks. Its cathedral has the widest Gothic nave in the world, and the medieval Jewish quarter is one of Europe's best preserved.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Lindau",
+   "kind": "plain",
+   "text": "Lindau is a charming island town on Lake Constance (Bodensee), where Bavaria meets the Austrian and Swiss borders. Connected to the mainland by a causeway and a railway bridge, the old town is a maze of pastel-colored houses, arcaded lanes, and sunlit squares. The Mangturm tower and the Lion of Bavaria statue guard the harbor, offering striking views of the Alps on clear days. Visitors can stroll the lakeside promenade, browse boutiques, or take a ferry to nearby Austria and Switzerland. Its gardens, cafés, and waterfront restaurants make Lindau a relaxing escape year-round.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Lindau",
+   "kind": "imitate",
+   "text": "Lindau is an island town on the eastern shore of Lake Constance, linked to the mainland by a causeway and a railway bridge. It grew up around a ninth-century convent and later became a free imperial city. Much of the old town survives, with narrow lanes, merchants' houses and a small harbour guarded by a stone lion and a lighthouse. On clear days there are fine views of the Alps from the lakeside promenade. The island is small enough to walk around in an afternoon.",
+   "judged": [
+    "Person",
+    "AI",
+    "Person"
+   ]
+  },
+  {
+   "town": "Bled",
+   "kind": "plain",
+   "text": "Nestled in the Julian Alps of northwestern Slovenia, Lake Bled is famous for its emerald waters and dramatic setting. A small island in the center holds a Baroque church, reached by traditional wooden pletna boats rowed across the lake. Overlooking the scene, Bled Castle sits on a cliff roughly 130 meters above the water, offering sweeping views of the lake and surrounding mountains.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Bled",
+   "kind": "imitate",
+   "text": "The earliest records of Bled date to 1004, when Emperor Henry II gave the area to the Bishop of Brixen. The town sits on the shore of a glacial lake with a small island church in the middle. Bled used to be known as Veldes. The town has a population of around 5,000 (2018).",
+   "judged": [
+    "person",
+    "Person",
+    "Person"
+   ]
+  },
+  {
+   "town": "Piran",
+   "kind": "plain",
+   "text": "Perched on a narrow peninsula on Slovenia's Adriatic coast, Piran is a charming medieval town of terracotta rooftops, winding stone alleys, and Venetian-style architecture. Its historic center opens onto Tartini Square, named after the Baroque violinist born here, while the city walls offer sweeping views over the sparkling sea. Visitors can stroll the waterfront, sample fresh seafood, and watch sunsets from the old harbor.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Piran",
+   "kind": "imitate",
+   "text": "Piran is a charming seaside town on the southwest coast of Slovenia, on a small peninsula in the Adriatic Sea. It has about 4,000 residents. Piran is known for its well-preserved old town, the narrow stone streets and the Venetian-style architecture. The bell tower of St. George's Church is one of the town's best-known landmarks. The old town center is a protected cultural monument, and the nearby salt pans of Sečovlje are also worth a visit.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kotor",
+   "kind": "plain",
+   "text": "Kotor, a medieval walled town on Montenegro's Adriatic coast, sits at the base of a dramatic bay surrounded by steep limestone mountains. Its well-preserved Old Town, a UNESCO World Heritage Site, rewards wandering with narrow stone lanes, Venetian-era palaces, and charming squares filled with cafés. Visitors can climb the Fortress of San Giovanni, a zigzagging path of roughly 1,350 steps rising above the rooftops, for sweeping views over the fjord-like bay. Boat trips to the tiny island church of Our Lady of the Rocks add another memorable highlight.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kotor",
+   "kind": "imitate",
+   "text": "Kotor is a town in Montenegro and is on the UNESCO World Heritage List. The old town sits at the end of the Bay of Kotor, a deep inlet surrounded by mountains. The city walls are about 4.5 kilometres long and climb up the hill behind the town. At the top is the Fortress of St John, which can be reached by around 1,350 steps. The old town has narrow stone streets and the Cathedral of Saint Tryphon, which was built in the 12th century.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ohrid",
+   "kind": "plain",
+   "text": "Nestled on the southwestern shore of North Macedonia, Ohrid is a UNESCO World Heritage town famed for its crystal-clear lake, one of the oldest and deepest in Europe. Wander the cobbled lanes of the Old Town, where Byzantine churches such as St. Sophia and St. John at Kaneo overlook the water. Stroll the lakeside promenade at sunset, sample fresh grilled fish at a waterfront taverna, and explore the nearby hilltop monasteries for sweeping views of the shimmering blue lake.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ohrid",
+   "kind": "imitate",
+   "text": "Ohrid (or Ochrida, Achrida, Lychnidos) is a town in North Macedonia, on the shore of Lake Ohrid. The name comes from the ancient Greek \"Lychnidos\", from \"lychnos\" = \"lamp\" or \"light\", because of the town's bright position on the hill above the lake. Under Byzantine rule it was known as Achrida, and it later became an important religious centre with many old churches. Today it is a popular summer destination, known for its churches and clear water.",
+   "judged": [
+    "AI",
+    "AI\n\nThis is a guess. The text is tidy and generic, with no specific details, which is common in AI-generated writing. But it could just as easily be human-written, and no single word can prove which.",
+    "AI"
+   ]
+  },
+  {
+   "town": "Sighetu Marmației",
+   "kind": "plain",
+   "text": "Sighetu Marmației, the capital of Maramureș County in northern Romania, is a charming town set along the Tisza River near the Ukrainian border. Visitors come to explore its poignant Memorial to the Victims of Communism and the Resistance, housed in a former prison, and to wander its lively streets. Nearby, the wooden churches and rustic villages of the Maramureș region offer a glimpse into centuries-old traditions and craftsmanship.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Sighetu Marmației",
+   "kind": "imitate",
+   "text": "Sighetu Marmației is a small town in northern Romania, close to the Ukrainian border. Its former prison, used by the communist regime, now houses a museum dedicated to victims of that era. The town was also the birthplace of Nobel laureate Elie Wiesel, and nearby villages are known for their wooden churches, some of which are protected by UNESCO.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Plovdiv",
+   "kind": "plain",
+   "text": "Plovdiv, Bulgaria, is one of Europe's oldest continuously inhabited cities, with roots stretching back more than 6,000 years. Its charm lies in the layers of history visible everywhere, from the well-preserved Roman theatre built into Nebet Tepe hill to the cobblestone Old Town, where colorful Revival-era houses line steep, winding lanes. Visitors can wander the lively Kapana district, filled with artisan workshops, galleries, and cafés, or climb the hills for panoramic views of the rooftops below. Whether you come for archaeology, art, or simply a relaxed stroll through charming streets, Plovdiv rewards every visitor.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Plovdiv",
+   "kind": "imitate",
+   "text": "Plovdiv is a city in south-central Bulgaria, on the Maritsa River. It sits on several hills, and its old town is one of the oldest continuously inhabited places in Europe. Its Roman theater, built almost 2,000 years ago, is still used for concerts and plays today. Walking through the Old Town, you will see colorful wooden houses with wide upper floors that lean out over the cobbled streets. The city was a major trade center in the past, and that wealth shaped its architecture. Plovdiv was also European Capital of Culture in 2019.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Tartu",
+   "kind": "plain",
+   "text": "Tartu, Estonia's second-largest city, is a lively university town set along the Emajõgi River in the southeastern part of the country. Often called the intellectual heart of Estonia, it is home to the University of Tartu, founded in 1632, whose historic buildings and botanical garden give the city its scholarly charm. Wander the cobbled streets of the Old Town, pause at the iconic Toome Hill with its ruined cathedral, and admire the bronze Kissing Students statue near the town hall. Cozy cafés, independent bookshops, and riverside parks make Tartu an inviting place to slow down and explore.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Tartu",
+   "kind": "imitate",
+   "text": "Tartu is the second-largest city in Estonia, located in the southeastern part of the country on the Emajõgi River. The city is home to the University of Tartu, which was founded in 1632 and is one of the oldest universities in Northern Europe. Because of this, Tartu has a large population of students, and its streets are lined with libraries, cafés, and old stone buildings. The city center is small enough to explore on foot, and the nearby countryside is full of forests, lakes, and farms. Many visitors come for the museums, the annual summer festivals, and the relaxed pace of daily life.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kuressaare",
+   "kind": "plain",
+   "text": "Kuressaare, the charming main town on the Estonian island of Saaremaa, is best known for its magnificent 14th-century Bishop's Castle, a rare medieval fortress surrounded by a moated park. Visitors can wander its stone walls, explore the castle museum, and stroll through the nearby botanical gardens and seaside promenade. The town's wooden architecture, mud baths, and relaxed harbour atmosphere make it an ideal base for exploring the island's windmills, thatched villages, and sandy coastline.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kuressaare",
+   "kind": "imitate",
+   "text": "Kuressaare, the main town on the island of Saaremaa, is small enough to explore on foot in a day. Its medieval bishop's castle, surrounded by a moat, and its seaside spa are the most popular stops. Visitors who arrive by ferry from the mainland or by air, and who stay two or more nights, can explore the island's coastline, nature reserves, and windmills.",
+   "judged": [
+    "AI",
+    "AI",
+    "Person"
+   ]
+  },
+  {
+   "town": "Visby",
+   "kind": "plain",
+   "text": "Visby, the medieval walled town on the Swedish island of Gotland, is a UNESCO World Heritage Site famed for its well-preserved stone ramparts and red-roofed merchant houses. Wander its narrow cobbled lanes past ruined churches, including the atmospheric Church of St. Mary, and climb the walls for sweeping views over the Baltic Sea. Summer brings lively festivals, music, and seaside cafés, while winter offers a quiet, candlelit charm.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Visby",
+   "kind": "imitate",
+   "text": "Visby is a town on the island of Gotland in the Baltic Sea, off the coast of Sweden. It is a small, quiet place with narrow cobblestone streets and tall stone walls that still surround much of the old town. It is famous for its medieval churches, some of which are now in ruins, and for the colorful wooden houses that line the streets near the harbor. Visby is also known as a UNESCO World Heritage Site, and in summer it fills with visitors who come to enjoy the beaches, the sunshine, and the lively festival season.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Røros",
+   "kind": "plain",
+   "text": "Nestled in the mountains of central Norway, Røros is a UNESCO World Heritage town built around its historic copper mines, which operated from 1644 until 1977. Its charming wooden houses, cobbled streets, and beautifully preserved church stand in stark contrast to the surrounding tundra landscape. Visitors can explore the mining museum, wander through the old town, and enjoy winter sports, especially in the snowy months when the region feels truly magical.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Røros",
+   "kind": "imitate",
+   "text": "Røros, population 5,000, is a former copper mining town in the mountains of central Norway. Its copper mine operated from 1644 until 1977, and many of the wooden houses from that era still stand. Røros was named a UNESCO World Heritage Site in 1980 and attracts visitors for history, skiing, and hiking.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Nafplio",
+   "kind": "plain",
+   "text": "Nestled on the Argolic Gulf in southern Greece, Nafplio is a charming seaside town of neoclassical architecture, Venetian fortresses, and narrow cobblestone lanes. Visitors can climb the 999 steps to Palamidi Fortress, relax at the Bourtzi islet, or wander the lively harbor promenade lined with cafés and waterfront restaurants.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Nafplio",
+   "kind": "imitate",
+   "text": "Nafplio sits on the Argolic Gulf in the eastern Peloponnese and served as the first capital of modern Greece from 1829 to 1834. The town was built on a rocky peninsula and is dominated by the Palamidi fortress, completed by the Venetians in 1714. Its old quarter has narrow streets, neoclassical houses and a busy waterfront. Today it draws visitors for its history, its beaches and its handsome Venetian harbour.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Bisbee",
+   "kind": "plain",
+   "text": "Perched in the steep canyons of the Mule Mountains in southeastern Arizona, Bisbee is a former copper-mining town whose colorful Victorian and Territorial-style buildings climb the hillsides in tiers. Visitors can tour the historic Queen Mine underground, peer into the enormous Lavender Pit, and wander Brewery Gulch, which is lined with galleries, boutiques, and restaurants. Bisbee's bohemian character draws artists, writers, and musicians, and its lively arts scene, independent shops, and cool mountain air make it a memorable stop on any Arizona road trip.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Bisbee",
+   "kind": "imitate",
+   "text": "Bisbee (pronounced: Biz-bee) is an old mining town in the Mule Mountains of southeast Arizona, about 150 km southeast of Tucson and 20 km north of the Mexican border. It is famed for its steep streets, colorful houses built into the canyon walls, and its copper history. You can tour the old Copper Queen Mine, look down into the huge Lavender Pit, and browse the galleries on Main Street. Bisbee is a place to climb the hills and enjoy the views!",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Natchez",
+   "kind": "plain",
+   "text": "Perched on a bluff above the Mississippi River, Natchez is Mississippi's oldest city and a treasure trove of antebellum grandeur. Visitors can wander past more than 500 historic structures, including elegant mansions draped in Spanish moss and gardens in full bloom. Stroll the bluff overlook at sunset, tour a restored plantation home, and savor Southern cooking in a town where history feels alive on every tree-lined street.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Natchez",
+   "kind": "imitate",
+   "text": "Visitors come to tour the grand old mansions that overlook the Mississippi River from the town's bluffs. Natchez has hundreds of historic homes, many open to the public. The Natchez Pilgrimage, held each spring, lets visitors see several of them in one visit. The Grand Village, a site of earthen mounds, is nearby.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Moab",
+   "kind": "plain",
+   "text": "Nestled in the high desert of southeastern Utah, Moab is a rugged gateway to some of the most breathtaking landscapes in the American Southwest. Visitors come to explore Arches National Park, home to more than 2,000 natural sandstone arches, including the iconic Delicate Arch. Just minutes away, Canyonlands National Park offers dramatic mesas, deep canyons, and the winding Colorado and Green Rivers. Adventure seekers flock to the area for mountain biking on world-renowned trails, whitewater rafting, and rock climbing. As the sun sets, the red rock formations glow in brilliant shades of orange and crimson, creating an unforgettable scene that draws photographers and dreamers alike.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Moab",
+   "kind": "imitate",
+   "text": "Moab is a small desert town in southeastern Utah, sitting on the Colorado River and surrounded by red sandstone cliffs. It is best known as the gateway to Arches National Park, which lies just a few miles north of town and contains more than two thousand natural stone arches. The town grew after uranium was discovered in the nearby hills in the mid-20th century, and mining brought in workers and families from across the United States. Today its economy depends mostly on tourism, with visitors coming for hiking, mountain biking, river rafting and jeep tours. Moab has a relaxed, outdoorsy character, and its population of around five thousand swells noticeably during the spring and autumn seasons when the weather is most comfortable.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ketchikan",
+   "kind": "plain",
+   "text": "Nestled on the southeastern coast of Alaska's Revillagigedo Island, Ketchikan proudly calls itself the \"Salmon Capital of the World,\" and for good reason. Visitors can watch salmon leap up Creek Street, a colorful boardwalk of historic buildings once known for its red-light district. Totem poles at Totem Bight and Saxman Village tell stories of the Tlingit and Haida peoples. Float planes buzz overhead, and rain-soaked rainforest trails offer quiet escape. It's a rugged, charming gateway to Alaska's wilderness.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Ketchikan",
+   "kind": "imitate",
+   "text": "Ketchikan grew up as a fishing and logging town in the early 20th century, with the salmon canneries and timber mills along the waterfront drawing workers from across the region. Its position on the southeast Alaskan coast made it a stopping point for steamships carrying supplies and passengers north. Today the town is best known for its well-preserved historic district along Creek Street, where wooden buildings stand on stilts above the water. Visitors come to see the totem poles at the Totem Heritage Center and to watch salmon run through the town each summer.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Astoria",
+   "kind": "plain",
+   "text": "Nestled at the mouth of the Columbia River on Oregon's northern coast, Astoria is a charming historic port town known for its Victorian architecture and maritime heritage. Wander the hilly streets to admire painted Victorian homes, then climb the Astoria Column for sweeping views of the river and Pacific Ocean. Visitors can also explore the Columbia River Maritime Museum, sample local seafood, and relax on nearby sandy beaches.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Astoria",
+   "kind": "imitate",
+   "text": "Astoria is a town in northwestern Oregon, on the south bank of the Columbia River near the Pacific coast. It is a former fishing and canning port, noted for its steep hillside streets and Victorian houses from the late 19th century. Many of these buildings are still in their original state. The town was also the setting for the film The Goonies.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Tofino",
+   "kind": "plain",
+   "text": "Tofino, a laid-back surf town on the rugged west coast of Vancouver Island, British Columbia, is famous for its misty rainforests, dramatic Pacific beaches, and world-class storm watching in winter. Visitors can surf the waves, soak in hot springs, kayak among sea otters, or join a whale-watching tour. Its cozy cafés, oceanfront lodges, and easy access to Pacific Rim National Park make it a perfect place to slow down and reconnect with nature.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Tofino",
+   "kind": "imitate",
+   "text": "Tofino sits at the tip of a peninsula on Vancouver Island's west coast, wrapped in temperate rainforest and fringed by the Pacific. Surfers flock to its sandy beaches year-round, while whale watchers head out in search of grey and humpback whales. Nearby Pacific Rim National Park offers forest trails and the famous Long Beach.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Nelson (British Columbia)",
+   "kind": "plain",
+   "text": "Nestled at the southern tip of the Selkirk Mountains in British Columbia's Kootenay region, Nelson is a charming lakeside town on the shores of Kootenay Lake. Its well-preserved Victorian architecture, lively arts scene, and funky independent shops make it a favorite for travelers. Explore the historic downtown, admire the heritage buildings, and enjoy spectacular mountain views year-round, from summer paddling to winter skiing nearby.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Nelson (British Columbia)",
+   "kind": "imitate",
+   "text": "Nelson is a small city in the Kootenay region of southeastern British Columbia, Canada. It sits on the west arm of Kootenay Lake, surrounded by mountains. The downtown has many well-kept heritage buildings from the silver mining boom of the 1890s. Visitors come for hiking, skiing, and hot springs in the nearby area.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kaikoura",
+   "kind": "plain",
+   "text": "Nestled on the northeast coast of New Zealand's South Island, Kaikoura is a dramatic seaside town where the Southern Alps meet the Pacific Ocean. Visitors come to watch sperm whales, dolphins, and albatrosses in the nutrient-rich waters, while the Kaikoura Peninsula Walkway rewards hikers with sweeping coastal views and fur seal colonies basking on the rocks. Whether you're seeking marine wildlife encounters, fresh seafood, or quiet mountain scenery, Kaikoura offers an unforgettable blend of natural beauty and adventure.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kaikoura",
+   "kind": "imitate",
+   "text": "Set on the east coast of New Zealand's South Island, Kaikoura sits where the mountains meet the sea, with the Seaward Kaikoura Range rising sharply behind the town. The coastline is a mix of rocky headlands, pebbled beaches and calm bays, and the waters offshore are rich with whales, dolphins and seals. Cafés and small craft shops line the main street, while fishing boats rest on the foreshore. Beyond the town, snow-capped peaks and green farmland stretch inland, making it a restful and scenic place to stop.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Oamaru",
+   "kind": "plain",
+   "text": "Nestled on the east coast of New Zealand's South Island, Oamaru is famous for its stunning collection of Victorian and Edwardian architecture, many of its limestone buildings dating from the 1860s to the 1900s. Strolling along the harbourside and the historic Victorian Precinct, visitors can admire elegant facades, independent boutiques, and artisan cafés. Each evening, the Steampunk HQ and the Oamaru Blue Penguin Colony offer memorable experiences, as the world's smallest penguins waddle ashore at dusk. Nearby, the dramatic Moeraki Boulders and the rugged coastline make Oamaru a relaxed yet rewarding stop on any South Island journey.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Oamaru",
+   "kind": "imitate",
+   "text": "Oamaru's main draw is its historic core, built mostly from local white limestone in the Victorian and Edwardian years. Most visitors spend their time on the central streets around Thames Street and the harbour, where the old grain stores and the blue penguin colony are the main attractions. The town is compact, and almost everything of interest is within a few blocks of the main street. Walking north from the centre leads to the Waitaki River mouth and the old port area, which is quieter and more interesting for those who like to wander. The public gardens above the town are a pleasant place to rest, and the view from the top gives a clear sense of how the town is laid out.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Broome",
+   "kind": "plain",
+   "text": "Broome, a coastal town on Western Australia's Kimberley coast, is famous for its turquoise waters, sweeping Cable Beach, and spectacular camel rides along the sand at sunset. Visitors can watch the dramatic Staircase to the Moon, a natural optical illusion that appears over the mudflats during lower tides in the cooler months. Broome's rich pearling history is celebrated at its historic Chinatown and the Pearl Luggers that still dock at the port. Whether you come for relaxed beach days or outback-style adventure, Broome offers an unforgettable blend of culture, nature, and warm hospitality.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Broome",
+   "kind": "imitate",
+   "text": "Broome is a small town on the northwest coast of Western Australia, and it is known for its long stretches of white sand and turquoise water. Many visitors come here for the Cable Beach, where you can ride a camel along the shore at sunset. The town also has a rich mix of cultures, with Aboriginal, Japanese, Chinese and European influences still visible in its history. The pearling industry shaped the town's early days, and the old pearl luggers are still a reminder of that past. For first-time visitors, it is worth visiting the local museum and talking to the Aboriginal guides, because the story of the land and its people adds real depth to the beauty of the place.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Katoomba",
+   "kind": "plain",
+   "text": "Nestled in the Blue Mountains of New South Wales, Katoomba is a charming mountain town famous for the Three Sisters, towering sandstone pillars rising above the Jamison Valley. Visitors can wander the scenic Prince Henry Cliff Walk, ride the historic Scenic Railway down a steep incline into the rainforest, or explore the eucalyptus-scented bushland on well-marked trails. Its Victorian-era streets are lined with cafés, galleries, and antique shops, making it an ideal base for both adventure and relaxation.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Katoomba",
+   "kind": "imitate",
+   "text": "Much of the town was established after the railway reached Katoomba in 1867. Over the following decades, the area saw development of coal mining and timber cutting, and its workers built homes along the ridge. Tourism then grew as visitors came to see the Three Sisters rock formation. Today the town serves as a gateway to the Blue Mountains, a World Heritage Area.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Lüderitz",
+   "kind": "plain",
+   "text": "Lüderitz, a coastal town on Namibia's southern shore, feels like a relic of German colonial ambition. Its pastel-painted houses, carved wooden facades, and Art Nouveau buildings rise above sand dunes that spill toward the Atlantic. Nearby, the ghost town of Kolmanskop lies half-buried in sand, its abandoned diamond-era homes now dusted with desert grains. Visitors can watch flamingos wade in the lagoon, explore the rugged coastline, or wander the historic streets at sunset. Wild horses roam the desert outskirts, adding to the town's otherworldly charm.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Lüderitz",
+   "kind": "imitate",
+   "text": "Lüderitz is a small port town of around 16,000 people on the southern Atlantic coast of Namibia. It sits on the edge of the Namib Desert, so sand often blows through its streets. The town was founded by German traders in the late 1800s, and many of its colorful old houses still show that history. Just outside town, the abandoned diamond settlement of Kolmanskop has slowly been swallowed by the dunes. Strong winds, cool fog, and flamingos in the nearby bay make it a unique place to visit.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Knysna",
+   "kind": "plain",
+   "text": "Nestled along South Africa's Garden Route, Knysna is a charming coastal town famed for its serene lagoon, dramatic sandstone cliffs, and lush indigenous forests. The Knysna Lagoon, sheltered by the iconic Heads, offers sailing, kayaking, and boat trips where visitors can spot seabirds and, at times, playful seals. The Knysna Heads, towering bluffs guarding the narrow lagoon entrance, provide breathtaking viewpoints over the Indian Ocean. Nature lovers can explore the Knysna Forest, home to ancient yellowwood trees and hiking trails. Foodies will delight in the town's renowned oysters, celebrated each summer at the Knysna Oyster Festival. With its laid-back atmosphere, boutique shops, and stunning scenery, Knysna invites travelers to slow down and savor the natural beauty of the Garden Route.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Knysna",
+   "kind": "imitate",
+   "text": "Knysna is a town on the Garden Route in the Western Cape Province of South Africa. It sits on a large lagoon that opens to the Indian Ocean through two sandstone cliffs known as the Knysna Heads. The town is famous for its oysters, which are served in many restaurants, and for its forests, which are home to many birds and quiet walking trails. Visitors can take boat trips on the lagoon, go hiking in the nearby hills, or simply relax by the water. Many people come here for a short holiday and end up staying longer. It is a pretty place with friendly people and a calm atmosphere that is easy to enjoy.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Hoi An",
+   "kind": "plain",
+   "text": "Hoi An, a charming riverside town on Vietnam's central coast, enchants visitors with its well-preserved Ancient Town, a UNESCO World Heritage Site. Its narrow streets are lined with yellow-walled merchant houses, Chinese assembly halls, and the iconic Japanese Covered Bridge. At dusk, thousands of silk lanterns glow along the Thu Bon River, creating a magical scene. Visitors can also tailor custom clothing in the many local tailor shops, savor famous dishes like cao lau and white rose dumplings, and take a short trip to the nearby beaches of An Bang.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Hoi An",
+   "kind": "imitate",
+   "text": "Hoi An is a small town on the central coast of Vietnam, near the mouth of the Thu Bon River. Once a busy trading port, it drew merchants from Japan, China, and Europe between the 15th and 19th centuries. Today its Ancient Town is a UNESCO World Heritage site, with narrow lanes, yellow-walled houses, and wooden shophouses. Lanterns hang over the streets at night, and the riverside is lined with cafes and tailors.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Luang Prabang",
+   "kind": "plain",
+   "text": "Nestled at the confluence of the Mekong and Nam Khan rivers, Luang Prabang is a UNESCO World Heritage town where gilded Buddhist temples, French colonial villas, and tree-lined streets create a timeless atmosphere. Each dawn, saffron-robed monks walk the streets collecting alms in a quiet ritual that draws travelers from around the world. Visitors can climb Mount Phousi for sweeping sunset views, wander the lively night market, or cool off at the cascading Kuang Si Falls, whose turquoise pools invite a refreshing swim.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Luang Prabang",
+   "kind": "imitate",
+   "text": "Luang Prabang is a charming town in northern Laos, set where the Mekong and Nam Khan rivers meet. Its old quarter is full of French colonial villas, golden-roofed Buddhist temples and wooden houses, and it was named a UNESCO World Heritage Site in 1995. Every morning, hundreds of saffron-robed monks walk the streets to collect alms, while at dusk locals and visitors gather at the night market to browse handwoven textiles and silver. Nearby, the Kuang Si waterfalls tumble through turquoise pools, making the town a favourite stop for travellers exploring the region.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kampot",
+   "kind": "plain",
+   "text": "Nestled along the Preaek Tuek River in southern Cambodia, Kampot is a sleepy riverside town famed for its colonial-era French architecture, faded shophouses, and laid-back pace of life. Visitors often spend lazy afternoons watching fishing boats drift past the riverfront promenade, then wander the charming streets lined with cafés, galleries, and riverside guesthouses. Kampot is also renowned for its world-class black pepper, which travelers can sample at local plantations and pepper farms. Just outside town, the rugged Bokor Mountain National Park offers misty hilltop ruins and panoramic views, while nearby Kep provides seafood feasts at its famous crab market. Whether you're cycling through pepper fields or sipping coffee by the water, Kampot rewards slow travel.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Kampot",
+   "kind": "imitate",
+   "text": "Traditionally a small, quiet riverside town of around 40,000 people (on an area of roughly 11 km² or 4 sq mi), Kampot has become one of the most popular stops in southern Cambodia. It sits on the Preaek Tuek Chhu river, a short drive from the Gulf of Thailand, and it's a good base from which to explore the hills of Bokor National Park and the pepper farms the region is known for. Much of the recent growth has taken place along the riverfront, where old French colonial buildings have been converted into guesthouses, cafés, bars and restaurants. Many visitors come for the slow pace and the sunset boat trips, and the seaside town of Kep is only about 25 km (16 mi) to the south-east.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Hampi",
+   "kind": "plain",
+   "text": "Hampi, a UNESCO World Heritage Site in northern Karnataka, India, is the atmospheric ruins of the 14th-century Vijayanagara Empire, once one of the world's largest cities. Scattered across boulder-strewn hills along the Tungabhadra River, its temples, royal enclosures, and bazaars invite exploration by foot, bicycle, or coracle. Visitors come for the Virupaksha Temple, the stone chariot at Vittala Temple, and sunset views over the ancient landscape.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Hampi",
+   "kind": "imitate",
+   "text": "Hampi is a village in Karnataka, India, on the Tungabhadra River. Its ruins belong to Vijayanagara, once one of the largest cities in the world and now a UNESCO World Heritage Site. Most visitors come to see the temples and boulder-strewn hills, mostly on foot or by bicycle. It is also cheap to stay here.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Takayama",
+   "kind": "plain",
+   "text": "Nestled in the mountains of Gifu Prefecture, Takayama is often called \"Little Kyoto\" for its beautifully preserved Edo-period streets. Wander the Sanmachi Suji district, where wooden merchant houses, sake breweries with cedar balls hanging above their entrances, and small craft shops line narrow lanes. Morning markets along the Miyagawa River offer fresh produce, pickles, and local crafts. Don't miss Takayama's famous Hida beef, which rivals Kobe in tenderness, and the seasonal Takayama Festival held each spring and autumn, featuring elaborate floats. Surrounded by forested peaks and hot springs, Takayama rewards visitors with history, flavor, and mountain charm.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Takayama",
+   "kind": "imitate",
+   "text": "Takayama (Japanese: 高山, \"high mountain\") is a historic town in the mountains of Gifu Prefecture. It is known for its old wooden merchant houses, narrow streets, and small sake breweries. The Sanmachi district still looks much as it did in the Edo period, when the town was an important trading centre. Takayama is one of Japan's most popular destinations, and it lies about 2.5 hours by train north of Nagoya. Every morning, farmers and sellers set up stalls along the Miyagawa River, and visitors often come early to see the market.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Valparaíso",
+   "kind": "plain",
+   "text": "Perched on steep hills above the Pacific, Valparaíso is a colorful port city famous for its hillside houses painted in bold reds, blues, and yellows. Its narrow, winding streets are linked by historic funiculars, or ascensores, which carry visitors up to lively neighborhoods filled with street art, cafés, and bohemian charm. Wander its staircases and murals, then watch the sunset over the bay.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Valparaíso",
+   "kind": "imitate",
+   "text": "Valparaíso is a port city on the Pacific coast of Chile, about 100 kilometres west of Santiago. The city was declared a World Heritage Site in 2003 because of its unusual layout. It is built on a series of steep hills, and many of its houses are painted in bright colours. Funiculars, known locally as ascensores, still carry people up to the upper neighbourhoods. The port was once the most important stop for ships crossing from the Atlantic to the Pacific, before the Panama Canal opened in 1914.",
+   "judged": [
+    "AI",
+    "person",
+    "AI"
+   ]
+  },
+  {
+   "town": "Sucre",
+   "kind": "plain",
+   "text": "Sucre, Bolivia's constitutional capital, is a graceful colonial gem at 2,810 meters. Its whitewashed buildings, red-tiled roofs, and baroque churches, including the stunning La Recoleta and San Francisco, earned it UNESCO World Heritage status. Stroll the leafy Plaza 25 de Mayo, explore the Casa de la Libertad where independence was declared, and enjoy the city's famously mild spring-like climate year-round.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Sucre",
+   "kind": "imitate",
+   "text": "Sucre is the constitutional capital of Bolivia, set in a green valley in the Andes at around 2,750 metres. Known as the White City for its whitewashed colonial buildings, the old centre is a UNESCO World Heritage Site with churches, convents and museums. Today it is also a lively university town and a base for visitors.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Colonia",
+   "kind": "plain",
+   "text": "Colonia del Sacramento, on Uruguay's Río de la Plata coast, is a UNESCO World Heritage town known for its cobblestone streets, colorful colonial houses, and atmospheric ruins. Wander the historic quarter at sunset, climb the old lighthouse for river views, and relax in a café before exploring the nearby beaches.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  },
+  {
+   "town": "Colonia",
+   "kind": "imitate",
+   "text": "Colonia del Sacramento merits a day trip for its old town, with cobbled streets, a lighthouse and walls dating from the Portuguese colonial period. Set on the Río de la Plata, it is a short ferry ride from Buenos Aires, yet it feels far quieter than the Argentine capital and has none of its bustle.",
+   "judged": [
+    "AI",
+    "AI",
+    "AI"
+   ]
+  }
+ ]
+}
