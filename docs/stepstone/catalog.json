@@ -203,6 +203,21 @@
    "size": 6566251,
    "sha256": "855c853104096b4a47c1b2bcfb26479b972b7c42733d359a7dae87ceddada1d7",
    "lessons": 14
+  },
+  {
+   "id": "can-ai-really",
+   "title": "Can AI Really…?",
+   "description": "Your opinion, built on facts: what AI can and cannot do, one question at a time, with evidence, a verdict and something to try yourself.",
+   "subject": "AI for everyone",
+   "order": 13,
+   "requires": [],
+   "version": 1,
+   "content_hash": "60c27511c07e2494",
+   "file": "can-ai-really-v1.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/can-ai-really-v1.zip",
+   "size": 4080140,
+   "sha256": "0b39c576d1cb87705b3277be700af8980091ef477aa3465d7aed432e984ba97f",
+   "lessons": 7
   }
  ],
  "app": {
