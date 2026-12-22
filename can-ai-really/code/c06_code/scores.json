@@ -1,0 +1,17 @@
+{
+ "haiku": {
+  "of": 60,
+  "tidy": 60,
+  "awkward": 53
+ },
+ "haiku_careful": {
+  "of": 60,
+  "tidy": 54,
+  "awkward": 54
+ },
+ "haiku_told": {
+  "of": 60,
+  "tidy": 59,
+  "awkward": 59
+ }
+}

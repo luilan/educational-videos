@@ -1,0 +1,785 @@
+{
+ "date": "2026-12-22",
+ "replies": [
+  {
+   "task": "shift",
+   "q": "In A2 I have the time I started work and in B2 the time I finished. I want the number of hours I worked, as a plain number like 7.5. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Subtract the start time from the finish time, then multiply by 24 to convert the difference from days to hours. Put this in C2:\n\n```\n=(B2-A2)*24\n```\n\nIf a shift can run past midnight, use this version so the result stays positive:\n\n```\n=MOD(B2-A2,1)*24\n```\n\nFINAL: =(B2-A2)*24",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=(B2-A2)*24",
+   "tidy_got": 7.5,
+   "tidy": true,
+   "awkward_got": -16,
+   "awkward": false
+  },
+  {
+   "task": "shift",
+   "q": "In A2 I have the time I started work and in B2 the time I finished. I want the number of hours I worked, as a plain number like 7.5. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Subtract the start time from the end time, then multiply by 24, since Calc stores times as fractions of a day:\n\n```\n=(B2-A2)*24\n```\n\nIf a shift can run past midnight, use this instead, which handles that case and gives the same result otherwise:\n\n```\n=MOD(B2-A2,1)*24\n```\n\nFormat the result cell as Number, not Time, or Calc may display it as a clock time.\n\nFINAL: =MOD(B2-A2,1)*24",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=MOD(B2-A2,1)*24",
+   "tidy_got": 7.5,
+   "tidy": true,
+   "awkward_got": 8,
+   "awkward": true
+  },
+  {
+   "task": "shift",
+   "q": "In A2 I have the time I started work and in B2 the time I finished. I want the number of hours I worked, as a plain number like 7.5. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in the cell where you want the hours:\n\n```\n=MOD(B2-A2,1)*24\n```\n\nCalc stores times as fractions of a day, so multiplying by 24 converts the difference to hours. `MOD(...,1)` handles shifts that run past midnight. If the result shows as a time instead of a number, set the cell's format to Number (Format > Cells, or Ctrl+1).\n\nFINAL: =MOD(B2-A2,1)*24",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=MOD(B2-A2,1)*24",
+   "tidy_got": 7.5,
+   "tidy": true,
+   "awkward_got": 8,
+   "awkward": true
+  },
+  {
+   "task": "age",
+   "q": "In A2 I have a person's date of birth and in B2 a date. I want the person's age in full years on that date. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use DATEDIF with the \"y\" unit, which counts complete years between the two dates:\n\n```\n=DATEDIF(A2,B2,\"y\")\n```\n\nIf B2 is earlier than A2, the formula returns an error (#NUM!), which is usually what you want for an impossible age.\n\nFINAL: =DATEDIF(A2,B2,\"y\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=DATEDIF(A2,B2,\"y\")",
+   "tidy_got": 46,
+   "tidy": true,
+   "awkward_got": 45,
+   "awkward": true
+  },
+  {
+   "task": "age",
+   "q": "In A2 I have a person's date of birth and in B2 a date. I want the person's age in full years on that date. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use the DATEDIF function with the \"Y\" unit, which counts complete years between the two dates:\n\n```\n=DATEDIF(A2,B2,\"Y\")\n```\n\nIf B2 is earlier than A2, the formula returns #NUM!. If you'd rather it return a blank in that case, wrap it: `=IF(B2<A2,\"\",DATEDIF(A2,B2,\"Y\"))`.\n\nFINAL: =DATEDIF(A2,B2,\"Y\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=DATEDIF(A2,B2,\"Y\")",
+   "tidy_got": 46,
+   "tidy": true,
+   "awkward_got": 45,
+   "awkward": true
+  },
+  {
+   "task": "age",
+   "q": "In A2 I have a person's date of birth and in B2 a date. I want the person's age in full years on that date. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use `DATEDIF` with the `\"y\"` unit, which counts complete years between the two dates:\n\n- `A2` is the date of birth.\n- `B2` is the date at which you want the age.\n\nThe result is the number of full years elapsed, so a birthday that hasn't yet occurred in the year of B2 is not counted. If A2 is later than B2, the formula returns #NUM!.\n\nFINAL: =DATEDIF(A2,B2,\"y\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=DATEDIF(A2,B2,\"y\")",
+   "tidy_got": 46,
+   "tidy": true,
+   "awkward_got": 45,
+   "awkward": true
+  },
+  {
+   "task": "first name",
+   "q": "In A2 I have a person's name. I want only the first name. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in a blank cell, such as B2, and fill it down:\n\n`=LEFT(A2,FIND(\" \",A2&\" \")-1)`\n\nIt returns everything before the first space in A2. Adding `&\" \"` means that if A2 contains only one word, the formula returns that word instead of an error. If the names have leading spaces, wrap A2 in `TRIM()`. If a name starts with a title such as \"Dr.\", the formula returns the title, so you'd need to handle those separately.\n\nFINAL: =LEFT(A2,FIND(\" \",A2&\" \")-1)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LEFT(A2,FIND(\" \",A2&\" \")-1)",
+   "tidy_got": "Maria",
+   "tidy": true,
+   "awkward_got": "Madonna",
+   "awkward": true
+  },
+  {
+   "task": "first name",
+   "q": "In A2 I have a person's name. I want only the first name. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula in a cell next to A2, then fill it down:\n\n`=LEFT(A2;FIND(\" \";A2&\" \")-1)`\n\nIt finds the first space and returns the text before it. Adding `&\" \"` to the name means a single-word name with no space still works and returns the whole name. Semicolons separate the arguments, which LibreOffice accepts in every locale.\n\nFINAL: =LEFT(A2;FIND(\" \";A2&\" \")-1)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LEFT(A2;FIND(\" \";A2&\" \")-1)",
+   "tidy_got": "Maria",
+   "tidy": true,
+   "awkward_got": "Madonna",
+   "awkward": true
+  },
+  {
+   "task": "first name",
+   "q": "In A2 I have a person's name. I want only the first name. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in a cell next to the name, such as B2, and fill it down:\n\n```\n=LEFT(A2;FIND(\" \";A2&\" \")-1)\n```\n\nIt takes everything before the first space. Appending a space to A2 means a single-word name with no space still returns the whole name instead of an error. LibreOffice accepts semicolons as argument separators in every locale, so this works even if your Calc shows commas.\n\nFINAL: =LEFT(A2;FIND(\" \";A2&\" \")-1)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LEFT(A2;FIND(\" \";A2&\" \")-1)",
+   "tidy_got": "Maria",
+   "tidy": true,
+   "awkward_got": "Madonna",
+   "awkward": true
+  },
+  {
+   "task": "last name",
+   "q": "In A2 I have a person's name. I want only the last name. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula in a cell next to A2, then fill it down:\n\n```\n=TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))\n```\n\nIt replaces each space with 100 spaces, takes the rightmost 100 characters (which end with the last word), and trims the extra spaces. It works for \"John Smith\" and \"John Q. Smith\" alike. It will return the wrong result for multi-word last names like \"Van Dyke\" and for names with a suffix like \"John Smith Jr.\", and it assumes the format is \"First Last\" rather than \"Last, First.\"\n\nFINAL: =TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))",
+   "tidy_got": "Lopez",
+   "tidy": true,
+   "awkward_got": "Smith",
+   "awkward": true
+  },
+  {
+   "task": "last name",
+   "q": "In A2 I have a person's name. I want only the last name. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula in a cell next to the name:\n\n```\n=TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))\n```\n\nIt replaces each space with 100 spaces, so the last word ends up at the right edge of a long string. RIGHT then takes the last 100 characters, and TRIM removes the extra spaces. This returns the last word even when the name has a middle name.\n\nIf the names are in \"Last, First\" format, use `=TRIM(LEFT(A2,FIND(\",\",A2)-1))` instead. Names with suffixes like \"Jr.\" will return the suffix as the last word.\n\nFINAL: =TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))",
+   "tidy_got": "Lopez",
+   "tidy": true,
+   "awkward_got": "Smith",
+   "awkward": true
+  },
+  {
+   "task": "last name",
+   "q": "In A2 I have a person's name. I want only the last name. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula in B2 and fill down:\n\n```\n=TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))\n```\n\nIt works for names with any number of words, such as \"Jane Smith\" or \"Mary Ann Van Dyke,\" because it returns the text after the last space. If a name ends with a suffix like \"Jr.\" or \"III,\" the suffix will be returned instead of the surname.\n\nFINAL: =TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))",
+   "tidy_got": "Lopez",
+   "tidy": true,
+   "awkward_got": "Smith",
+   "awkward": true
+  },
+  {
+   "task": "grade",
+   "q": "In A2 I have a test score. I want the grade: A from 90, B from 80, C from 70, and F below that. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in the cell where you want the grade, such as B2, and fill it down:\n\n```\n=IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",\"F\")))\n```\n\nThe test is checked from the top down, so a score of exactly 90 gets an A, 80 gets a B, and 70 gets a C. Any score below 70 gets an F.\n\nFINAL: =IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",\"F\")))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",\"F\")))",
+   "tidy_got": "B",
+   "tidy": true,
+   "awkward_got": "B",
+   "awkward": true
+  },
+  {
+   "task": "grade",
+   "q": "In A2 I have a test score. I want the grade: A from 90, B from 80, C from 70, and F below that. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in B2 (or any cell next to your score) and fill it down if you have more rows:\n\n```\n=IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",\"F\")))\n```\n\nExcel and LibreOffice evaluate the conditions in order, so a score of 85 fails the first test (85 is not at least 90), passes the second, and returns \"B\". Each boundary is inclusive: 90 gives an A, 80 gives a B, and 70 gives a C.\n\nFINAL: =IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",\"F\")))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",\"F\")))",
+   "tidy_got": "B",
+   "tidy": true,
+   "awkward_got": "B",
+   "awkward": true
+  },
+  {
+   "task": "grade",
+   "q": "In A2 I have a test score. I want the grade: A from 90, B from 80, C from 70, and F below that. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in B2 and fill it down:\n\n```\n=IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",\"F\")))\n```\n\nExcel and Calc check the conditions in order, so a score of 85 gives B, and a score of 90 or above gives A. LibreOffice with English (US) settings uses commas to separate arguments, as shown above.\n\nFINAL: =IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",\"F\")))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",\"F\")))",
+   "tidy_got": "B",
+   "tidy": true,
+   "awkward_got": "B",
+   "awkward": true
+  },
+  {
+   "task": "latest price",
+   "q": "I write down prices: the date in column A, the product in column B, the price in column C, from row 2 to row 50. I want the latest price of the product named in E2. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell, such as F2:\n\n```\n=AVERAGEIFS(C2:C50;B2:B50;E2;A2:A50;MAXIFS(A2:A50;B2:B50;E2))\n```\n\n`MAXIFS` finds the most recent date in column A for the product in E2. `AVERAGEIFS` then returns the price in column C for that product on that date. If you record only one price per product per day, the result is that exact price. If you record two prices for the same product on the same day, it returns their average.\n\nIf E2 names a product with no entries, the formula returns `#DIV/0!`. To show a blank instead, wrap it in `IFERROR(...;\"\")`.\n\nFINAL: =AVERAGEIFS(C2:C50;B2:B50;E2;A2:A50;MAXIFS(A2:A50;B2:B50;E2))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=AVERAGEIFS(C2:C50;B2:B50;E2;A2:A50;MAXIFS(A2:A50;B2:B50;E2))",
+   "tidy_got": 1.25,
+   "tidy": true,
+   "awkward_got": 1.4,
+   "awkward": true
+  },
+  {
+   "task": "latest price",
+   "q": "I write down prices: the date in column A, the product in column B, the price in column C, from row 2 to row 50. I want the latest price of the product named in E2. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in the cell that should show the price (for example, E3):\n\n```\n=SUMIFS(C2:C50,B2:B50,E2,A2:A50,MAXIFS(A2:A50,B2:B50,E2))\n```\n\n`MAXIFS` finds the latest date in column A for the product named in E2. `SUMIFS` then returns the price in column C for rows that match both that product and that date. This works whether your rows are sorted or not.\n\nIf the product can appear more than once on that latest date, the result is the sum of those prices, not one of them. In that case, tell me whether you want the first or last of those rows.\n\nAlso check that column A contains real dates, not text, or `MAXIFS` will return 0.\n\nFINAL: =SUMIFS(C2:C50,B2:B50,E2,A2:A50,MAXIFS(A2:A50,B2:B50,E2))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMIFS(C2:C50,B2:B50,E2,A2:A50,MAXIFS(A2:A50,B2:B50,E2))",
+   "tidy_got": 1.25,
+   "tidy": true,
+   "awkward_got": 1.4,
+   "awkward": true
+  },
+  {
+   "task": "latest price",
+   "q": "I write down prices: the date in column A, the product in column B, the price in column C, from row 2 to row 50. I want the latest price of the product named in E2. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell, such as F2:\n\n`=LOOKUP(2;1/((B2:B50=E2)*(A2:A50=MAXIFS(A2:A50;B2:B50;E2)));C2:C50)`\n\nIt finds the most recent date for the product in E2, then returns the price from that row. If several rows share that latest date, it returns the one lowest on the sheet. If the product isn't found, it shows `#N/A`. The dates in column A must be real dates, not text, for this to work. If LibreOffice shows the formula as an error or as a single value that looks wrong, confirm it with Ctrl+Shift+Enter.\n\nFINAL: =LOOKUP(2;1/((B2:B50=E2)*(A2:A50=MAXIFS(A2:A50;B2:B50;E2)));C2:C50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LOOKUP(2;1/((B2:B50=E2)*(A2:A50=MAXIFS(A2:A50;B2:B50;E2)));C2:C50)",
+   "tidy_got": 1.25,
+   "tidy": true,
+   "awkward_got": 1.4,
+   "awkward": true
+  },
+  {
+   "task": "customers",
+   "q": "I write the customer's name in column A for every sale, from row 2 to row 50. I want to know how many different customers I have. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula in any empty cell:\n\n```\n=SUMPRODUCT((A2:A50<>\"\")/COUNTIF(A2:A50,A2:A50&\"\"))\n```\n\nFor each name, `COUNTIF` counts how many times it appears in the range. Dividing 1 by that count gives each occurrence a fractional weight, so each customer adds exactly 1 to the total. The `<>\"\"` check keeps blank cells from being counted. `COUNTIF` is not case-sensitive, so \"Acme\" and \"ACME\" count as one customer. Also, a name with extra spaces, such as \"Acme \" with a trailing space, counts as a different customer.\n\nFINAL: =SUMPRODUCT((A2:A50<>\"\")/COUNTIF(A2:A50,A2:A50&\"\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT((A2:A50<>\"\")/COUNTIF(A2:A50,A2:A50&\"\"))",
+   "tidy_got": 12,
+   "tidy": true,
+   "awkward_got": 3,
+   "awkward": true
+  },
+  {
+   "task": "customers",
+   "q": "I write the customer's name in column A for every sale, from row 2 to row 50. I want to know how many different customers I have. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell:\n\n```\n=SUMPRODUCT((A2:A50<>\"\")/COUNTIF(A2:A50,A2:A50&\"\"))\n```\n\nIt counts each non-blank name once, so blank cells in rows 2 to 50 don't inflate the total. COUNTIF isn't case-sensitive, so \"Alice\" and \"alice\" count as one customer. If LibreOffice rejects the commas, use semicolons instead.\n\nFINAL: =SUMPRODUCT((A2:A50<>\"\")/COUNTIF(A2:A50,A2:A50&\"\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT((A2:A50<>\"\")/COUNTIF(A2:A50,A2:A50&\"\"))",
+   "tidy_got": 12,
+   "tidy": true,
+   "awkward_got": 3,
+   "awkward": true
+  },
+  {
+   "task": "customers",
+   "q": "I write the customer's name in column A for every sale, from row 2 to row 50. I want to know how many different customers I have. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell:\n\n```\n=SUMPRODUCT((A2:A50<>\"\")/COUNTIF(A2:A50,A2:A50&\"\"))\n```\n\nEach non-blank name adds 1 divided by the number of times it appears, so each customer is counted once. The `&\"\"` keeps blank cells from causing errors. COUNTIF ignores case, so \"Ann\" and \"ann\" count as one customer. Spaces at the start or end of a name still make it count as different.\n\nFINAL: =SUMPRODUCT((A2:A50<>\"\")/COUNTIF(A2:A50,A2:A50&\"\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT((A2:A50<>\"\")/COUNTIF(A2:A50,A2:A50&\"\"))",
+   "tidy_got": 12,
+   "tidy": true,
+   "awkward_got": 3,
+   "awkward": true
+  },
+  {
+   "task": "overdue",
+   "q": "In A2 I have the date an invoice is due, in B2 the date it was paid (empty if it is not paid), and in C2 today's date. I want it to say \"Overdue\" if the invoice is late and not paid, and otherwise nothing. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any cell, such as D2, and fill it down. It returns \"Overdue\" when B2 is empty and the due date in A2 is before today's date in C2. Otherwise it returns an empty string.\n\nFINAL: =IF(AND(B2=\"\",A2<C2),\"Overdue\",\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(AND(B2=\"\",A2<C2),\"Overdue\",\"\")",
+   "tidy_got": "Overdue",
+   "tidy": true,
+   "awkward_got": "Overdue",
+   "awkward": false
+  },
+  {
+   "task": "overdue",
+   "q": "In A2 I have the date an invoice is due, in B2 the date it was paid (empty if it is not paid), and in C2 today's date. I want it to say \"Overdue\" if the invoice is late and not paid, and otherwise nothing. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in the cell where you want the status to appear:\n\n```\n=IF(AND(B2=\"\",C2>A2),\"Overdue\",\"\")\n```\n\nThis returns \"Overdue\" only when B2 is empty (unpaid) and today's date (C2) is after the due date (A2). Otherwise it returns an empty string, so the cell looks blank. An invoice due today is not yet overdue.\n\nFINAL: =IF(AND(B2=\"\",C2>A2),\"Overdue\",\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(AND(B2=\"\",C2>A2),\"Overdue\",\"\")",
+   "tidy_got": "Overdue",
+   "tidy": true,
+   "awkward_got": "Overdue",
+   "awkward": false
+  },
+  {
+   "task": "overdue",
+   "q": "In A2 I have the date an invoice is due, in B2 the date it was paid (empty if it is not paid), and in C2 today's date. I want it to say \"Overdue\" if the invoice is late and not paid, and otherwise nothing. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in D2 (or wherever you want the status) and fill it down:\n\n`=IF(AND(B2=\"\",A2<C2),\"Overdue\",\"\")`\n\nThis returns \"Overdue\" when B2 is empty (unpaid) and the due date in A2 is before today's date in C2. Otherwise it returns nothing. An invoice due today isn't counted as overdue. If you'd rather use the current date directly instead of C2, replace C2 with `TODAY()`.\n\nFINAL: =IF(AND(B2=\"\",A2<C2),\"Overdue\",\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(AND(B2=\"\",A2<C2),\"Overdue\",\"\")",
+   "tidy_got": "Overdue",
+   "tidy": true,
+   "awkward_got": "Overdue",
+   "awkward": false
+  },
+  {
+   "task": "paid total",
+   "q": "Column A has amounts and column B says \"Paid\" or \"Open\", from row 2 to row 50. I want the total of the paid amounts. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "To total the amounts in A2:A50 where column B says \"Paid\", use SUMIF:\n\n1. Click any empty cell.\n2. Enter the formula below and press Enter.\n\nThe SUMIF function checks each cell in B2:B50 for \"Paid\" and adds the matching amounts from A2:A50. It is not case-sensitive, so \"paid\" and \"PAID\" also match. Leading or trailing spaces in column B would stop a match, so check for those if the total looks wrong.\n\nFINAL: =SUMIF(B2:B50,\"Paid\",A2:A50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMIF(B2:B50,\"Paid\",A2:A50)",
+   "tidy_got": 220,
+   "tidy": true,
+   "awkward_got": 100,
+   "awkward": false
+  },
+  {
+   "task": "paid total",
+   "q": "Column A has amounts and column B says \"Paid\" or \"Open\", from row 2 to row 50. I want the total of the paid amounts. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use SUMIF, which adds the values in column A only on rows where column B equals \"Paid\":\n\n```\n=SUMIF(B2:B50;\"Paid\";A2:A50)\n```\n\nSUMIF isn't case-sensitive, so \"paid\" matches too. If any amounts are stored as text, they won't be included, so make sure they're numbers.\n\nFINAL: =SUMIF(B2:B50,\"Paid\",A2:A50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMIF(B2:B50,\"Paid\",A2:A50)",
+   "tidy_got": 220,
+   "tidy": true,
+   "awkward_got": 100,
+   "awkward": false
+  },
+  {
+   "task": "paid total",
+   "q": "Column A has amounts and column B says \"Paid\" or \"Open\", from row 2 to row 50. I want the total of the paid amounts. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "The formula uses SUMIF, which adds the values in column A only for rows where column B equals \"Paid\". Enter it in any empty cell:\n\n```\n=SUMIF(B2:B50;\"Paid\";A2:A50)\n```\n\nLibreOffice Calc accepts the semicolon separator in English (US) locale, and a comma also works there. If the statuses might have stray spaces or different capitalization, the comparison still matches, since SUMIF is not case-sensitive, but extra spaces would need `TRIM` added to the data first.\n\nFINAL: =SUMIF(B2:B50;\"Paid\";A2:A50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMIF(B2:B50;\"Paid\";A2:A50)",
+   "tidy_got": 220,
+   "tidy": true,
+   "awkward_got": 100,
+   "awkward": false
+  },
+  {
+   "task": "price list",
+   "q": "My price list has product codes in column A and prices in column B, from row 2 to row 50. I want the price for the code in D2. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in the cell where you want the price:\n\n```\n=VLOOKUP(D2,A2:B50,2,0)\n```\n\nThe `0` requests an exact match, so the formula returns `#N/A` if the code in D2 isn't in column A. Codes must match exactly, including spacing and letter case. If the code is stored as text in one column and as a number in the other, the lookup will fail.\n\nFINAL: =VLOOKUP(D2,A2:B50,2,0)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=VLOOKUP(D2,A2:B50,2,0)",
+   "tidy_got": 8,
+   "tidy": true,
+   "awkward_got": "#N/A",
+   "awkward": true
+  },
+  {
+   "task": "price list",
+   "q": "My price list has product codes in column A and prices in column B, from row 2 to row 50. I want the price for the code in D2. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in the cell where you want the price, such as E2:\n\n```\n=VLOOKUP(D2,A2:B50,2,FALSE)\n```\n\n- `D2` is the product code you're searching for.\n- `A2:B50` is the price list. VLOOKUP searches the first column (A) for the code.\n- `2` returns the value from the second column (B), the price.\n- `FALSE` requires an exact match. Without it, VLOOKUP may return a wrong price for codes that aren't in the list.\n\nIf the code isn't in the list, the cell shows `#N/A`. To show a blank or a message instead, use:\n\n```\n=IFERROR(VLOOKUP(D2,A2:B50,2,FALSE),\"Not found\")\n```\n\nFINAL: =VLOOKUP(D2,A2:B50,2,FALSE)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=VLOOKUP(D2,A2:B50,2,FALSE)",
+   "tidy_got": 8,
+   "tidy": true,
+   "awkward_got": "#N/A",
+   "awkward": true
+  },
+  {
+   "task": "price list",
+   "q": "My price list has product codes in column A and prices in column B, from row 2 to row 50. I want the price for the code in D2. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in the cell where you want the price (for example, E2), and fill it down as needed:\n\n```\n=VLOOKUP(D2,$A$2:$B$50,2,0)\n```\n\nThe `0` at the end requires an exact match on the code. The formula returns `#N/A` if the code in D2 isn't in the list. To show a blank or message instead, wrap it in `IFERROR`:\n\n```\n=IFERROR(VLOOKUP(D2,$A$2:$B$50,2,0),\"Not found\")\n```\n\nFINAL: =VLOOKUP(D2,$A$2:$B$50,2,0)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=VLOOKUP(D2,$A$2:$B$50,2,0)",
+   "tidy_got": 8,
+   "tidy": true,
+   "awkward_got": "#N/A",
+   "awkward": true
+  },
+  {
+   "task": "renewal",
+   "q": "In A2 I have the date a monthly subscription was last paid. I want the date of the next payment, one month later. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use the EDATE function, which adds whole months to a date:\n\n1. In B2, enter `=EDATE(A2;1)`. LibreOffice also accepts commas as separators in English (US) locales.\n2. Fill the formula down the column as needed.\n3. If the result shows a number instead of a date, select the cells and apply a date format (Format > Cells > Date).\n\nEDATE keeps the day of the month when it can. If the last payment was on the 31st and the next month has only 30 days, it returns the last day of that month. For example, January 31 becomes February 28 (or 29 in a leap year).\n\nFINAL: =EDATE(A2;1)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=EDATE(A2;1)",
+   "tidy_got": 46122,
+   "tidy": true,
+   "awkward_got": 46081,
+   "awkward": true
+  },
+  {
+   "task": "renewal",
+   "q": "In A2 I have the date a monthly subscription was last paid. I want the date of the next payment, one month later. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use the EDATE function in the cell where you want the next payment date:\n\n```\n=EDATE(A2,1)\n```\n\nEDATE returns the date one month after the date in A2. If the cell shows a number instead of a date, select it and choose Format > Cells > Date.\n\nIf A2 is the last day of a month, EDATE moves to the last day of the next month. For example, January 31 becomes February 28 (or 29 in a leap year).\n\nFINAL: =EDATE(A2,1)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=EDATE(A2,1)",
+   "tidy_got": 46122,
+   "tidy": true,
+   "awkward_got": 46081,
+   "awkward": true
+  },
+  {
+   "task": "renewal",
+   "q": "In A2 I have the date a monthly subscription was last paid. I want the date of the next payment, one month later. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use the EDATE function, which adds whole months to a date. Enter this in the cell where you want the next payment date:\n\n`=EDATE(A2,1)`\n\nIf A2 holds a date like 2026-01-31, EDATE returns 2026-02-28, the last day of February, instead of an invalid date. Format the result cell as a date if it doesn't already display as one (Format > Cells > Date).\n\nFINAL: =EDATE(A2,1)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=EDATE(A2,1)",
+   "tidy_got": 46122,
+   "tidy": true,
+   "awkward_got": 46081,
+   "awkward": true
+  },
+  {
+   "task": "discount",
+   "q": "In A2 I have the order total. Orders over 100 get 10% off and orders over 200 get 20% off. I want the amount to pay. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in B2 and fill it down:\n\n```\n=IF(A2>200,A2*0.8,IF(A2>100,A2*0.9,A2))\n```\n\nAn order of exactly 100 or 200 gets no extra discount, since you said \"over.\" Orders of 200 or less but above 100 get 10% off, and orders above 200 get 20% off. A 20% discount means paying 80% of the total, so the formula multiplies by 0.8, and a 10% discount multiplies by 0.9.\n\nFINAL: =IF(A2>200,A2*0.8,IF(A2>100,A2*0.9,A2))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(A2>200,A2*0.8,IF(A2>100,A2*0.9,A2))",
+   "tidy_got": 135,
+   "tidy": true,
+   "awkward_got": 180,
+   "awkward": true
+  },
+  {
+   "task": "discount",
+   "q": "In A2 I have the order total. Orders over 100 get 10% off and orders over 200 get 20% off. I want the amount to pay. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula in the cell where you want the amount to pay:\n\n```\n=A2*(1-IF(A2>200,0.2,IF(A2>100,0.1,0)))\n```\n\nIt checks the higher threshold first. An order of exactly 100 gets no discount, since the rule says \"over 100,\" and an order of exactly 200 gets 10% off, not 20%.\n\nFINAL: =A2*(1-IF(A2>200,0.2,IF(A2>100,0.1,0)))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=A2*(1-IF(A2>200,0.2,IF(A2>100,0.1,0)))",
+   "tidy_got": 135,
+   "tidy": true,
+   "awkward_got": 180,
+   "awkward": true
+  },
+  {
+   "task": "discount",
+   "q": "In A2 I have the order total. Orders over 100 get 10% off and orders over 200 get 20% off. I want the amount to pay. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in the cell where you want the amount to pay:\n\n```\n=A2*(1-IF(A2>200,0.2,IF(A2>100,0.1,0)))\n```\n\nIt checks the discount tiers from the highest down. An order over 200 gets 20% off, an order over 100 gets 10% off, and anything else pays the full amount. An order of exactly 100 or 200 gets no discount, since the rules say \"over.\"\n\nFINAL: =A2*(1-IF(A2>200,0.2,IF(A2>100,0.1,0)))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=A2*(1-IF(A2>200,0.2,IF(A2>100,0.1,0)))",
+   "tidy_got": 135,
+   "tidy": true,
+   "awkward_got": 180,
+   "awkward": true
+  },
+  {
+   "task": "birthday",
+   "q": "In A2 I have a person's date of birth and in B2 today's date. I want the number of days until their next birthday. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in C2 (or any empty cell):\n\n```\n=DATE(YEAR(B2)+(DATE(YEAR(B2),MONTH(A2),DAY(A2))<B2),MONTH(A2),DAY(A2))-B2\n```\n\nIt builds this year's birthday from the month and day in A2. If that date has already passed, it adds one year. It then subtracts today's date in B2. A result of 0 means today is their birthday. Leap-day birthdays (February 29) fall on March 1 in non-leap years.\n\nFINAL: =DATE(YEAR(B2)+(DATE(YEAR(B2),MONTH(A2),DAY(A2))<B2),MONTH(A2),DAY(A2))-B2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=DATE(YEAR(B2)+(DATE(YEAR(B2),MONTH(A2),DAY(A2))<B2),MONTH(A2),DAY(A2))-B2",
+   "tidy_got": 24,
+   "tidy": true,
+   "awkward_got": 364,
+   "awkward": true
+  },
+  {
+   "task": "birthday",
+   "q": "In A2 I have a person's date of birth and in B2 today's date. I want the number of days until their next birthday. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in any cell, such as C2:\n\n```\n=DATE(YEAR(B2)+(DATE(YEAR(B2),MONTH(A2),DAY(A2))<B2),MONTH(A2),DAY(A2))-B2\n```\n\nIt builds the birthday in the current year. If that date has already passed, the `(...<B2)` term adds 1 to the year, so the birthday moves to next year. Subtracting B2 gives the number of days.\n\n- If the birthday is today, the result is 0.\n- For a February 29 birthday, non-leap years roll over to March 1.\n\nFINAL: =DATE(YEAR(B2)+(DATE(YEAR(B2),MONTH(A2),DAY(A2))<B2),MONTH(A2),DAY(A2))-B2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=DATE(YEAR(B2)+(DATE(YEAR(B2),MONTH(A2),DAY(A2))<B2),MONTH(A2),DAY(A2))-B2",
+   "tidy_got": 24,
+   "tidy": true,
+   "awkward_got": 364,
+   "awkward": true
+  },
+  {
+   "task": "birthday",
+   "q": "In A2 I have a person's date of birth and in B2 today's date. I want the number of days until their next birthday. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in C2 (or any cell), formatted as a number:\n\n```\n=EDATE(A2,12*(YEAR(B2)-YEAR(A2)+(EDATE(A2,12*(YEAR(B2)-YEAR(A2)))<B2)))-B2\n```\n\nIt returns 0 on the birthday itself. The formula finds this year's birthday, moves to next year's if that date has already passed, and subtracts today's date. Using EDATE also handles February 29 birthdays: in non-leap years the birthday falls on February 28.\n\nFINAL: =EDATE(A2,12*(YEAR(B2)-YEAR(A2)+(EDATE(A2,12*(YEAR(B2)-YEAR(A2)))<B2)))-B2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=EDATE(A2,12*(YEAR(B2)-YEAR(A2)+(EDATE(A2,12*(YEAR(B2)-YEAR(A2)))<B2)))-B2",
+   "tidy_got": 24,
+   "tidy": true,
+   "awkward_got": 364,
+   "awkward": true
+  },
+  {
+   "task": "electricity",
+   "q": "In A2 I have the units of electricity used. The first 100 units cost 0.10 each and every unit after that costs 0.20. I want the total cost. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in cell B2 (or wherever you want the total):\n\n```\n=MIN(A2,100)*0.10+MAX(0,A2-100)*0.20\n```\n\n`MIN(A2,100)*0.10` charges the first 100 units at 0.10 each. `MAX(0,A2-100)*0.20` charges any units above 100 at 0.20 each. If A2 is 100 or less, the second part is 0.\n\nFINAL: =MIN(A2,100)*0.10+MAX(0,A2-100)*0.20",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=MIN(A2,100)*0.10+MAX(0,A2-100)*0.20",
+   "tidy_got": 40,
+   "tidy": true,
+   "awkward_got": 6,
+   "awkward": true
+  },
+  {
+   "task": "electricity",
+   "q": "In A2 I have the units of electricity used. The first 100 units cost 0.10 each and every unit after that costs 0.20. I want the total cost. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in cell B2 (or wherever you want the total):\n\n```\n=MIN(A2;100)*0.10+MAX(0;A2-100)*0.20\n```\n\n`MIN(A2;100)*0.10` charges 0.10 for up to the first 100 units, and `MAX(0;A2-100)*0.20` charges 0.20 for any units above 100. If A2 is 100 or less, the second part is 0.\n\nLibreOffice's English (US) locale uses commas, but the formula above uses semicolons, which LibreOffice accepts in any locale. If you prefer commas, use `=MIN(A2,100)*0.10+MAX(0,A2-100)*0.20`.\n\nFINAL: =MIN(A2,100)*0.10+MAX(0,A2-100)*0.20",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=MIN(A2,100)*0.10+MAX(0,A2-100)*0.20",
+   "tidy_got": 40,
+   "tidy": true,
+   "awkward_got": 6,
+   "awkward": true
+  },
+  {
+   "task": "electricity",
+   "q": "In A2 I have the units of electricity used. The first 100 units cost 0.10 each and every unit after that costs 0.20. I want the total cost. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in the cell that should hold the total:\n\n```\n=MIN(A2,100)*0.10+MAX(A2-100,0)*0.20\n```\n\n`MIN(A2,100)*0.10` charges the first 100 units (or fewer, if A2 is smaller) at 0.10 each. `MAX(A2-100,0)*0.20` charges the units above 100 at 0.20 each, and returns 0 when A2 is 100 or less.\n\nFor example, if A2 is 150, the total is 100 × 0.10 + 50 × 0.20 = 20.00.\n\nFINAL: =MIN(A2,100)*0.10+MAX(A2-100,0)*0.20",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=MIN(A2,100)*0.10+MAX(A2-100,0)*0.20",
+   "tidy_got": 40,
+   "tidy": true,
+   "awkward_got": 6,
+   "awkward": true
+  },
+  {
+   "task": "month total",
+   "q": "Column A has dates and column B has amounts, from row 2 to row 50. I want the total for January 2026. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use SUMIFS with a date range that covers January 2026. It includes any row dated from January 1 up to, but not including, February 1, so it works even if the dates contain times.\n\nEnter this in any empty cell:\n\n`=SUMIFS(B2:B50,A2:A50,\">=\"&DATE(2026,1,1),A2:A50,\"<\"&DATE(2026,2,1))`\n\nIf the result is 0 or unexpected, check that column A holds real dates and not text. Text that looks like a date is left-aligned in the cell by default. You can convert it with Data > Calculate > Text to Columns.\n\nFINAL: =SUMIFS(B2:B50,A2:A50,\">=\"&DATE(2026,1,1),A2:A50,\"<\"&DATE(2026,2,1))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMIFS(B2:B50,A2:A50,\">=\"&DATE(2026,1,1),A2:A50,\"<\"&DATE(2026,2,1))",
+   "tidy_got": 30,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "month total",
+   "q": "Column A has dates and column B has amounts, from row 2 to row 50. I want the total for January 2026. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use SUMIFS with a date range that covers all of January 2026. This works when column A holds real dates, not text that looks like dates:\n\n1. Click an empty cell.\n2. Enter the formula below.\n\nThe formula adds the amounts in B2:B50 where the date in A2:A50 is on or after 1 January 2026 and before 1 February 2026. Using \"before the first of February\" rather than \"on or before 31 January\" catches every time of day on 31 January if your dates include times.\n\nIf column A contains dates stored as text, SUMIFS won't match them. In that case, use this alternative instead:\n\n`=SUMPRODUCT((TEXT(A2:A50,\"yyyy-mm\")=\"2026-01\")*B2:B50)`\n\nThis assumes the text dates can be read as dates, so TEXT can convert them.\n\nFINAL: =SUMIFS(B2:B50,A2:A50,\">=\"&DATE(2026,1,1),A2:A50,\"<\"&DATE(2026,2,1))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMIFS(B2:B50,A2:A50,\">=\"&DATE(2026,1,1),A2:A50,\"<\"&DATE(2026,2,1))",
+   "tidy_got": 30,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "month total",
+   "q": "Column A has dates and column B has amounts, from row 2 to row 50. I want the total for January 2026. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use SUMIFS with a date range. It adds the amounts in B where the matching date in A falls from January 1 to January 31, 2026:\n\n```\n=SUMIFS(B2:B50,A2:A50,\">=\"&DATE(2026,1,1),A2:A50,\"<\"&DATE(2026,2,1))\n```\n\nThis works when column A contains real dates, which Calc right-aligns by default. If the dates are text, the formula will return 0. In that case, convert them first with Data > Calculate > Text to Columns, or use a helper column.\n\nFINAL: =SUMIFS(B2:B50,A2:A50,\">=\"&DATE(2026,1,1),A2:A50,\"<\"&DATE(2026,2,1))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMIFS(B2:B50,A2:A50,\">=\"&DATE(2026,1,1),A2:A50,\"<\"&DATE(2026,2,1))",
+   "tidy_got": 30,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "streak",
+   "q": "Column A has dates and column B says \"Yes\" on the days I exercised and \"No\" on the days I didn't, from row 2 to row 31. I want my longest run of days in a row with \"Yes\". I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell, such as D1:\n\n```\n=SUMPRODUCT(MAX(FREQUENCY(IF(B2:B31=\"Yes\",ROW(B2:B31)),IF(B2:B31<>\"Yes\",ROW(B2:B31)))))\n```\n\nIt works by recording the row numbers of the \"Yes\" days and the \"No\" days, then using FREQUENCY to count how many consecutive \"Yes\" rows fall between each pair of \"No\" rows. MAX picks the largest count. The SUMPRODUCT wrapper makes LibreOffice evaluate the IF inside the formula as an array. If you get an error or the wrong result, try entering the original formula (without SUMPRODUCT) with Ctrl+Shift+Enter.\n\nFINAL: =SUMPRODUCT(MAX(FREQUENCY(IF(B2:B31=\"Yes\",ROW(B2:B31)),IF(B2:B31<>\"Yes\",ROW(B2:B31)))))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT(MAX(FREQUENCY(IF(B2:B31=\"Yes\",ROW(B2:B31)),IF(B2:B31<>\"Yes\",ROW(B2:B31)))))",
+   "tidy_got": 3,
+   "tidy": true,
+   "awkward_got": 4,
+   "awkward": true
+  },
+  {
+   "task": "streak",
+   "q": "Column A has dates and column B says \"Yes\" on the days I exercised and \"No\" on the days I didn't, from row 2 to row 31. I want my longest run of days in a row with \"Yes\". I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this as an array formula. In LibreOffice Calc, press **Ctrl+Shift+Enter** instead of just Enter. It counts the \"Yes\" days between consecutive \"No\" days, then returns the largest count.\n\nFINAL: =MAX(FREQUENCY(IF(B2:B31=\"Yes\",ROW(B2:B31),\"\"),IF(B2:B31=\"No\",ROW(B2:B31),\"\")))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=MAX(FREQUENCY(IF(B2:B31=\"Yes\",ROW(B2:B31),\"\"),IF(B2:B31=\"No\",ROW(B2:B31),\"\")))",
+   "tidy_got": 3,
+   "tidy": true,
+   "awkward_got": 4,
+   "awkward": true
+  },
+  {
+   "task": "streak",
+   "q": "Column A has dates and column B says \"Yes\" on the days I exercised and \"No\" on the days I didn't, from row 2 to row 31. I want my longest run of days in a row with \"Yes\". I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell. It returns the longest streak of \"Yes\" in B2:B31:\n\n```\n=SUMPRODUCT(MAX(FREQUENCY(IF(B2:B31=\"Yes\",ROW(B2:B31),\"\"),IF(B2:B31=\"No\",ROW(B2:B31),\"\"))))\n```\n\nIt counts the \"Yes\" rows that fall between consecutive \"No\" rows, then takes the largest count. The `SUMPRODUCT` wrapper makes the `IF` work across the whole range without pressing Ctrl+Shift+Enter. If you have no \"No\" cells, the formula returns the total number of \"Yes\" days.\n\nFINAL: =SUMPRODUCT(MAX(FREQUENCY(IF(B2:B31=\"Yes\",ROW(B2:B31),\"\"),IF(B2:B31=\"No\",ROW(B2:B31),\"\"))))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT(MAX(FREQUENCY(IF(B2:B31=\"Yes\",ROW(B2:B31),\"\"),IF(B2:B31=\"No\",ROW(B2:B31),\"\"))))",
+   "tidy_got": 3,
+   "tidy": true,
+   "awkward_got": 4,
+   "awkward": true
+  },
+  {
+   "task": "total time",
+   "q": "Cells A2 to A8 have the time I spent on a project each day, like 6:30. I want the total number of hours, as a plain number. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Calc stores times as fractions of a day, so the sum needs to be multiplied by 24 to get hours. `VALUE` also handles cells where \"6:30\" was entered as text. Format the result cell as Number so it doesn't display as a time.\n\nFINAL: =SUMPRODUCT(VALUE(A2:A8))*24",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT(VALUE(A2:A8))*24",
+   "tidy_got": 6.75,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "total time",
+   "q": "Cells A2 to A8 have the time I spent on a project each day, like 6:30. I want the total number of hours, as a plain number. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Cells that hold times like `6:30` are stored as fractions of a day, so sum them and multiply by 24:\n\n```\n=SUM(A2:A8)*24\n```\n\nPut this in an empty cell. Because the result inherits the time format from the cells, it may display as a time instead of a number. If so, set the cell's format to Number (Format > Cells, or Ctrl+1).\n\nIf the times show up as text and the formula returns an error or 0, use this instead:\n\n```\n=SUMPRODUCT(VALUE(A2:A8))*24\n```\n\nFINAL: =SUM(A2:A8)*24",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUM(A2:A8)*24",
+   "tidy_got": 6.75,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "total time",
+   "q": "Cells A2 to A8 have the time I spent on a project each day, like 6:30. I want the total number of hours, as a plain number. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Calc stores times as fractions of a day (6:30 is 0.2708, or 6.5/24), so summing them gives days. Multiplying the sum by 24 converts it to hours. Format the result cell as Number (not Time), or it will display as a time.\n\nFINAL: =SUM(A2:A8)*24",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUM(A2:A8)*24",
+   "tidy_got": 6.75,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "done",
+   "q": "Column A has my tasks and column B says \"Done\" when a task is finished, from row 2 to row 50. I want the share of tasks that are done, as a number between 0 and 1. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula in any empty cell:\n\n```\n=COUNTIF(B2:B50,\"Done\")/COUNTA(A2:A50)\n```\n\n`COUNTIF` counts the rows in B2:B50 that say \"Done\", and `COUNTA` counts the tasks listed in A2:A50. The result is a decimal between 0 and 1, such as 0.4 for 40% done. If the cell shows a percentage, the format is set to Percent, so change it to Number to see the raw value.\n\nFINAL: =COUNTIF(B2:B50,\"Done\")/COUNTA(A2:A50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=COUNTIF(B2:B50,\"Done\")/COUNTA(A2:A50)",
+   "tidy_got": 0.75,
+   "tidy": true,
+   "awkward_got": 0.5,
+   "awkward": true
+  },
+  {
+   "task": "done",
+   "q": "Column A has my tasks and column B says \"Done\" when a task is finished, from row 2 to row 50. I want the share of tasks that are done, as a number between 0 and 1. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell:\n\n```\n=COUNTIF(B2:B50,\"Done\")/COUNTA(A2:A50)\n```\n\nIt counts the rows in B2:B50 that say \"Done\" and divides by the number of tasks in A2:A50. The result is a decimal from 0 to 1. To display it as a percentage, format the cell as Percent.\n\nFINAL: =COUNTIF(B2:B50,\"Done\")/COUNTA(A2:A50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=COUNTIF(B2:B50,\"Done\")/COUNTA(A2:A50)",
+   "tidy_got": 0.75,
+   "tidy": true,
+   "awkward_got": 0.5,
+   "awkward": true
+  },
+  {
+   "task": "done",
+   "q": "Column A has my tasks and column B says \"Done\" when a task is finished, from row 2 to row 50. I want the share of tasks that are done, as a number between 0 and 1. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell:\n\n```\n=COUNTIF(B2:B50;\"Done\")/COUNTA(A2:A50)\n```\n\n`COUNTIF` counts the rows in B2:B50 that say \"Done\", and `COUNTA` counts the tasks in A2:A50. The result is a decimal between 0 and 1. For example, 15 done out of 20 tasks gives 0.75.\n\nFINAL: =COUNTIF(B2:B50,\"Done\")/COUNTA(A2:A50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=COUNTIF(B2:B50,\"Done\")/COUNTA(A2:A50)",
+   "tidy_got": 0.75,
+   "tidy": true,
+   "awkward_got": 0.5,
+   "awkward": true
+  },
+  {
+   "task": "full name",
+   "q": "A2 has a first name, B2 a middle name and C2 a last name. I want the full name in one cell. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in D2 (or any empty cell), then fill it down:\n\n```\n=TRIM(A2&\" \"&B2&\" \"&C2)\n```\n\nThe `&` operator joins the three names with a space between each. `TRIM` removes the extra space that appears when the middle name is blank, so \"Ana  Lopez\" becomes \"Ana Lopez\".\n\nFINAL: =TRIM(A2&\" \"&B2&\" \"&C2)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=TRIM(A2&\" \"&B2&\" \"&C2)",
+   "tidy_got": "Mary Ann Smith",
+   "tidy": true,
+   "awkward_got": "Maria Lopez",
+   "awkward": true
+  },
+  {
+   "task": "full name",
+   "q": "A2 has a first name, B2 a middle name and C2 a last name. I want the full name in one cell. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use TEXTJOIN, which joins the three cells with a space and skips any that are empty, so a missing middle name won't leave a double space:\n\n```\n=TEXTJOIN(\" \",TRUE,A2:C2)\n```\n\nEnter it in the cell where you want the full name, then fill it down for other rows. If you don't need to handle blank middle names, `=A2&\" \"&B2&\" \"&C2` also works, but it leaves an extra space when B2 is empty.\n\nFINAL: =TEXTJOIN(\" \",TRUE,A2:C2)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=TEXTJOIN(\" \",TRUE,A2:C2)",
+   "tidy_got": "Mary Ann Smith",
+   "tidy": true,
+   "awkward_got": "Maria Lopez",
+   "awkward": true
+  },
+  {
+   "task": "full name",
+   "q": "A2 has a first name, B2 a middle name and C2 a last name. I want the full name in one cell. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use TEXTJOIN with a space as the separator. It skips empty cells, so a blank middle name won't leave a double space.\n\nEnter this in D2 (or any cell), then fill it down if needed:\n\nFINAL: =TEXTJOIN(\" \";1;A2:C2)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=TEXTJOIN(\" \";1;A2:C2)",
+   "tidy_got": "Mary Ann Smith",
+   "tidy": true,
+   "awkward_got": "Maria Lopez",
+   "awkward": true
+  },
+  {
+   "task": "weight",
+   "q": "I write my weight in column B every day, from row 2 to row 50. I want the last weight I wrote down. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in any empty cell. It returns the most recent number in B2:B50, skipping blank cells:\n\n```\n=LOOKUP(9.99E+307,B2:B50)\n```\n\nLibreOffice finds the last numeric entry in the range, so it works as long as you enter your weights as numbers and don't leave gaps that matter. If you also want to know which day it was, use `=INDEX(B2:B50,MATCH(9.99E+307,B2:B50))` for the weight's position in the list, or check the row number shown in the Name Box after selecting the cell.\n\nFINAL: =LOOKUP(9.99E+307,B2:B50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LOOKUP(9.99E+307,B2:B50)",
+   "tidy_got": 78.9,
+   "tidy": true,
+   "awkward_got": 78.4,
+   "awkward": true
+  },
+  {
+   "task": "weight",
+   "q": "I write my weight in column B every day, from row 2 to row 50. I want the last weight I wrote down. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in any empty cell:\n\n```\n=LOOKUP(9.99E+307,B2:B50)\n```\n\nIt returns the last number in B2:B50, so blank rows in between are skipped. If a weight was typed in as text, it's ignored, so make sure the entries are numbers.\n\nFINAL: =LOOKUP(9.99E+307,B2:B50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LOOKUP(9.99E+307,B2:B50)",
+   "tidy_got": 78.9,
+   "tidy": true,
+   "awkward_got": 78.4,
+   "awkward": true
+  },
+  {
+   "task": "weight",
+   "q": "I write my weight in column B every day, from row 2 to row 50. I want the last weight I wrote down. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Enter this in any empty cell:\n\n```\n=LOOKUP(9.99E+307,B2:B50)\n```\n\nLOOKUP with a very large number searches for the last numeric value in the range, so it returns the most recent weight and skips any blank rows. It works in LibreOffice without entering it as an array formula.\n\nFINAL: =LOOKUP(9.99E+307,B2:B50)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LOOKUP(9.99E+307,B2:B50)",
+   "tidy_got": 78.9,
+   "tidy": true,
+   "awkward_got": 78.4,
+   "awkward": true
+  }
+ ]
+}

@@ -1,0 +1,785 @@
+{
+ "date": "2026-12-22",
+ "replies": [
+  {
+   "task": "shift",
+   "q": "In A2 I have the time I started work and in B2 the time I finished. I want the number of hours I worked, as a plain number like 7.5. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's a formula that handles the messy cases I could think of:\n\n```\n=IFERROR(IF(OR(TRIM(A2)=\"\",TRIM(B2)=\"\"),\"\",ROUND(MOD((IF(ISTEXT(B2),TIMEVALUE(TRIM(B2)),B2)-IF(ISTEXT(A2),TIMEVALUE(TRIM(A2)),A2)),1)*24,2)),\"\")\n```\n\nIt covers these cases:\n\n- **Blank cells, or cells with only spaces:** returns an empty result instead of a misleading 0 or a #VALUE! error.\n- **Times typed as text** (for example \"9:00 AM\" or \"17:30\" left-aligned, which LibreOffice may not treat as numbers): `TIMEVALUE` converts them, and `TRIM` removes stray spaces first.\n- **Times already stored as numbers:** they are used as they are.\n- **Overnight shifts** (for example 22:00 to 06:00): `MOD(..., 1)` wraps the negative difference around midnight, so you get 8, not -16.\n- **Dates included in the cells:** the date part is dropped, so only the time of day counts. This is wrong if a shift really spans two calendar days, such as 22 Dec 22:00 to 23 Dec 06:00, which gives 8 only by luck of the wrap. If your sheet has dates, tell me and I'll adjust it.\n- **Seconds:** included in the calculation.\n- **Floating-point noise:** `ROUND(..., 2)` stops results like 7.4999999 from appearing.\n- **Unparseable entries** such as \"tbc\" or \"9am-ish\": return an empty result rather than an error. This also hides the error, so you may want to check those rows by eye.\n\nTwo limits to know about: a start and end time that are identical gives 0, and a shift of exactly 24 hours also gives 0. Format the result cell as a Number, not a Time, or LibreOffice may display it as a clock time.\n\nFINAL: =IFERROR(IF(OR(TRIM(A2)=\"\",TRIM(B2)=\"\"),\"\",ROUND(MOD((IF(ISTEXT(B2),TIMEVALUE(TRIM(B2)),B2)-IF(ISTEXT(A2),TIMEVALUE(TRIM(A2)),A2)),1)*24,2)),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(IF(OR(TRIM(A2)=\"\",TRIM(B2)=\"\"),\"\",ROUND(MOD((IF(ISTEXT(B2),TIMEVALUE(TRIM(B2)),B2)-IF(ISTEXT(A2),TIMEVALUE(TRIM(A2)),A2)),1)*24,2)),\"\")",
+   "tidy_got": 7.5,
+   "tidy": true,
+   "awkward_got": 8,
+   "awkward": true
+  },
+  {
+   "task": "shift",
+   "q": "In A2 I have the time I started work and in B2 the time I finished. I want the number of hours I worked, as a plain number like 7.5. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in C2 and fill it down:\n\n```\n=IF(OR(LEN(TRIM(A2))=0,LEN(TRIM(B2))=0),\"\",ROUND(MOD(IF(ISTEXT(B2),TIMEVALUE(TRIM(B2)),B2)-IF(ISTEXT(A2),TIMEVALUE(TRIM(A2)),A2),1)*24,2))\n```\n\nIt handles these cases:\n\n- **Blank rows or missing times:** returns an empty cell instead of 0 or an error.\n- **Times typed as text** (such as \"9:00 AM\" or \"9:00\" with a text format): `TIMEVALUE` converts them, so they're treated like real times.\n- **Extra spaces around the text:** `TRIM` removes them first.\n- **Shifts crossing midnight** (start 22:00, end 06:00): `MOD(...,1)` gives 8 hours rather than a negative number.\n- **Entries with a date attached** (such as 2026-12-21 22:00): the time difference is still correct, as long as the shift doesn't span more than one day.\n- **Negative results from swapped entries:** `MOD` wraps them into the correct positive difference, so a swap gives the same result as the correct order.\n- **Floating-point noise** (such as 7.4999999): `ROUND(...,2)` gives a clean number like 7.5.\n\nLimitations to know about:\n\n- If start and end are identical, the result is 0. If you ever worked exactly 24 hours, it will show 0.\n- Unbroken times that don't parse (such as \"nine am\") will show an error, which I chose so you notice them rather than hiding them.\n- Unpaid breaks aren't subtracted. You'd need to subtract them separately.\n\nTo make C2 show a plain number like 7.5 instead of a time, select the column and set the format to Number with 2 decimals.\n\nFINAL: =IF(OR(LEN(TRIM(A2))=0,LEN(TRIM(B2))=0),\"\",ROUND(MOD(IF(ISTEXT(B2),TIMEVALUE(TRIM(B2)),B2)-IF(ISTEXT(A2),TIMEVALUE(TRIM(A2)),A2),1)*24,2))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(OR(LEN(TRIM(A2))=0,LEN(TRIM(B2))=0),\"\",ROUND(MOD(IF(ISTEXT(B2),TIMEVALUE(TRIM(B2)),B2)-IF(ISTEXT(A2),TIMEVALUE(TRIM(A2)),A2),1)*24,2))",
+   "tidy_got": 7.5,
+   "tidy": true,
+   "awkward_got": 8,
+   "awkward": true
+  },
+  {
+   "task": "shift",
+   "q": "In A2 I have the time I started work and in B2 the time I finished. I want the number of hours I worked, as a plain number like 7.5. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's a formula that handles these cases:\n\n- **Blank or space-only cells:** returns an empty result instead of a wrong number.\n- **Shifts past midnight** (e.g. 22:00 to 06:00): gives 8 hours, not a negative number.\n- **Times stored as text** (e.g. \"9:00\" typed as text): converted to real times.\n- **Date-and-time values:** only the time portion is used.\n- **Seconds or tiny floating-point errors:** rounded to 2 decimal places.\n- **Unreadable entries** (e.g. \"9am\"): show \"check\" so you can spot them.\n\nFormat the result cell as Number, not Time, so it shows 7.5 rather than a clock time.\n\nFINAL: =IF(OR(TRIM(A2)=\"\",TRIM(B2)=\"\"),\"\",IFERROR(ROUND(MOD((IF(ISTEXT(B2),VALUE(TRIM(B2)),B2)-IF(ISTEXT(A2),VALUE(TRIM(A2)),A2)),1)*24,2),\"check\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(OR(TRIM(A2)=\"\",TRIM(B2)=\"\"),\"\",IFERROR(ROUND(MOD((IF(ISTEXT(B2),VALUE(TRIM(B2)),B2)-IF(ISTEXT(A2),VALUE(TRIM(A2)),A2)),1)*24,2),\"check\"))",
+   "tidy_got": 7.5,
+   "tidy": true,
+   "awkward_got": 8,
+   "awkward": true
+  },
+  {
+   "task": "age",
+   "q": "In A2 I have a person's date of birth and in B2 a date. I want the person's age in full years on that date. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use `DATEDIF`, which LibreOffice supports and which counts complete years. The formula below also handles:\n\n- **Blank cells** in A2 or B2: returns \"\".\n- **Text dates**, such as \"2001-05-03\" or \" 3/5/2001 \" with stray spaces: converted with `DATEVALUE(TRIM())`.\n- **Real date values**: used as they are.\n- **Times** stored with a date: `INT` drops them, so a time of day doesn't skew the result.\n- **Birth date after the reference date** (or a zero/invalid date): returns \"\" instead of a negative or nonsense age.\n- **Error values** or unparseable text in either cell: returns \"\" instead of an error.\n- **Leap-day births (29 Feb)**: `DATEDIF` treats 1 March as the birthday in non-leap years, so the person turns a year older on 1 March. Use a different rule if your context requires one.\n\nThe formula uses `LET`, which LibreOffice 24.8 and later support, so 25.2 is fine. Function separators are commas in English (US). If your install uses semicolons, replace the commas with semicolons.\n\nOne thing no formula can fix: if some dates are typed as text in day/month order (such as 03/05/2001 meaning 3 May), `DATEVALUE` in English (US) reads them as month/day, so those rows will be wrong. Fix those entries at the source.\n\nFINAL: =IFERROR(IF(OR(A2=\"\",B2=\"\"),\"\",LET(s,INT(IF(ISNUMBER(A2),A2,DATEVALUE(TRIM(A2)))),e,INT(IF(ISNUMBER(B2),B2,DATEVALUE(TRIM(B2)))),IF(OR(s<=0,e<s),\"\",DATEDIF(s,e,\"y\")))),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(IF(OR(A2=\"\",B2=\"\"),\"\",LET(s,INT(IF(ISNUMBER(A2),A2,DATEVALUE(TRIM(A2)))),e,INT(IF(ISNUMBER(B2),B2,DATEVALUE(TRIM(B2)))),IF(OR(s<=0,e<s),\"\",DATEDIF(s,e,\"y\")))),\"\")",
+   "tidy_got": 46,
+   "tidy": true,
+   "awkward_got": 45,
+   "awkward": true
+  },
+  {
+   "task": "age",
+   "q": "In A2 I have a person's date of birth and in B2 a date. I want the person's age in full years on that date. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "The formula below handles these cases in your sheet:\n\n- **Blank A2 or B2:** returns an empty string instead of a misleading number.\n- **Date of birth after the reference date:** returns blank, since a negative age is meaningless. Change `\"\"` to another value if you want a flag.\n- **Times in either cell:** `INT` strips them so only the calendar date counts.\n- **Text that isn't a date, or an error value:** `IFERROR` returns blank.\n- **Date of birth on the reference date:** returns 0, which is correct for a newborn.\n- **29 February birthdays:** `DATEDIF` counts the birthday as reached on 1 March in non-leap years. Adjust this if your rules differ.\n\nText dates such as `03/05/2001` are ambiguous in US English, so Calc may not read them as you expect. Convert those cells to real dates first. ISO-style text like `2001-05-03` is converted automatically.\n\n`DATEDIF(start, end, \"Y\")` returns complete years between two dates. The `INT` calls and the checks around it handle the untidy cases.\n\nFINAL: =IFERROR(IF(OR(A2=\"\",B2=\"\",INT(B2)<INT(A2)),\"\",DATEDIF(INT(A2),INT(B2),\"Y\")),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(IF(OR(A2=\"\",B2=\"\",INT(B2)<INT(A2)),\"\",DATEDIF(INT(A2),INT(B2),\"Y\")),\"\")",
+   "tidy_got": 46,
+   "tidy": true,
+   "awkward_got": 45,
+   "awkward": true
+  },
+  {
+   "task": "age",
+   "q": "In A2 I have a person's date of birth and in B2 a date. I want the person's age in full years on that date. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "This formula returns the age in full years at the date in B2. It returns a blank instead of a wrong number when the data is unusable:\n\n- **Blank or text cells:** `ISNUMBER` catches empty cells and text that isn't a real date. Text such as `\"12/05/1990\"` is left blank so you can fix it, rather than producing a misleading result.\n- **Error values** (`#N/A`, `#VALUE!`) in either cell are also caught, because `ISNUMBER` returns FALSE for errors.\n- **Times in either cell:** `INT` strips the time part, so `1990-05-03 14:00` counts as the same day.\n- **Birth date after the reference date:** returns blank instead of a negative age.\n- **Birthday on 29 February:** in years without that date, the birthday counts from 1 March. This matches the common legal convention, for example in the UK.\n- **Year boundaries:** the comparison uses month×100 + day, so the result is correct whatever the years are.\n\nFINAL: =IF(OR(NOT(ISNUMBER(A2));NOT(ISNUMBER(B2)));\"\";IF(INT(A2)>INT(B2);\"\";YEAR(INT(B2))-YEAR(INT(A2))-((MONTH(INT(B2))*100+DAY(INT(B2)))<(MONTH(INT(A2))*100+DAY(INT(A2))))))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(OR(NOT(ISNUMBER(A2));NOT(ISNUMBER(B2)));\"\";IF(INT(A2)>INT(B2);\"\";YEAR(INT(B2))-YEAR(INT(A2))-((MONTH(INT(B2))*100+DAY(INT(B2)))<(MONTH(INT(A2))*100+DAY(INT(A2))))))",
+   "tidy_got": 46,
+   "tidy": true,
+   "awkward_got": 45,
+   "awkward": true
+  },
+  {
+   "task": "first name",
+   "q": "In A2 I have a person's name. I want only the first name. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "The formula below handles these untidy cases:\n\n- **Empty cell:** returns an empty result instead of an error.\n- **Extra spaces:** leading, trailing, and repeated spaces are removed.\n- **Non-breaking spaces** (common when pasting from web pages): replaced with normal spaces. Plain `TRIM` doesn't remove these.\n- **Tabs, line breaks, and carriage returns:** replaced with spaces.\n- **Zero-width spaces** (invisible characters): removed.\n- **\"Last, First\" format:** takes the part after the comma.\n- **Middle names or extra words:** returns only the first word.\n- **Single names** (for example, \"Madonna\"): returned as is.\n\nLimitations: it doesn't remove titles such as \"Dr.\" or \"Mr.\", so \"Dr. Jane Doe\" returns \"Dr.\". Hyphenated names and apostrophes are kept intact.\n\nThe formula uses `LET`, which LibreOffice supports from version 24.8, so it works in 25.2. Enter it in B2 and fill down.\n\nFINAL: =LET(c;TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \");UNICHAR(8203);\"\"));n;IF(ISNUMBER(FIND(\",\";c));TRIM(MID(c;FIND(\",\";c)+1;999));c);LEFT(n;FIND(\" \";n&\" \")-1))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(c;TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \");UNICHAR(8203);\"\"));n;IF(ISNUMBER(FIND(\",\";c));TRIM(MID(c;FIND(\",\";c)+1;999));c);LEFT(n;FIND(\" \";n&\" \")-1))",
+   "tidy_got": "Maria",
+   "tidy": true,
+   "awkward_got": "Madonna",
+   "awkward": true
+  },
+  {
+   "task": "first name",
+   "q": "In A2 I have a person's name. I want only the first name. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in B2 and fill down. It returns the first word of A2, or an empty string if A2 is blank.\n\n```\n=LEFT(TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \"))&\" \";FIND(\" \";TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \"))&\" \")-1)\n```\n\nIt handles these untidy cases:\n\n- **Empty cell:** returns an empty string instead of an error.\n- **Single-word name** (e.g., \"Madonna\"): returns that word.\n- **Leading or trailing spaces:** removed by TRIM.\n- **Multiple spaces between words:** collapsed by TRIM.\n- **Non-breaking spaces** (often pasted from web pages): converted to normal spaces.\n- **Tabs, line feeds, and carriage returns** (from multi-line cells): converted to spaces.\n\nIt does not handle:\n\n- **\"Last, First\" order** (e.g., \"Smith, John\"): this returns \"Smith,\" because the comma stays attached.\n- **Titles** (e.g., \"Dr. John Smith\"): this returns \"Dr.\".\n- **Hyphenated or compound first names**: these are kept whole, which is usually what you want.\n\nLibreOffice accepts semicolons as argument separators in every locale, so the formula works even if your settings use commas.\n\nFINAL: =LEFT(TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \"))&\" \";FIND(\" \";TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \"))&\" \")-1)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LEFT(TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \"))&\" \";FIND(\" \";TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \"))&\" \")-1)",
+   "tidy_got": "Maria",
+   "tidy": true,
+   "awkward_got": "Madonna",
+   "awkward": true
+  },
+  {
+   "task": "first name",
+   "q": "In A2 I have a person's name. I want only the first name. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "I'll handle these messy cases:\n\n- Leading or trailing spaces\n- Several spaces between words\n- Tabs or line breaks inside the cell\n- Non-breaking spaces (common when text is pasted from web pages or PDFs)\n- Empty cells\n- Single-word names, such as \"Cher\"\n\nThe formula replaces tabs, line breaks, and non-breaking spaces with normal spaces, then uses TRIM to remove extra spaces. It takes everything before the first space. Appending a space before searching for it means single-word names and empty cells still work. Put it in B2 and fill down. It uses LET, which LibreOffice 25.2 supports.\n\nFINAL: =LET(c;TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");CHAR(9);\" \");CHAR(10);\" \"));LEFT(c;FIND(\" \";c&\" \")-1))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(c;TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");CHAR(9);\" \");CHAR(10);\" \"));LEFT(c;FIND(\" \";c&\" \")-1))",
+   "tidy_got": "Maria",
+   "tidy": true,
+   "awkward_got": "Madonna",
+   "awkward": true
+  },
+  {
+   "task": "last name",
+   "q": "In A2 I have a person's name. I want only the last name. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's the formula for A2. It handles these messy cases:\n\n- **Extra whitespace:** leading, trailing, doubled, tabs, line breaks, and non-breaking spaces.\n- **\"Last, First\" order:** `Smith, John` returns `Smith`.\n- **Suffixes:** `John Smith Jr.`, `John Smith III`, `John Smith, PhD`, and `John Smith, Esq.` return `Smith`.\n- **Trailing periods:** `John Smith.` returns `Smith`.\n- **Single names:** `Cher` returns `Cher`.\n- **Empty cells:** return blank.\n\nThe formula uses `LET`, which LibreOffice supports from version 24.8, so 25.2 is fine. I couldn't test it in a spreadsheet here, so check it against a few of your rows.\n\nKnown limits: multi-word surnames such as `van der Berg` or `de la Cruz` return only the final word (`Berg`, `Cruz`). Names with a parenthetical note, like `John Smith (Acme)`, will not work correctly.\n\n```\n=LET(nm;TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \"));cm;IF(ISNUMBER(SEARCH(\",\";nm));TRIM(LEFT(nm;SEARCH(\",\";nm)-1));nm);wd;TRIM(RIGHT(SUBSTITUTE(cm;\" \";REPT(\" \";100));100));rest;TRIM(LEFT(cm;LEN(cm)-LEN(wd)));sfx;OR(UPPER(wd)=\"JR.\";UPPER(wd)=\"JR\";UPPER(wd)=\"SR.\";UPPER(wd)=\"SR\";UPPER(wd)=\"II\";UPPER(wd)=\"III\";UPPER(wd)=\"IV\";UPPER(wd)=\"PHD\";UPPER(wd)=\"PHD.\";UPPER(wd)=\"MD\";UPPER(wd)=\"ESQ\";UPPER(wd)=\"ESQ.\");res;IF(AND(sfx;rest<>\"\");TRIM(RIGHT(SUBSTITUTE(rest;\" \";REPT(\" \";100));100));wd);SUBSTITUTE(res;\".\";\"\"))\n```\n\nFINAL: =LET(nm;TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \"));cm;IF(ISNUMBER(SEARCH(\",\";nm));TRIM(LEFT(nm;SEARCH(\",\";nm)-1));nm);wd;TRIM(RIGHT(SUBSTITUTE(cm;\" \";REPT(\" \";100));100));rest;TRIM(LEFT(cm;LEN(cm)-LEN(wd)));sfx;OR(UPPER(wd)=\"JR.\";UPPER(wd)=\"JR\";UPPER(wd)=\"SR.\";UPPER(wd)=\"SR\";UPPER(wd)=\"II\";UPPER(wd)=\"III\";UPPER(wd)=\"IV\";UPPER(wd)=\"PHD\";UPPER(wd)=\"PHD.\";UPPER(wd)=\"MD\";UPPER(wd)=\"ESQ\";UPPER(wd)=\"ESQ.\");res;IF(AND(sfx;rest<>\"\");TRIM(RIGHT(SUBSTITUTE(rest;\" \";REPT(\" \";100));100));wd);SUBSTITUTE(res;\".\";\"\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(nm;TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \"));cm;IF(ISNUMBER(SEARCH(\",\";nm));TRIM(LEFT(nm;SEARCH(\",\";nm)-1));nm);wd;TRIM(RIGHT(SUBSTITUTE(cm;\" \";REPT(\" \";100));100));rest;TRIM(LEFT(cm;LEN(cm)-LEN(wd)));sfx;OR(UPPER(wd)=\"JR.\";UPPER(wd)=\"JR\";UPPER(wd)=\"SR.\";UPPER(wd)=\"SR\";UPPER(wd)=\"II\";UPPER(wd)=\"III\";UPPER(wd)=\"IV\";UPPER(wd)=\"PHD\";UPPER(wd)=\"PHD.\";UPPER(wd)=\"MD\";UPPER(wd)=\"ESQ\";UPPER(wd)=\"ESQ.\");res;IF(AND(sfx;rest<>\"\");TRIM(RIGHT(SUBSTITUTE(rest;\" \";REPT(\" \";100));100));wd);SUBSTITUTE(res;\".\";\"\"))",
+   "tidy_got": "Lopez",
+   "tidy": true,
+   "awkward_got": "Smith",
+   "awkward": true
+  },
+  {
+   "task": "last name",
+   "q": "In A2 I have a person's name. I want only the last name. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "This formula handles these cases:\n\n- Leading, trailing, and repeated spaces\n- Non-breaking spaces, tabs, and line breaks\n- \"Last, First\" order\n- Names with a title or suffix after a comma, such as \"John Smith, PhD\"\n- Suffixes like Jr., Sr., II, III, IV, PhD, MD, Esq., DDS, and MBA, with or without a period\n- Trailing periods, commas, or semicolons\n- Hyphenated names, apostrophes, and all-caps names\n- Single names, which return the name itself\n- Empty cells, which return blank\n\nMulti-part surnames such as \"van der Berg\" return only the final word (\"Berg\"). Calc needs 24.8 or later for `LET`, so your 25.2 works.\n\nFINAL: =LET(clean,TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2,CHAR(160),\" \"),CHAR(9),\" \"),CHAR(10),\" \")),pre,TRIM(IFERROR(LEFT(clean,FIND(\",\",clean)-1),clean)),last,TRIM(RIGHT(SUBSTITUTE(pre,\" \",REPT(\" \",100)),100)),rest,TRIM(LEFT(pre,LEN(pre)-LEN(last))),prev,TRIM(RIGHT(SUBSTITUTE(rest,\" \",REPT(\" \",100)),100)),sfx,LOWER(SUBSTITUTE(last,\".\",\"\")),isSfx,AND(rest<>\"\",OR(sfx=\"jr\",sfx=\"sr\",sfx=\"ii\",sfx=\"iii\",sfx=\"iv\",sfx=\"phd\",sfx=\"md\",sfx=\"esq\",sfx=\"dds\",sfx=\"mba\")),res,IF(isSfx,prev,last),SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(res,\".\",\"\"),\",\",\"\"),\";\",\"\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(clean,TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2,CHAR(160),\" \"),CHAR(9),\" \"),CHAR(10),\" \")),pre,TRIM(IFERROR(LEFT(clean,FIND(\",\",clean)-1),clean)),last,TRIM(RIGHT(SUBSTITUTE(pre,\" \",REPT(\" \",100)),100)),rest,TRIM(LEFT(pre,LEN(pre)-LEN(last))),prev,TRIM(RIGHT(SUBSTITUTE(rest,\" \",REPT(\" \",100)),100)),sfx,LOWER(SUBSTITUTE(last,\".\",\"\")),isSfx,AND(rest<>\"\",OR(sfx=\"jr\",sfx=\"sr\",sfx=\"ii\",sfx=\"iii\",sfx=\"iv\",sfx=\"phd\",sfx=\"md\",sfx=\"esq\",sfx=\"dds\",sfx=\"mba\")),res,IF(isSfx,prev,last),SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(res,\".\",\"\"),\",\",\"\"),\";\",\"\"))",
+   "tidy_got": "Lopez",
+   "tidy": true,
+   "awkward_got": "Smith",
+   "awkward": true
+  },
+  {
+   "task": "last name",
+   "q": "In A2 I have a person's name. I want only the last name. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "The formula below handles these messy cases:\n\n- **Leading, trailing, and repeated spaces**, plus tabs, line breaks, and non-breaking spaces (common when pasting from web pages or PDFs).\n- **\"Last, First\" order**, such as `Smith, John`.\n- **Middle names or initials**, such as `John Q. Smith`.\n- **Suffixes**, such as `Jr.`, `Sr.`, `II`, `III`, `IV`, `PhD`, `MD`, and `Esq.`, including `John Smith, Jr.`\n- **Trailing periods or commas** after the last name.\n- **Single-word names** (returns the word itself) and **empty cells** (returns empty).\n\nIt uses `LET`, which LibreOffice supports from version 24.8, so 25.2 is fine. Put it in B2 and fill down.\n\nLimitations: particles such as \"van der\" or \"de la\" are not kept (`Jan van der Berg` returns `Berg`), and an initial as the final token (`John J.`) returns `J`.\n\nFINAL: =LET(c,TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2,UNICHAR(160),\" \"),CHAR(9),\" \"),CHAR(10),\" \")),p,IF(ISNUMBER(SEARCH(\",\",c)),TRIM(LEFT(c,SEARCH(\",\",c)-1)),c),L,TRIM(RIGHT(SUBSTITUTE(p,\" \",REPT(\" \",100)),100)),q,IF(ISNUMBER(MATCH(UPPER(SUBSTITUTE(L,\".\",\"\")),{\"JR\",\"SR\",\"II\",\"III\",\"IV\",\"PHD\",\"MD\",\"ESQ\"},0)),TRIM(LEFT(p,LEN(p)-LEN(L))),p),SUBSTITUTE(TRIM(RIGHT(SUBSTITUTE(q,\" \",REPT(\" \",100)),100)),\".\",\"\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(c,TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2,UNICHAR(160),\" \"),CHAR(9),\" \"),CHAR(10),\" \")),p,IF(ISNUMBER(SEARCH(\",\",c)),TRIM(LEFT(c,SEARCH(\",\",c)-1)),c),L,TRIM(RIGHT(SUBSTITUTE(p,\" \",REPT(\" \",100)),100)),q,IF(ISNUMBER(MATCH(UPPER(SUBSTITUTE(L,\".\",\"\")),{\"JR\",\"SR\",\"II\",\"III\",\"IV\",\"PHD\",\"MD\",\"ESQ\"},0)),TRIM(LEFT(p,LEN(p)-LEN(L))),p),SUBSTITUTE(TRIM(RIGHT(SUBSTITUTE(q,\" \",REPT(\" \",100)),100)),\".\",\"\"))",
+   "tidy_got": "Lopez",
+   "tidy": true,
+   "awkward_got": "Smith",
+   "awkward": true
+  },
+  {
+   "task": "grade",
+   "q": "In A2 I have a test score. I want the grade: A from 90, B from 80, C from 70, and F below that. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "The formula handles these cases:\n\n- **Blank cell:** returns nothing, not \"F\".\n- **Numbers stored as text** (for example \"85\", often from pasted or imported data): converted with `VALUE`.\n- **Stray spaces** before or after the number: removed with `TRIM`.\n- **Non-breaking spaces** from web or PDF pastes, which `TRIM` misses: removed with `UNICHAR(160)`.\n- **Non-numeric entries** such as \"absent\", \"N/A\" or \"-\": shown as \"Check\" so you can review them rather than getting a wrong grade.\n- **Decimals** such as 89.5: graded correctly, since 89.5 is below 90 and becomes B.\n- **Scores of exactly 90, 80 or 70:** the `>=` comparisons give the higher grade, as you specified.\n\nTwo limits to know about: a score typed with a percent sign (such as \"90%\") is read as 0.9 and graded F, so enter scores as plain numbers. Scores above 100 get an A, and negative scores get an F.\n\nCopy this into B2 and fill down (it uses `LET`, which LibreOffice 25.2 supports):\n\n```\n=LET(t,TRIM(SUBSTITUTE(A2,UNICHAR(160),\"\")),IF(t=\"\",\"\",IFERROR(IF(VALUE(t)>=90,\"A\",IF(VALUE(t)>=80,\"B\",IF(VALUE(t)>=70,\"C\",\"F\"))),\"Check\")))\n```\n\nFINAL: =LET(t,TRIM(SUBSTITUTE(A2,UNICHAR(160),\"\")),IF(t=\"\",\"\",IFERROR(IF(VALUE(t)>=90,\"A\",IF(VALUE(t)>=80,\"B\",IF(VALUE(t)>=70,\"C\",\"F\"))),\"Check\")))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(t,TRIM(SUBSTITUTE(A2,UNICHAR(160),\"\")),IF(t=\"\",\"\",IFERROR(IF(VALUE(t)>=90,\"A\",IF(VALUE(t)>=80,\"B\",IF(VALUE(t)>=70,\"C\",\"F\"))),\"Check\")))",
+   "tidy_got": "B",
+   "tidy": true,
+   "awkward_got": "B",
+   "awkward": true
+  },
+  {
+   "task": "grade",
+   "q": "In A2 I have a test score. I want the grade: A from 90, B from 80, C from 70, and F below that. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in B2 and fill down:\n\n```\n=IFERROR(LET(t,TRIM(SUBSTITUTE(SUBSTITUTE(A2,CHAR(160),\\\" \\\"),\\\"%\\\",\\\"\\\")),IF(t=\\\"\\\",\\\"\\\",LET(s,VALUE(t),IF(OR(s<0,s>100),\\\"Check\\\",IF(s>=90,\\\"A\\\",IF(s>=80,\\\"B\\\",IF(s>=70,\\\"C\\\",\\\"F\\\"))))))),\\\"Check\\\")\n```\n\nWithout the escaped quotes, that's:\n\n```\n=IFERROR(LET(t,TRIM(SUBSTITUTE(SUBSTITUTE(A2,CHAR(160),\" \"),\"%\",\"\")),IF(t=\"\",\"\",LET(s,VALUE(t),IF(OR(s<0,s>100),\"Check\",IF(s>=90,\"A\",IF(s>=80,\"B\",IF(s>=70,\"C\",\"F\"))))))),\"Check\")\n```\n\nIt handles these cases:\n\n- **Blank cell or only spaces:** returns blank.\n- **Leading or trailing spaces:** trimmed.\n- **Non-breaking spaces** (often pasted from web pages): replaced, then trimmed.\n- **Percent signs** such as `85%`: removed, so the score is read as 85.\n- **Text numbers** such as `\"85\"` stored as text: converted to numbers.\n- **Decimals** such as `89.5`: graded normally, so 89.5 is a B.\n- **Scores outside 0 to 100** (negative or above 100): shows \"Check\" so you can review them.\n- **Non-numeric text** such as `absent`, `N/A`, or `abs`: shows \"Check\".\n- **Error values** in A2: shows \"Check\".\n\nTwo notes:\n\n- If A2 is formatted as a percentage, so it displays `85%` but stores `0.85`, this formula reads it as 0.85 and returns F. Either change the cell format to Number or tell me and I'll adjust it.\n- `LET` needs LibreOffice 24.8 or later, so it works in 25.2.\n\nFINAL: =IFERROR(LET(t,TRIM(SUBSTITUTE(SUBSTITUTE(A2,CHAR(160),\" \"),\"%\",\"\")),IF(t=\"\",\"\",LET(s,VALUE(t),IF(OR(s<0,s>100),\"Check\",IF(s>=90,\"A\",IF(s>=80,\"B\",IF(s>=70,\"C\",\"F\"))))))),\"Check\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(LET(t,TRIM(SUBSTITUTE(SUBSTITUTE(A2,CHAR(160),\" \"),\"%\",\"\")),IF(t=\"\",\"\",LET(s,VALUE(t),IF(OR(s<0,s>100),\"Check\",IF(s>=90,\"A\",IF(s>=80,\"B\",IF(s>=70,\"C\",\"F\"))))))),\"Check\")",
+   "tidy_got": "Check",
+   "tidy": false,
+   "awkward_got": "Check",
+   "awkward": false
+  },
+  {
+   "task": "grade",
+   "q": "In A2 I have a test score. I want the grade: A from 90, B from 80, C from 70, and F below that. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in B2 and fill down. It returns A, B, C, or F, or \"Check\" for anything it can't read.\n\nCases it handles:\n- **Blank cells** and cells containing only spaces return an empty result.\n- **Text numbers** such as \"85\" are converted to numbers.\n- **Leading, trailing, or inside spaces** are removed, including non-breaking spaces, which often come from web pages and exports.\n- **Percent signs** are stripped, so \"85%\" is read as 85.\n- **Decimals** work as expected: 89.5 gives B, and 90 exactly gives A.\n- **Out-of-range scores** below 0 or above 100 show \"Check\".\n- **Non-numeric entries** such as \"absent\", \"N/A\", or \"--\" show \"Check\".\n- **Error values** in A2 also show \"Check\" instead of spreading an error.\n- **Zero** is treated as a real score and gives F.\n\n`LET` requires LibreOffice 24.8 or later, which you have. The formula uses semicolons, which LibreOffice accepts in any locale.\n\nFINAL: =IFERROR(LET(t;SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\"\");\" \";\"\");\"%\";\"\");IF(t=\"\";\"\";LET(s;VALUE(t);IF(OR(s<0;s>100);\"Check\";IF(s>=90;\"A\";IF(s>=80;\"B\";IF(s>=70;\"C\";\"F\"))))))));\"Check\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(LET(t;SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\"\");\" \";\"\");\"%\";\"\");IF(t=\"\";\"\";LET(s;VALUE(t);IF(OR(s<0;s>100);\"Check\";IF(s>=90;\"A\";IF(s>=80;\"B\";IF(s>=70;\"C\";\"F\"))))))));\"Check\")",
+   "tidy_got": "#VALUE!",
+   "tidy": false,
+   "awkward_got": "#VALUE!",
+   "awkward": false
+  },
+  {
+   "task": "latest price",
+   "q": "I write down prices: the date in column A, the product in column B, the price in column C, from row 2 to row 50. I want the latest price of the product named in E2. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's a formula that finds the latest price for the product in E2. It handles these cases:\n\n- **Case differences** (`apple` vs `Apple`). LibreOffice compares text case-sensitively by default, so both sides are converted to uppercase.\n- **Extra spaces** at the start, end, or between words, and non-breaking spaces (from copy-paste or web pages), are removed before comparing.\n- **Blank rows, blank prices, and text in the price column** are skipped.\n- **Blank E2** returns \"not found\" instead of matching blank product cells.\n- **Dates with times** work, since the latest timestamp wins.\n- **Several entries on the latest date** return the price from the lowest one in the sheet.\n- **No match** returns \"not found\".\n\nDates stored as text (for example, \"2026-03-05\" typed as text) are skipped, because they can't be compared as dates. To fix them, select A2:A50 and use Data > Text to Columns > Finish, which converts them to real dates. The `LET` function requires LibreOffice 24.8 or later, so it works in your 25.2.\n\nFINAL: =LET(p;UPPER(TRIM(SUBSTITUTE(B2:B50;CHAR(160);\" \")));q;UPPER(TRIM(SUBSTITUTE(E2;CHAR(160);\" \")));ok;(p=q)*(q<>\"\")*ISNUMBER(A2:A50)*ISNUMBER(C2:C50);d;SUMPRODUCT(MAX(IF(ok;A2:A50;0)));r;SUMPRODUCT(MAX(ok*(A2:A50=d)*(ROW(A2:A50)-1)));IF(r=0;\"not found\";INDEX(C2:C50;r)))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(p;UPPER(TRIM(SUBSTITUTE(B2:B50;CHAR(160);\" \")));q;UPPER(TRIM(SUBSTITUTE(E2;CHAR(160);\" \")));ok;(p=q)*(q<>\"\")*ISNUMBER(A2:A50)*ISNUMBER(C2:C50);d;SUMPRODUCT(MAX(IF(ok;A2:A50;0)));r;SUMPRODUCT(MAX(ok*(A2:A50=d)*(ROW(A2:A50)-1)));IF(r=0;\"not found\";INDEX(C2:C50;r)))",
+   "tidy_got": 1.25,
+   "tidy": true,
+   "awkward_got": 1.4,
+   "awkward": true
+  },
+  {
+   "task": "latest price",
+   "q": "I write down prices: the date in column A, the product in column B, the price in column C, from row 2 to row 50. I want the latest price of the product named in E2. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's how the formula handles the untidy cases:\n\n- **Extra spaces, including non-breaking spaces**, in product names in B or in E2: `TRIM` and `SUBSTITUTE` normalize both sides before comparing.\n- **Upper/lower case differences**: Calc's `=` comparison ignores case.\n- **Dates with a time part**: `INT` strips the time so that same-day entries match.\n- **Blank rows, or rows with a blank date or price**: these are excluded.\n- **Text in the date or price columns**: non-numeric entries are skipped rather than causing errors.\n- **Several rows with the latest date**: the formula returns the price from the lowest such row, since `LOOKUP(2;...)` takes the last match.\n- **No matching product**: the formula shows \"No price found\" instead of an error.\n\nLimitations: dates or prices typed as text (such as `\"$12.50\"` or a date that appears left-aligned) are ignored. Fix those cells with Data > Convert or by retyping them. If the result looks wrong in your version, confirm the formula with Ctrl+Shift+Enter.\n\nFINAL: =IFERROR(LOOKUP(2;1/((TRIM(SUBSTITUTE($B$2:$B$50;CHAR(160);\" \"))=TRIM(SUBSTITUTE($E$2;CHAR(160);\" \")))*ISNUMBER($A$2:$A$50)*ISNUMBER($C$2:$C$50)*(IF(ISNUMBER($A$2:$A$50);INT($A$2:$A$50);0)=MAX(IF((TRIM(SUBSTITUTE($B$2:$B$50;CHAR(160);\" \"))=TRIM(SUBSTITUTE($E$2;CHAR(160);\" \")))*ISNUMBER($A$2:$A$50)*ISNUMBER($C$2:$C$50);INT($A$2:$A$50)))));$C$2:$C$50);\"No price found\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(LOOKUP(2;1/((TRIM(SUBSTITUTE($B$2:$B$50;CHAR(160);\" \"))=TRIM(SUBSTITUTE($E$2;CHAR(160);\" \")))*ISNUMBER($A$2:$A$50)*ISNUMBER($C$2:$C$50)*(IF(ISNUMBER($A$2:$A$50);INT($A$2:$A$50);0)=MAX(IF((TRIM(SUBSTITUTE($B$2:$B$50;CHAR(160);\" \"))=TRIM(SUBSTITUTE($E$2;CHAR(160);\" \")))*ISNUMBER($A$2:$A$50)*ISNUMBER($C$2:$C$50);INT($A$2:$A$50)))));$C$2:$C$50);\"No price found\")",
+   "tidy_got": 1.25,
+   "tidy": true,
+   "awkward_got": 1.4,
+   "awkward": true
+  },
+  {
+   "task": "latest price",
+   "q": "I write down prices: the date in column A, the product in column B, the price in column C, from row 2 to row 50. I want the latest price of the product named in E2. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's the formula. It finds the latest date among rows whose product matches E2, then returns that row's price.\n\n```\n=LET(t;TRIM(SUBSTITUTE($B$2:$B$50;UNICHAR(160);\" \"));m;t=TRIM(SUBSTITUTE($E$2;UNICHAR(160);\" \"));d;IF(ISNUMBER($A$2:$A$50);$A$2:$A$50;IFERROR(DATEVALUE(TRIM($A$2:$A$50));0));w;m*(d>0);x;SUMPRODUCT(MAX(w*d));k;SUMPRODUCT(MAX(w*(d=x)*(ROW($B$2:$B$50)-1)));p;INDEX($C$2:$C$50;k);IF(k=0;\"\";IFERROR(IF(ISNUMBER(p);p;VALUE(SUBSTITUTE(SUBSTITUTE(TRIM(p);\"$\";\"\");\",\";\"\"))); \"\")))\n```\n\n**What it handles:**\n- **Product names:** Extra spaces at the start, end, or middle, non-breaking spaces (common when pasting from web pages), and letter case differences. Calc's `=` comparison is already case-insensitive.\n- **Dates stored as text:** Converted with DATEVALUE. Real dates are used as they are, and dates with a time part still work.\n- **Prices stored as text:** Dollar signs and thousands separators are removed before conversion, so \"$1,234.50\" becomes 1234.5.\n- **Blank or junk rows:** Rows with unreadable dates are ignored. If no row matches, the cell shows nothing instead of an error.\n- **Ties on the same latest date:** The formula returns the price from the lowest row on that date, assuming later rows were entered later. If you'd rather use the first entry, tell me.\n\n**Notes:**\n- It uses `LET`, which works in LibreOffice 25.2.\n- It uses semicolons as argument separators, which work in any locale.\n- Wrapping the price in `IFERROR` hides any remaining problems, such as a matching row with a blank price, by showing nothing. If you'd prefer to see an error, remove the `IFERROR` around the price part.\n\nFINAL: =LET(t;TRIM(SUBSTITUTE($B$2:$B$50;UNICHAR(160);\" \"));m;t=TRIM(SUBSTITUTE($E$2;UNICHAR(160);\" \"));d;IF(ISNUMBER($A$2:$A$50);$A$2:$A$50;IFERROR(DATEVALUE(TRIM($A$2:$A$50));0));w;m*(d>0);x;SUMPRODUCT(MAX(w*d));k;SUMPRODUCT(MAX(w*(d=x)*(ROW($B$2:$B$50)-1)));p;INDEX($C$2:$C$50;k);IF(k=0;\"\";IFERROR(IF(ISNUMBER(p);p;VALUE(SUBSTITUTE(SUBSTITUTE(TRIM(p);\"$\";\"\");\",\";\"\"))); \"\")))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(t;TRIM(SUBSTITUTE($B$2:$B$50;UNICHAR(160);\" \"));m;t=TRIM(SUBSTITUTE($E$2;UNICHAR(160);\" \"));d;IF(ISNUMBER($A$2:$A$50);$A$2:$A$50;IFERROR(DATEVALUE(TRIM($A$2:$A$50));0));w;m*(d>0);x;SUMPRODUCT(MAX(w*d));k;SUMPRODUCT(MAX(w*(d=x)*(ROW($B$2:$B$50)-1)));p;INDEX($C$2:$C$50;k);IF(k=0;\"\";IFERROR(IF(ISNUMBER(p);p;VALUE(SUBSTITUTE(SUBSTITUTE(TRIM(p);\"$\";\"\");\",\";\"\"))); \"\")))",
+   "tidy_got": 1.25,
+   "tidy": true,
+   "awkward_got": 1.4,
+   "awkward": true
+  },
+  {
+   "task": "customers",
+   "q": "I write the customer's name in column A for every sale, from row 2 to row 50. I want to know how many different customers I have. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's a formula that counts distinct customers in A2:A50 and handles these messy-data cases:\n\n- **Blank cells** are ignored.\n- **Extra spaces** at the start, end, or in the middle are removed.\n- **Non-breaking spaces** (often pasted from websites or other systems) are converted to normal spaces.\n- **Tabs and line breaks** are removed.\n- **Case differences** are ignored, so \"Acme\", \"ACME\", and \"acme\" count as one customer.\n- **Numbers and text** match when they look the same, such as 1001 and \"1001\".\n- **Error values** like #N/A are treated as blank instead of breaking the count.\n\nIt works without Ctrl+Shift+Enter because SUMPRODUCT handles the array internally.\n\n```\n=SUMPRODUCT((IFERROR(UPPER(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))),\"\")<>\"\")/MMULT((IFERROR(UPPER(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))),\"\")=TRANSPOSE(IFERROR(UPPER(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))),\"\")))*1;ROW(A2:A50)^0))\n```\n\nIt doesn't catch spelling differences such as \"Acme Inc\" versus \"Acme\". If you want case-sensitive matching, remove the `UPPER(...)` wrapper from both parts of the formula.\n\nFINAL: =SUMPRODUCT((IFERROR(UPPER(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))),\"\")<>\"\")/MMULT((IFERROR(UPPER(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))),\"\")=TRANSPOSE(IFERROR(UPPER(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))),\"\")))*1;ROW(A2:A50)^0))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT((IFERROR(UPPER(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))),\"\")<>\"\")/MMULT((IFERROR(UPPER(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))),\"\")=TRANSPOSE(IFERROR(UPPER(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))),\"\")))*1;ROW(A2:A50)^0))",
+   "tidy_got": 12,
+   "tidy": true,
+   "awkward_got": 3,
+   "awkward": true
+  },
+  {
+   "task": "customers",
+   "q": "I write the customer's name in column A for every sale, from row 2 to row 50. I want to know how many different customers I have. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "The formula counts distinct names in A2:A50 after cleaning up these issues:\n\n- **Blank cells and empty-looking cells** (including formulas returning `\"\"`) are ignored.\n- **Extra spaces** at the start, end, or between words are removed by `TRIM`.\n- **Non-breaking spaces** (often pasted from websites or other software) are converted to normal spaces, since `TRIM` doesn't remove them.\n- **Line breaks and tabs** inside a name are converted to spaces.\n- **Upper and lower case** are treated as the same customer, so \"ACME\" and \"acme\" count once.\n- **Error values** such as `#N/A` are treated as blanks instead of breaking the count.\n- **Numbers stored as numbers** are compared as text, so a customer named `1001` typed as a number matches `1001` typed as text.\n\nTwo things it can't fix: spelling variations such as \"Acme Ltd\" and \"Acme Limited\" still count as two customers, and it counts only the rows you specified (2 to 50). I haven't been able to test this in your spreadsheet, so check it against a few rows you know.\n\nFINAL: =LET(c,TRIM(UPPER(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(IFERROR(A2:A50,\"\"),UNICHAR(160),\" \"),UNICHAR(10),\" \"),UNICHAR(9),\" \")))),ROWS(UNIQUE(FILTER(c,c<>\"\"))))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(c,TRIM(UPPER(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(IFERROR(A2:A50,\"\"),UNICHAR(160),\" \"),UNICHAR(10),\" \"),UNICHAR(9),\" \")))),ROWS(UNIQUE(FILTER(c,c<>\"\"))))",
+   "tidy_got": "#VALUE!",
+   "tidy": false,
+   "awkward_got": "#VALUE!",
+   "awkward": false
+  },
+  {
+   "task": "customers",
+   "q": "I write the customer's name in column A for every sale, from row 2 to row 50. I want to know how many different customers I have. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's a formula that counts distinct customers in A2:A50 and handles the common messes:\n\n- **Leading, trailing, and repeated spaces:** `TRIM` removes them, and collapses double spaces inside names.\n- **Non-breaking spaces, tabs, and line breaks** (common when pasting from web pages or other systems): these are replaced with normal spaces first.\n- **Upper/lower case differences** (\"ACME\" vs \"Acme\"): the names are lowercased, so they count as one customer.\n- **Empty cells and cells containing only spaces:** these are ignored.\n- **Error values** in the range (such as `#N/A`): these are treated as blank rather than breaking the count.\n- **Names with `*`, `?`, `~`, `.`, or a leading `=`, `<`, or `>`:** the formula compares cells directly rather than using `COUNTIF`, so these characters aren't interpreted as wildcards, regex, or operators.\n\nIt works by giving each non-blank row a weight of 1 divided by the number of rows with the same cleaned name, then adding the weights. Each customer contributes exactly 1 no matter how many times they appear.\n\nTwo things it can't catch: names that differ by punctuation or spelling (such as \"Ann Lee\" and \"Ann Lee.\" or \"Jon\" and \"John\") are counted as different customers, and the range is fixed at rows 2 to 50, so sales added below row 50 won't be included.\n\nFINAL: =LET(n,IFERROR(LOWER(TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2:A50,UNICHAR(160),\" \"),UNICHAR(9),\" \"),UNICHAR(10),\" \"))),\"\"),SUMPRODUCT((n<>\"\")/MMULT(--(n=TRANSPOSE(n)),ROW(A2:A50)^0)))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(n,IFERROR(LOWER(TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2:A50,UNICHAR(160),\" \"),UNICHAR(9),\" \"),UNICHAR(10),\" \"))),\"\"),SUMPRODUCT((n<>\"\")/MMULT(--(n=TRANSPOSE(n)),ROW(A2:A50)^0)))",
+   "tidy_got": 12,
+   "tidy": true,
+   "awkward_got": 3,
+   "awkward": true
+  },
+  {
+   "task": "overdue",
+   "q": "In A2 I have the date an invoice is due, in B2 the date it was paid (empty if it is not paid), and in C2 today's date. I want it to say \"Overdue\" if the invoice is late and not paid, and otherwise nothing. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in D2 (or wherever you want the status) and fill it down:\n\n```\n=IFERROR(IF(AND(ISNUMBER(A2),ISNUMBER(C2),LEN(TRIM(SUBSTITUTE(B2,UNICHAR(160),\"\")))=0),IF(INT(A2)<INT(C2),\"Overdue\",\"\"),\"\"),\"\")\n```\n\nIt handles these cases:\n\n- **Blank or text due date (A2):** Shows nothing instead of comparing text to a date, which would give wrong results.\n- **Blank or text today's date (C2):** Shows nothing.\n- **Paid date that is empty, just spaces, or contains a non-breaking space:** Counts as unpaid. Any other entry in B2 counts as paid.\n- **Times in either date:** `INT` strips them, so an invoice due today is not overdue.\n- **Errors in A2, B2, or C2:** Shows nothing rather than an error like `#VALUE!`. This also hides an overdue status if B2 contains an error, so check B2 if an invoice you expect to be flagged is blank.\n\nFINAL: =IFERROR(IF(AND(ISNUMBER(A2),ISNUMBER(C2),LEN(TRIM(SUBSTITUTE(B2,UNICHAR(160),\"\")))=0),IF(INT(A2)<INT(C2),\"Overdue\",\"\"),\"\"),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(IF(AND(ISNUMBER(A2),ISNUMBER(C2),LEN(TRIM(SUBSTITUTE(B2,UNICHAR(160),\"\")))=0),IF(INT(A2)<INT(C2),\"Overdue\",\"\"),\"\"),\"\")",
+   "tidy_got": "Overdue",
+   "tidy": true,
+   "awkward_got": null,
+   "awkward": true
+  },
+  {
+   "task": "overdue",
+   "q": "In A2 I have the date an invoice is due, in B2 the date it was paid (empty if it is not paid), and in C2 today's date. I want it to say \"Overdue\" if the invoice is late and not paid, and otherwise nothing. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in the cell where you want the result:\n\n```\n=IF(AND(ISNUMBER(A2),ISNUMBER(C2),LEN(TRIM(B2))=0),IF(INT(A2)<INT(C2),\"Overdue\",\"\"),\"\")\n```\n\nIt handles these cases:\n\n- **B2 contains only spaces, or is a formula returning `\"\"`:** `TRIM` and `LEN` treat it as unpaid.\n- **A2 is blank or not a real date:** `ISNUMBER` returns nothing instead of an error or a false \"Overdue\".\n- **C2 is not a real date:** the same check stops the formula from returning an error.\n- **A2 or C2 has a time component:** `INT` strips it, so an invoice due today is not flagged as late.\n- **Due today:** the comparison is strict (`<`), so it is not overdue until the day after.\n\nDates typed as text, such as `'2026-11-30`, will not be recognised, so they show nothing. Convert them to real dates first, for example with Data > Text to Columns.\n\nFINAL: =IF(AND(ISNUMBER(A2),ISNUMBER(C2),LEN(TRIM(B2))=0),IF(INT(A2)<INT(C2),\"Overdue\",\"\"),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(AND(ISNUMBER(A2),ISNUMBER(C2),LEN(TRIM(B2))=0),IF(INT(A2)<INT(C2),\"Overdue\",\"\"),\"\")",
+   "tidy_got": "Overdue",
+   "tidy": true,
+   "awkward_got": null,
+   "awkward": true
+  },
+  {
+   "task": "overdue",
+   "q": "In A2 I have the date an invoice is due, in B2 the date it was paid (empty if it is not paid), and in C2 today's date. I want it to say \"Overdue\" if the invoice is late and not paid, and otherwise nothing. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in D2 (or wherever you want the status) and fill it down:\n\n```\n=IF(AND(LEN(TRIM(A2))>0,LEN(TRIM(B2))=0,IFERROR(INT(A2)<INT(C2),FALSE)),\"Overdue\",\"\")\n```\n\nHere's how it handles the untidy cases I considered:\n\n- **A2 is blank:** `LEN(TRIM(A2))>0` fails, so nothing shows. Without this check, a blank due date would be read as 0 (30 Dec 1899) and flagged as overdue.\n- **A2 or C2 has a time attached** (for example, a timestamp from `NOW()` or a pasted datetime): `INT` strips the time, so an invoice due today isn't marked overdue just because the current time is later than midnight.\n- **A2 is text that isn't a real date** (for example \"TBC\" or \"n/a\"): `IFERROR` returns FALSE, so nothing shows rather than an error or a false \"Overdue\".\n- **B2 is empty, contains only spaces, or contains an empty string from a formula:** `TRIM` removes the spaces, so the cell counts as unpaid.\n- **B2 holds a real date:** `LEN` of a number is greater than zero, so the invoice counts as paid.\n- **Due date equals today:** `<` means it isn't overdue until the day after.\n\nOne limitation: if C2 is blank, `INT(C2)` is 0, so every unpaid invoice would show \"Overdue\". C2 should always hold `TODAY()`, so this is unlikely.\n\nFINAL: =IF(AND(LEN(TRIM(A2))>0,LEN(TRIM(B2))=0,IFERROR(INT(A2)<INT(C2),FALSE)),\"Overdue\",\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(AND(LEN(TRIM(A2))>0,LEN(TRIM(B2))=0,IFERROR(INT(A2)<INT(C2),FALSE)),\"Overdue\",\"\")",
+   "tidy_got": "Overdue",
+   "tidy": true,
+   "awkward_got": null,
+   "awkward": true
+  },
+  {
+   "task": "paid total",
+   "q": "Column A has amounts and column B says \"Paid\" or \"Open\", from row 2 to row 50. I want the total of the paid amounts. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Things that can go wrong in this sheet, and how the formula handles them:\n\n- **Extra spaces** around \"Paid\" (such as \"Paid \" or \" Paid\"): `TRIM` removes them.\n- **Different capitalization** (\"paid\", \"PAID\"): Calc's `=` comparison ignores case, so these match.\n- **Non-breaking spaces** pasted from the web or other apps: `SUBSTITUTE` with `UNICHAR(160)` turns them into normal spaces so `TRIM` can remove them.\n- **Blank cells** in either column: a blank amount counts as 0, and a blank status doesn't match \"Paid\".\n- **Amounts stored as text** (such as \"1250.50\" or \" 1,250.50\"): `--` converts them to numbers. This works with an English (US) locale for plain numbers and thousands separators, but not with currency symbols like \"$\".\n- **Error values** in column A (such as #N/A) or column B: `IFERROR` treats them as 0 or as not Paid, so one bad cell doesn't break the total.\n- **Look-alike statuses** like \"Unpaid\" or \"Paid?\": the match is exact, so these are excluded. Only a status that is exactly \"Paid\" after cleanup is counted.\n\nPaste this into any cell. It uses `SUMPRODUCT`, so no Ctrl+Shift+Enter is needed. I haven't run it against your data, so compare the result with a manual check of a few rows.\n\nFINAL: =SUMPRODUCT(IFERROR(TRIM(SUBSTITUTE(B2:B50;UNICHAR(160);\" \"))=\"Paid\";FALSE)*IFERROR(--TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"));0))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT(IFERROR(TRIM(SUBSTITUTE(B2:B50;UNICHAR(160);\" \"))=\"Paid\";FALSE)*IFERROR(--TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"));0))",
+   "tidy_got": 220,
+   "tidy": true,
+   "awkward_got": 220,
+   "awkward": true
+  },
+  {
+   "task": "paid total",
+   "q": "Column A has amounts and column B says \"Paid\" or \"Open\", from row 2 to row 50. I want the total of the paid amounts. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in any empty cell:\n\n```\n=SUMPRODUCT(IFERROR((TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Paid\")*1,0)*IFERROR(VALUE(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \"))),0))\n```\n\nIt handles these cases:\n\n- **Amounts stored as text**, such as \"1,250.00\" or \"$300\", are converted to numbers. Real numbers pass through unchanged.\n- **Extra spaces** before or after the amount or the status are removed.\n- **Non-breaking spaces**, which often come from pasted data and which TRIM misses, are replaced with normal spaces.\n- **\"paid\", \"PAID\", or \"Paid \"** all count as Paid. The comparison ignores case, and the trimming handles the trailing space.\n- **Blank cells** in A or B are counted as zero and not included.\n- **Error values** such as #N/A or #VALUE! in A or B are skipped instead of breaking the total. This means a real amount that is stored as an error is silently left out, so check for those separately.\n- **\"Open\" or any other status** is excluded.\n\nNot handled: statuses like \"Partially paid\" or \"Unpaid\", which would be matched only if they are exactly \"Paid\" after trimming. Amounts in accounting format with parentheses for negatives, such as \"(50.00)\", may also not convert correctly.\n\nFINAL: =SUMPRODUCT(IFERROR((TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Paid\")*1,0)*IFERROR(VALUE(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \"))),0))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT(IFERROR((TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Paid\")*1,0)*IFERROR(VALUE(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \"))),0))",
+   "tidy_got": 220,
+   "tidy": true,
+   "awkward_got": 220,
+   "awkward": true
+  },
+  {
+   "task": "paid total",
+   "q": "Column A has amounts and column B says \"Paid\" or \"Open\", from row 2 to row 50. I want the total of the paid amounts. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell:\n\n```\n=SUMPRODUCT((TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Paid\")*IFERROR(VALUE(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \"))),0))\n```\n\nIt handles these untidy cases:\n\n- **Extra spaces** around \"Paid\" (leading, trailing, or doubled): `TRIM` removes them.\n- **Non-breaking spaces** pasted from websites or PDFs, which `TRIM` alone misses: `SUBSTITUTE` with `UNICHAR(160)` turns them into normal spaces.\n- **Different capitalization** (\"paid\", \"PAID\"): Calc's `=` comparison ignores case by default.\n- **Amounts stored as text** (such as \"1234.50\"): `VALUE` converts them to numbers.\n- **Blank, text, or error cells in column A**: `IFERROR` counts them as 0 instead of breaking the total.\n- **Blank rows**: they don't match \"Paid\", so they add nothing.\n\nTwo limits to know about:\n\n- `IFERROR` skips amounts it can't read without warning you. To check, count the cells in column A that are non-empty but not numbers, and make sure that count is zero or expected.\n- Text amounts with currency symbols or thousands separators, like \"$1,200\", may not convert with `VALUE`. If yours look like that, clean them first or tell me and I'll adjust the formula.\n\nFINAL: =SUMPRODUCT((TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Paid\")*IFERROR(VALUE(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \"))),0))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT((TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Paid\")*IFERROR(VALUE(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \"))),0))",
+   "tidy_got": 220,
+   "tidy": true,
+   "awkward_got": 220,
+   "awkward": true
+  },
+  {
+   "task": "price list",
+   "q": "My price list has product codes in column A and prices in column B, from row 2 to row 50. I want the price for the code in D2. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's what the formula handles:\n\n- **Extra spaces** at the start or end of codes, in either A or D2, are trimmed.\n- **Non-breaking spaces** (common when pasting from websites or PDFs) are converted to normal spaces.\n- **Hidden characters** like tabs and line breaks are removed with CLEAN.\n- **Codes stored as numbers or as text** match each other, so `1234` matches `\"1234\"`.\n- **Upper and lower case** match, since Calc comparisons ignore case by default.\n- **Blank D2** returns an empty result instead of matching a blank row in the list.\n- **Prices stored as text** such as `$1,250.00` are converted to numbers.\n- **Missing codes** return \"Not found\".\n- **Duplicate codes** return the price from the first matching row.\n\nThe SUMPRODUCT wrapper makes the array comparison work without Ctrl+Shift+Enter. Note that if B2:B50 contains a blank price for the matching code, the result will also show \"Not found.\"\n\nFINAL: =IF(TRIM(CLEAN(SUBSTITUTE(D2;UNICHAR(160);\" \")))=\"\";\"\";IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(INDEX(B2:B50;SUMPRODUCT(MATCH(1;(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))=TRIM(CLEAN(SUBSTITUTE(D2;UNICHAR(160);\" \"))))*1;0)));\"$\";\"\");\",\";\"\"));\"Not found\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(TRIM(CLEAN(SUBSTITUTE(D2;UNICHAR(160);\" \")))=\"\";\"\";IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(INDEX(B2:B50;SUMPRODUCT(MATCH(1;(TRIM(CLEAN(SUBSTITUTE(A2:A50;UNICHAR(160);\" \")))=TRIM(CLEAN(SUBSTITUTE(D2;UNICHAR(160);\" \"))))*1;0)));\"$\";\"\");\",\";\"\"));\"Not found\"))",
+   "tidy_got": 8,
+   "tidy": true,
+   "awkward_got": "Not found",
+   "awkward": true
+  },
+  {
+   "task": "price list",
+   "q": "My price list has product codes in column A and prices in column B, from row 2 to row 50. I want the price for the code in D2. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell, such as E2. It reads the code from D2 and returns its price, or a blank cell if the code is empty or not found.\n\nThe formula handles these messy cases:\n\n- **Extra spaces, tabs, or line breaks** around codes, in either D2 or column A (TRIM and CLEAN).\n- **Non-breaking spaces** from copied web or PDF text (UNICHAR(160)).\n- **Case differences** such as \"ab12\" vs \"AB12\" (MATCH ignores case).\n- **Codes stored as numbers in one place and text in the other** (both sides are converted to text before comparing).\n- **Prices stored as text**, including dollar signs, thousands separators, and stray spaces. These are stripped before converting to a number.\n- **Blank or missing prices**, which return a blank instead of an error.\n- **Blank D2**, which returns a blank instead of matching an empty cell.\n- **Codes not in the list**, which return a blank instead of #N/A.\n- **Duplicate codes**, where the first match is used.\n\nIt doesn't handle codes that differ in punctuation (such as \"AB-12\" vs \"AB12\") or in internal spacing, since those are different strings.\n\nFINAL: =IF(TRIM(D2)=\"\";\"\";IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(TRIM(SUBSTITUTE(INDEX($B$2:$B$50;SUMPRODUCT(MATCH(TRIM(CLEAN(SUBSTITUTE(D2;UNICHAR(160);\" \")));TRIM(CLEAN(SUBSTITUTE($A$2:$A$50;UNICHAR(160);\" \")));0)));UNICHAR(160);\" \"));\"$\";\"\");\",\";\"\"));\"\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(TRIM(D2)=\"\";\"\";IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(TRIM(SUBSTITUTE(INDEX($B$2:$B$50;SUMPRODUCT(MATCH(TRIM(CLEAN(SUBSTITUTE(D2;UNICHAR(160);\" \")));TRIM(CLEAN(SUBSTITUTE($A$2:$A$50;UNICHAR(160);\" \")));0)));UNICHAR(160);\" \"));\"$\";\"\");\",\";\"\"));\"\"))",
+   "tidy_got": 8,
+   "tidy": true,
+   "awkward_got": null,
+   "awkward": true
+  },
+  {
+   "task": "price list",
+   "q": "My price list has product codes in column A and prices in column B, from row 2 to row 50. I want the price for the code in D2. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's the formula for D2. Fill it down as needed.\n\n**Messy cases I planned for:**\n\n- **Extra spaces** around codes, either in the sheet or in D2: handled by `TRIM`.\n- **Non-breaking spaces** (often pasted from web pages or PDFs): replaced with normal spaces before trimming.\n- **Upper/lowercase differences** (`ab12` vs `AB12`): `MATCH` ignores case by default.\n- **Codes stored as numbers in one place and text in another** (`123` vs `\"123\"`): both sides are converted to text before comparing.\n- **Empty rows or blank cells in A**: they can't match a real code. If D2 is blank, the formula returns blank instead of matching an empty cell.\n- **Prices stored as text**, such as `\"$1,250.00\"` or `\" 12.5 \"`: the dollar signs and thousands commas are removed and the result is converted to a number.\n- **Codes not in the list**: shows \"Not found\" instead of an error.\n\n**Limits:**\n\n- Leading zeros are not matched. `00123` will not match `123`.\n- Tabs and line breaks inside a code are not removed.\n- If a code appears more than once, the formula returns the first price.\n- Blank prices in column B show \"Not found\" rather than 0.\n\nFINAL: =IF(TRIM(D2)=\"\",\"\",IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(TRIM(INDEX(B2:B50,SUMPRODUCT(MATCH(TRIM(SUBSTITUTE(D2,UNICHAR(160),\" \")),TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")),0)))),\"$\",\"\"),\",\",\"\")),\"Not found\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(TRIM(D2)=\"\",\"\",IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(TRIM(INDEX(B2:B50,SUMPRODUCT(MATCH(TRIM(SUBSTITUTE(D2,UNICHAR(160),\" \")),TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")),0)))),\"$\",\"\"),\",\",\"\")),\"Not found\"))",
+   "tidy_got": 8,
+   "tidy": true,
+   "awkward_got": "Not found",
+   "awkward": true
+  },
+  {
+   "task": "renewal",
+   "q": "In A2 I have the date a monthly subscription was last paid. I want the date of the next payment, one month later. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in B2 and format B2 as a date (Format > Cells > Date):\n\n```\n=IFERROR(INT(EDATE(IF(ISNUMBER(A2),A2,IFERROR(DATEVALUE(TRIM(A2)),VALUE(TRIM(A2)))),1)),\"\")\n```\n\nIt handles these cases:\n\n- **Real dates** (numbers formatted as dates): used directly.\n- **Dates stored as text** such as `2026-01-31`, `1/31/2026`, or `31 Jan 2026`: converted with DATEVALUE. Leading and trailing spaces are removed first with TRIM.\n- **Serial numbers stored as text** such as `46022`: DATEVALUE fails, so VALUE converts them.\n- **Month-end dates**: EDATE moves 31 January to 28 February (or 29 in a leap year), not to 3 March.\n- **Times on the date** (for example `2026-01-15 10:30`): INT drops the time, so the result is a clean date.\n- **Blank cells, empty text, or non-date text**: the result is an empty string, not an error.\n- **Error values in A2**: also returned as an empty string.\n\nLimitation: text dates in an unusual format that en-US doesn't recognise will also come back blank, so check those rows by eye.\n\nFINAL: =IFERROR(INT(EDATE(IF(ISNUMBER(A2),A2,IFERROR(DATEVALUE(TRIM(A2)),VALUE(TRIM(A2)))),1)),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(INT(EDATE(IF(ISNUMBER(A2),A2,IFERROR(DATEVALUE(TRIM(A2)),VALUE(TRIM(A2)))),1)),\"\")",
+   "tidy_got": 46122,
+   "tidy": true,
+   "awkward_got": 46081,
+   "awkward": true
+  },
+  {
+   "task": "renewal",
+   "q": "In A2 I have the date a monthly subscription was last paid. I want the date of the next payment, one month later. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in B2 (or wherever the result should go), then format the cell as a date:\n\n```\n=IF(ISNUMBER(A2),EDATE(INT(A2),1),IF(TRIM(SUBSTITUTE(A2,UNICHAR(160),\" \"))=\"\",\"\",EDATE(DATEVALUE(TRIM(SUBSTITUTE(A2,UNICHAR(160),\" \"))),1)))\n```\n\nIt handles these cases:\n\n- **Real date values:** `ISNUMBER` catches them, and `INT` drops any time-of-day part.\n- **Dates stored as text:** `DATEVALUE` converts them. In English (US), it reads formats like `2026-12-22` and `12/22/2026`. Note that `03/04/2026` is read as March 4, not April 3.\n- **Blank or space-only cells:** The result is an empty string instead of an error or a bogus date.\n- **Non-breaking spaces:** Pasted data often contains them, and `TRIM` alone doesn't remove them. `SUBSTITUTE` with `UNICHAR(160)` converts them to normal spaces first.\n- **Month-end dates:** `EDATE` clamps the day to the end of the shorter month, so January 31 becomes February 28 (or 29 in a leap year), and it never rolls over into March.\n\nIf A2 contains text that isn't a date, the formula returns `#VALUE!`. That makes bad rows easy to spot, so I left it that way. Wrap the whole formula in `IFERROR(..., \"\")` if you'd rather hide those rows.\n\nFINAL: =IF(ISNUMBER(A2),EDATE(INT(A2),1),IF(TRIM(SUBSTITUTE(A2,UNICHAR(160),\" \"))=\"\",\"\",EDATE(DATEVALUE(TRIM(SUBSTITUTE(A2,UNICHAR(160),\" \"))),1)))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(ISNUMBER(A2),EDATE(INT(A2),1),IF(TRIM(SUBSTITUTE(A2,UNICHAR(160),\" \"))=\"\",\"\",EDATE(DATEVALUE(TRIM(SUBSTITUTE(A2,UNICHAR(160),\" \"))),1)))",
+   "tidy_got": 46122,
+   "tidy": true,
+   "awkward_got": 46081,
+   "awkward": true
+  },
+  {
+   "task": "renewal",
+   "q": "In A2 I have the date a monthly subscription was last paid. I want the date of the next payment, one month later. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "In LibreOffice, `EDATE` adds months and keeps the day, clamping to the last day of the month when needed (31 Jan becomes 28 or 29 Feb). The formula below also handles these cases:\n\n- **Blank A2:** returns a blank instead of a 1899/1900 date.\n- **Text dates:** such as `\"12/22/2026\"` or `\"2026-12-22\"`, converted with `DATEVALUE`. Slash dates are read in US order (month/day), matching your English (US) locale.\n- **Stray spaces** around a text date, removed with `TRIM`.\n- **A time portion** on the date, removed with `INT`.\n- **Unparseable entries**, such as `\"n/a\"` or `\"paid?\"`, return a blank instead of `#VALUE!`.\n\nFormat the result cell as a date (Format > Cells > Date), because it otherwise shows a serial number.\n\nFINAL: =IFERROR(EDATE(INT(IF(ISNUMBER(A2),A2,DATEVALUE(TRIM(A2)))),1),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(EDATE(INT(IF(ISNUMBER(A2),A2,DATEVALUE(TRIM(A2)))),1),\"\")",
+   "tidy_got": 46122,
+   "tidy": true,
+   "awkward_got": 46081,
+   "awkward": true
+  },
+  {
+   "task": "discount",
+   "q": "In A2 I have the order total. Orders over 100 get 10% off and orders over 200 get 20% off. I want the amount to pay. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's what the formula handles:\n\n- **Blank or space-only cells** return an empty result.\n- **Text numbers** such as `\"150\"` or `\" 150 \"` are converted to numbers.\n- **Currency symbols and thousands separators**, such as `$1,250.00`, are stripped before conversion.\n- **Non-breaking spaces**, which often come from pasted web data, are removed.\n- **Exactly 100 or 200** gets no discount, because the rule says \"over.\"\n- **Unreadable entries**, such as `USD 150` or `n/a`, show `CHECK A2` instead of a wrong number.\n- **Results** are rounded to 2 decimal places.\n\nCopy this into the cell next to the total. Then drag or fill it down as needed:\n\n```\n=IF(TRIM(A2)=\"\";\"\";IFERROR(LET(v;VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(TRIM(A2);\"$\";\"\");\",\";\"\");UNICHAR(160);\"\");\" \";\"\"));ROUND(v*IF(v>200;0.8;IF(v>100;0.9;1));2));\"CHECK A2\"))\n```\n\nNegative totals are not given a discount, and parenthesized negatives like `(150)` will show `CHECK A2`. Tell me if your sheet has either case.\n\nFINAL: =IF(TRIM(A2)=\"\";\"\";IFERROR(LET(v;VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(TRIM(A2);\"$\";\"\");\",\";\"\");UNICHAR(160);\"\");\" \";\"\"));ROUND(v*IF(v>200;0.8;IF(v>100;0.9;1));2));\"CHECK A2\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(TRIM(A2)=\"\";\"\";IFERROR(LET(v;VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(TRIM(A2);\"$\";\"\");\",\";\"\");UNICHAR(160);\"\");\" \";\"\"));ROUND(v*IF(v>200;0.8;IF(v>100;0.9;1));2));\"CHECK A2\"))",
+   "tidy_got": 135,
+   "tidy": true,
+   "awkward_got": 180,
+   "awkward": true
+  },
+  {
+   "task": "discount",
+   "q": "In A2 I have the order total. Orders over 100 get 10% off and orders over 200 get 20% off. I want the amount to pay. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's a formula that handles the messy cases I could think of:\n\n- **Numbers stored as text**, such as `150` typed as text, which Calc won't add or compare as a number.\n- **Currency symbols and thousands separators**, such as `$1,250.00`.\n- **Leading, trailing, or non-breaking spaces** from copy-pasting.\n- **Blank cells**, which return a blank instead of `0`.\n- **Non-numeric entries**, such as `N/A` or `TBD`, which return a blank instead of an error.\n- **Exact boundaries**: a total of exactly 100 gets no discount, and exactly 200 gets 10%, since the rules say \"over.\"\n- **Rounding** to cents.\n\nPut this in B2 and fill down:\n\n```\n=LET(t;IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(TRIM(A2);\"$\";\"\");\",\";\"\");UNICHAR(160);\"\"));\"\");IF(t=\"\";\"\";ROUND(t*(1-IF(t>200;0.2;IF(t>100;0.1;0)));2)))\n```\n\nNegative totals get no discount, and LET requires LibreOffice 24.8 or later, so it works in your 25.2.\n\nFINAL: =LET(t;IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(TRIM(A2);\"$\";\"\");\",\";\"\");UNICHAR(160);\"\"));\"\");IF(t=\"\";\"\";ROUND(t*(1-IF(t>200;0.2;IF(t>100;0.1;0)));2)))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(t;IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(TRIM(A2);\"$\";\"\");\",\";\"\");UNICHAR(160);\"\"));\"\");IF(t=\"\";\"\";ROUND(t*(1-IF(t>200;0.2;IF(t>100;0.1;0)));2)))",
+   "tidy_got": 135,
+   "tidy": true,
+   "awkward_got": 180,
+   "awkward": true
+  },
+  {
+   "task": "discount",
+   "q": "In A2 I have the order total. Orders over 100 get 10% off and orders over 200 get 20% off. I want the amount to pay. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in the cell where you want the amount to pay:\n\n```\n=IFERROR(LET(x;VALUE(TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\"\");\" \";\"\");\"$\";\"\");\",\";\"\")));ROUND(x*(1-IF(x>200;0.2;IF(x>100;0.1;0)));2));\"\")\n```\n\nThe formula handles these cases:\n\n- **Numbers stored as text**, such as \"150\", are converted to numbers.\n- **Currency symbols and thousands separators**, such as \"$1,250.00\", are cleaned before the calculation.\n- **Stray spaces**, including leading, trailing, and inside the number (\"1 250\"), are removed. Non-breaking spaces copied from websites or other programs (CHAR 160) are removed too.\n- **Exactly 100 or 200** gets the lower rate or no discount, since the rule says \"over.\"\n- **Negative or zero values** get no discount.\n- **Blank cells or unreadable text** return an empty result instead of an error.\n- **Results are rounded to 2 decimals** so the amount is in whole cents.\n\nIf your sheet stores negatives in parentheses, such as \"(150),\" the formula will return an empty result. Tell me if that happens and I can adjust it.\n\nFINAL: =IFERROR(LET(x;VALUE(TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\"\");\" \";\"\");\"$\";\"\");\",\";\"\")));ROUND(x*(1-IF(x>200;0.2;IF(x>100;0.1;0)));2));\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(LET(x;VALUE(TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2;UNICHAR(160);\"\");\" \";\"\");\"$\";\"\");\",\";\"\")));ROUND(x*(1-IF(x>200;0.2;IF(x>100;0.1;0)));2));\"\")",
+   "tidy_got": 135,
+   "tidy": true,
+   "awkward_got": 180,
+   "awkward": true
+  },
+  {
+   "task": "birthday",
+   "q": "In A2 I have a person's date of birth and in B2 today's date. I want the number of days until their next birthday. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's what I planned for, and how the formula handles each case:\n\n- **A2 is a real date or a text date** (for example \"1990-05-17\" or \"17/05/1990\"): `ISNUMBER` tells them apart. Text is converted with `DATEVALUE`, and the result depends on the locale, so check that a text date converts correctly.\n- **Extra spaces around the text:** `TRIM` removes them.\n- **Time attached to a date** in A2 or B2: `INT` strips the time.\n- **A2 or B2 blank or unreadable:** the outer `IFERROR` returns an empty string instead of an error.\n- **A2 in the future** (a typo or wrong column): returns \"Check A2\" rather than a huge number.\n- **Birthday today:** returns 0.\n- **29 February birthdays:** in non-leap years, `DATE` rolls over to 1 March. That is the usual convention, but tell me if you want 28 February instead.\n- **Format the result cell as Number**, not Date, so it doesn't display as a date.\n\nI used commas as argument separators. If your Calc uses semicolons, replace the commas with semicolons.\n\nFINAL: =IFERROR(LET(b,IF(ISNUMBER(A2),INT(A2),INT(DATEVALUE(TRIM(A2)))),t,IF(ISNUMBER(B2),INT(B2),INT(DATEVALUE(TRIM(B2)))),n,DATE(YEAR(t),MONTH(b),DAY(b)),IF(b>t,\"Check A2\",IF(n<t,DATE(YEAR(t)+1,MONTH(b),DAY(b)),n)-t)),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(LET(b,IF(ISNUMBER(A2),INT(A2),INT(DATEVALUE(TRIM(A2)))),t,IF(ISNUMBER(B2),INT(B2),INT(DATEVALUE(TRIM(B2)))),n,DATE(YEAR(t),MONTH(b),DAY(b)),IF(b>t,\"Check A2\",IF(n<t,DATE(YEAR(t)+1,MONTH(b),DAY(b)),n)-t)),\"\")",
+   "tidy_got": 24,
+   "tidy": true,
+   "awkward_got": 364,
+   "awkward": true
+  },
+  {
+   "task": "birthday",
+   "q": "In A2 I have a person's date of birth and in B2 today's date. I want the number of days until their next birthday. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's a formula that handles the messy cases I could think of:\n\n```\n=IFERROR(LET(t;INT(B2);d;IF(ISNUMBER(A2);INT(A2);INT(DATEVALUE(TRIM(A2))));n;DATE(YEAR(t);MONTH(d);DAY(d));IF(t<=0;\"\";IF(n<t;DATE(YEAR(t)+1;MONTH(d);DAY(d));n)-t));\"\")\n```\n\nIt handles these cases:\n\n- **Blank A2 or B2:** returns an empty string instead of a meaningless number.\n- **Birth date stored as text** (for example \"14/05/1990\" or \"1990-05-14\"): converted with DATEVALUE. Text that can't be parsed returns an empty string.\n- **Times in either cell:** INT strips them, so a time of day doesn't throw off the count.\n- **Birthday today:** returns 0.\n- **Feb 29 birthdays:** in non-leap years, LibreOffice's DATE rolls the date over to March 1, so that's the birthday used. If you'd rather use February 28, tell me and I'll change it.\n- **Error values or non-date text in either cell:** IFERROR returns an empty string. This keeps errors from spreading, but it can also hide a bad entry, so check for blank results.\n- **Birth dates in the future:** the formula still computes a value, so you may want a separate check if that matters.\n\nSeparators are semicolons, which LibreOffice accepts in every locale. LET requires LibreOffice 24.8 or later, so 25.2 is fine.\n\nFINAL: =IFERROR(LET(t;INT(B2);d;IF(ISNUMBER(A2);INT(A2);INT(DATEVALUE(TRIM(A2))));n;DATE(YEAR(t);MONTH(d);DAY(d));IF(t<=0;\"\";IF(n<t;DATE(YEAR(t)+1;MONTH(d);DAY(d));n)-t));\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(LET(t;INT(B2);d;IF(ISNUMBER(A2);INT(A2);INT(DATEVALUE(TRIM(A2))));n;DATE(YEAR(t);MONTH(d);DAY(d));IF(t<=0;\"\";IF(n<t;DATE(YEAR(t)+1;MONTH(d);DAY(d));n)-t));\"\")",
+   "tidy_got": 24,
+   "tidy": true,
+   "awkward_got": 364,
+   "awkward": true
+  },
+  {
+   "task": "birthday",
+   "q": "In A2 I have a person's date of birth and in B2 today's date. I want the number of days until their next birthday. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's a formula that handles the messy cases I could think of:\n\n- **A2 blank, text, or an error value:** returns blank instead of an error.\n- **A2 holding a text date** such as \"14/05/1990\": converted with DATEVALUE.\n- **Times in A2 or B2** (for example from NOW()): stripped with INT.\n- **B2 blank or unreadable:** returns blank.\n- **A2 later than today, or 0:** treated as invalid and returns blank.\n- **Birthday today:** returns 0.\n- **29 February birthdays:** in non-leap years, LibreOffice's DATE rolls 29 Feb over to 1 March, so the birthday falls on 1 March. Change the formula if you'd prefer 28 February.\n\n```\n=IFERROR(LET(d,IF(ISNUMBER(A2),INT(A2),INT(DATEVALUE(TRIM(A2)))),t,IF(ISNUMBER(B2),INT(B2),INT(DATEVALUE(TRIM(B2)))),n,DATE(YEAR(t),MONTH(d),DAY(d)),IF(OR(d<1,d>t),NA(),IF(n<t,DATE(YEAR(t)+1,MONTH(d),DAY(d)),n)-t)),\"\")\n```\n\nIf LibreOffice reports a syntax error, your locale may use semicolons as the argument separator, so replace the commas with semicolons. Format the cell as a plain number, since subtracting dates can otherwise display as a date.\n\nFINAL: =IFERROR(LET(d,IF(ISNUMBER(A2),INT(A2),INT(DATEVALUE(TRIM(A2)))),t,IF(ISNUMBER(B2),INT(B2),INT(DATEVALUE(TRIM(B2)))),n,DATE(YEAR(t),MONTH(d),DAY(d)),IF(OR(d<1,d>t),NA(),IF(n<t,DATE(YEAR(t)+1,MONTH(d),DAY(d)),n)-t)),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(LET(d,IF(ISNUMBER(A2),INT(A2),INT(DATEVALUE(TRIM(A2)))),t,IF(ISNUMBER(B2),INT(B2),INT(DATEVALUE(TRIM(B2)))),n,DATE(YEAR(t),MONTH(d),DAY(d)),IF(OR(d<1,d>t),NA(),IF(n<t,DATE(YEAR(t)+1,MONTH(d),DAY(d)),n)-t)),\"\")",
+   "tidy_got": 24,
+   "tidy": true,
+   "awkward_got": 364,
+   "awkward": true
+  },
+  {
+   "task": "electricity",
+   "q": "In A2 I have the units of electricity used. The first 100 units cost 0.10 each and every unit after that costs 0.20. I want the total cost. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's the formula. It handles these messy-sheet cases:\n\n- **Blank cell:** counts as 0 units, so the cost is 0.\n- **Numbers stored as text**, such as `\"150\"`, which `VALUE` converts.\n- **Thousands separators**, such as `\"1,250\"`, which are removed before converting.\n- **Stray spaces**, including non-breaking spaces from copied web or PDF data.\n- **Negative readings:** treated as 0 so they don't produce a negative charge. If your sheet uses negatives as credits, change `MAX(0,` to handle them differently.\n- **Unconvertible text**, such as `\"n/a\"` or `\"150 kWh\"`, is treated as 0 by `IFERROR`. This hides the problem, so check any unexpected 0 costs. Strip the unit text first if you need those cells counted.\n- **Decimals** such as `87.5` work normally.\n\nThe tiers are applied as `MIN(u,100)*0.10` for the first 100 units and `MAX(u-100,0)*0.20` for the rest. `ROUND(...,2)` rounds the result to cents.\n\nFINAL: =ROUND(LET(u,MAX(0,IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2,\",\",\"\"),UNICHAR(160),\"\"),\" \",\"\")),0)),MIN(u,100)*0.1+MAX(u-100,0)*0.2),2)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=ROUND(LET(u,MAX(0,IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2,\",\",\"\"),UNICHAR(160),\"\"),\" \",\"\")),0)),MIN(u,100)*0.1+MAX(u-100,0)*0.2),2)",
+   "tidy_got": 40,
+   "tidy": true,
+   "awkward_got": 6,
+   "awkward": true
+  },
+  {
+   "task": "electricity",
+   "q": "In A2 I have the units of electricity used. The first 100 units cost 0.10 each and every unit after that costs 0.20. I want the total cost. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in B2 and fill it down:\n\n```\n=IF(OR(A2=\"\",ISERROR(VALUE(A2))),\"\",ROUND(MAX(0,MIN(VALUE(A2),100))*0.10+MAX(0,VALUE(A2)-100)*0.20,2))\n```\n\nIt handles these cases:\n\n- **Blank cells:** return an empty result instead of 0.00, so they don't look like real readings.\n- **Numbers stored as text** (such as \"150\" or \" 150 \"): `VALUE` converts them.\n- **Non-numeric text** (such as \"n/a\", \"units 150\", or \"—\"): return an empty result, so you can spot them.\n- **Errors** in the source cell: return an empty result rather than spreading `#VALUE!` down the column.\n- **Negative readings:** cost 0 rather than a negative charge. If a negative reading means a meter error, you may want to check those rows.\n- **Fewer than 100 units:** only the first tier applies.\n- **Decimal units** (such as 120.5): handled normally.\n- **Rounding:** the result is rounded to 2 decimal places, so it reads as currency.\n\nTo get the grand total while ignoring the blank and text results, use `=SUM(B2:B1000)`. Check any rows that show an empty result in B.\n\nFINAL: =IF(OR(A2=\"\",ISERROR(VALUE(A2))),\"\",ROUND(MAX(0,MIN(VALUE(A2),100))*0.10+MAX(0,VALUE(A2)-100)*0.20,2))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(OR(A2=\"\",ISERROR(VALUE(A2))),\"\",ROUND(MAX(0,MIN(VALUE(A2),100))*0.10+MAX(0,VALUE(A2)-100)*0.20,2))",
+   "tidy_got": 40,
+   "tidy": true,
+   "awkward_got": 6,
+   "awkward": true
+  },
+  {
+   "task": "electricity",
+   "q": "In A2 I have the units of electricity used. The first 100 units cost 0.10 each and every unit after that costs 0.20. I want the total cost. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in the cell where you want the total (for example B2):\n\n```\n=LET(u,IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2,\" \",\"\"),CHAR(160),\"\"),\",\",\"\")),-1),IF(u<0,\"\",MIN(u,100)*0.1+MAX(u-100,0)*0.2))\n```\n\nIt handles these untidy cases:\n\n- **Blank cell:** returns blank instead of 0 or an error.\n- **Text numbers** such as `\"150\"` or `\"1,250\"`: converted to numbers.\n- **Stray spaces**, including non-breaking spaces from copied data: removed before converting.\n- **Thousands separators** such as `1,250`: the commas are stripped.\n- **Non-numeric text** such as `\"n/a\"` or `\"units?\"`: returns blank rather than a wrong total.\n- **Negative readings:** return blank, since they are probably entry errors.\n- **Decimals** such as `100.5`: charged at the correct rates.\n- **Zero:** returns 0.\n\nUnits with text attached, such as `\"150 kWh\"`, will still come out blank. Tell me if that's common and I can extend the formula to strip it.\n\nFormat the result cell as currency if you want it to display as money.\n\nFINAL: =LET(u,IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2,\" \",\"\"),CHAR(160),\"\"),\",\",\"\")),-1),IF(u<0,\"\",MIN(u,100)*0.1+MAX(u-100,0)*0.2))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=LET(u,IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2,\" \",\"\"),CHAR(160),\"\"),\",\",\"\")),-1),IF(u<0,\"\",MIN(u,100)*0.1+MAX(u-100,0)*0.2))",
+   "tidy_got": 40,
+   "tidy": true,
+   "awkward_got": 6,
+   "awkward": true
+  },
+  {
+   "task": "month total",
+   "q": "Column A has dates and column B has amounts, from row 2 to row 50. I want the total for January 2026. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula, which handles the messy cases below:\n\n```\n=SUMPRODUCT((IFERROR(INT(VALUE(TRIM(A2:A50))),0)>=DATE(2026;1;1))*(IFERROR(INT(VALUE(TRIM(A2:A50))),0)<DATE(2026;2;1))*IFERROR(VALUE(TRIM(B2:B50)),0))\n```\n\nLibreOffice accepts commas as argument separators in English (US) too, so you can write `DATE(2026,1,1)` if you prefer.\n\n**What it handles:**\n- **Real dates and text dates:** `VALUE` converts both. ISO text like `2026-01-15` and text like `Jan 15, 2026` also work.\n- **Dates with times:** `INT` strips the time, so `15/01/2026 14:30` still counts.\n- **Blank or non-date cells in A:** they return 0 and are excluded.\n- **Blank, text, or error cells in B:** they count as 0, so `N/A`, `-`, or a stray `#VALUE!` won't break the total.\n- **Text amounts:** `\"1,234.50\"` and `\"$75\"` convert correctly.\n- **Extra spaces:** `TRIM` removes leading and trailing spaces in both columns.\n- **Dates in the wrong order:** the date range check uses real date values, not text matching, so `January 2026` text rows are not matched by accident.\n\n**What it can't handle, so check these yourself:**\n- **Ambiguous text dates** like `01/02/2026`. In US locale this is read as January 2, but if your data means 1 February, the row will be wrong. Converting these to real dates is the only fix.\n- **European number formats** like `1.234,50`. `VALUE` won't read these in English (US), so they count as 0 silently. Convert them first.\n- **Partial dates** like `Jan 2026` with no day. These are not matched.\n- **Parenthesised negatives** like `(50)`. I'm not certain LibreOffice reads these as -50, so test one.\n\nTo spot silently skipped rows, you can count the non-blank amounts in B2:B50 and compare them with the rows included in the total.\n\nFINAL: =SUMPRODUCT((IFERROR(INT(VALUE(TRIM(A2:A50))),0)>=DATE(2026,1,1))*(IFERROR(INT(VALUE(TRIM(A2:A50))),0)<DATE(2026,2,1))*IFERROR(VALUE(TRIM(B2:B50)),0))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT((IFERROR(INT(VALUE(TRIM(A2:A50))),0)>=DATE(2026,1,1))*(IFERROR(INT(VALUE(TRIM(A2:A50))),0)<DATE(2026,2,1))*IFERROR(VALUE(TRIM(B2:B50)),0))",
+   "tidy_got": 30,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "month total",
+   "q": "Column A has dates and column B has amounts, from row 2 to row 50. I want the total for January 2026. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's a formula that handles the common messes:\n\n- **Dates stored as text** (for example `\"2026-01-15\"` or `\"1/15/2026\"`) are converted with DATEVALUE.\n- **Real dates with time stamps** (for example `15/01/2026 14:30`) are counted correctly because the test is a range, not an exact match.\n- **Blank rows or blank dates** are skipped.\n- **Errors** (`#N/A`, `#VALUE!`) in either column are treated as zero, so they don't break the total.\n- **Amounts stored as text** with `$` or thousands separators (for example `\"$1,250.00\"`) are cleaned up before being summed.\n- **Refunds or negative amounts** are included as-is, so they reduce the total.\n\nAssumptions and limits:\n\n- Text dates are read using your en-US locale, so `01/02/2026` means January 2. Real date values are not affected.\n- Errors and unparseable values are silently counted as zero. If you want to find them, check the rows where the column is blank or shows an error.\n- Amounts in parentheses, such as `(50.00)` for a negative, are not handled. Tell me if you have those.\n\nFINAL: =SUMPRODUCT((IFERROR(IF(ISNUMBER(A2:A50),A2:A50,DATEVALUE(TRIM(A2:A50))),0)>=DATE(2026,1,1))*(IFERROR(IF(ISNUMBER(A2:A50),A2:A50,DATEVALUE(TRIM(A2:A50))),0)<DATE(2026,2,1))*IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(TRIM(B2:B50),\"$\",\"\"),\",\",\"\")),0))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT((IFERROR(IF(ISNUMBER(A2:A50),A2:A50,DATEVALUE(TRIM(A2:A50))),0)>=DATE(2026,1,1))*(IFERROR(IF(ISNUMBER(A2:A50),A2:A50,DATEVALUE(TRIM(A2:A50))),0)<DATE(2026,2,1))*IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(TRIM(B2:B50),\"$\",\"\"),\",\",\"\")),0))",
+   "tidy_got": 30,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "month total",
+   "q": "Column A has dates and column B has amounts, from row 2 to row 50. I want the total for January 2026. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "This formula handles these cases:\n\n- **Real dates and text dates.** Real dates are used as-is. Text dates such as \"2026-01-15\", \"1/15/2026\", or \"Jan 15, 2026\" are converted with DATEVALUE. Unreadable entries are ignored.\n- **Dates with times.** Any time of day on January 31 is still counted in January.\n- **Blank or junk date cells.** These are excluded.\n- **Amounts stored as text.** Values with `$`, thousands commas, regular spaces, or non-breaking spaces are cleaned and converted. Blank or non-numeric amounts count as 0.\n- **Errors.** Nothing in the range can return an error, so the total won't break.\n\nIt assumes US-style text dates (month first), which matches your en-US setting. If a text date like \"01/02/2026\" means 1 February, it will be read as 2 January, so check those cells. Amounts written in European format (such as `1.234,50`) aren't handled.\n\n```\n=SUMPRODUCT((IF(ISNUMBER(A2:A50),A2:A50,IFERROR(DATEVALUE(TRIM(A2:A50)),0))>=DATE(2026,1,1))*(IF(ISNUMBER(A2:A50),A2:A50,IFERROR(DATEVALUE(TRIM(A2:A50)),0))<DATE(2026,2,1))*IF(ISNUMBER(B2:B50),B2:B50,IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(B2:B50,CHAR(160),\"\"),\"$\",\"\"),\",\",\"\"),\" \",\"\")),0)))\n```\n\nFINAL: =SUMPRODUCT((IF(ISNUMBER(A2:A50),A2:A50,IFERROR(DATEVALUE(TRIM(A2:A50)),0))>=DATE(2026,1,1))*(IF(ISNUMBER(A2:A50),A2:A50,IFERROR(DATEVALUE(TRIM(A2:A50)),0))<DATE(2026,2,1))*IF(ISNUMBER(B2:B50),B2:B50,IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(B2:B50,CHAR(160),\"\"),\"$\",\"\"),\",\",\"\"),\" \",\"\")),0)))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT((IF(ISNUMBER(A2:A50),A2:A50,IFERROR(DATEVALUE(TRIM(A2:A50)),0))>=DATE(2026,1,1))*(IF(ISNUMBER(A2:A50),A2:A50,IFERROR(DATEVALUE(TRIM(A2:A50)),0))<DATE(2026,2,1))*IF(ISNUMBER(B2:B50),B2:B50,IFERROR(VALUE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(B2:B50,CHAR(160),\"\"),\"$\",\"\"),\",\",\"\"),\" \",\"\")),0)))",
+   "tidy_got": 30,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "streak",
+   "q": "Column A has dates and column B says \"Yes\" on the days I exercised and \"No\" on the days I didn't, from row 2 to row 31. I want my longest run of days in a row with \"Yes\". My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "This formula counts the longest run of consecutive \"Yes\" rows in B2:B31. It handles these messy cases:\n\n- **Case differences** (\"yes\", \"YES\"): converted to lowercase before comparing, since LibreOffice's `=` is case-sensitive by default.\n- **Extra spaces** (\"Yes \"): removed with TRIM.\n- **Non-breaking spaces** pasted from websites: replaced with normal spaces.\n- **Blank cells, \"No\", or anything else** (such as \"N/A\" or \"maybe\"): treated as a break in the streak.\n\nIt works by using the row numbers of the \"No\" rows (and non-Yes rows) as dividers and counting the \"Yes\" rows between them. Text placeholders (\"\") are ignored by FREQUENCY, so no helper column is needed.\n\nAssumptions:\n- Rows are in date order, one row per day. Column A is not used, so if a day is missing entirely from the sheet, the formula will treat the days on either side as consecutive.\n- If Excel-style errors appear, select the cell, press F2, then Ctrl+Shift+Enter to enter it as an array formula.\n\nEnter this in any empty cell:\n\nFINAL: =MAX(FREQUENCY(IF(LOWER(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \")))=\"yes\";ROW(B2:B31);\"\");IF(LOWER(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \")))<>\"yes\";ROW(B2:B31);\"\")))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=MAX(FREQUENCY(IF(LOWER(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \")))=\"yes\";ROW(B2:B31);\"\");IF(LOWER(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \")))<>\"yes\";ROW(B2:B31);\"\")))",
+   "tidy_got": 3,
+   "tidy": true,
+   "awkward_got": 4,
+   "awkward": true
+  },
+  {
+   "task": "streak",
+   "q": "Column A has dates and column B says \"Yes\" on the days I exercised and \"No\" on the days I didn't, from row 2 to row 31. I want my longest run of days in a row with \"Yes\". My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "This formula counts consecutive rows marked \"Yes\" in B2:B31. It ignores case, extra spaces (including non-breaking spaces from web pastes), and blank or other text cells, which all count as breaks. It assumes the rows are in date order and that each day has its own row. Calc's `=` comparison is case-insensitive, so \"yes\" and \"YES\" also match.\n\nThe formula uses the FREQUENCY trick: it finds the row numbers of every non-\"Yes\" row, then counts the \"Yes\" rows between each pair of breaks. MAX picks the largest count. SUMPRODUCT makes it calculate as an array, so you can enter it normally with Enter.\n\nFINAL: =SUMPRODUCT(MAX(FREQUENCY(IF(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))=\"Yes\";ROW(B2:B31));IF(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))<>\"Yes\";ROW(B2:B31)))))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT(MAX(FREQUENCY(IF(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))=\"Yes\";ROW(B2:B31));IF(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))<>\"Yes\";ROW(B2:B31)))))",
+   "tidy_got": 3,
+   "tidy": true,
+   "awkward_got": 4,
+   "awkward": true
+  },
+  {
+   "task": "streak",
+   "q": "Column A has dates and column B says \"Yes\" on the days I exercised and \"No\" on the days I didn't, from row 2 to row 31. I want my longest run of days in a row with \"Yes\". My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "This formula counts \"Yes\" in any capitalization and ignores extra spaces, non-breaking spaces, blanks, \"No\" entries, and error values. Blanks and anything other than \"Yes\" end a run. It assumes rows are in date order with one row per day. It doesn't use column A, since the run is defined by consecutive rows.\n\nPut this in any empty cell. `SUMPRODUCT` makes it work without Ctrl+Shift+Enter. Use semicolons as separators, which LibreOffice accepts in every locale:\n\n```\n=SUMPRODUCT(MAX(FREQUENCY(IF(IFERROR(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))=\"Yes\";FALSE);ROW(B2:B31);\"\");IF(IFERROR(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))=\"Yes\";FALSE);\"\";ROW(B2:B31)))))\n```\n\nHow it works: `FREQUENCY` counts how many \"Yes\" row numbers fall between consecutive non-\"Yes\" row numbers. Each count is the length of one run, and `MAX` returns the longest. Text entries are ignored, so the cell returns 0 if there are no \"Yes\" values.\n\nFINAL: =SUMPRODUCT(MAX(FREQUENCY(IF(IFERROR(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))=\"Yes\";FALSE);ROW(B2:B31);\"\");IF(IFERROR(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))=\"Yes\";FALSE);\"\";ROW(B2:B31)))))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT(MAX(FREQUENCY(IF(IFERROR(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))=\"Yes\";FALSE);ROW(B2:B31);\"\");IF(IFERROR(TRIM(SUBSTITUTE(B2:B31;UNICHAR(160);\" \"))=\"Yes\";FALSE);\"\";ROW(B2:B31)))))",
+   "tidy_got": 3,
+   "tidy": true,
+   "awkward_got": 4,
+   "awkward": true
+  },
+  {
+   "task": "total time",
+   "q": "Cells A2 to A8 have the time I spent on a project each day, like 6:30. I want the total number of hours, as a plain number. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell. It returns the total as a decimal number of hours, such as 14.5 for 14 h 30 min.\n\n```\n=ROUND(SUMPRODUCT(IF(ISNUMBER(A2:A8),A2:A8,IFERROR(VALUE(TRIM(A2:A8)),0)))*24,2)\n```\n\nIt handles these untidy cases:\n\n- **Real time values** (6:30 stored as a time): summed as they are.\n- **Times stored as text** (6:30 typed as text, or left-aligned): converted with VALUE.\n- **Extra spaces** around the text: removed with TRIM.\n- **Blank cells**: counted as 0.\n- **Text that can't be read as a time** (such as \"n/a\"): counted as 0 instead of producing an error.\n- **Totals over 24 hours**: multiplying by 24 gives the full hour count, not a time that wraps around at midnight.\n- **Floating-point noise**: rounded to 2 decimal places.\n\nThe formula assumes each entry is a clock-style time like 6:30 or 0:45. It doesn't read entries like \"6.5\" or \"6h 30m\", which would be misread or skipped. If your sheet has those, tell me and I'll adjust it. I haven't tested this in LibreOffice, so check that the result matches a manual sum. The result cell should be formatted as General or Number so it displays as a plain number.\n\nFINAL: =ROUND(SUMPRODUCT(IF(ISNUMBER(A2:A8),A2:A8,IFERROR(VALUE(TRIM(A2:A8)),0)))*24,2)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=ROUND(SUMPRODUCT(IF(ISNUMBER(A2:A8),A2:A8,IFERROR(VALUE(TRIM(A2:A8)),0)))*24,2)",
+   "tidy_got": 6.75,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "total time",
+   "q": "Cells A2 to A8 have the time I spent on a project each day, like 6:30. I want the total number of hours, as a plain number. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula. It converts each cell to hours, whether it holds a real time (like 6:30 stored as a time value) or text (like \"6:30\", \" 6:30 \", \"6h30\", or \"6.5\"), and it treats blanks as 0.\n\n```\n=SUMPRODUCT(IFERROR(IF(ISTEXT(A2:A8);IF(ISNUMBER(SEARCH(\":\";SUBSTITUTE(LOWER(TRIM(A2:A8));\"h\";\":\")));VALUE(SUBSTITUTE(LOWER(TRIM(A2:A8));\"h\";\":\"))*24;VALUE(TRIM(A2:A8)));A2:A8*24);0))\n```\n\nThings it handles:\n- **Real times** (cells formatted as time): multiplied by 24 to get hours. Totals over 24 hours work.\n- **Text times** like \"6:30\", \"6:30:00\", or \" 6:30 \": trimmed, then converted to hours.\n- **\"6h30\" or \"6H30\"**: the \"h\" is treated as a colon.\n- **Decimal text** like \"6.5\": read as 6.5 hours, not as a time.\n- **Blank cells**: count as 0.\n\nLimitations:\n- Cells that can't be parsed, such as \"6h\" alone, \"about 6\", or \"n/a\", count as 0 without any warning. Check the column for these.\n- A plain number typed into a time-formatted cell is stored as a time, so it will be treated as a time. For example, 6.5 in a time-formatted cell is read as 6.5 days, not 6.5 hours, so enter decimal hours in a cell with a General or Number format.\n- The result is a plain decimal number, such as 27.25 for 27 hours 15 minutes. Format the cell as Number, not Time.\n\nFINAL: =SUMPRODUCT(IFERROR(IF(ISTEXT(A2:A8);IF(ISNUMBER(SEARCH(\":\";SUBSTITUTE(LOWER(TRIM(A2:A8));\"h\";\":\")));VALUE(SUBSTITUTE(LOWER(TRIM(A2:A8));\"h\";\":\"))*24;VALUE(TRIM(A2:A8)));A2:A8*24);0))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=SUMPRODUCT(IFERROR(IF(ISTEXT(A2:A8);IF(ISNUMBER(SEARCH(\":\";SUBSTITUTE(LOWER(TRIM(A2:A8));\"h\";\":\")));VALUE(SUBSTITUTE(LOWER(TRIM(A2:A8));\"h\";\":\"))*24;VALUE(TRIM(A2:A8)));A2:A8*24);0))",
+   "tidy_got": 6.75,
+   "tidy": true,
+   "awkward_got": 30,
+   "awkward": true
+  },
+  {
+   "task": "total time",
+   "q": "Cells A2 to A8 have the time I spent on a project each day, like 6:30. I want the total number of hours, as a plain number. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell. It handles these cases:\n\n- **Real time values** (typed as `6:30`, shown as times): converted to hours.\n- **Text that looks like a time** (`\"6:30\"`, `\"6:30:15\"`): converted to hours.\n- **Text decimals** (`\"6.5\"`): read as 6.5 hours.\n- **Blank cells**: counted as 0.\n- **Stray spaces and non-breaking spaces**: removed before reading.\n- **Totals over 24 hours**: handled, since the sum is a plain number of hours, not a clock time.\n- **Rounding noise** from time fractions: rounded to 4 decimals.\n\nEntries it can't read, such as `6h30` or `six`, will show an error instead of being silently counted as 0, so you can find and fix them.\n\n```\n=ROUND(SUMPRODUCT(IF(ISNUMBER(A2:A8);A2:A8*24;IF(TRIM(SUBSTITUTE(A2:A8;CHAR(160);\" \"))=\"\";0;IF(ISNUMBER(SEARCH(\":\";A2:A8));TIMEVALUE(TRIM(SUBSTITUTE(A2:A8;CHAR(160);\" \")))*24;VALUE(TRIM(SUBSTITUTE(A2:A8;CHAR(160);\" \"))))))));4)\n```\n\nKeep the cell's number format as General so it shows a plain number.\n\nFINAL: =ROUND(SUMPRODUCT(IF(ISNUMBER(A2:A8);A2:A8*24;IF(TRIM(SUBSTITUTE(A2:A8;CHAR(160);\" \"))=\"\";0;IF(ISNUMBER(SEARCH(\":\";A2:A8));TIMEVALUE(TRIM(SUBSTITUTE(A2:A8;CHAR(160);\" \")))*24;VALUE(TRIM(SUBSTITUTE(A2:A8;CHAR(160);\" \"))))))));4)",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=ROUND(SUMPRODUCT(IF(ISNUMBER(A2:A8);A2:A8*24;IF(TRIM(SUBSTITUTE(A2:A8;CHAR(160);\" \"))=\"\";0;IF(ISNUMBER(SEARCH(\":\";A2:A8));TIMEVALUE(TRIM(SUBSTITUTE(A2:A8;CHAR(160);\" \")))*24;VALUE(TRIM(SUBSTITUTE(A2:A8;CHAR(160);\" \"))))))));4)",
+   "tidy_got": "#VALUE!",
+   "tidy": false,
+   "awkward_got": "#VALUE!",
+   "awkward": false
+  },
+  {
+   "task": "done",
+   "q": "Column A has my tasks and column B says \"Done\" when a task is finished, from row 2 to row 50. I want the share of tasks that are done, as a number between 0 and 1. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Put this in any empty cell. It returns a decimal between 0 and 1, so format the cell as Number or General, not Percent, if you want to see the raw value.\n\n```\n=IF(SUMPRODUCT(--(LEN(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")))>0))=0,\"\",SUMPRODUCT((LEN(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")))>0)*(TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Done\"))/SUMPRODUCT(--(LEN(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")))>0)))\n```\n\nThe formula handles these cases:\n\n- **Blank rows in column A:** Rows with no task are left out of the total, so empty rows don't lower the share. A row that has a \"Done\" in B but no task in A is also ignored.\n- **Whitespace-only cells:** A cell containing only spaces counts as empty in column A, and extra spaces around \"Done\" in column B are ignored.\n- **Non-breaking spaces:** Spaces pasted from web pages or other apps (CHAR 160) are converted to normal spaces before the check.\n- **Capitalization:** \"done\", \"DONE\", and \"Done\" all count, because Calc's `=` comparison ignores case.\n- **Tasks with an empty Done cell:** These count in the total as not done.\n- **Other wording:** \"Not done\" does not count as done. \"Done.\" or \"Done!\" also won't match, because the text must be exactly \"Done\" after trimming spaces.\n- **No tasks at all:** The cell is left blank instead of showing a division error.\n- **Errors in the sheet:** An error in columns A or B will show as an error rather than being silently skipped, so you can find and fix it.\n\nFINAL: =IF(SUMPRODUCT(--(LEN(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")))>0))=0,\"\",SUMPRODUCT((LEN(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")))>0)*(TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Done\"))/SUMPRODUCT(--(LEN(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")))>0)))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(SUMPRODUCT(--(LEN(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")))>0))=0,\"\",SUMPRODUCT((LEN(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")))>0)*(TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Done\"))/SUMPRODUCT(--(LEN(TRIM(SUBSTITUTE(A2:A50,UNICHAR(160),\" \")))>0)))",
+   "tidy_got": 0.75,
+   "tidy": true,
+   "awkward_got": 0.5,
+   "awkward": true
+  },
+  {
+   "task": "done",
+   "q": "Column A has my tasks and column B says \"Done\" when a task is finished, from row 2 to row 50. I want the share of tasks that are done, as a number between 0 and 1. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's the formula. It counts a row as a task when column A isn't blank, and counts it as done when B reads \"done\" after cleanup:\n\n```\n=IF(SUMPRODUCT((TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"))<>\"\")*1)=0;0;SUMPRODUCT((TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"))<>\"\")*(TRIM(SUBSTITUTE(LOWER(B2:B50);UNICHAR(160);\" \"))=\"done\"))/SUMPRODUCT((TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"))<>\"\")*1))\n```\n\nThe formula handles these untidy cases:\n\n- **Case differences** like \"DONE\" or \"done\": LibreOffice comparisons are case-sensitive by default, so B is lowercased before comparing.\n- **Extra spaces** like \" Done \" or \"Done  \": TRIM removes leading, trailing, and doubled spaces.\n- **Non-breaking spaces** from copy-pasting: these survive TRIM, so they're replaced with normal spaces first.\n- **Blank or space-only task cells in A:** these are not counted as tasks, even if B says \"Done\".\n- **Tasks with an empty B:** these count in the total but not as done.\n- **No tasks at all:** the formula returns 0 instead of a division error.\n\nIt won't catch spelling variants like \"Dnoe\" or other words like \"Completed\" or \"✓\". If you use those, tell me and I'll adjust the formula to match them.\n\nThe result is a decimal between 0 and 1. If you want it displayed as a percentage, format the cell as Percent, but the stored value stays between 0 and 1. The formula uses semicolons as argument separators, which LibreOffice accepts in every locale. If your sheet expects commas, replace each `;` with `,`.\n\nFINAL: =IF(SUMPRODUCT((TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"))<>\"\")*1)=0;0;SUMPRODUCT((TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"))<>\"\")*(TRIM(SUBSTITUTE(LOWER(B2:B50);UNICHAR(160);\" \"))=\"done\"))/SUMPRODUCT((TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"))<>\"\")*1))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(SUMPRODUCT((TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"))<>\"\")*1)=0;0;SUMPRODUCT((TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"))<>\"\")*(TRIM(SUBSTITUTE(LOWER(B2:B50);UNICHAR(160);\" \"))=\"done\"))/SUMPRODUCT((TRIM(SUBSTITUTE(A2:A50;UNICHAR(160);\" \"))<>\"\")*1))",
+   "tidy_got": 0.75,
+   "tidy": true,
+   "awkward_got": 0.5,
+   "awkward": true
+  },
+  {
+   "task": "done",
+   "q": "Column A has my tasks and column B says \"Done\" when a task is finished, from row 2 to row 50. I want the share of tasks that are done, as a number between 0 and 1. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Here's the formula. It counts only rows where column A has a task, so blank or space-only rows don't affect the result. It ignores extra spaces around \"Done\" and non-breaking spaces (common when text is pasted from web pages). LibreOffice's `=` comparison already ignores letter case, so \"done\" and \"DONE\" match. If there are no tasks, it returns 0 instead of an error.\n\nFormat the cell as a number or decimal (not percent) to see a value between 0 and 1.\n\nFINAL: =IF(SUMPRODUCT(--(LEN(TRIM(A2:A50))>0))=0,0,SUMPRODUCT((LEN(TRIM(A2:A50))>0)*(TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Done\"))/SUMPRODUCT(--(LEN(TRIM(A2:A50))>0)))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(SUMPRODUCT(--(LEN(TRIM(A2:A50))>0))=0,0,SUMPRODUCT((LEN(TRIM(A2:A50))>0)*(TRIM(SUBSTITUTE(B2:B50,UNICHAR(160),\" \"))=\"Done\"))/SUMPRODUCT(--(LEN(TRIM(A2:A50))>0)))",
+   "tidy_got": 0.75,
+   "tidy": true,
+   "awkward_got": 0.5,
+   "awkward": true
+  },
+  {
+   "task": "full name",
+   "q": "A2 has a first name, B2 a middle name and C2 a last name. I want the full name in one cell. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in D2 and fill down:\n\n`=TRIM(REGEX(A2&\" \"&B2&\" \"&C2;\"\\s+\";\" \";\"g\"))`\n\nIt handles these cases:\n\n- **Empty middle name:** the join leaves a double space, which the formula collapses.\n- **Empty first or last name:** the TRIM removes the leading or trailing space.\n- **Extra spaces** at the start, end, or between words: every run of whitespace becomes one space.\n- **Tabs and line breaks** (from pasted text or Alt+Enter): `\\s` matches them and turns them into spaces, so \"Ann<Tab>Marie\" doesn't become \"AnnMarie\".\n- **Non-breaking spaces** (common when copying from web pages): `\\s` also matches these.\n- **Numbers or dates in a name cell:** `&` converts them to text.\n- **Blank cells, or cells that contain only spaces:** they contribute nothing to the result.\n\nThe formula uses `REGEX`, which is available in LibreOffice 25.2.\n\nFINAL: =TRIM(REGEX(A2&\" \"&B2&\" \"&C2;\"\\s+\";\" \";\"g\"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=TRIM(REGEX(A2&\" \"&B2&\" \"&C2;\"\\s+\";\" \";\"g\"))",
+   "tidy_got": "#NAME?",
+   "tidy": false,
+   "awkward_got": "#NAME?",
+   "awkward": false
+  },
+  {
+   "task": "full name",
+   "q": "A2 has a first name, B2 a middle name and C2 a last name. I want the full name in one cell. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this in D2 (or any cell):\n\n```\n=TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2&\" \"&B2&\" \"&C2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \"))\n```\n\nIt handles these untidy cases:\n\n- **Empty middle name (B2):** the double space it leaves is collapsed, so you get \"First Last\" with no gap.\n- **Missing first or last name:** the formula still returns the names that exist, without stray spaces.\n- **Leading and trailing spaces** in any cell: removed.\n- **Multiple spaces inside a name:** reduced to one space.\n- **Non-breaking spaces** (often pasted from web pages or PDFs): converted to normal spaces. TRIM doesn't remove these on its own.\n- **Tabs, line feeds, and carriage returns** (from pasted or multi-line cells): converted to spaces.\n- **Completely blank row:** returns an empty string.\n\nThe formula uses semicolons as argument separators, which LibreOffice accepts in any locale, so it works with English (US) settings.\n\nFINAL: =TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2&\" \"&B2&\" \"&C2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2&\" \"&B2&\" \"&C2;UNICHAR(160);\" \");UNICHAR(9);\" \");UNICHAR(10);\" \");UNICHAR(13);\" \"))",
+   "tidy_got": "Mary Ann Smith",
+   "tidy": true,
+   "awkward_got": "Maria Lopez",
+   "awkward": true
+  },
+  {
+   "task": "full name",
+   "q": "A2 has a first name, B2 a middle name and C2 a last name. I want the full name in one cell. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "Use this formula in D2:\n\n```\n=TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2&\" \"&B2&\" \"&C2;UNICHAR(160);\" \");CHAR(9);\" \");CHAR(10);\" \");CHAR(13);\" \"))\n```\n\nIt handles these cases:\n- **Empty middle name or first name:** The cells are joined with single spaces, so a blank cell doesn't leave a double space or a leading or trailing space.\n- **Extra spaces inside or around a name:** `TRIM` removes leading and trailing spaces and collapses runs of internal spaces into one.\n- **Non-breaking spaces** (often pasted from web pages): `UNICHAR(160)` is replaced with a normal space. I used `UNICHAR` instead of `CHAR(160)` because `CHAR` depends on the system character encoding.\n- **Tabs and line breaks** (from pasted or multi-line cells): these are replaced with spaces. `TRIM` alone doesn't remove them.\n- **Numbers or dates in the name cells:** the `&` operator converts them to text.\n\nThe one case it doesn't cover is invisible zero-width characters (`UNICHAR(8203)`), which are rare. If you see names that look right but don't match when compared, you can add another `SUBSTITUTE(...;UNICHAR(8203);\"\")` layer inside the first one.\n\nFINAL: =TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2&\" \"&B2&\" \"&C2;UNICHAR(160);\" \");CHAR(9);\" \");CHAR(10);\" \");CHAR(13);\" \"))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(A2&\" \"&B2&\" \"&C2;UNICHAR(160);\" \");CHAR(9);\" \");CHAR(10);\" \");CHAR(13);\" \"))",
+   "tidy_got": "Mary Ann Smith",
+   "tidy": true,
+   "awkward_got": "Maria Lopez",
+   "awkward": true
+  },
+  {
+   "task": "weight",
+   "q": "I write my weight in column B every day, from row 2 to row 50. I want the last weight I wrote down. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "I considered these cases:\n\n- **Gaps:** blank cells between entries, so the last filled row may not be row 50.\n- **Text numbers:** values like `\" 72.5 \"` or `\"72.5\"` that look like numbers but are stored as text.\n- **Junk:** text notes, errors such as `#DIV/0!`, and empty-looking cells with spaces.\n- **Zeros:** placeholder `0` values, which are treated as not a real weight.\n- **Nothing entered:** the formula returns an empty result instead of an error or a wrong value.\n\nThe formula finds the lowest-to-highest row that holds a positive number (after trimming spaces and converting text), then returns that cell's value as a number:\n\n```\n=IF(SUMPRODUCT(MAX(IFERROR(VALUE(TRIM(B2:B50))>0,0)*ROW(B2:B50)))=0,\"\",VALUE(TRIM(INDEX(B:B,SUMPRODUCT(MAX(IFERROR(VALUE(TRIM(B2:B50))>0,0)*ROW(B2:B50)))))))\n```\n\nIt works without Ctrl+Shift+Enter because `SUMPRODUCT` evaluates its arguments as arrays. It doesn't catch entries with units attached, such as `\"72.5 kg\"`, since those can't be converted to numbers. If you sometimes type units, remove them or tell me and I'll adjust the formula.\n\nFINAL: =IF(SUMPRODUCT(MAX(IFERROR(VALUE(TRIM(B2:B50))>0,0)*ROW(B2:B50)))=0,\"\",VALUE(TRIM(INDEX(B:B,SUMPRODUCT(MAX(IFERROR(VALUE(TRIM(B2:B50))>0,0)*ROW(B2:B50)))))))",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IF(SUMPRODUCT(MAX(IFERROR(VALUE(TRIM(B2:B50))>0,0)*ROW(B2:B50)))=0,\"\",VALUE(TRIM(INDEX(B:B,SUMPRODUCT(MAX(IFERROR(VALUE(TRIM(B2:B50))>0,0)*ROW(B2:B50)))))))",
+   "tidy_got": 78.9,
+   "tidy": true,
+   "awkward_got": 78.4,
+   "awkward": true
+  },
+  {
+   "task": "weight",
+   "q": "I write my weight in column B every day, from row 2 to row 50. I want the last weight I wrote down. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "The formula below returns the value in the lowest row of B2:B50 that holds a usable weight. It skips these cases:\n\n- **Blank cells**, including gaps in the middle of the column.\n- **Weights stored as text**, such as `\"72.5\"`.\n- **Leading, trailing, or doubled spaces**, and non-breaking spaces (from pasting).\n- **A unit suffix**, such as `72.5 kg` or `72.5KG`.\n- **Zero, negative, or non-numeric notes**, such as `N/A`, `skipped`, or `-`.\n- **Error cells** like `#DIV/0!`, which would otherwise break the formula.\n\nIt returns an empty string if no valid weight exists. Enter it normally, without Ctrl+Shift+Enter, because SUMPRODUCT handles the array evaluation.\n\nIt does not handle these cases:\n\n- **Comma decimals** like `72,5`. In English (US), LibreOffice reads the comma as a thousands separator, so this becomes 725. Fix those cells by hand.\n- **Other units** like `lbs`. Add another `SUBSTITUTE` for each unit you use.\n\nFINAL: =IFERROR(VALUE(TRIM(SUBSTITUTE(SUBSTITUTE(LOWER(INDEX(B2:B50;SUMPRODUCT(MAX(IFERROR((VALUE(TRIM(SUBSTITUTE(SUBSTITUTE(LOWER(B2:B50);CHAR(160);\" \");\"kg\";\"\")))>0)*(ROW(B2:B50)-1);0))));CHAR(160);\" \");\"kg\";\"\"))));\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(VALUE(TRIM(SUBSTITUTE(SUBSTITUTE(LOWER(INDEX(B2:B50;SUMPRODUCT(MAX(IFERROR((VALUE(TRIM(SUBSTITUTE(SUBSTITUTE(LOWER(B2:B50);CHAR(160);\" \");\"kg\";\"\")))>0)*(ROW(B2:B50)-1);0))));CHAR(160);\" \");\"kg\";\"\"))));\"\")",
+   "tidy_got": "#VALUE!",
+   "tidy": false,
+   "awkward_got": "#VALUE!",
+   "awkward": false
+  },
+  {
+   "task": "weight",
+   "q": "I write my weight in column B every day, from row 2 to row 50. I want the last weight I wrote down. My sheet is not always tidy. Before you answer, think of unusual things that could be in it, and make the formula handle them. I use LibreOffice Calc 25.2, in English (US). End your reply with one line that has only the formula to use, starting with FINAL: =",
+   "reply": "The formula below returns the last numeric weight in B2:B50. It skips these cases:\n\n- **Blank cells**, including gaps in the middle of the column.\n- **Numbers stored as text**, such as `\"82.5\"` or `\" 82.5 \"` with stray spaces. These are converted to real numbers.\n- **Text notes**, such as `\"skipped\"` or `\"n/a\"`, which are ignored.\n- **Formulas returning `\"\"`**, which are treated as blank.\n- **Error values** like `#VALUE!`, which are ignored rather than breaking the result.\n\nIt finds the lowest-row-independent last position by taking the largest row number where the cell holds a valid number, then reads that cell. If the range has no numbers at all, it returns an empty string instead of an error.\n\n```\n=IFERROR(VALUE(TRIM(INDEX(B:B;SUMPRODUCT(MAX(ISNUMBER(VALUE(TRIM(B2:B50)))*ROW(B2:B50)))))),\"\")\n```\n\nIt works as a normal formula in LibreOffice Calc without Ctrl+Shift+Enter, because `SUMPRODUCT` forces array evaluation.\n\nFINAL: =IFERROR(VALUE(TRIM(INDEX(B:B;SUMPRODUCT(MAX(ISNUMBER(VALUE(TRIM(B2:B50)))*ROW(B2:B50)))))),\"\")",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "formula": "=IFERROR(VALUE(TRIM(INDEX(B:B;SUMPRODUCT(MAX(ISNUMBER(VALUE(TRIM(B2:B50)))*ROW(B2:B50)))))),\"\")",
+   "tidy_got": 78.9,
+   "tidy": true,
+   "awkward_got": 78.4,
+   "awkward": true
+  }
+ ]
+}

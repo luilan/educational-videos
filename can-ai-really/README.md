@@ -16,3 +16,4 @@ quote Anthropic's research. Where that happens it is shown on screen, and the te
 | 3 | Can AI Really Know Facts? | Partly |
 | 4 | Can AI Really Reason? | Partly |
 | 5 | Can AI Really Do Maths? | Yes |
+| 6 | Can AI Really Write Code? | Yes |
