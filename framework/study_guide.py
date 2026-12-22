@@ -154,7 +154,8 @@ reread the explanation, and redo only the questions you missed. Tick the concept
 <div style="margin-top:4pt">It is strongly suggested that you <b>master each concept before starting the next one</b>. Each concept builds on the previous ones.</div>
 <div style="margin-top:4pt">On an Android phone, the same lesson is in <b>StepStone</b>, the free study app for these videos: it unlocks
 one concept at a time, checks your answers and brings back what you missed. New episodes appear in it by themselves.
-Download: luilan.github.io/educational-videos/stepstone</div></div>
+Download: luilan.github.io/educational-videos/stepstone</div>
+<div style="margin-top:4pt">License of this guide: CC BY 4.0, © mrluilan. Material from other people keeps its own license.</div></div>
 <h3>Concepts in this lesson</h3>
 <table><tr><th>Concept</th><th>Video segment</th><th>Questions</th><th>Mastered</th></tr>{rows}</table>
 {lesson.get('prereq', '')}""")
