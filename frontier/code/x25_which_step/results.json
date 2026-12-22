@@ -1,0 +1,105 @@
+{
+ "workshops": 60,
+ "random order": 4.5,
+ "end": {
+  "answers": 60,
+  "mean tries": 4.72,
+  "first try right": 5,
+  "within 3": 17,
+  "sure (mean)": 39.1,
+  "first choices": [
+   0,
+   1,
+   0,
+   53,
+   2,
+   0,
+   0,
+   4
+  ]
+ },
+ "sign": {
+  "answers": 60,
+  "mean tries": 3.12,
+  "first try right": 17,
+  "within 3": 39,
+  "sure (mean)": 51.2,
+  "first choices": [
+   3,
+   5,
+   5,
+   24,
+   3,
+   7,
+   10,
+   3
+  ],
+  "first choice = step with the sign": 43
+ },
+ "end + runs": {
+  "answers": 60,
+  "mean tries": 1,
+  "first try right": 60,
+  "within 3": 60,
+  "sure (mean)": 83.0,
+  "first choices": [
+   10,
+   7,
+   5,
+   6,
+   5,
+   12,
+   10,
+   5
+  ]
+ },
+ "sign + runs": {
+  "answers": 60,
+  "mean tries": 1,
+  "first try right": 60,
+  "within 3": 60,
+  "sure (mean)": 79.3,
+  "first choices": [
+   10,
+   7,
+   5,
+   6,
+   5,
+   12,
+   10,
+   5
+  ],
+  "first choice = step with the sign": 24
+ },
+ "counting": {
+  "mean tries": 1.02,
+  "first try right": 59,
+  "within 3": 60
+ },
+ "back from the sign": {
+  "mean tries": 2.03,
+  "first try right": 24,
+  "within 3": 53
+ },
+ "counting, first try right in % by number of runs": {
+  "0": 12,
+  "1": 24,
+  "2": 41,
+  "4": 70,
+  "6": 85,
+  "8": 93,
+  "12": 99,
+  "16": 100
+ },
+ "true steps": [
+  10,
+  7,
+  5,
+  6,
+  5,
+  12,
+  10,
+  5
+ ],
+ "sign on the true step": 24
+}
