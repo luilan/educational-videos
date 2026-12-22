@@ -24,3 +24,4 @@ quote Anthropic's research. Where that happens it is shown on screen, and the te
 | 11 | Can AI Really Be Trusted for Advice? | Partly |
 | 12 | Can AI Really Be Fair? | Not yet |
 | 13 | Can AI Really Fool Us? | Yes |
+| 14 | Can AI Really Keep Getting Better? | We don't know yet |

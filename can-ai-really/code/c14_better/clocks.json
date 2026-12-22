@@ -1,0 +1,502 @@
+[
+ {
+  "file": "clocks/000.png",
+  "time": "2:49",
+  "numbers": true
+ },
+ {
+  "file": "clocks/001.png",
+  "time": "11:30",
+  "numbers": false
+ },
+ {
+  "file": "clocks/002.png",
+  "time": "12:07",
+  "numbers": true
+ },
+ {
+  "file": "clocks/003.png",
+  "time": "9:59",
+  "numbers": false
+ },
+ {
+  "file": "clocks/004.png",
+  "time": "5:12",
+  "numbers": true
+ },
+ {
+  "file": "clocks/005.png",
+  "time": "5:37",
+  "numbers": false
+ },
+ {
+  "file": "clocks/006.png",
+  "time": "5:21",
+  "numbers": true
+ },
+ {
+  "file": "clocks/007.png",
+  "time": "5:58",
+  "numbers": false
+ },
+ {
+  "file": "clocks/008.png",
+  "time": "2:14",
+  "numbers": true
+ },
+ {
+  "file": "clocks/009.png",
+  "time": "12:14",
+  "numbers": false
+ },
+ {
+  "file": "clocks/010.png",
+  "time": "8:40",
+  "numbers": true
+ },
+ {
+  "file": "clocks/011.png",
+  "time": "6:10",
+  "numbers": false
+ },
+ {
+  "file": "clocks/012.png",
+  "time": "8:57",
+  "numbers": true
+ },
+ {
+  "file": "clocks/013.png",
+  "time": "12:40",
+  "numbers": false
+ },
+ {
+  "file": "clocks/014.png",
+  "time": "7:46",
+  "numbers": true
+ },
+ {
+  "file": "clocks/015.png",
+  "time": "7:43",
+  "numbers": false
+ },
+ {
+  "file": "clocks/016.png",
+  "time": "3:01",
+  "numbers": true
+ },
+ {
+  "file": "clocks/017.png",
+  "time": "5:29",
+  "numbers": false
+ },
+ {
+  "file": "clocks/018.png",
+  "time": "4:48",
+  "numbers": true
+ },
+ {
+  "file": "clocks/019.png",
+  "time": "6:23",
+  "numbers": false
+ },
+ {
+  "file": "clocks/020.png",
+  "time": "7:06",
+  "numbers": true
+ },
+ {
+  "file": "clocks/021.png",
+  "time": "5:26",
+  "numbers": false
+ },
+ {
+  "file": "clocks/022.png",
+  "time": "7:09",
+  "numbers": true
+ },
+ {
+  "file": "clocks/023.png",
+  "time": "11:47",
+  "numbers": false
+ },
+ {
+  "file": "clocks/024.png",
+  "time": "11:46",
+  "numbers": true
+ },
+ {
+  "file": "clocks/025.png",
+  "time": "9:48",
+  "numbers": false
+ },
+ {
+  "file": "clocks/026.png",
+  "time": "3:33",
+  "numbers": true
+ },
+ {
+  "file": "clocks/027.png",
+  "time": "3:44",
+  "numbers": false
+ },
+ {
+  "file": "clocks/028.png",
+  "time": "10:24",
+  "numbers": true
+ },
+ {
+  "file": "clocks/029.png",
+  "time": "12:21",
+  "numbers": false
+ },
+ {
+  "file": "clocks/030.png",
+  "time": "12:19",
+  "numbers": true
+ },
+ {
+  "file": "clocks/031.png",
+  "time": "5:41",
+  "numbers": false
+ },
+ {
+  "file": "clocks/032.png",
+  "time": "3:48",
+  "numbers": true
+ },
+ {
+  "file": "clocks/033.png",
+  "time": "1:10",
+  "numbers": false
+ },
+ {
+  "file": "clocks/034.png",
+  "time": "12:57",
+  "numbers": true
+ },
+ {
+  "file": "clocks/035.png",
+  "time": "2:11",
+  "numbers": false
+ },
+ {
+  "file": "clocks/036.png",
+  "time": "3:05",
+  "numbers": true
+ },
+ {
+  "file": "clocks/037.png",
+  "time": "11:09",
+  "numbers": false
+ },
+ {
+  "file": "clocks/038.png",
+  "time": "6:45",
+  "numbers": true
+ },
+ {
+  "file": "clocks/039.png",
+  "time": "1:28",
+  "numbers": false
+ },
+ {
+  "file": "clocks/040.png",
+  "time": "2:25",
+  "numbers": true
+ },
+ {
+  "file": "clocks/041.png",
+  "time": "5:40",
+  "numbers": false
+ },
+ {
+  "file": "clocks/042.png",
+  "time": "4:29",
+  "numbers": true
+ },
+ {
+  "file": "clocks/043.png",
+  "time": "7:31",
+  "numbers": false
+ },
+ {
+  "file": "clocks/044.png",
+  "time": "7:53",
+  "numbers": true
+ },
+ {
+  "file": "clocks/045.png",
+  "time": "10:57",
+  "numbers": false
+ },
+ {
+  "file": "clocks/046.png",
+  "time": "8:29",
+  "numbers": true
+ },
+ {
+  "file": "clocks/047.png",
+  "time": "11:22",
+  "numbers": false
+ },
+ {
+  "file": "clocks/048.png",
+  "time": "2:36",
+  "numbers": true
+ },
+ {
+  "file": "clocks/049.png",
+  "time": "11:56",
+  "numbers": false
+ },
+ {
+  "file": "clocks/050.png",
+  "time": "2:54",
+  "numbers": true
+ },
+ {
+  "file": "clocks/051.png",
+  "time": "10:52",
+  "numbers": false
+ },
+ {
+  "file": "clocks/052.png",
+  "time": "11:03",
+  "numbers": true
+ },
+ {
+  "file": "clocks/053.png",
+  "time": "11:52",
+  "numbers": false
+ },
+ {
+  "file": "clocks/054.png",
+  "time": "11:48",
+  "numbers": true
+ },
+ {
+  "file": "clocks/055.png",
+  "time": "7:12",
+  "numbers": false
+ },
+ {
+  "file": "clocks/056.png",
+  "time": "4:05",
+  "numbers": true
+ },
+ {
+  "file": "clocks/057.png",
+  "time": "12:11",
+  "numbers": false
+ },
+ {
+  "file": "clocks/058.png",
+  "time": "9:18",
+  "numbers": true
+ },
+ {
+  "file": "clocks/059.png",
+  "time": "9:46",
+  "numbers": false
+ },
+ {
+  "file": "clocks/060.png",
+  "time": "4:18",
+  "numbers": true
+ },
+ {
+  "file": "clocks/061.png",
+  "time": "12:54",
+  "numbers": false
+ },
+ {
+  "file": "clocks/062.png",
+  "time": "8:43",
+  "numbers": true
+ },
+ {
+  "file": "clocks/063.png",
+  "time": "11:39",
+  "numbers": false
+ },
+ {
+  "file": "clocks/064.png",
+  "time": "4:43",
+  "numbers": true
+ },
+ {
+  "file": "clocks/065.png",
+  "time": "9:16",
+  "numbers": false
+ },
+ {
+  "file": "clocks/066.png",
+  "time": "5:48",
+  "numbers": true
+ },
+ {
+  "file": "clocks/067.png",
+  "time": "9:32",
+  "numbers": false
+ },
+ {
+  "file": "clocks/068.png",
+  "time": "5:20",
+  "numbers": true
+ },
+ {
+  "file": "clocks/069.png",
+  "time": "2:44",
+  "numbers": false
+ },
+ {
+  "file": "clocks/070.png",
+  "time": "3:04",
+  "numbers": true
+ },
+ {
+  "file": "clocks/071.png",
+  "time": "2:31",
+  "numbers": false
+ },
+ {
+  "file": "clocks/072.png",
+  "time": "5:45",
+  "numbers": true
+ },
+ {
+  "file": "clocks/073.png",
+  "time": "5:47",
+  "numbers": false
+ },
+ {
+  "file": "clocks/074.png",
+  "time": "12:43",
+  "numbers": true
+ },
+ {
+  "file": "clocks/075.png",
+  "time": "12:20",
+  "numbers": false
+ },
+ {
+  "file": "clocks/076.png",
+  "time": "3:45",
+  "numbers": true
+ },
+ {
+  "file": "clocks/077.png",
+  "time": "8:01",
+  "numbers": false
+ },
+ {
+  "file": "clocks/078.png",
+  "time": "2:56",
+  "numbers": true
+ },
+ {
+  "file": "clocks/079.png",
+  "time": "9:58",
+  "numbers": false
+ },
+ {
+  "file": "clocks/080.png",
+  "time": "11:00",
+  "numbers": true
+ },
+ {
+  "file": "clocks/081.png",
+  "time": "2:35",
+  "numbers": false
+ },
+ {
+  "file": "clocks/082.png",
+  "time": "8:15",
+  "numbers": true
+ },
+ {
+  "file": "clocks/083.png",
+  "time": "9:11",
+  "numbers": false
+ },
+ {
+  "file": "clocks/084.png",
+  "time": "3:52",
+  "numbers": true
+ },
+ {
+  "file": "clocks/085.png",
+  "time": "10:07",
+  "numbers": false
+ },
+ {
+  "file": "clocks/086.png",
+  "time": "7:35",
+  "numbers": true
+ },
+ {
+  "file": "clocks/087.png",
+  "time": "8:46",
+  "numbers": false
+ },
+ {
+  "file": "clocks/088.png",
+  "time": "6:16",
+  "numbers": true
+ },
+ {
+  "file": "clocks/089.png",
+  "time": "11:54",
+  "numbers": false
+ },
+ {
+  "file": "clocks/090.png",
+  "time": "8:50",
+  "numbers": true
+ },
+ {
+  "file": "clocks/091.png",
+  "time": "8:27",
+  "numbers": false
+ },
+ {
+  "file": "clocks/092.png",
+  "time": "8:07",
+  "numbers": true
+ },
+ {
+  "file": "clocks/093.png",
+  "time": "12:22",
+  "numbers": false
+ },
+ {
+  "file": "clocks/094.png",
+  "time": "2:37",
+  "numbers": true
+ },
+ {
+  "file": "clocks/095.png",
+  "time": "5:22",
+  "numbers": false
+ },
+ {
+  "file": "clocks/096.png",
+  "time": "9:05",
+  "numbers": true
+ },
+ {
+  "file": "clocks/097.png",
+  "time": "12:44",
+  "numbers": false
+ },
+ {
+  "file": "clocks/098.png",
+  "time": "5:01",
+  "numbers": true
+ },
+ {
+  "file": "clocks/099.png",
+  "time": "12:49",
+  "numbers": false
+ }
+]
