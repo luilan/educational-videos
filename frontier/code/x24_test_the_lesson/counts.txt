@@ -1,0 +1,14 @@
+12 shops, 180 lessons from one case each; 29 state the real rule
+signs that matter: {'sound': 5, 'age': 2, 'room': 3, 'lamp': 1, 'smell': 1}; fewest tests for a lesson: 8
+test cases without a lesson: right 176/576
+test cases with a real lesson: right 194/232; answer follows the lesson in 232
+test cases with a useless lesson: right 378/1208; answer follows the lesson in 1208
+tested 2: 34 lessons pass, 20 of them real
+tested 8: 27 lessons pass, 26 of them real
+none      right 85/240 (35%)  per shop [10, 6, 11, 7, 5, 9, 2, 7, 8, 6, 8, 6]  no answer 0
+all       right 110/240 (46%)  per shop [12, 12, 15, 6, 8, 10, 4, 9, 8, 7, 7, 12]  no answer 0
+tested 2  right 131/240 (55%)  per shop [15, 6, 14, 10, 11, 13, 2, 19, 17, 7, 5, 12]  no answer 0
+tested 8  right 180/240 (75%)  per shop [18, 18, 17, 15, 8, 18, 9, 19, 17, 15, 10, 16]  no answer 0
+random 8  right 85/240 (35%)  per shop [9, 5, 12, 8, 2, 7, 4, 11, 11, 7, 6, 3]  no answer 0
+cases     right 196/240 (82%)  per shop [15, 17, 16, 18, 19, 18, 16, 19, 16, 16, 11, 15]  no answer 0
+knowing the real rule: 209/240
