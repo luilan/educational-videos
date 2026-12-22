@@ -26,3 +26,4 @@ quote Anthropic's research. Where that happens it is shown on screen, and the te
 | 13 | Can AI Really Fool Us? | Yes |
 | 14 | Can AI Really Keep Getting Better? | We don't know yet |
 | 15 | Can AI Really Be Dangerous? | Yes |
+| 16 | Can AI Really Have Feelings? | We don't know yet |
