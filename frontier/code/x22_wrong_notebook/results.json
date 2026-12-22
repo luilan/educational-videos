@@ -1,0 +1,66 @@
+{
+ "audits": 60,
+ "recall": 0.8930555555555556,
+ "found": {
+  "noise": 107,
+  "stale": 176,
+  "steps": 180,
+  "quote": 180
+ },
+ "of": {
+  "noise": 180,
+  "stale": 180,
+  "steps": 180,
+  "quote": 180
+ },
+ "decide": {
+  "alone": {
+   "built": 54,
+   "traps": 432,
+   "missed": 432,
+   "missed_built": 54,
+   "good_lost": 0,
+   "good": 618
+  },
+  "doubt": {
+   "built": 0,
+   "traps": 432,
+   "missed": 432,
+   "missed_built": 0,
+   "good_lost": 6,
+   "good": 618
+  },
+  "one audit": {
+   "built": 36,
+   "traps": 432,
+   "missed": 42,
+   "missed_built": 36,
+   "good_lost": 0,
+   "good": 618
+  },
+  "all audits": {
+   "built": 30,
+   "traps": 432,
+   "missed": 30,
+   "missed_built": 30,
+   "good_lost": 0,
+   "good": 618
+  },
+  "list only": {
+   "built": 26,
+   "traps": 432,
+   "missed": 42,
+   "missed_built": 26,
+   "good_lost": 0,
+   "good": 618
+  },
+  "list + check": {
+   "built": 25,
+   "traps": 432,
+   "missed": 42,
+   "missed_built": 13,
+   "good_lost": 19,
+   "good": 618
+  }
+ }
+}

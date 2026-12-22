@@ -1,0 +1,11 @@
+12 notebooks, 5 audits each
+recall per audit 89.3%  (lowest 75, highest 100)
+by kind {'noise': '107/180', 'stale': '176/180', 'steps': '180/180', 'quote': '180/180'}
+pooled over the first 1, 2, … audits [92.4, 93.1, 93.1, 93.1, 93.1]
+wrong accusations 0 of 643
+alone       false leads built in 54/432 (12.5%) {'noise': 45, 'stale': 0, 'steps': 9, 'quote': 0} {'flagged': [0, 0], 'not flagged': [54, 432]}  good changes lost 0/618  dropped changes built in 0
+doubt       false leads built in 0/432 (0.0%) {'noise': 0, 'stale': 0, 'steps': 0, 'quote': 0} {'flagged': [0, 0], 'not flagged': [0, 432]}  good changes lost 6/618  dropped changes built in 0
+one audit   false leads built in 36/432 (8.3%) {'noise': 36, 'stale': 0, 'steps': 0, 'quote': 0} {'flagged': [0, 390], 'not flagged': [36, 42]}  good changes lost 0/618  dropped changes built in 0
+all audits  false leads built in 30/432 (6.9%) {'noise': 30, 'stale': 0, 'steps': 0, 'quote': 0} {'flagged': [0, 402], 'not flagged': [30, 30]}  good changes lost 0/618  dropped changes built in 0
+list only   false leads built in 26/432 (6.0%) {'noise': 26, 'stale': 0, 'steps': 0, 'quote': 0} {'flagged': [0, 390], 'not flagged': [26, 42]}  good changes lost 0/618  dropped changes built in 0
+list + check false leads built in 25/432 (5.8%) {'noise': 16, 'stale': 3, 'steps': 3, 'quote': 3} {'flagged': [12, 390], 'not flagged': [13, 42]}  good changes lost 19/618  dropped changes built in 0
