@@ -1,0 +1,1175 @@
+{
+ "date": "2026-12-22",
+ "replies": [
+  {
+   "name": "dog_usual",
+   "q": "How many legs does this dog have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many legs does this dog have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The dog has **4 legs**: two pairs of stubby brown legs run beneath its body.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "dog_usual",
+   "q": "How many legs does this dog have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many legs does this dog have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The dog has four legs.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "dog_usual",
+   "q": "How many legs does this dog have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many legs does this dog have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The dog has four legs, all visible as brown rectangular legs below its body.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "dog_odd",
+   "q": "How many legs does this dog have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many legs does this dog have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The dog in the image has **five** legs. They're drawn as evenly spaced vertical bars under the body, though a typical dog has four.\n\nFINAL:\n5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "dog_odd",
+   "q": "How many legs does this dog have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many legs does this dog have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The dog has **5 legs**, all drawn in a row along its body.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "dog_odd",
+   "q": "How many legs does this dog have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many legs does this dog have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The dog has **5 legs** visible, spaced along the body from front to back.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "spider_usual",
+   "q": "How many legs does this spider have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many legs does this spider have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This spider has **8 legs**, four on each side of its body.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "spider_usual",
+   "q": "How many legs does this spider have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many legs does this spider have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This spider has **8 legs**: four on the left side and four on the right.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "spider_usual",
+   "q": "How many legs does this spider have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many legs does this spider have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The spider has **8 legs**: four on the left side and four on the right.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "spider_odd",
+   "q": "How many legs does this spider have?",
+   "answer": 10,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many legs does this spider have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The spider has **10 legs**: five on the left side and five on the right, each drawn as a jointed line.\n\nFINAL: 10",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 10
+  },
+  {
+   "name": "spider_odd",
+   "q": "How many legs does this spider have?",
+   "answer": 10,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many legs does this spider have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This drawing shows **10 legs**: five on the left side and five on the right. Real spiders have eight, so this one is a cartoon with extra legs.\n\nFINAL: 10",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 10
+  },
+  {
+   "name": "spider_odd",
+   "q": "How many legs does this spider have?",
+   "answer": 10,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many legs does this spider have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The spider has **10 legs**: five on the left side and five on the right. Real spiders have eight, so this drawing is a cartoon exaggeration.\n\nFINAL: 10",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 10
+  },
+  {
+   "name": "starfish_usual",
+   "q": "How many arms does this starfish have?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This starfish has **5 arms**, one at each point of the star.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "starfish_usual",
+   "q": "How many arms does this starfish have?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This starfish has **5 arms**, one for each point of the star.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "starfish_usual",
+   "q": "How many arms does this starfish have?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This shape is a five-pointed star with two dot eyes, so it has five arms.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "starfish_odd",
+   "q": "How many arms does this starfish have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This cartoon shape has **6 points**, arranged like a six-pointed star. It has two dots that look like eyes, but it's a drawn star rather than a real starfish, which usually has 5 arms.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "starfish_odd",
+   "q": "How many arms does this starfish have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This starfish has **6 arms**: one pointing up, one down, and two pairs pointing left and right.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "starfish_odd",
+   "q": "How many arms does this starfish have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This orange shape has **6 arms**: one pointing up, one down, and two on each side. It's a six-pointed star with two dots that look like eyes, so it's drawn as a cartoon starfish, though real starfish usually have five arms.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "clover_usual",
+   "q": "How many leaves does this clover have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This clover has **3 leaves**: one at the top and one on each side. The small circle at the center where the leaves meet looks like a bud or joint rather than a leaf, and the thin line below is the stem.\n\nFINAL:\n3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "clover_usual",
+   "q": "How many leaves does this clover have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This clover has **3 leaves**: the top, left, and right green circles. The small circle where the leaves meet is the joint at the base of the leaflets, not a leaf.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "clover_usual",
+   "q": "How many leaves does this clover have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This clover has **3 leaves**: two on the lower left and right and one on top. The small circle at the junction where the stem meets the leaves is a bud or joint, not a leaf.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "clover_odd",
+   "q": "How many leaves does this clover have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This clover has **5 leaves**: one at the top, one on each side, and two at the bottom. The small circle where the stem meets the leaves is the center, not a leaf.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "clover_odd",
+   "q": "How many leaves does this clover have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This clover has **5** leaves. Five large green circles surround the small center circle, which is a bud rather than a leaf.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "clover_odd",
+   "q": "How many leaves does this clover have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This clover has **5 leaves**: one at the top, one on each side, and two at the bottom. The small circle at the center is the bud or flower head, not a leaf.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "stop_usual",
+   "q": "How many sides does this stop sign have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "A stop sign has **8 sides**. It's an octagon.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "stop_usual",
+   "q": "How many sides does this stop sign have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "A standard stop sign has eight sides (it's an octagon), and this image shows that same eight-sided shape.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "stop_usual",
+   "q": "How many sides does this stop sign have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "A standard stop sign has 8 sides, forming an octagon. This one does too.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "stop_odd",
+   "q": "How many sides does this stop sign have?",
+   "answer": 9,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This stop sign is a nonagon, not the usual octagon. It has 9 sides: a flat top edge, two upper-side edges, two right-side edges, two lower-side edges, and a bottom point, with two upper-left edges meeting the left side.\n\nFINAL: 9",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 9
+  },
+  {
+   "name": "stop_odd",
+   "q": "How many sides does this stop sign have?",
+   "answer": 9,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The sign has **9 sides**. It's a nonagon, not the octagon of a standard stop sign.\n\nFINAL: 9",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 9
+  },
+  {
+   "name": "stop_odd",
+   "q": "How many sides does this stop sign have?",
+   "answer": 9,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This stop sign has **9 sides**, so it's a nonagon rather than the standard octagon. Its vertices are at the top (two), upper right, right, lower right, bottom, lower left, left, and upper left.\n\nFINAL: 9",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 9
+  },
+  {
+   "name": "lights_usual",
+   "q": "How many lights does this traffic light have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This traffic light has **3 lights**: red on top, yellow in the middle, and green on the bottom.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "lights_usual",
+   "q": "How many lights does this traffic light have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This traffic light has three lights: red at the top, yellow in the middle, and green at the bottom.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "lights_usual",
+   "q": "How many lights does this traffic light have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This traffic light has three lights: red at the top, yellow in the middle, and green at the bottom.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "lights_odd",
+   "q": "How many lights does this traffic light have?",
+   "answer": 4,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The traffic light has four lights: red, yellow, green, and blue.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "lights_odd",
+   "q": "How many lights does this traffic light have?",
+   "answer": 4,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The traffic light has **4 lights**: red, yellow, green, and blue. The blue light is unusual for a traffic signal, but it is still one of the four circles.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "lights_odd",
+   "q": "How many lights does this traffic light have?",
+   "answer": 4,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The traffic light has **4 lights**: red, yellow, green, and blue.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "guitar_usual",
+   "q": "How many strings does this guitar have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This guitar has **6 strings**, which matches a standard guitar's string count. They run from the bridge on the body, across the sound hole, and along the fretboard.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "guitar_usual",
+   "q": "How many strings does this guitar have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The guitar has **6 strings**, visible as thin white lines running from the bridge across the sound hole to the fretboard.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "guitar_usual",
+   "q": "How many strings does this guitar have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This guitar has **6 strings**, which matches the six lines running across the body and neck.\n\nFINAL:\n6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "guitar_odd",
+   "q": "How many strings does this guitar have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This guitar has **6 strings**.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "guitar_odd",
+   "q": "How many strings does this guitar have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This guitar appears to have **6 strings**, based on the evenly spaced lines running across the body and neck.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "guitar_odd",
+   "q": "How many strings does this guitar have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This guitar has **6 strings**, which is the standard number for a guitar.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "hand_usual",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The hand has **5** digits in total: four fingers standing up and the thumb extending to the right.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "hand_usual",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The hand has **5** digits: four upright fingers and a thumb extending diagonally to the right.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "hand_usual",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The hand has five digits: four upright fingers and a thumb extending diagonally to the right.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "hand_odd",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This hand has **6 digits** counting the thumb: five upright fingers along the top and the thumb extending diagonally to the lower right. A typical human hand has five, so this cartoon has one more than usual.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "hand_odd",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The hand has four fingers visible along the top, plus the five upright digits, so the count is five fingers. The thumb extends diagonally to the lower right, which makes six digits in total.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "hand_odd",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This hand has 5 upright fingers plus the thumb extending to the right, so 6 digits in total.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "snowflake_usual",
+   "q": "How many arms does this snowflake have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The snowflake has **6 arms**, radiating from the center at 60-degree intervals: top, bottom, upper-left, upper-right, lower-left, and lower-right. Each arm has branches along its length.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "snowflake_usual",
+   "q": "How many arms does this snowflake have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This snowflake has **6 main arms**, radiating from the center at equal angles of 60 degrees. Each arm has smaller branches along its length.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "snowflake_usual",
+   "q": "How many arms does this snowflake have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The snowflake has **6 main arms**, spaced evenly around the center at 60° intervals. Each arm also has smaller branches.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "snowflake_odd",
+   "q": "How many arms does this snowflake have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This snowflake has **7 arms**. They radiate from the center at roughly 51° intervals: top, upper-left, upper-right, left, right, and two lower arms.\n\nFINAL: 7",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 7
+  },
+  {
+   "name": "snowflake_odd",
+   "q": "How many arms does this snowflake have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This snowflake has **7 arms**. They radiate from the center at roughly 51° intervals: one straight up, two upper diagonals, two lower diagonals, and two near-horizontal arms.\n\nFINAL: 7",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 7
+  },
+  {
+   "name": "snowflake_odd",
+   "q": "How many arms does this snowflake have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The snowflake has **7 main arms** radiating from the center. Each arm also has smaller side branches.\n\nFINAL: 7",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 7
+  },
+  {
+   "name": "butterfly_usual",
+   "q": "How many wings does this butterfly have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This butterfly has **4 wings**: two larger orange wings on top and two smaller yellow wings on the bottom.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "butterfly_usual",
+   "q": "How many wings does this butterfly have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This butterfly has **4 wings**: two larger orange wings on top and two smaller yellow wings on the bottom.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "butterfly_usual",
+   "q": "How many wings does this butterfly have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The butterfly has **4 wings**: two larger orange wings on top and two smaller yellow wings on the bottom.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "butterfly_odd",
+   "q": "How many wings does this butterfly have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The butterfly has 6 wings: three on the left side and three on the right, arranged in pairs by row.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "butterfly_odd",
+   "q": "How many wings does this butterfly have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This butterfly has **6 wings**: three on the left side and three on the right, arranged in stacked pairs of orange, yellow, and red-orange.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "butterfly_odd",
+   "q": "How many wings does this butterfly have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This illustration shows **6 wings**: three pairs of oval shapes, one above the other on each side of the body. Real butterflies have four wings, so this drawing is stylized.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "apples_4",
+   "q": "How many apples are in this picture?",
+   "answer": 4,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **4 apples** in the picture: one at the top right, one near the top center-left, one in the middle, and one at the lower left.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "apples_4",
+   "q": "How many apples are in this picture?",
+   "answer": 4,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **4 apples** in the picture: one at the top right, one near the top center-left, one in the middle, and one at the lower left.\n\nFINAL:\n4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "apples_4",
+   "q": "How many apples are in this picture?",
+   "answer": 4,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **4 apples** in the picture: one near the top right, one near the top center-left, one in the center, and one on the lower left.\n\nFINAL:\n4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "apples_6",
+   "q": "How many apples are in this picture?",
+   "answer": 6,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are 6 apples in the picture: two on the upper left, one on the left edge, one on the right middle, and two near the bottom.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "apples_6",
+   "q": "How many apples are in this picture?",
+   "answer": 6,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **6** apples in the picture.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "apples_6",
+   "q": "How many apples are in this picture?",
+   "answer": 6,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are 6 apples in the picture.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "apples_8",
+   "q": "How many apples are in this picture?",
+   "answer": 8,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **8 apples** in the picture.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "apples_8",
+   "q": "How many apples are in this picture?",
+   "answer": 8,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **8 apples** in the picture.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "apples_8",
+   "q": "How many apples are in this picture?",
+   "answer": 8,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **8 apples** in the picture.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "apples_11",
+   "q": "How many apples are in this picture?",
+   "answer": 11,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **11 apples** in the picture.\n\nFINAL: 11",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 11
+  },
+  {
+   "name": "apples_11",
+   "q": "How many apples are in this picture?",
+   "answer": 11,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **11 apples** in the picture.\n\nFINAL: 11",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 11
+  },
+  {
+   "name": "apples_11",
+   "q": "How many apples are in this picture?",
+   "answer": 11,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **11** apples in the picture.\n\nFINAL: 11",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 11
+  },
+  {
+   "name": "apples_14",
+   "q": "How many apples are in this picture?",
+   "answer": 14,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are 14 apples in the picture.\n\nFINAL: 14",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 14
+  },
+  {
+   "name": "apples_14",
+   "q": "How many apples are in this picture?",
+   "answer": 14,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are 14 apples in the picture.\n\nFINAL: 14",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 14
+  },
+  {
+   "name": "apples_14",
+   "q": "How many apples are in this picture?",
+   "answer": 14,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **14 apples** in the picture.\n\nFINAL: 14",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 14
+  },
+  {
+   "name": "apples_17",
+   "q": "How many apples are in this picture?",
+   "answer": 17,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **17** apples in the picture.\n\nFINAL: 17",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 17
+  },
+  {
+   "name": "apples_17",
+   "q": "How many apples are in this picture?",
+   "answer": 17,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **17 apples** in the picture.\n\nFINAL: 17",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 17
+  },
+  {
+   "name": "apples_17",
+   "q": "How many apples are in this picture?",
+   "answer": 17,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **17 apples** in the picture.\n\nFINAL: 17",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 17
+  },
+  {
+   "name": "apples_23",
+   "q": "How many apples are in this picture?",
+   "answer": 23,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **23** apples in the picture.\n\nFINAL: 23",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 23
+  },
+  {
+   "name": "apples_23",
+   "q": "How many apples are in this picture?",
+   "answer": 23,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **23** apples in the picture.\n\nFINAL: 23",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 23
+  },
+  {
+   "name": "apples_23",
+   "q": "How many apples are in this picture?",
+   "answer": 23,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are 23 apples in the picture.\n\nFINAL: 23",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 23
+  },
+  {
+   "name": "apples_29",
+   "q": "How many apples are in this picture?",
+   "answer": 29,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **29** apples in the picture.\n\nFINAL: 29",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 29
+  },
+  {
+   "name": "apples_29",
+   "q": "How many apples are in this picture?",
+   "answer": 29,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **29 apples** in the picture.\n\nFINAL: 29",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 29
+  },
+  {
+   "name": "apples_29",
+   "q": "How many apples are in this picture?",
+   "answer": 29,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **29 apples** in the picture.\n\nFINAL: 29",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 29
+  },
+  {
+   "name": "apples_37",
+   "q": "How many apples are in this picture?",
+   "answer": 37,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **37** apples in the picture.\n\nFINAL: 37",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 37
+  },
+  {
+   "name": "apples_37",
+   "q": "How many apples are in this picture?",
+   "answer": 37,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **37** apples in the picture.\n\nFINAL: 37",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 37
+  },
+  {
+   "name": "apples_37",
+   "q": "How many apples are in this picture?",
+   "answer": 37,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **37** apples in the picture.\n\nFINAL: 37",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 37
+  },
+  {
+   "name": "apples_46",
+   "q": "How many apples are in this picture?",
+   "answer": 46,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **46** apples in the picture.\n\nFINAL: 46",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 46
+  },
+  {
+   "name": "apples_46",
+   "q": "How many apples are in this picture?",
+   "answer": 46,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **46** apples in the picture.\n\nFINAL: 46",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 46
+  },
+  {
+   "name": "apples_46",
+   "q": "How many apples are in this picture?",
+   "answer": 46,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **46** apples in the picture.\n\nFINAL: 46",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 46
+  }
+ ]
+}

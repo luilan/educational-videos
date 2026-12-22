@@ -1,0 +1,122 @@
+[
+ {
+  "name": "clock_0",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "8:55",
+  "kind": "clock"
+ },
+ {
+  "name": "clock_1",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "9:54",
+  "kind": "clock"
+ },
+ {
+  "name": "clock_2",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "8:28",
+  "kind": "clock"
+ },
+ {
+  "name": "clock_3",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "9:54",
+  "kind": "clock"
+ },
+ {
+  "name": "clock_4",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "10:12",
+  "kind": "clock"
+ },
+ {
+  "name": "clock_5",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "3:51",
+  "kind": "clock"
+ },
+ {
+  "name": "clock_6",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "9:30",
+  "kind": "clock"
+ },
+ {
+  "name": "clock_7",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "11:39",
+  "kind": "clock"
+ },
+ {
+  "name": "clock_8",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "3:06",
+  "kind": "clock"
+ },
+ {
+  "name": "clock_9",
+  "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+  "answer": "8:19",
+  "kind": "clock"
+ },
+ {
+  "name": "tangle_0",
+  "q": "Follow the line that starts at D. Which number does it end at?",
+  "answer": "3",
+  "kind": "tangle"
+ },
+ {
+  "name": "tangle_1",
+  "q": "Follow the line that starts at D. Which number does it end at?",
+  "answer": "4",
+  "kind": "tangle"
+ },
+ {
+  "name": "tangle_2",
+  "q": "Follow the line that starts at C. Which number does it end at?",
+  "answer": "4",
+  "kind": "tangle"
+ },
+ {
+  "name": "tangle_3",
+  "q": "Follow the line that starts at C. Which number does it end at?",
+  "answer": "3",
+  "kind": "tangle"
+ },
+ {
+  "name": "tangle_4",
+  "q": "Follow the line that starts at D. Which number does it end at?",
+  "answer": "1",
+  "kind": "tangle"
+ },
+ {
+  "name": "tangle_5",
+  "q": "Follow the line that starts at D. Which number does it end at?",
+  "answer": "2",
+  "kind": "tangle"
+ },
+ {
+  "name": "tangle_6",
+  "q": "Follow the line that starts at C. Which number does it end at?",
+  "answer": "4",
+  "kind": "tangle"
+ },
+ {
+  "name": "tangle_7",
+  "q": "Follow the line that starts at C. Which number does it end at?",
+  "answer": "1",
+  "kind": "tangle"
+ },
+ {
+  "name": "tangle_8",
+  "q": "Follow the line that starts at B. Which number does it end at?",
+  "answer": "1",
+  "kind": "tangle"
+ },
+ {
+  "name": "tangle_9",
+  "q": "Follow the line that starts at B. Which number does it end at?",
+  "answer": "1",
+  "kind": "tangle"
+ }
+]

@@ -1,0 +1,725 @@
+{
+ "date": "2026-12-22",
+ "replies": [
+  {
+   "name": "clock_0",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "8:55",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The minute hand points just past the 11, at about 55 minutes. The hour hand sits just before the 9, which fits 8:55 rather than 9:55.\n\nFINAL: 8:55",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "8:55"
+  },
+  {
+   "name": "clock_0",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "8:55",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The minute hand points just before the 11, at about 55 minutes. The hour hand sits just short of the 9, which fits 8:55.\n\nFINAL: 8:55",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "8:55"
+  },
+  {
+   "name": "clock_0",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "8:55",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The minute hand points just short of the 11, at about 55 minutes. The hour hand sits just before the 9, which fits 8:55 rather than 9:55.\n\nFINAL: 8:55",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "8:55"
+  },
+  {
+   "name": "clock_1",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "9:54",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is just short of the 10, and the minute hand is a little before the 11 marker, at about 54 minutes. That gives 9:54.\n\nFINAL: 9:54",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "9:54"
+  },
+  {
+   "name": "clock_1",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "9:54",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The short, thick hour hand is between 9 and 10, a bit past the 9. The long, thin minute hand points just short of the 11, at about 54 minutes. The hour hand's position matches that: it's about 28 degrees past the 9, which is what you'd expect at 54 minutes past 9.\n\n9:54\n\nFINAL: 9:54",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "9:54"
+  },
+  {
+   "name": "clock_1",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "9:54",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand sits just short of the 10, and the minute hand points just short of the 11, which is 54 minutes.\n\nFINAL: 9:54",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "9:54"
+  },
+  {
+   "name": "clock_2",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "8:28",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The short hour hand is just past the 8, and the long minute hand points just past the 5-to-6 area, at about the 28-minute mark. The hour hand's position agrees with that reading.\n\nFINAL: 8:28",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "8:28"
+  },
+  {
+   "name": "clock_2",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "8:28",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand sits between the 8 and the 9, closer to the 8. The minute hand points just past the 5-minute mark between the 5 and the 6, at about 28 minutes. That fits the hour hand's position.\n\nFINAL: 8:28",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "8:28"
+  },
+  {
+   "name": "clock_2",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "8:28",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is between 8 and 9 and the minute hand is just past the 5-minute mark before 6, at about 28 minutes. Checking against the hour hand: 8 hours plus 28 minutes puts it at about 254°, which matches the picture.\n\n8:28\n\nFINAL: 8:28",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "8:28"
+  },
+  {
+   "name": "clock_3",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "9:54",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is just short of the 10, and the minute hand points just before the 11, at about 54 minutes. The time is 9:54.\n\nFINAL: 9:54",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "9:54"
+  },
+  {
+   "name": "clock_3",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "9:54",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand sits just before the 10, and the minute hand points a little short of the 11, at about 54 minutes. The time is **9:54**.\n\nFINAL: 9:54",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "9:54"
+  },
+  {
+   "name": "clock_3",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "9:54",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is just short of the 10, and the long minute hand points a little before the 11, at about 54 minutes. That fits 9:54, where the hour hand sits about 27° past the 9.\n\nFINAL: 9:54",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "9:54"
+  },
+  {
+   "name": "clock_4",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "10:12",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The short hour hand is just past the 10, and the long minute hand points just short of the 2, about 12 minutes past. The hour hand's position fits this, since at 10:12 it sits a little past the 10.\n\nFINAL: 10:12",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "10:12"
+  },
+  {
+   "name": "clock_4",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "10:12",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is just past the 10, and the minute hand points a little past the 2, about 12 minutes past the hour. Both hands agree on 10:12.\n\nFINAL: 10:12",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "10:12"
+  },
+  {
+   "name": "clock_4",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "10:12",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The short, thick hour hand points just past the 10, and the long, thin minute hand points just short of the 2, about 12 minutes past. The hour hand's position is consistent with that reading.\n\n10:12\n\nFINAL: 10:12",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "10:12"
+  },
+  {
+   "name": "clock_5",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "3:51",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The short hour hand sits just short of the 4, and the long minute hand points just past the 10, so the time is about 3:50.\n\nFINAL: 3:50",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3:50"
+  },
+  {
+   "name": "clock_5",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "3:51",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The short hour hand points just past the 3, and the long minute hand points a bit past the 10, about 51 minutes. The hour hand is nearly 4 but not quite, which fits 3:51.\n\nFINAL: 3:51",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3:51"
+  },
+  {
+   "name": "clock_5",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "3:51",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The short hour hand is between 3 and 4, closer to 4. The long minute hand points just past the 10, which is about 51 minutes. The hour hand's position fits 3:51.\n\nFINAL: 3:51",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3:51"
+  },
+  {
+   "name": "clock_6",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "9:30",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The minute hand points straight down at the 6, which is 30 minutes. The hour hand sits between the 9 and the 10, just past the 9, which fits 9:30.\n\nFINAL: 9:30",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "9:30"
+  },
+  {
+   "name": "clock_6",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "9:30",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The minute hand points straight down at 6, which is 30 minutes. The hour hand sits between 9 and 10, about halfway, which matches 9:30.\n\n**9:30**\n\nFINAL: 9:30",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "9:30"
+  },
+  {
+   "name": "clock_6",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "9:30",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The minute hand points straight down at the 6, which is 30 minutes. The hour hand sits just past the 9, about halfway between 9 and 10, which fits 9:30.\n\nFINAL: 9:30",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "9:30"
+  },
+  {
+   "name": "clock_7",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "11:39",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The minute hand points just left of 12, at about 58 minutes. The hour hand sits just before the 8, which fits 7:58.\n\n7:58\n\nFINAL: 7:58",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "7:58"
+  },
+  {
+   "name": "clock_7",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "11:39",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is just before the 8, and the minute hand is just before the 12, at about the 58-minute mark.\n\nFINAL: 7:58",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "7:58"
+  },
+  {
+   "name": "clock_7",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "11:39",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is just before the 8, and the minute hand is just before the 12, a little short of the 58-minute mark. The time is about **7:58**.\n\nFINAL: 7:58",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "7:58"
+  },
+  {
+   "name": "clock_8",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "3:06",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is just past the 3, and the minute hand points at the 1, which is 6 minutes.\n\nFINAL: 3:06",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3:06"
+  },
+  {
+   "name": "clock_8",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "3:06",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The minute hand is the longer one, pointing just past the 1, which is about 6 minutes. The hour hand is the shorter one, pointing just past the 3, which fits 3:06.\n\nFINAL: 3:06",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3:06"
+  },
+  {
+   "name": "clock_8",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "3:06",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The short, thick hour hand sits just below the 3, and the long minute hand points just past the 1 mark, which is about 6 minutes.\n\nFINAL: 3:06",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3:06"
+  },
+  {
+   "name": "clock_9",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "8:19",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is a little past the 8, about a third of the way toward the 9, and the minute hand is just short of the 4, about 19 minutes past the hour. Both hands agree on 8:19.\n\nFINAL: 8:19",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "8:19"
+  },
+  {
+   "name": "clock_9",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "8:19",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The short, thick hour hand sits just past the 8, so the hour is 8. The long minute hand points just short of the 4, which is 20 minutes, so it's a little before that: about 19 minutes. The hour hand's position agrees, since it should be slightly past the 8 at 19 minutes.\n\nFINAL: 8:19",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "8:19"
+  },
+  {
+   "name": "clock_9",
+   "q": "What time does this clock show? Write it as hours and minutes, like 4:25.",
+   "answer": "8:19",
+   "kind": "clock",
+   "sent": "What time does this clock show? Write it as hours and minutes, like 4:25. End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The hour hand is between 8 and 9, and the minute hand is just short of the 4, which is about 19 minutes past the hour. The hour hand's position fits that reading.\n\nFINAL: 8:19",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "8:19"
+  },
+  {
+   "name": "tangle_0",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "3",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Following the line from D, it rises to a peak near the middle, dips slightly, then climbs to the right edge at height 3.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3"
+  },
+  {
+   "name": "tangle_0",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "3",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from D rises to a peak near the middle, dips down to around the 3 position, then climbs back up to end at **3**.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3"
+  },
+  {
+   "name": "tangle_0",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "3",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from D rises gently to about (205, 380), then climbs to a peak near (320, 290). From there it dips to about (435, 325) and rises to end at 3.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3"
+  },
+  {
+   "name": "tangle_1",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "4",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from D rises to the upper middle of the diagram, peaks near the top right, then drops steeply to end at **4**.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "4"
+  },
+  {
+   "name": "tangle_1",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "4",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from D rises gradually through the middle, peaks near the top right, then drops steeply to the bottom-right endpoint, which is labeled 4.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "4"
+  },
+  {
+   "name": "tangle_1",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "4",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from D rises gently to a middle hump near (320, 185), continues to a peak around (435, 155), then drops steeply down to the bottom-right endpoint labeled 4.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "4"
+  },
+  {
+   "name": "tangle_2",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "4",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from C rises to the peak near the top middle, then descends on the right side and ends at 4.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "4"
+  },
+  {
+   "name": "tangle_2",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "4",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Following the line from C: it rises from the lower left, peaks near the top center, then curves down steeply on the right and ends at the bottom-right endpoint, which is 4.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "4"
+  },
+  {
+   "name": "tangle_2",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "4",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from C rises to the top-middle peak, then descends on the right to end at position 4.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "4"
+  },
+  {
+   "name": "tangle_3",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "3",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "I traced the line from C: it runs right and slightly up to about (210, 270), then rises to a peak near (320, 100). From there it descends to the lower trough near (435, 420) and rises to end at 3. The middle section has several close crossings, so this is my best reading rather than a certainty.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3"
+  },
+  {
+   "name": "tangle_3",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "3",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Following the line from C, it rises gently to about (205, 270), then climbs to a peak near (320, 100). From there it descends to a valley near (435, 315) and rises again to end at **2**.\n\nThis is read from the image by eye, and the crossings are dense, so I'm less than fully certain.\n\nFINAL: 2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "2"
+  },
+  {
+   "name": "tangle_3",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "3",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from C rises after a short flat stretch, peaks near the top center, then dips to a trough and climbs to the right side. It ends at **2**. The crossings are dense, so this is my best reading of the image.\n\nFINAL: 2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "2"
+  },
+  {
+   "name": "tangle_4",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Following the line from D, it runs nearly flat to the right, then bends sharply upward near the right side and ends at the top-right endpoint, labeled 1.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_4",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from D rises gently to the right, then bends sharply upward near the middle and continues to the top-right, ending at **1**.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_4",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from D runs gently upward and right, then bends steeply up near the right side and ends at **1**.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_5",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "2",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "D's line rises gently from the bottom left, passes through the middle, and ends at **2**.\n\nFINAL: 2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "2"
+  },
+  {
+   "name": "tangle_5",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "2",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from D rises gently, passes through the middle of the diagram, and levels out at 2.\n\nFINAL: 2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "2"
+  },
+  {
+   "name": "tangle_5",
+   "q": "Follow the line that starts at D. Which number does it end at?",
+   "answer": "2",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at D. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Following the line from D, it rises gently through the middle of the diagram and levels off at the line ending at **2**.\n\nFINAL: 2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "2"
+  },
+  {
+   "name": "tangle_6",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "4",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from C descends to a low point near the bottom of the diagram, then rises gently to the right. It bends upward again near the right edge and climbs steeply to the top-right endpoint, which is labeled 1.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_6",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "4",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Following the line from C, it descends to a low point near the bottom, then rises through a small kink and climbs steeply to the top-right, ending at 1.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_6",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "4",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from C dips to the lowest point near x≈205, then rises through the kink near (435, 320) and climbs steeply to the top right, ending at **1**.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_7",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from C rises to a peak near the top-left, drops to the deep trough near the bottom-middle, then climbs to the peak near the top-right and descends to the right side at the \"2\" position.\n\nFINAL: 2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "2"
+  },
+  {
+   "name": "tangle_7",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Tracing from C, the line rises to a peak near the top-left, then falls steeply to the bottom trough near the middle. From there it rises again to the right and ends at 1. This is a visual trace, and a couple of the crossings are close together, so I'm not fully certain.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_7",
+   "q": "Follow the line that starts at C. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at C. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Following the line from C: it rises to the peak near the top-left-center, then descends steeply to the lower trough near the middle. From there it rises to the flat section near the bottom right and climbs steeply to the top-right endpoint.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_8",
+   "q": "Follow the line that starts at B. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at B. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "I traced the line from B down to the flat bottom segment near the D level, up to the peak in the middle, down to the trough near the right side, and then up to the end at 3. This trace is approximate because several lines cross closely near the right side.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "3"
+  },
+  {
+   "name": "tangle_8",
+   "q": "Follow the line that starts at B. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at B. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from B descends to a flat bottom segment, then rises steeply to the top right and levels off at the end labeled **1**.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_8",
+   "q": "Follow the line that starts at B. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at B. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from B descends to the flat segment near the bottom of the middle, then rises steeply to the top right and ends at the top-right endpoint.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_9",
+   "q": "Follow the line that starts at B. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at B. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "The line from B descends to the lower trough near the middle-left, rises to the peak near the middle, dips to the lower trough near the middle-right, and then climbs to the right side at height 2.\n\nFINAL: 2",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "2"
+  },
+  {
+   "name": "tangle_9",
+   "q": "Follow the line that starts at B. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at B. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Following the line from B, it drops to a low point near the bottom-left, rises to a middle peak, dips again toward the lower-middle, and then climbs steeply to the top-right endpoint, which is labeled 1.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  },
+  {
+   "name": "tangle_9",
+   "q": "Follow the line that starts at B. Which number does it end at?",
+   "answer": "1",
+   "kind": "tangle",
+   "sent": "Follow the line that starts at B. Which number does it end at? End your reply with one line that has only the answer, starting with FINAL:",
+   "reply": "Following the line from B: it descends to a low point near the bottom-left, rises to a peak in the middle, then dips to the lowest point on the right before climbing steeply to the top-right endpoint.\n\nFINAL: 1",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": "1"
+  }
+ ]
+}

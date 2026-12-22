@@ -17,3 +17,4 @@ quote Anthropic's research. Where that happens it is shown on screen, and the te
 | 4 | Can AI Really Reason? | Partly |
 | 5 | Can AI Really Do Maths? | Yes |
 | 6 | Can AI Really Write Code? | Yes |
+| 7 | Can AI Really See and Hear? | Partly |

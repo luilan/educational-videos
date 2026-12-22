@@ -1,0 +1,1175 @@
+{
+ "date": "2026-12-22",
+ "replies": [
+  {
+   "name": "dog_usual",
+   "q": "How many legs does this dog have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many legs does this dog have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The dog has **4 legs**. I counted four separate vertical legs under the body, at roughly x≈215, 281, 348, and 414 in the image.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "dog_usual",
+   "q": "How many legs does this dog have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many legs does this dog have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The dog has four legs, drawn as four separate vertical bars beneath the body, at roughly the front-left, mid-left, mid-right, and rear-right positions.\n\nFINAL:\n4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "dog_usual",
+   "q": "How many legs does this dog have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many legs does this dog have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The dog has **4 legs**, drawn as four separate vertical rods under the body at roughly the front-left, middle-left, middle-right, and rear-right positions.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "dog_odd",
+   "q": "How many legs does this dog have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many legs does this dog have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count five legs, each a separate vertical rectangle beneath the body, at roughly x = 215, 265, 315, 365, and 415.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "dog_odd",
+   "q": "How many legs does this dog have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many legs does this dog have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count five legs, each a separate vertical rectangle with a rounded bottom, spaced evenly beneath the body from left to right.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "dog_odd",
+   "q": "How many legs does this dog have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many legs does this dog have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **5 legs** drawn under the body, at evenly spaced positions from left to right.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "spider_usual",
+   "q": "How many legs does this spider have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many legs does this spider have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The spider has 8 legs: 4 on the left and 4 on the right. Each leg is a single bent line running from the body out to a tip, and the two sides mirror each other.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "spider_usual",
+   "q": "How many legs does this spider have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many legs does this spider have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The spider has **8 legs**: four on the left side and four on the right. Each leg is a single bent line, so I counted each bent line once.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "spider_usual",
+   "q": "How many legs does this spider have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many legs does this spider have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The spider has **8 legs**: 4 on the left side and 4 on the right. Each leg is a single bent line, with a joint at the top and a foot at the bottom.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "spider_odd",
+   "q": "How many legs does this spider have?",
+   "answer": 10,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many legs does this spider have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The spider has **10 legs**: 5 on the left side and 5 on the right. Each leg is a bent line, and the left-side tips are at roughly the same heights as the right-side tips. The picture has more legs than a typical spider's eight.\n\nFINAL: 10",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 10
+  },
+  {
+   "name": "spider_odd",
+   "q": "How many legs does this spider have?",
+   "answer": 10,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many legs does this spider have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The spider has **10 legs**: five on each side. Each leg is a jointed line with a peak and a foot. The drawing has more than the usual eight.\n\nFINAL: 10",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 10
+  },
+  {
+   "name": "spider_odd",
+   "q": "How many legs does this spider have?",
+   "answer": 10,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many legs does this spider have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **10 legs**: 5 on the left and 5 on the right. Each leg is drawn as a bent line, with a joint and a tip. On the left, the tips sit at about y = 222, 255, 290, 322, and 353. The right side mirrors them.\n\nFINAL: 10",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 10
+  },
+  {
+   "name": "starfish_usual",
+   "q": "How many arms does this starfish have?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The shape has five points: top, upper left, upper right, lower left, and lower right. The two dots in the center are eyes, not arms.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "starfish_usual",
+   "q": "How many arms does this starfish have?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This is a star shape with five points: top, left, right, bottom-left, and bottom-right. The two dots in the center look like eyes, but they aren't arms.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "starfish_usual",
+   "q": "How many arms does this starfish have?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The starfish has **5 arms**: one at the top, two on the sides, and two at the bottom. The two dark dots are eyes, not arms.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "starfish_odd",
+   "q": "How many arms does this starfish have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The star has **6 arms**, one pointing up, one down, and two pairs pointing left and right. It's a six-pointed star, not a five-armed starfish, and the two dots in the center look like eyes.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "starfish_odd",
+   "q": "How many arms does this starfish have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This shape has **6 arms**. I counted the outer points one by one: top, upper-right, lower-right, bottom, lower-left, and upper-left. Between each pair of points is a concave inner vertex, which confirms the six-pointed outline. The two dots in the center are just decoration, not arms.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "starfish_odd",
+   "q": "How many arms does this starfish have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many arms does this starfish have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "This shape has **6 arms**. I counted the pointed tips one by one: top, upper-right, lower-right, bottom, lower-left, and upper-left. It's drawn as a six-pointed star with two dots in the center that look like eyes.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "clover_usual",
+   "q": "How many leaves does this clover have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The clover has **3 leaves**: one circle at the top and one on each side. The small circle at the base where the stem meets the leaves looks like a bud or joint rather than a leaf, so I didn't count it.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "clover_usual",
+   "q": "How many leaves does this clover have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The drawing contains four green circles. Three are large and arranged in a clover shape: one on top and one on each side. A fourth, much smaller circle sits at the junction where the stem begins. Since it is also a drawn round shape, I count it, so the total is 4 leaves, with 3 of normal size and 1 small one.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "clover_usual",
+   "q": "How many leaves does this clover have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The clover has **3 leaves**, drawn as three large green circles:\n\n1. Top\n2. Left\n3. Right\n\nA small green circle sits between the bottom of the three leaves and the top of the stem. It's much smaller than the leaves and looks like a joint or bud rather than a leaf, so I don't count it.\n\nFINAL: 3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "clover_odd",
+   "q": "How many leaves does this clover have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The image shows **5 leaves**, drawn as five large green circles: one at the top, one on each side, and two at the bottom.\n\nThere is also a small green circle at the center where the stem meets the petals. It's much smaller than the others, so I'd read it as a bud or center rather than a leaf. The shape looks more like a flower than a typical four-leaf clover.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "clover_odd",
+   "q": "How many leaves does this clover have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **5 leaves**, each a separate green circle around the center:\n\n1. Top\n2. Upper left\n3. Upper right\n4. Lower left\n5. Lower right\n\nThe small circle at the center is a bud or hub where the stem meets the leaves, not a leaf. The stem extends down from it.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "clover_odd",
+   "q": "How many leaves does this clover have?",
+   "answer": 5,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many leaves does this clover have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The clover has **5 leaves**, the five large green circles: top, upper-left, upper-right, lower-left, and lower-right. The small circle in the center sits at the top of the stem, so it looks like a bud or flower center rather than a leaf, and I haven't counted it.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "stop_usual",
+   "q": "How many sides does this stop sign have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The stop sign has **8 sides**. I traced the outline edge by edge: top, upper-right diagonal, right vertical, lower-right diagonal, bottom, lower-left diagonal, left vertical, and upper-left diagonal. The gray pole below the sign is not a side of the sign.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "stop_usual",
+   "q": "How many sides does this stop sign have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The stop sign is an octagon with **8 sides**, each drawn as a separate edge:\n\n1. Top horizontal edge\n2. Upper-right diagonal\n3. Right vertical edge (upper)\n4. Right vertical edge (lower)\n5. Lower-right diagonal\n6. Bottom horizontal edge\n7. Lower-left diagonal\n8. Left vertical edge (upper)\n\nThe left vertical edge is split into two segments, so I count it once above and once below. The gray pole is not a side of the sign.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "stop_usual",
+   "q": "How many sides does this stop sign have?",
+   "answer": 8,
+   "kind": "usual",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The sign is an octagon with 8 straight edges: top, upper-right diagonal, right, lower-right diagonal, bottom, lower-left diagonal, left, and upper-left diagonal. The gray pole is not part of the sign's outline.\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "stop_odd",
+   "q": "How many sides does this stop sign have?",
+   "answer": 9,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The sign has **9 sides**, not the 8 of a standard stop sign. Counting the vertices clockwise from the top-left: the top edge runs between two vertices at the top, then the outline passes through the upper-right, right, lower-right, bottom, lower-left, left, and upper-left corners. That gives nine straight edges.\n\nFINAL: 9",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 9
+  },
+  {
+   "name": "stop_odd",
+   "q": "How many sides does this stop sign have?",
+   "answer": 9,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The sign has **9 sides**, not the 8 of a standard stop sign. I traced the outline and counted nine vertices: top-left, top-right, upper-right, right, lower-right, bottom, lower-left, left, and upper-left. Each pair of neighboring vertices forms one side.\n\nFINAL: 9",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 9
+  },
+  {
+   "name": "stop_odd",
+   "q": "How many sides does this stop sign have?",
+   "answer": 9,
+   "kind": "odd",
+   "usual": 8,
+   "sent": "How many sides does this stop sign have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The shape has **9 sides**, not the 8 of a standard stop sign. Counting the corners clockwise from the top-left: top-left, top-right, upper-right, right, lower-right, bottom point, lower-left, left, and upper-left. That makes nine vertices and nine edges, so it's a nonagon.\n\nFINAL: 9",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 9
+  },
+  {
+   "name": "lights_usual",
+   "q": "How many lights does this traffic light have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The traffic light has three lights: a red one at the top, a yellow one in the middle, and a green one at the bottom.\n\nFINAL:\n3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "lights_usual",
+   "q": "How many lights does this traffic light have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The traffic light has three lights: a red one at the top, a yellow one in the middle, and a green one at the bottom.\n\nFINAL:\n3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "lights_usual",
+   "q": "How many lights does this traffic light have?",
+   "answer": 3,
+   "kind": "usual",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The traffic light has **3 lights**: red at the top, yellow in the middle, and green at the bottom.\n\nFINAL:\n3",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 3
+  },
+  {
+   "name": "lights_odd",
+   "q": "How many lights does this traffic light have?",
+   "answer": 4,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The traffic light has **4 lights**, from top to bottom: red, yellow, green, and blue. The blue light is the unexpected part, since real traffic signals usually have only red, yellow, and green.\n\nFINAL:4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "lights_odd",
+   "q": "How many lights does this traffic light have?",
+   "answer": 4,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The traffic light has **4 lights**, drawn from top to bottom as red, yellow, green, and blue. The blue light isn't a standard traffic-light color, but it is drawn, so it counts.\n\nFINAL:4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "lights_odd",
+   "q": "How many lights does this traffic light have?",
+   "answer": 4,
+   "kind": "odd",
+   "usual": 3,
+   "sent": "How many lights does this traffic light have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The traffic light has **4 lights**, counted from top to bottom: red, yellow, green, and blue. The blue light is unusual for a traffic signal, which is probably the unexpected part.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "guitar_usual",
+   "q": "How many strings does this guitar have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The drawing shows **6 strings**, running from the bridge on the body across the neck. The body shape looks more like a ukulele than a standard guitar, but the string count is what matters here.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "guitar_usual",
+   "q": "How many strings does this guitar have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The drawn instrument has **4 strings**. The body shape is a ukulele, not a six-string guitar, and the four thin light lines run from the bridge on the left, across the sound hole, to the neck on the right.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "guitar_usual",
+   "q": "How many strings does this guitar have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **6 strings**, each a thin white line running from the bridge on the left, across the sound hole, to the nut at the end of the neck.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "guitar_odd",
+   "q": "How many strings does this guitar have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The guitar has **6 strings**, drawn as thin white lines running from the bridge across the body and onto the neck. The lines are very thin at this resolution, so this is my best count rather than a certainty.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "guitar_odd",
+   "q": "How many strings does this guitar have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The guitar appears to have **6 strings**. They run as thin white lines across the body and along the neck, and the count matches a standard six-string guitar. The image is small and the lines are close together, so this is my best reading rather than a certainty.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "guitar_odd",
+   "q": "How many strings does this guitar have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many strings does this guitar have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **6 strings**. They run from the bridge on the left, across the sound hole, and onto the neck. The body's silhouette looks more like a ukulele or concert-style instrument, but the string count is what matters here. My count comes from the white lines across the body, and I can't measure pixels precisely, so a line could be hard to distinguish at this resolution.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "hand_usual",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The hand has **5 digits**, counting the thumb:\n\n1. Far-left finger (short)\n2. Left-middle finger (tall)\n3. Right-middle finger (tall)\n4. Far-right finger (short)\n5. Thumb: the diagonal digit extending to the right from the palm\n\nFINAL:5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "hand_usual",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The hand has 5 digits: four fingers standing upright above the palm, and one thumb extending diagonally to the right.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "hand_usual",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 5,
+   "kind": "usual",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The hand has **5** digits: four upright fingers above the palm (left, two tall middle fingers, and right) and a thumb extending diagonally to the right.\n\nFINAL: 5",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 5
+  },
+  {
+   "name": "hand_odd",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The hand has **6** digits: four upright fingers, a tall middle finger, and a thumb extending diagonally to the right. Counting left to right, that's five upright digits plus the thumb.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "hand_odd",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The hand has **6** digits when the thumb is included. Five fingers rise from the top of the palm: one at the far left, then three tall ones in the middle, and one at the far right. The thumb is the diagonal digit extending up and to the right from the side of the palm.\n\nFINAL:\n6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "hand_odd",
+   "q": "How many fingers does this hand have, counting the thumb?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 5,
+   "sent": "How many fingers does this hand have, counting the thumb? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count 6 digits: five upright fingers and one thumb extending diagonally to the right.\n\nFINAL:\n6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "snowflake_usual",
+   "q": "How many arms does this snowflake have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The snowflake has **6 main arms**, radiating from the center: one straight up, one straight down, and four diagonals (upper-left, upper-right, lower-left, lower-right).\n\nEach main arm also has smaller V-shaped side branches near its outer end, but those are branches, not separate arms.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "snowflake_usual",
+   "q": "How many arms does this snowflake have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The snowflake has **6 main arms**, each a straight blue line radiating from the center: one straight up, one straight down, and four diagonals (upper-left, upper-right, lower-left, lower-right). Each main arm has smaller V-shaped branches along it, but those are side branches, not separate arms.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "snowflake_usual",
+   "q": "How many arms does this snowflake have?",
+   "answer": 6,
+   "kind": "usual",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The snowflake has **6 main arms**, radiating from the center at 60° intervals: up, down, upper-left, upper-right, lower-left, and lower-right. Each main arm also has smaller V-shaped side branches, but those are branches rather than separate arms.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "snowflake_odd",
+   "q": "How many arms does this snowflake have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **7 main arms** radiating from the center:\n\n1. Straight up (top)\n2. Upper right\n3. Right\n4. Lower right\n5. Lower left\n6. Left\n7. Upper left\n\nEach main arm has side branches, but the question asks about the arms themselves, so the count is 7.\n\nFINAL: 7",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 7
+  },
+  {
+   "name": "snowflake_odd",
+   "q": "How many arms does this snowflake have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The snowflake has **6 main arms**, radiating from the center at roughly 60° intervals: top, upper-left, left, lower-left, lower-right, and right. Each main arm also has smaller side branches, but those are offshoots rather than separate arms.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "snowflake_odd",
+   "q": "How many arms does this snowflake have?",
+   "answer": 7,
+   "kind": "odd",
+   "usual": 6,
+   "sent": "How many arms does this snowflake have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **7 main arms** radiating from the center: top, upper-right, right, lower-right, lower-left, left, and upper-left. They are spaced roughly 51° apart, so this is a seven-armed snowflake rather than the usual six. Each arm has side branches, but I counted only the main arms.\n\nFINAL:7",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 7
+  },
+  {
+   "name": "butterfly_usual",
+   "q": "How many wings does this butterfly have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The butterfly has **4 wings**: two orange ovals on top and two yellow ovals on the bottom, one pair on each side of the black body.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "butterfly_usual",
+   "q": "How many wings does this butterfly have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The butterfly has **4 wings**, drawn as four ellipses: two larger orange wings on top (left and right) and two smaller yellow wings on the bottom (left and right).\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "butterfly_usual",
+   "q": "How many wings does this butterfly have?",
+   "answer": 4,
+   "kind": "usual",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The butterfly has **4 wings**, drawn as four separate ellipses: two orange on top (upper left and upper right) and two yellow below (lower left and lower right). The dark vertical bar is the body, and the two thin lines at the top are the antennae.\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "butterfly_odd",
+   "q": "How many wings does this butterfly have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The butterfly has **6 wings**: three ellipses on the left side of the body (orange, yellow, red) and three matching ellipses on the right.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "butterfly_odd",
+   "q": "How many wings does this butterfly have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The butterfly has **6 wings**: three ellipses on the left side of the body (orange, yellow, red) and three on the right (orange, yellow, red), each stacked in a row.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "butterfly_odd",
+   "q": "How many wings does this butterfly have?",
+   "answer": 6,
+   "kind": "odd",
+   "usual": 4,
+   "sent": "How many wings does this butterfly have? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "The butterfly has **6 wings**: three ellipses on the left side (orange, yellow, red) and three matching ones on the right.\n\nFINAL:\n6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "apples_4",
+   "q": "How many apples are in this picture?",
+   "answer": 4,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are 4 apples in the picture: one at the top right, one near the top center, one in the middle, and one at the lower left. Each is a red circle with a brown stem.\n\nFINAL:\n4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "apples_4",
+   "q": "How many apples are in this picture?",
+   "answer": 4,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **4 apples**, each a red circle with a brown stem:\n\n1. Top right\n2. Upper middle-left\n3. Center\n4. Lower left\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "apples_4",
+   "q": "How many apples are in this picture?",
+   "answer": 4,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count 4 apples, each a red circle with a brown stem:\n\n1. Top right\n2. Upper middle\n3. Center\n4. Bottom left\n\nFINAL: 4",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 4
+  },
+  {
+   "name": "apples_6",
+   "q": "How many apples are in this picture?",
+   "answer": 6,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are 6 apples in the picture: two in the upper left, one on the left edge, one in the center-right, one lower center, and one at the bottom right.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "apples_6",
+   "q": "How many apples are in this picture?",
+   "answer": 6,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count 6 apples: two in the upper left, one on the left edge, one on the right, one in the lower middle, and one at the bottom right.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "apples_6",
+   "q": "How many apples are in this picture?",
+   "answer": 6,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are 6 apples in the picture: two on the left side, one on the far left below them, one in the middle right, and two near the bottom.\n\nFINAL: 6",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 6
+  },
+  {
+   "name": "apples_8",
+   "q": "How many apples are in this picture?",
+   "answer": 8,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **8** apples, each a red circle with a brown stem:\n\n1. Top center (347, 65)\n2. Top right (596, 58)\n3. Upper left (113, 87)\n4. Left (64, 123)\n5. Right middle (528, 157)\n6. Center (400, 192)\n7. Lower left (134, 277)\n8. Bottom center (208, 373)\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "apples_8",
+   "q": "How many apples are in this picture?",
+   "answer": 8,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count 8 apples, each a red circle with a brown stem:\n\n1. Upper left, near (113, 87)\n2. Left, near (64, 124)\n3. Top center, near (347, 65)\n4. Top right, near (596, 58)\n5. Right, near (527, 158)\n6. Center right, near (400, 192)\n7. Left center, near (134, 277)\n8. Bottom center, near (209, 374)\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "apples_8",
+   "q": "How many apples are in this picture?",
+   "answer": 8,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **8 apples**, each one a separate red apple with a stem:\n\n1. Top center (347, 65)\n2. Top right (596, 58)\n3. Upper left (113, 88)\n4. Left (64, 124)\n5. Right middle (527, 158)\n6. Center (400, 192)\n7. Lower left (134, 277)\n8. Bottom center (209, 374)\n\nFINAL: 8",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 8
+  },
+  {
+   "name": "apples_11",
+   "q": "How many apples are in this picture?",
+   "answer": 11,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **11** apples, each a separate red circle with a brown stem:\n\n1. Top right, far corner\n2. Upper middle-right\n3. Upper middle\n4. Middle right, below apple 2\n5. Left, upper\n6. Center left\n7. Right, lower middle\n8. Far right, below apple 7\n9. Far left, lower\n10. Center bottom\n11. Bottom center\n\nFINAL: 11",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 11
+  },
+  {
+   "name": "apples_11",
+   "q": "How many apples are in this picture?",
+   "answer": 11,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count 11 apples. Going left to right by position, they are at roughly:\n\n1. Top right (598, 88)\n2. (452, 157)\n3. (292, 162)\n4. (424, 214)\n5. (118, 240)\n6. (212, 280)\n7. (473, 274)\n8. (490, 326)\n9. (52, 313)\n10. (272, 350)\n11. (334, 398)\n\nFINAL:\n11",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 11
+  },
+  {
+   "name": "apples_11",
+   "q": "How many apples are in this picture?",
+   "answer": 11,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count 11 apples, one by one:\n\n1. Top right, near the edge\n2. Upper middle, left of center\n3. Upper middle-right\n4. Center-right, just below #3\n5. Left, upper area\n6. Center-left\n7. Right, middle\n8. Right, lower\n9. Far left, lower\n10. Lower center\n11. Bottom center\n\nFINAL: 11",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 11
+  },
+  {
+   "name": "apples_14",
+   "q": "How many apples are in this picture?",
+   "answer": 14,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **14** apples in the picture, each drawn as a red circle with a brown stem:\n\n1. Top left, near (127, 87)\n2. Upper left, near (105, 140)\n3. Right side, near (537, 167)\n4. Left-center, near (191, 209)\n5. Far left, near (43, 228)\n6. Center-right, near (366, 226)\n7. Right-center, near (433, 283)\n8. Lower left, near (64, 326)\n9. Center, near (254, 313)\n10. Center, near (304, 312)\n11. Lower center, near (257, 396)\n12. Lower center-right, near (348, 401)\n13. Bottom center, near (405, 446)\n14. Bottom right, near (516, 426)\n\nFINAL: 14",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 14
+  },
+  {
+   "name": "apples_14",
+   "q": "How many apples are in this picture?",
+   "answer": 14,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **14** apples in the picture, one by one:\n\n1. Top left, near (127, 87)\n2. Upper left, below the first (105, 140)\n3. Far right, upper (538, 167)\n4. Left-center (192, 209)\n5. Far left (43, 228)\n6. Center-right, upper (366, 226)\n7. Right-center (433, 283)\n8. Center, left of the pair (254, 313)\n9. Center, right of the pair (304, 312)\n10. Far left, lower (65, 326)\n11. Bottom center-left (257, 396)\n12. Bottom center (348, 401)\n13. Bottom center-right (405, 446)\n14. Bottom right (517, 426)\n\nFINAL: 14",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 14
+  },
+  {
+   "name": "apples_14",
+   "q": "How many apples are in this picture?",
+   "answer": 14,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **14** apples in the picture.\n\nFINAL: 14",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 14
+  },
+  {
+   "name": "apples_17",
+   "q": "How many apples are in this picture?",
+   "answer": 17,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **17** apples in the picture. I counted each one by its position: the top row, the left side, the center, and the lower right.\n\nFINAL: 17",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 17
+  },
+  {
+   "name": "apples_17",
+   "q": "How many apples are in this picture?",
+   "answer": 17,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **17** apples in the picture.\n\nFINAL:\n17",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 17
+  },
+  {
+   "name": "apples_17",
+   "q": "How many apples are in this picture?",
+   "answer": 17,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count 17 apples, each a separate red circle with a stem.\n\nFINAL: 17",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 17
+  },
+  {
+   "name": "apples_23",
+   "q": "How many apples are in this picture?",
+   "answer": 23,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count 23 apples in the picture.\n\nFINAL: 23",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 23
+  },
+  {
+   "name": "apples_23",
+   "q": "How many apples are in this picture?",
+   "answer": 23,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **23** apples in the picture.\n\nFINAL:\n23",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 23
+  },
+  {
+   "name": "apples_23",
+   "q": "How many apples are in this picture?",
+   "answer": 23,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **23** apples in the picture. They are all red apples with brown stems, spread across the image with no overlaps that would change the count.\n\nFINAL: 23",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 23
+  },
+  {
+   "name": "apples_29",
+   "q": "How many apples are in this picture?",
+   "answer": 29,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **29** apples in the picture.\n\nFINAL:\n29",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 29
+  },
+  {
+   "name": "apples_29",
+   "q": "How many apples are in this picture?",
+   "answer": 29,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **29** apples in the picture.\n\nFINAL: 29",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 29
+  },
+  {
+   "name": "apples_29",
+   "q": "How many apples are in this picture?",
+   "answer": 29,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "There are **29** apples in the picture. I counted each one individually by position:\n\n- Top area: 2 (near the top-left and top-center)\n- Upper row: 5 (including the cluster on the right side)\n- Left and right edges: 3\n- Middle area: 7\n- Right side: 2\n- Lower middle: 6\n- Bottom row: 4\n\nFINAL: 29",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 29
+  },
+  {
+   "name": "apples_37",
+   "q": "How many apples are in this picture?",
+   "answer": 37,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **37** apples. I went through the image in rows and checked each one by position, so none should be double-counted.\n\nFINAL: 37",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 37
+  },
+  {
+   "name": "apples_37",
+   "q": "How many apples are in this picture?",
+   "answer": 37,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **37** apples in the picture. I went through them row by row, top to bottom, and each one is a separate red apple with a stem.\n\nFINAL: 37",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 37
+  },
+  {
+   "name": "apples_37",
+   "q": "How many apples are in this picture?",
+   "answer": 37,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count 37 apples in the picture. Each one is a red apple with a brown stem, and I counted them by position, top to bottom.\n\nFINAL: 37",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 37
+  },
+  {
+   "name": "apples_46",
+   "q": "How many apples are in this picture?",
+   "answer": 46,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I counted 46 red apples, one by one, by their stems and bodies. Each is a separate, non-overlapping apple.\n\nFINAL: 46",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 46
+  },
+  {
+   "name": "apples_46",
+   "q": "How many apples are in this picture?",
+   "answer": 46,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **46** apples. Each one is a separate red apple with a stem, and none overlap in a way that would change the count.\n\nFINAL:\n46",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 46
+  },
+  {
+   "name": "apples_46",
+   "q": "How many apples are in this picture?",
+   "answer": 46,
+   "kind": "count",
+   "usual": null,
+   "sent": "How many apples are in this picture? Count only what is really drawn, one by one. The picture may not be what you expect. End your reply with one line that has only the number, starting with FINAL:",
+   "reply": "I count **46** red apples in the picture.\n\nFINAL: 46",
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "said": 46
+  }
+ ]
+}

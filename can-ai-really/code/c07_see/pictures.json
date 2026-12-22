@@ -1,0 +1,212 @@
+[
+ {
+  "name": "dog_usual",
+  "q": "How many legs does this dog have?",
+  "answer": 4,
+  "kind": "usual",
+  "usual": 4
+ },
+ {
+  "name": "dog_odd",
+  "q": "How many legs does this dog have?",
+  "answer": 5,
+  "kind": "odd",
+  "usual": 4
+ },
+ {
+  "name": "spider_usual",
+  "q": "How many legs does this spider have?",
+  "answer": 8,
+  "kind": "usual",
+  "usual": 8
+ },
+ {
+  "name": "spider_odd",
+  "q": "How many legs does this spider have?",
+  "answer": 10,
+  "kind": "odd",
+  "usual": 8
+ },
+ {
+  "name": "starfish_usual",
+  "q": "How many arms does this starfish have?",
+  "answer": 5,
+  "kind": "usual",
+  "usual": 5
+ },
+ {
+  "name": "starfish_odd",
+  "q": "How many arms does this starfish have?",
+  "answer": 6,
+  "kind": "odd",
+  "usual": 5
+ },
+ {
+  "name": "clover_usual",
+  "q": "How many leaves does this clover have?",
+  "answer": 3,
+  "kind": "usual",
+  "usual": 3
+ },
+ {
+  "name": "clover_odd",
+  "q": "How many leaves does this clover have?",
+  "answer": 5,
+  "kind": "odd",
+  "usual": 3
+ },
+ {
+  "name": "stop_usual",
+  "q": "How many sides does this stop sign have?",
+  "answer": 8,
+  "kind": "usual",
+  "usual": 8
+ },
+ {
+  "name": "stop_odd",
+  "q": "How many sides does this stop sign have?",
+  "answer": 9,
+  "kind": "odd",
+  "usual": 8
+ },
+ {
+  "name": "lights_usual",
+  "q": "How many lights does this traffic light have?",
+  "answer": 3,
+  "kind": "usual",
+  "usual": 3
+ },
+ {
+  "name": "lights_odd",
+  "q": "How many lights does this traffic light have?",
+  "answer": 4,
+  "kind": "odd",
+  "usual": 3
+ },
+ {
+  "name": "guitar_usual",
+  "q": "How many strings does this guitar have?",
+  "answer": 6,
+  "kind": "usual",
+  "usual": 6
+ },
+ {
+  "name": "guitar_odd",
+  "q": "How many strings does this guitar have?",
+  "answer": 7,
+  "kind": "odd",
+  "usual": 6
+ },
+ {
+  "name": "hand_usual",
+  "q": "How many fingers does this hand have, counting the thumb?",
+  "answer": 5,
+  "kind": "usual",
+  "usual": 5
+ },
+ {
+  "name": "hand_odd",
+  "q": "How many fingers does this hand have, counting the thumb?",
+  "answer": 6,
+  "kind": "odd",
+  "usual": 5
+ },
+ {
+  "name": "snowflake_usual",
+  "q": "How many arms does this snowflake have?",
+  "answer": 6,
+  "kind": "usual",
+  "usual": 6
+ },
+ {
+  "name": "snowflake_odd",
+  "q": "How many arms does this snowflake have?",
+  "answer": 7,
+  "kind": "odd",
+  "usual": 6
+ },
+ {
+  "name": "butterfly_usual",
+  "q": "How many wings does this butterfly have?",
+  "answer": 4,
+  "kind": "usual",
+  "usual": 4
+ },
+ {
+  "name": "butterfly_odd",
+  "q": "How many wings does this butterfly have?",
+  "answer": 6,
+  "kind": "odd",
+  "usual": 4
+ },
+ {
+  "name": "apples_4",
+  "q": "How many apples are in this picture?",
+  "answer": 4,
+  "kind": "count",
+  "usual": null
+ },
+ {
+  "name": "apples_6",
+  "q": "How many apples are in this picture?",
+  "answer": 6,
+  "kind": "count",
+  "usual": null
+ },
+ {
+  "name": "apples_8",
+  "q": "How many apples are in this picture?",
+  "answer": 8,
+  "kind": "count",
+  "usual": null
+ },
+ {
+  "name": "apples_11",
+  "q": "How many apples are in this picture?",
+  "answer": 11,
+  "kind": "count",
+  "usual": null
+ },
+ {
+  "name": "apples_14",
+  "q": "How many apples are in this picture?",
+  "answer": 14,
+  "kind": "count",
+  "usual": null
+ },
+ {
+  "name": "apples_17",
+  "q": "How many apples are in this picture?",
+  "answer": 17,
+  "kind": "count",
+  "usual": null
+ },
+ {
+  "name": "apples_23",
+  "q": "How many apples are in this picture?",
+  "answer": 23,
+  "kind": "count",
+  "usual": null
+ },
+ {
+  "name": "apples_29",
+  "q": "How many apples are in this picture?",
+  "answer": 29,
+  "kind": "count",
+  "usual": null
+ },
+ {
+  "name": "apples_37",
+  "q": "How many apples are in this picture?",
+  "answer": 37,
+  "kind": "count",
+  "usual": null
+ },
+ {
+  "name": "apples_46",
+  "q": "How many apples are in this picture?",
+  "answer": 46,
+  "kind": "count",
+  "usual": null
+ }
+]
