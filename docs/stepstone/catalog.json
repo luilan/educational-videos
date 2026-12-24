@@ -128,13 +128,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 13,
-   "content_hash": "7d6e7a427c078718",
-   "file": "frontier-v13.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v13.zip",
-   "size": 12997043,
-   "sha256": "0d642d93bbf6a5e506db656db46fb311348ee81a4c81a676708198a8daad39c5",
-   "lessons": 26
+   "version": 14,
+   "content_hash": "f91aaa354c28f241",
+   "file": "frontier-v14.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v14.zip",
+   "size": 13390600,
+   "sha256": "0c7f0748bde4c9335879dabbdb258f60bdd934eadc76c475ab930e80a194e47a",
+   "lessons": 27
   },
   {
    "id": "interpretability",
@@ -211,12 +211,12 @@
    "subject": "AI for everyone",
    "order": 13,
    "requires": [],
-   "version": 2,
-   "content_hash": "3d50042f8bd50b41",
-   "file": "can-ai-really-v2.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/can-ai-really-v2.zip",
-   "size": 9396603,
-   "sha256": "6907fa20fccb8400273c57f58c594411404bcd9a07b832656826adbf11bd2683",
+   "version": 3,
+   "content_hash": "4c2f78b39d802aee",
+   "file": "can-ai-really-v3.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/can-ai-really-v3.zip",
+   "size": 9396675,
+   "sha256": "7246b39fcc276ba56920084a85b067f803cd009acca185c00e73764be2f94b89",
    "lessons": 17
   }
  ],
