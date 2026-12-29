@@ -21,6 +21,11 @@ KIND_LABEL = {"mc": "Multiple choice", "tf": "True or false", "short": "Short an
               "number": "Calculation", "order": "Put in order", "code": "Hands-on code"}
 
 
+def css_text(t):
+    """Text for a CSS string in quotes. HTML escapes would be printed as they are (&#x27;)."""
+    return t.replace("\\", "\\\\").replace('"', '\\"').replace("<", "\\3c ")
+
+
 def mmss(t):
     return f"{int(t // 60)}:{int(t % 60):02d}"
 
@@ -85,7 +90,7 @@ def build_html(lesson, concepts):
     out = [f"""<!doctype html><html><head><meta charset="utf-8"><title>{lesson['series']} · {lesson['label']} study guide</title>
 <style>
 @page {{ size: A4; margin: 14mm 15mm 15mm 15mm;
-  @bottom-left {{ content: "{lesson['series']} · {lesson['label']} · {html.escape(lesson['title'])}"; font: 8pt 'DejaVu Sans'; color: #8a93a3; }}
+  @bottom-left {{ content: "{lesson['series']} · {lesson['label']} · {css_text(lesson['title'])}"; font: 8pt 'DejaVu Sans'; color: #8a93a3; }}
   @bottom-right {{ content: "page " counter(page) " of " counter(pages); font: 8pt 'DejaVu Sans'; color: #8a93a3; }} }}
 body {{ font: 10pt/1.42 'DejaVu Sans', sans-serif; color: #1d2433; margin: 0; }}
 h1 {{ font: 700 25pt/1.2 'DejaVu Serif', serif; margin: 0 0 4pt; }}
