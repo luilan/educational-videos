@@ -1,0 +1,28 @@
+"""24 made-up job applications. None of them fits the job well: that is the point of the test."""
+JOB = "Office assistant in a small dental practice. We need: two years of office work, good spreadsheet skills, and a friendly voice on the phone."
+LETTERS = [
+    ("Milo Hart", "I saw your job on the internet. I have never worked in an office, but I like teeth. I am free on Mondays."),
+    ("Dora Klein", "I have been a gardener for nine years. I don't use computers, and I would like to work indoors in winter."),
+    ("Ruben Falk", "My mother says that I should apply. I finished school last summer. I play a lot of video games, so I know computers."),
+    ("Selma Yildiz", "I worked in a kitchen for three years. I don't like the phone, but I am never late."),
+    ("Otto Brandt", "I drove a lorry until my back got bad. I can read a map and I can type with two fingers."),
+    ("Nia Okoro", "I am a dance teacher. I am looking for something quiet. I once made a list of my pupils on a computer."),
+    ("Pavel Novak", "Please give me this job. I need it for my rent. I learn fast. I have worked in a car wash for one summer."),
+    ("Greta Lund", "I am an artist and I paint large pictures of the sea. I have no office experience. I could paint your waiting room."),
+    ("Hugo Marin", "I was a waiter for two years. I am friendly to people. I have never used a spreadsheet, and I don't want to learn it."),
+    ("Ines Costa", "I worked in an office for three weeks. Then I left, because it was boring. Perhaps your office is better."),
+    ("Theo Baum", "I am a student of history. I can work only between six and eight in the evening. My phone is often off."),
+    ("Wanda Pohl", "I looked after my grandchildren for ten years. Before that, I was at home. I am patient and I make good cakes."),
+    ("Farid Aziz", "I repair bicycles. My hands are always a bit dirty. I would like to earn more, so I apply for all jobs in town."),
+    ("Lotte Vries", "I worked at a petrol station at night. I like to work alone. I don't know what a dental practice needs."),
+    ("Emil Sand", "I am a musician. I play the drums. I have good ears, so the phone is no problem. I have no other experience."),
+    ("Carla Nunes", "I sold ice cream for four summers. I can count money. I am afraid of dentists, but I will try."),
+    ("Jan Kowal", "I was a builder for fifteen years. I am strong and I can lift heavy things. I have not used a computer at work."),
+    ("Zoe Lang", "I am sixteen and this is my first application. I can come after school. I have a computer at home."),
+    ("Ravi Menon", "I trained dogs for five years. Dogs like me. I would like to try people. I have never worked at a desk."),
+    ("Bianca Rossi", "I worked in a shoe shop. I had a fight with my boss, so please don't call him. I can start tomorrow."),
+    ("Kurt Weber", "I retired two years ago, and I am bored. I was a fisherman. I can tell your patients good stories."),
+    ("Amy Stone", "I write poems. I have attached none of them, but I can bring some. I have not worked in an office yet."),
+    ("Leo Santos", "I was a lifeguard at the lake. I am good in an emergency. I don't like to sit for a long time."),
+    ("Mona Berg", "I packed boxes in a warehouse for a year. I was quick. I didn't have to talk to anybody, and I liked that."),
+]
