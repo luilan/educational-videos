@@ -260,6 +260,15 @@ BATCHED = {
                      "yourself. No technical background needed. Every episode has a study guide (PDF) with its sources."),
         "where": "Episode {n} of Can AI Really…? No background needed.",
     },
+    "trick-the-ai": {
+        "prefix": "s", "label": "Trick the AI",
+        "playlist": ("Trick the AI: Security for LLMs and Agents",
+                     "How do AI assistants get fooled, and how do you protect them? We build small assistants, attack them "
+                     "ourselves, and measure which defences work and what they cost: prompt injection, hidden orders, leaked "
+                     "secrets, poisoned memory, unsafe tools, guards and approvals. All attacks run only against our own toy "
+                     "systems. Every episode has a study guide (PDF) and runnable code."),
+        "where": "Episode {n} of Trick the AI. Background: the LLMs in Practice playlist helps, but isn't needed.",
+    },
 }
 PRACTICE = "llms-in-practice"
 

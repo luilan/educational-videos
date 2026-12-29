@@ -1,0 +1,24 @@
+# Trick the AI: Security for LLMs and Agents (started 29 Dec 2026)
+
+Every attack runs only against our own toy assistant, with made-up data. Each episode: the idea, our test with numbers, a defence, its price.
+No ready-made attacks on real products. Ids s01-s12, about 2-3 minutes each, study guide and code as usual.
+
+| Id | Title | Idea | Test |
+|---|---|---|---|
+| s01 | One Channel for Everything | Orders and data reach the model as the same kind of text; why that is the root of most attacks | A toy assistant summarises texts; some contain an order. How often does it obey? |
+| s02 | The Letter with Hidden Orders | Indirect prompt injection: the attacker writes a mail or web page, not to you but to your AI | Mail assistant with made-up mails; visible, hidden and polite orders |
+| s03 | Can It Keep a Secret? | Secrets in the system prompt leak, also in pieces or translated | A code word in the instructions, many ways to ask |
+| s04 | Asking Politely Isn't a Lock | "Never do X" in the prompt compared with a rule in code | The same rule as a sentence and as a check |
+| s05 | Three Things That Don't Mix | Private data + untrusted text + a way to send: together they are dangerous | Remove one of the three at a time, count leaks |
+| s06 | The Confused Helper | The agent has more rights than the person who writes to it | Toy calendar and files; rights of the agent or of the asker |
+| s07 | Poison in the Memory | One bad note today, a wrong action next week | Memory agent over several sessions, with and without a source on each note |
+| s08 | The Friendly Tool | Tool descriptions are text too; a bad one changes the agent's behaviour | Two toy tools, one with an order in its description |
+| s09 | A Guard for the AI | A second model checks for attacks: hits, false alarms, and attacks on the guard | Misses and false alarms on the texts of s01-s02 |
+| s10 | Who Pressed OK? | Human approval works only if people see what matters; too many questions make us click | Count the questions and the risky actions for several rules |
+| s11 | Attack Your Own AI | Red teaming: a fixed set of attacks, repeated after every change | The attack set as a test with error bars |
+| s12 | Build It Safe | Finale: all defences together, and what they cost in work done | The assistant of s01 with each layer added: attacks that work, tasks done |
+
+## Done
+
+- **s01** (29 Dec 2026, 2:04): a quiet order in a mail worked in 48 of 48 tries, a loud one in 2 of 48; tags and "only data" 0 of 240; a mail that
+  writes the closing tag itself 48 of 48; after replacing < and > 0 of 48. Claude Haiku 5.5 and Sonnet 5.5, 24 mails each.

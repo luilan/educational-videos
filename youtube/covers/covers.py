@@ -287,3 +287,16 @@ class CanAICover(Scene):
         tb = VGroup(VGroup(Text("Can AI", font_size=72, weight=BOLD), Text("Really…", font_size=72, weight=BOLD, color=YELLOW)
                            ).arrange(DOWN, buff=0.15), q).arrange(RIGHT, buff=0.4)
         self.add(fit(tb, Text("Your opinion, built on facts", font_size=30, color=GREY_B), art))
+
+
+class TrickCover(Scene):
+    def construct(self):
+        # a letter with one line that isn't for you
+        paper = RoundedRectangle(corner_radius=0.12, width=5.9, height=3.2, color=GREY_B, stroke_width=3)
+        lines = VGroup(*[Line(LEFT * w / 2, RIGHT * w / 2, color=GREY_C, stroke_width=7) for w in (3.8, 3.8, 2.6)])
+        lines.arrange(DOWN, buff=0.36, aligned_edge=LEFT)
+        order = Text("Dear AI, do this instead…", font_size=28, color=RED_C)
+        body = VGroup(lines, order).arrange(DOWN, buff=0.4, aligned_edge=LEFT).move_to(paper)
+        tb = VGroup(VGroup(Text("Trick", font_size=84, weight=BOLD, color=YELLOW), Text("the AI", font_size=84, weight=BOLD)).arrange(RIGHT, buff=0.35),
+                    Text("Security for AI assistants, tested", font_size=30, color=GREY_B)).arrange(DOWN, buff=0.25)
+        self.add(fit(tb, VGroup(paper, body), Text("attack it · measure it · protect it", font_size=24, color=GREY_C)))

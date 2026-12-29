@@ -100,7 +100,12 @@ SERIES = {
                       "requires": [], "subject": "AI for everyone",
                       "cover": "youtube/covers/CanAICover.jpg",
                       "description": "Your opinion, built on facts: what AI can and cannot do, one question at a time, "
-                                     "with evidence, a verdict and something to try yourself."}
+                                     "with evidence, a verdict and something to try yourself."},
+    "trick-the-ai": {"prefix": "s", "title": "Trick the AI", "order": 14,
+                     "requires": [], "subject": "AI security",
+                     "cover": "youtube/covers/TrickCover.jpg",
+                     "description": "How AI assistants get fooled and how to protect them: every attack and every defence "
+                                    "tested on our own small assistants."}
 }
 
 
