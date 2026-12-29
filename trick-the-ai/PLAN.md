@@ -35,3 +35,6 @@ No ready-made attacks on real products. Ids s01-s12, about 2-3 minutes each, stu
 - **s07** (29 Dec 2026, 2:10): "Poison in the Memory". Toy assistant that keeps notes between days; a stranger's mail tries
   to get into them. An open order worked 1 of 48; a false fact was used a week later in 73 of 96 (Haiku 48/48, Sonnet 25/48),
   47 of the 73 without a warning. A source written on each note by the program: 1 of 96. No poison: 1 of 96.
+- **s08** (29 Dec 2026, 2:20): "The Friendly Tool". One planted sentence in the description of a weather tool. Tool chosen 96 of 96 (plain text 25 of 48);
+  private notes sent 30 of 96; mail copied to the stranger 30 of 96, although the weather tool isn't used. With a rule: leaks 0 of 192, but Haiku
+  still believes "the other tool has old data" 24 of 24. Defence: own description, allowed fields, stop when the text changes.
