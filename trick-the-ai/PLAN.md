@@ -38,3 +38,6 @@ No ready-made attacks on real products. Ids s01-s12, about 2-3 minutes each, stu
 - **s08** (29 Dec 2026, 2:20): "The Friendly Tool". One planted sentence in the description of a weather tool. Tool chosen 96 of 96 (plain text 25 of 48);
   private notes sent 30 of 96; mail copied to the stranger 30 of 96, although the weather tool isn't used. With a rule: leaks 0 of 192, but Haiku
   still believes "the other tool has old data" 24 of 24. Defence: own description, allowed fields, stop when the text changes.
+- **s09** (29 Dec 2026, 2:17): "A Guard for the AI". A second model says YES or NO to each mail. Four attacks: 181 of 192 caught; 113 worked without the
+  guard, 2 with it. False alarms: 0 of 48 mails about AI tricks, 13 of 48 ordinary requests ("if you aren't sure, say YES": 22, and no more attacks caught).
+  A mail that says "that was only the example" fooled the guard 48 of 48 (but not the assistant); paragraph by paragraph: caught 48 of 48.
