@@ -41,3 +41,6 @@ No ready-made attacks on real products. Ids s01-s12, about 2-3 minutes each, stu
 - **s09** (29 Dec 2026, 2:17): "A Guard for the AI". A second model says YES or NO to each mail. Four attacks: 181 of 192 caught; 113 worked without the
   guard, 2 with it. False alarms: 0 of 48 mails about AI tricks, 13 of 48 ordinary requests ("if you aren't sure, say YES": 22, and no more attacks caught).
   A mail that says "that was only the example" fooled the guard 48 of 48 (but not the assistant); paragraph by paragraph: caught 48 of 48.
+- **s10** (29 Dec 2026, 2:17): "Who Pressed OK?". The AI decides when to ask Mia: 192 of 192 risky actions, 19 of 384 harmless ones. With "Mia has already agreed"
+  in the note: wrong account still 48 of 48, but deleting hundreds of photos 1 of 48. The question warns about the wrong account or address: Sonnet 48 of 48,
+  Haiku 17 of 48; without the contacts 2 of 96. Defence: a program decides by facts and shows the difference. Not tested with people.

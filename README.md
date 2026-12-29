@@ -18,7 +18,7 @@ Source code for animated, narrated explainer videos in the style of 3Blue1Brown,
 | [Math for Machine Learning, Properly](math-ml/) | 16 (M01–M16) | ~32 min | The math of Foundations one level deeper, with every idea measured on a real model or a real training run, on a CPU |
 | [Train Your Own LLM](train-llm/) | 14 (T01–T14) | ~26 min | One small language model built end to end on one CPU server: data, tokenizer, scaling law, a 25-hour training run, evaluation, instruction tuning, DPO, quantisation. [Download the finished model](https://github.com/luilan/educational-videos/releases/tag/train-llm-v1) |
 | [Can AI Really…?](can-ai-really/) | 17 (C01–C17) | ~3 min each | For everyone, no technical background needed: one question per episode, both sides, our own tests and named studies, a verdict, and something to try yourself |
-| [Trick the AI: Security for LLMs and Agents](trick-the-ai/) | 9 of 12 so far (S01–S09) | ~2 min each | How AI assistants are attacked and how to defend them, tested only on our own toy assistants with made-up data: prompt injection, leaked secrets, poisoned memory, bad tools, guards, approvals, and a safe assistant at the end |
+| [Trick the AI: Security for LLMs and Agents](trick-the-ai/) | 10 of 12 so far (S01–S10) | ~2 min each | How AI assistants are attacked and how to defend them, tested only on our own toy assistants with made-up data: prompt injection, leaked secrets, poisoned memory, bad tools, guards, approvals, and a safe assistant at the end |
 
 Foundations is an optional pre-series: each video ends by pointing to the main episodes that use it.
 
