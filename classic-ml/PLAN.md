@@ -61,3 +61,5 @@ Notes for production:
   straight line 622). One shift of all sums repairs it if the new share is known. For b06: "always no" is right for 88.3% of all customers, but only for 68% of the last 20%: say which customers.
 - **b06** (30 Dec 2026, 2:16): all 45,211 customers, guesses from models that never saw them (five random parts). Always no: 88.3% right, 0 hits. Limit 50%: 89.3% right, recall 17%, precision 67%,
   37,975 euros. Limit 10% (= 5 euros a call / 50 a yes, our own example): 62% right, recall 73%, precision 20%, 93,840 euros. Later 20%: limit 10% earns 70,030, calling everybody 97,585.
+- **b07** (30 Dec 2026, 2:08): Wine Quality without copies (6,497 rows, 5,320 different wines). Error in grades: average 0.69, neighbours raw 0.63, scaled **0.55** (k = 15), straight line 0.55 (no
+  winner). 100 random columns: neighbours 0.63, line 0.56. With the copies left in, k = 1 looks like 0.47, really 0.61. For b08: check that a tree really ignores random columns (the outro says it can).

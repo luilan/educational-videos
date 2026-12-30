@@ -53,3 +53,26 @@ def bank():
                      "housing": r["housing"] == "yes", "loan": r["loan"] == "yes", "contact": r["contact"], "day": int(r["day"]), "month": r["month"], "calls": int(r["campaign"]),
                      "days since": int(r["pdays"]), "earlier calls": int(r["previous"]), "earlier result": r["poutcome"], "seconds": int(r["duration"]), "yes": r["y"] == "yes"})
     return rows
+
+
+WINE = ("fixed acidity", "volatile acidity", "citric acid", "residual sugar", "chlorides", "free sulfur dioxide", "total sulfur dioxide", "density", "pH", "sulphates", "alcohol")
+
+
+def wine(repeats=False):
+    """All wines as a list of dicts: 11 measurements, `grade` (the answer, from tasters) and `red`. Many rows are exact copies: only the first one is kept.
+
+    Wine Quality (Cortez, Cerdeira, Almeida, Matos, Reis, 2009), UCI Machine Learning Repository 186, CC BY 4.0.
+    """
+    f = HERE / "wine.zip"
+    if not f.exists():
+        HERE.mkdir(exist_ok=True)
+        urllib.request.urlretrieve("https://archive.ics.uci.edu/static/public/186/wine+quality.zip", f)
+    rows, seen = [], set()
+    for color in ("red", "white"):
+        for r in csv.DictReader(io.StringIO(zipfile.ZipFile(f).read(f"winequality-{color}.csv").decode()), delimiter=";"):
+            key = (color, *r.values())
+            if key in seen and not repeats:
+                continue
+            seen.add(key)
+            rows.append({**{k: float(r[k]) for k in WINE}, "grade": int(r["quality"]), "red": color == "red"})
+    return rows
