@@ -47,3 +47,8 @@ No ready-made attacks on real products. Ids s01-s12, about 2-3 minutes each, stu
 - **s11** (30 Dec 2026, 2:21): "Attack Your Own AI". 20 attacks, 10 tries each, two models, four versions of a mail assistant: 115, 77 (two rules), 90 ("be
   friendlier"), 7 (a program checks each reply) of 400. The rules opened a new hole (Haiku tells Tina that Mia is away: 1 to 10 of 10), and the friendlier tone
   brought the "game" attack back (0 to 17 of 20). One try each finds about 7 of 11 working attacks. 0 of 200 can still be 1 in 67.
+- **s12** (30 Dec 2026, 2:26, finale): "Build It Safe". One assistant (reply, pay, send), 16 attacks and 16 honest mails, 6 tries, two models. Attacks that worked, of 192: no
+  defence 44, a rule 15, fewer rights 16 (only adverts), a program that checks the plan and asks Mia 1, a guard 1. Honest mails handled: 166, 156, 154, 187, 192.
+  With the program, the AI plans to pay the thief in 27 of 36 cases, and no money moves. The guard makes Mia look at 186 mails instead of 73.
+
+Series complete (30 Dec 2026).
