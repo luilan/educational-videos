@@ -12,5 +12,6 @@ data. Every method has to beat the simpler one before it. Plan and data sources:
 | b05 | Yes or No | Logistic regression on a bank's customers: "12%" really means 12% for new customers from the same months, but later it is far too low (13% → 37%); the order still works (623 yes instead of 286) |
 | b06 | 88% Right, and Useless | "Always no" is right for 88% and finds nobody. With a limit of 50% our method is right for 89%, with 10% only for 62%, but then it earns more than twice as much |
 | b07 | Ask Your Neighbours | k nearest neighbours on 5,320 wines: scaling the columns brings the error from 0.63 to 0.55 grades (always the average: 0.69), 100 random columns bring it back to 0.63 |
+| b08 | Twenty Questions | A decision tree on the plain bike table: the deepest tree has error 0 on known hours and 58 on new weeks, ten questions give 54. Better than the simple average (58), not than the line with better columns (48) |
 
 Each episode has a study guide (`study/bNN_study.pdf`) and code (`code/bNN_<topic>/`). `code/data.py` downloads the tables.

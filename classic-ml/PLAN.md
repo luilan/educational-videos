@@ -63,3 +63,6 @@ Notes for production:
   37,975 euros. Limit 10% (= 5 euros a call / 50 a yes, our own example): 62% right, recall 73%, precision 20%, 93,840 euros. Later 20%: limit 10% earns 70,030, calling everybody 97,585.
 - **b07** (30 Dec 2026, 2:08): Wine Quality without copies (6,497 rows, 5,320 different wines). Error in grades: average 0.69, neighbours raw 0.63, scaled **0.55** (k = 15), straight line 0.55 (no
   winner). 100 random columns: neighbours 0.63, line 0.56. With the copies left in, k = 1 looks like 0.47, really 0.61. For b08: check that a tree really ignores random columns (the outro says it can).
+- **b08** (30 Dec 2026, 1:57): decision tree on the plain table of b02 (8 columns). Trial weeks: best depth 10 (47), deepest tree 0 on known hours and 57 on new ones. Test: tree **54** (49 to 59),
+  simple guess 58 (4 worse, range 0 to 9), raw line 155, line with better columns 48 (still the number to beat). 100 random columns: 54 -> 57, 355 of 797 questions are about noise. `tree.py` has a
+  `Tree` class with `columns`/`rng` for random columns at each question: use it in b09 and b10. A tree can't guess more than it has seen (largest answer 800, largest truth 977).
