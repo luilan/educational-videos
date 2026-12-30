@@ -14,7 +14,7 @@ Prerequisites: Foundations (gradients, probability, train/validation data). PCA 
 | Bikes | 17,379 hours of a bike rental in Washington, 2011-2012: how many bikes in this hour? | UCI 275, Bike Sharing, CC BY 4.0 |
 | Bank | phone calls of a Portuguese bank: does the customer say yes? (few do) | UCI 222, Bank Marketing, CC BY 4.0 |
 | Wine | 6,497 wines, 11 measurements, a grade | UCI 186, Wine Quality, CC BY 4.0 |
-| Penguins | 344 penguins, 3 species, 4 measurements | palmerpenguins; check the licence text before b11 |
+| Penguins | 344 penguins, 3 species, 4 measurements | palmerpenguins, CC0 |
 
 Rules for the scoreboard: bikes are split by time (train on the past, test on later weeks), never at random. The test part is used once per method. Columns
 that give the answer away (in Bikes `casual` and `registered`, in Bank the length of the call) are left out, and b04 shows what happens if they aren't.
@@ -42,5 +42,5 @@ Notes for production:
 
 - Keep the last eight weeks of Bikes unopened until b14, and write in every README which weeks were used.
 - Error bars on every comparison (bootstrap over days, not over hours: hours of one day are alike).
+- "88%" is checked: 88.3% of the 45,211 customers in bank-full.csv said no.
 - The titles are questions of the test, not promises: if boosting doesn't win, the finale says so.
-- Check the numbers in the titles (88%) before b06 is recorded.
