@@ -17,3 +17,4 @@ __pycache__/
 
 # Model checkpoints written by episode code (re-created by running it)
 *.pt
+/classic-ml/code/data/

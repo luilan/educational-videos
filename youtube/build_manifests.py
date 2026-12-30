@@ -269,6 +269,14 @@ BATCHED = {
                      "systems. Every episode has a study guide (PDF) and runnable code."),
         "where": "Episode {n} of Trick the AI. Background: the LLMs in Practice playlist helps, but isn't needed.",
     },
+    "classic-ml": {
+        "prefix": "b", "label": "Classic Machine Learning",
+        "playlist": ("Classic Machine Learning, From Scratch",
+                     "Machine learning for tables, built from scratch with NumPy and tested on real public data: baselines, linear "
+                     "and logistic regression, nearest neighbours, decision trees, random forests, boosting and k-means. Every "
+                     "method has to beat the simpler one before it. Every episode has a study guide (PDF) and runnable code."),
+        "where": "Episode {n} of Classic Machine Learning, From Scratch. Background: the Foundations playlist helps, but isn't needed.",
+    },
 }
 PRACTICE = "llms-in-practice"
 

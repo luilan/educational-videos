@@ -300,3 +300,18 @@ class TrickCover(Scene):
         tb = VGroup(VGroup(Text("Trick", font_size=84, weight=BOLD, color=YELLOW), Text("the AI", font_size=84, weight=BOLD)).arrange(RIGHT, buff=0.35),
                     Text("Security for AI assistants, tested", font_size=30, color=GREY_B)).arrange(DOWN, buff=0.25)
         self.add(fit(tb, VGroup(paper, body), Text("attack it · measure it · protect it", font_size=24, color=GREY_C)))
+
+
+class ClassicCover(Scene):
+    def construct(self):
+        # a small tree that sorts dots, and the scoreboard idea: each method has to beat the one before
+        node = lambda t, c: VGroup(RoundedRectangle(corner_radius=0.12, width=0.5 + 0.2 * len(t), height=0.7, color=c, fill_color=c, fill_opacity=0.2),
+                                   Text(t, font_size=26))
+        root = node("8 in the morning?", YELLOW).move_to([0, 1.3, 0])
+        kids = VGroup(node("a workday?", YELLOW).move_to([-1.7, 0, 0]), node("174 bikes", GREEN_C).move_to([1.9, 0, 0]),
+                      node("448 bikes", GREEN_C).move_to([-2.7, -1.3, 0]), node("99 bikes", GREEN_C).move_to([0, -1.3, 0]))
+        link = lambda a, b: Line(a.get_bottom(), b.get_top(), color=GREY_B, stroke_width=4)
+        art = VGroup(link(root, kids[0]), link(root, kids[1]), link(kids[0], kids[2]), link(kids[0], kids[3]), root, kids)
+        tb = VGroup(Text("Classic", font_size=84, weight=BOLD, color=YELLOW), Text("Machine Learning", font_size=60, weight=BOLD),
+                    Text("From scratch, on real tables", font_size=30, color=GREY_B)).arrange(DOWN, buff=0.22)
+        self.add(fit(tb, art, Text("baselines · lines · trees · forests · boosting · groups", font_size=22, color=GREY_C)))

@@ -1,0 +1,10 @@
+# Classic Machine Learning, From Scratch
+
+Most machine learning in companies works on tables, not on text. This series builds the classic methods with NumPy only, and tests them on real public
+data. Every method has to beat the simpler one before it. Plan and data sources: [PLAN.md](PLAN.md).
+
+| Episode | Title | What we found |
+|---|---|---|
+| b01 | Beat the Average | Bike rentals per hour: the average of the whole past is wrong by 199 bikes, an average per hour and kind of day from the last eight weeks by 58 |
+
+Each episode has a study guide (`study/bNN_study.pdf`) and code (`code/bNN_<topic>/`). `code/data.py` downloads the tables.

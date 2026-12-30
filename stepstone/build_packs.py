@@ -105,7 +105,12 @@ SERIES = {
                      "requires": [], "subject": "AI security",
                      "cover": "youtube/covers/TrickCover.jpg",
                      "description": "How AI assistants get fooled and how to protect them: every attack and every defence "
-                                    "tested on our own small assistants."}
+                                    "tested on our own small assistants."},
+    "classic-ml": {"prefix": "b", "title": "Classic Machine Learning, From Scratch", "order": 15,
+                   "requires": [], "subject": "Machine learning",
+                   "cover": "youtube/covers/ClassicCover.jpg",
+                   "description": "Machine learning for tables, from scratch: every method has to beat the simpler one before it, "
+                                  "on real public data."}
 }
 
 

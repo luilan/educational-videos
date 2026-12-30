@@ -44,3 +44,9 @@ Notes for production:
 - Error bars on every comparison (bootstrap over days, not over hours: hours of one day are alike).
 - "88%" is checked: 88.3% of the 45,211 customers in bank-full.csv said no.
 - The titles are questions of the test, not promises: if boosting doesn't win, the finale says so.
+
+## Done
+
+- **b01** (30 Dec 2026, 2:14): test weeks 11 Sept to 5 Nov 2012. Wrong by (bikes an hour): average of the past 199, by hour and kind of day 118, the same from the last 8 weeks
+  58, same hour last week 62 (difference 4, range -4 to 12: no winner). The rental grew from 73 to 281 bikes an hour. **The number to beat: 58.** For b02: the line needs a column
+  for growth, or only recent data, or it will be too low as well.
