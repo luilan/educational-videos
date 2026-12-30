@@ -128,13 +128,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 15,
-   "content_hash": "99bcc635f9982ba2",
-   "file": "frontier-v15.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v15.zip",
-   "size": 13390624,
-   "sha256": "0b21bd1e0797246d062a85c34615a72f9cde4b35a111000c2dfa98f6cab3175c",
-   "lessons": 27
+   "version": 16,
+   "content_hash": "175c30a675fba643",
+   "file": "frontier-v16.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v16.zip",
+   "size": 13881978,
+   "sha256": "139f548b5529706bdcb6aa5d2af080316fd182fe0cccc770811aed41165b4389",
+   "lessons": 28
   },
   {
    "id": "interpretability",
@@ -218,6 +218,21 @@
    "size": 9396779,
    "sha256": "589c63b152569c57158fe2831d075ad98def3f9d050d38b9ca8a9fbef9513e11",
    "lessons": 17
+  },
+  {
+   "id": "trick-the-ai",
+   "title": "Trick the AI",
+   "description": "How AI assistants get fooled and how to protect them: every attack and every defence tested on our own small assistants.",
+   "subject": "AI security",
+   "order": 14,
+   "requires": [],
+   "version": 1,
+   "content_hash": "4564a21b316f4114",
+   "file": "trick-the-ai-v1.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/trick-the-ai-v1.zip",
+   "size": 4073204,
+   "sha256": "fb619623b5211495c152d98b44c8d8c6e75f91b81324858a44b82d542ff2e5ac",
+   "lessons": 10
   }
  ],
  "app": {
