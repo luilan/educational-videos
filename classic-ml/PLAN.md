@@ -1,0 +1,46 @@
+# Classic Machine Learning, From Scratch (planned 30 Dec 2026)
+
+Most of the machine learning that runs in companies isn't a language model. It is a table with rows and columns, and a method that is 20 to 100 years
+old. This series builds the most important ones with NumPy only, tests them on real public tables, and asks each time: **is it better than the
+simple thing we had before?** Every method goes on one scoreboard, and stays there until the finale.
+
+About 2-2.5 minutes each, study guide and code as usual. Ids b01-b14, code in `code/bNN_<topic>/`. No machine learning library: every method is written in NumPy.
+Prerequisites: Foundations (gradients, probability, train/validation data). PCA is already in Math for ML (m05), so it isn't repeated here.
+
+## Data (downloaded by a script, not copied into the repo)
+
+| Name | What | Source and licence |
+|---|---|---|
+| Bikes | 17,379 hours of a bike rental in Washington, 2011-2012: how many bikes in this hour? | UCI 275, Bike Sharing, CC BY 4.0 |
+| Bank | phone calls of a Portuguese bank: does the customer say yes? (few do) | UCI 222, Bank Marketing, CC BY 4.0 |
+| Wine | 6,497 wines, 11 measurements, a grade | UCI 186, Wine Quality, CC BY 4.0 |
+| Penguins | 344 penguins, 3 species, 4 measurements | palmerpenguins; check the licence text before b11 |
+
+Rules for the scoreboard: bikes are split by time (train on the past, test on later weeks), never at random. The test part is used once per method. Columns
+that give the answer away (in Bikes `casual` and `registered`, in Bank the length of the call) are left out, and b04 shows what happens if they aren't.
+
+## Episodes
+
+| Id | Title | Idea | Test |
+|---|---|---|---|
+| b01 | Beat the Average | A baseline first: the average, then the average for this hour of the day. A model is only good compared with something | Bikes: error of three guesses without any learning method |
+| b02 | The Best Straight Line | Linear regression: squared error, solved in one step or by gradient descent | Bikes: line on temperature, then on all columns; both ways give the same weights |
+| b03 | Give It Better Columns | An hour is not a number (23 is next to 0): categories, and columns that work together | Bikes: the same linear method with raw and with better columns |
+| b04 | Too Good to Be True | Leakage: a column that knows the answer; a random split that shows the future | Bank and Bikes: score with and without the leak |
+| b05 | Yes or No | Logistic regression: from a number to a probability | Bank: probabilities against what really happened |
+| b06 | 88% Right, and Useless | Rare cases: accuracy, hits, false alarms, and where to put the limit | Bank: always "no" against a model; the limit from the cost of a call |
+| b07 | Ask Your Neighbours | k nearest neighbours; distance needs scaling; many columns make everybody far away | Wine: k, scaling, and useless extra columns |
+| b08 | Twenty Questions | Decision trees: the best question first; deep trees learn the noise | Bikes: depth against error on known and on new weeks |
+| b09 | Ask a Crowd | Random forests: many different trees, averaged | Bikes: 1 to 200 trees; what happens if all trees are the same |
+| b10 | Learn from the Mistakes | Gradient boosting: each small tree corrects the ones before | Bikes: the scoreboard's main candidate; when more trees make it worse |
+| b11 | Groups Without Names | k-means: groups without labels, and why the start matters | Penguins: groups against the real species; bad starts; how many groups? |
+| b12 | Which Column Matters? | Shuffle one column and look at the error; two columns that say the same hide each other | Bikes: importance, and a copy of a column that halves it |
+| b13 | Tables Against Neural Networks | A small network, and a language model that reads rows, against boosting | Bikes and Bank: same split, same rules, with training time |
+| b14 | The Whole Scoreboard | Finale: all methods, with error bars, time and size: which one would you use? | Everything on the last weeks, which no episode has used |
+
+Notes for production:
+
+- Keep the last eight weeks of Bikes unopened until b14, and write in every README which weeks were used.
+- Error bars on every comparison (bootstrap over days, not over hours: hours of one day are alike).
+- The titles are questions of the test, not promises: if boosting doesn't win, the finale says so.
+- Check the numbers in the titles (88%) before b06 is recorded.
