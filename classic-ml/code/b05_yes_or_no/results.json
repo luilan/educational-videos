@@ -1,0 +1,556 @@
+{
+ "share of yes, each 5% of the customers": [
+  0.021238938053097345,
+  0.03847854931446263,
+  0.03185840707964602,
+  0.04290137107474569,
+  0.045575221238938056,
+  0.0508624502432552,
+  0.07079646017699115,
+  0.05749668288367979,
+  0.06017699115044248,
+  0.06191950464396285,
+  0.06280406899601947,
+  0.060619469026548675,
+  0.04688191065900044,
+  0.16238938053097346,
+  0.13445378151260504,
+  0.12787610619469025,
+  0.08314904909332153,
+  0.23805309734513275,
+  0.41220698805838124,
+  0.5298540468819106
+ ],
+ "tests": {
+  "learn": {
+   "customers": 27126,
+   "yes": 0.06727862567278625,
+   "average guess": 0.06728834852877044,
+   "log loss": 0.23634118305871155,
+   "log loss of one number": 0.24654202088074625,
+   "line below 0": 248,
+   "line smallest": -0.030803785375662952,
+   "line largest": 0.4306705118852701,
+   "smallest": 0.011449640531829583,
+   "largest": 0.5889930869068484,
+   "groups": [
+    {
+     "from": 0,
+     "to": 0.03,
+     "customers": 2806,
+     "guess": 0.02525671815087494,
+     "really": 0.02886671418389166
+    },
+    {
+     "from": 0.03,
+     "to": 0.06,
+     "customers": 10808,
+     "guess": 0.04440013328543268,
+     "really": 0.04330125832716506
+    },
+    {
+     "from": 0.06,
+     "to": 0.1,
+     "customers": 9354,
+     "guess": 0.07710490298341256,
+     "really": 0.07547573230703443
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "customers": 3973,
+     "guess": 0.12411875467544892,
+     "really": 0.12761137679335516
+    },
+    {
+     "from": 0.2,
+     "to": 0.4,
+     "customers": 143,
+     "guess": 0.2855694689551561,
+     "really": 0.2727272727272727
+    },
+    {
+     "from": 0.4,
+     "to": 1,
+     "customers": 42,
+     "guess": 0.45993432424115277,
+     "really": 0.5714285714285714
+    }
+   ],
+   "first 10%": 2712,
+   "yes among them": 436,
+   "yes by chance": 182.45963282459633,
+   "yes among them, line": 423,
+   "shifted": {
+    "log loss": 0.23634118228659426,
+    "groups": [
+     {
+      "from": 0,
+      "to": 0.03,
+      "customers": 2808,
+      "guess": 0.025256188083036087,
+      "really": 0.028846153846153848
+     },
+     {
+      "from": 0.03,
+      "to": 0.06,
+      "customers": 10808,
+      "guess": 0.04439895764093068,
+      "really": 0.04330125832716506
+     },
+     {
+      "from": 0.06,
+      "to": 0.1,
+      "customers": 9352,
+      "guess": 0.07709727858115795,
+      "really": 0.07549187339606502
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "customers": 3973,
+      "guess": 0.12410155287085223,
+      "really": 0.12761137679335516
+     },
+     {
+      "from": 0.2,
+      "to": 0.4,
+      "customers": 143,
+      "guess": 0.2855375854326934,
+      "really": 0.2727272727272727
+     },
+     {
+      "from": 0.4,
+      "to": 1,
+      "customers": 42,
+      "guess": 0.45989514561655037,
+      "really": 0.5714285714285714
+     }
+    ]
+   }
+  },
+  "same time": {
+   "customers": 9042,
+   "yes": 0.0672417606724176,
+   "average guess": 0.06775610724378066,
+   "log loss": 0.23466094568769033,
+   "log loss of one number": 0.24644509306486445,
+   "line below 0": 84,
+   "line smallest": -0.024578278619719417,
+   "line largest": 0.4005904596651512,
+   "smallest": 0.013650531659611121,
+   "largest": 0.5341948252029546,
+   "groups": [
+    {
+     "from": 0,
+     "to": 0.03,
+     "customers": 891,
+     "guess": 0.025267397749554936,
+     "really": 0.014590347923681257
+    },
+    {
+     "from": 0.03,
+     "to": 0.06,
+     "customers": 3588,
+     "guess": 0.04407988430546474,
+     "really": 0.04431438127090301
+    },
+    {
+     "from": 0.06,
+     "to": 0.1,
+     "customers": 3128,
+     "guess": 0.07708678496135489,
+     "really": 0.0792838874680307
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "customers": 1364,
+     "guess": 0.12331846939269558,
+     "really": 0.11950146627565983
+    },
+    {
+     "from": 0.2,
+     "to": 0.4,
+     "customers": 56,
+     "guess": 0.2844731806177109,
+     "really": 0.30357142857142855
+    },
+    {
+     "from": 0.4,
+     "to": 1,
+     "customers": 15,
+     "guess": 0.4476327793371425,
+     "really": 0.5333333333333333
+    }
+   ],
+   "first 10%": 904,
+   "yes among them": 146,
+   "yes by chance": 60.786551647865515,
+   "yes among them, line": 143,
+   "shifted": {
+    "log loss": 0.2346587926230451,
+    "groups": [
+     {
+      "from": 0,
+      "to": 0.03,
+      "customers": 918,
+      "guess": 0.02520403315234313,
+      "really": 0.015250544662309368
+     },
+     {
+      "from": 0.03,
+      "to": 0.06,
+      "customers": 3610,
+      "guess": 0.04405000138294661,
+      "really": 0.04404432132963989
+     },
+     {
+      "from": 0.06,
+      "to": 0.1,
+      "customers": 3107,
+      "guess": 0.07696581692092952,
+      "really": 0.08014161570646926
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "customers": 1337,
+      "guess": 0.12295259322947315,
+      "really": 0.12041884816753927
+     },
+     {
+      "from": 0.2,
+      "to": 0.4,
+      "customers": 55,
+      "guess": 0.28433044405099883,
+      "really": 0.3090909090909091
+     },
+     {
+      "from": 0.4,
+      "to": 1,
+      "customers": 15,
+      "guess": 0.4455738553182075,
+      "really": 0.5333333333333333
+     }
+    ]
+   }
+  },
+  "later": {
+   "customers": 9043,
+   "yes": 0.31582439455932765,
+   "average guess": 0.12919225217187577,
+   "log loss": 0.6919333436323072,
+   "log loss of one number": 0.9000344468653966,
+   "line below 0": 14,
+   "line smallest": -0.02166379103220287,
+   "line largest": 0.4412237215243136,
+   "smallest": 0.014292781372931222,
+   "largest": 0.631099280787201,
+   "groups": [
+    {
+     "from": 0,
+     "to": 0.03,
+     "customers": 130,
+     "guess": 0.025453460943482595,
+     "really": 0.13846153846153847
+    },
+    {
+     "from": 0.03,
+     "to": 0.06,
+     "customers": 2044,
+     "guess": 0.04790551193177802,
+     "really": 0.15655577299412915
+    },
+    {
+     "from": 0.06,
+     "to": 0.1,
+     "customers": 3281,
+     "guess": 0.07852860201232566,
+     "really": 0.2307223407497714
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "customers": 2264,
+     "guess": 0.1318340865803724,
+     "really": 0.3745583038869258
+    },
+    {
+     "from": 0.2,
+     "to": 0.4,
+     "customers": 741,
+     "guess": 0.3168257061947652,
+     "really": 0.6815114709851552
+    },
+    {
+     "from": 0.4,
+     "to": 1,
+     "customers": 583,
+     "guess": 0.4736966664980118,
+     "really": 0.6998284734133791
+    }
+   ],
+   "first 10%": 904,
+   "yes among them": 623,
+   "yes by chance": 285.5052526816322,
+   "yes among them, line": 622,
+   "shifted": {
+    "log loss": 0.5561424173145533,
+    "groups": [
+     {
+      "from": 0.03,
+      "to": 0.06,
+      "customers": 2,
+      "guess": 0.0540071414517761,
+      "really": 0.0
+     },
+     {
+      "from": 0.06,
+      "to": 0.1,
+      "customers": 110,
+      "guess": 0.08745319477062885,
+      "really": 0.14545454545454545
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "customers": 2329,
+      "guess": 0.16197690186132552,
+      "really": 0.1580077286389008
+     },
+     {
+      "from": 0.2,
+      "to": 0.4,
+      "customers": 4789,
+      "guess": 0.28036342457750774,
+      "really": 0.28210482355397787
+     },
+     {
+      "from": 0.4,
+      "to": 1,
+      "customers": 1813,
+      "guess": 0.621272746583351,
+      "really": 0.6183121897407612
+     }
+    ]
+   }
+  }
+ },
+ "weights": {
+  "constant": -1.0072118088445714,
+  "age": -0.6367666082638643,
+  "balance": 0.7223027721980467,
+  "minus": 0.22150263522264796,
+  "housing": -0.22348475858055122,
+  "loan": -0.25804490988354467,
+  "default": 0.14903814020221842,
+  "earlier calls": 0.0930799948389263,
+  "admin.": -0.11731812271920435,
+  "blue-collar": -0.19501493716775245,
+  "entrepreneur": -0.09291366796561273,
+  "housemaid": -0.5693325365622423,
+  "management": -0.19645698634408404,
+  "retired": 0.48453802760916853,
+  "self-employed": -0.0633016369583784,
+  "services": -0.2991842379798003,
+  "student": 0.21430593373776113,
+  "technician": -0.22337572046454102,
+  "unemployed": -0.028052137223493347,
+  "unknown": -0.7976339370507775,
+  "earlier failure": -0.9540757462638331,
+  "earlier other": -0.6750526805997848,
+  "earlier success": 1.1429345640452226,
+  "earlier unknown": -0.521017946026173,
+  "primary": -0.3050986192498822,
+  "secondary": -0.2837266843115308,
+  "tertiary": -0.08355571448836965,
+  "cellular": -0.07170804025975232,
+  "telephone": -0.1378698315340385,
+  "single": -0.19539310318622763,
+  "married": -0.5900441878406468,
+  "divorced": -0.22177451781769003
+ },
+ "examples": [
+  {
+   "age": 32,
+   "job": "management",
+   "housing": true,
+   "loan": false,
+   "earlier result": "success",
+   "balance": 2667,
+   "yes": false,
+   "guess": 0.44236275096085126
+  },
+  {
+   "age": 27,
+   "job": "admin.",
+   "housing": false,
+   "loan": false,
+   "earlier result": "success",
+   "balance": 73,
+   "yes": false,
+   "guess": 0.36139132732611595
+  },
+  {
+   "age": 51,
+   "job": "technician",
+   "housing": true,
+   "loan": true,
+   "earlier result": "success",
+   "balance": 1347,
+   "yes": false,
+   "guess": 0.25322397776972233
+  },
+  {
+   "age": 58,
+   "job": "retired",
+   "housing": false,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 6570,
+   "yes": false,
+   "guess": 0.20582434483667264
+  },
+  {
+   "age": 60,
+   "job": "retired",
+   "housing": false,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 10500,
+   "yes": false,
+   "guess": 0.18208821952992815
+  },
+  {
+   "age": 35,
+   "job": "student",
+   "housing": false,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 100,
+   "yes": false,
+   "guess": 0.17072765856658298
+  },
+  {
+   "age": 28,
+   "job": "student",
+   "housing": false,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 305,
+   "yes": false,
+   "guess": 0.16388103181247893
+  },
+  {
+   "age": 32,
+   "job": "unemployed",
+   "housing": false,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 507,
+   "yes": false,
+   "guess": 0.15967145231802962
+  },
+  {
+   "age": 30,
+   "job": "entrepreneur",
+   "housing": false,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 1192,
+   "yes": false,
+   "guess": 0.1574246664227385
+  },
+  {
+   "age": 49,
+   "job": "management",
+   "housing": false,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 20727,
+   "yes": false,
+   "guess": 0.15501112944618797
+  },
+  {
+   "age": 45,
+   "job": "blue-collar",
+   "housing": false,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 534,
+   "yes": false,
+   "guess": 0.07575318168068912
+  },
+  {
+   "age": 40,
+   "job": "unemployed",
+   "housing": true,
+   "loan": false,
+   "earlier result": "failure",
+   "balance": 507,
+   "yes": false,
+   "guess": 0.07574392415584713
+  },
+  {
+   "age": 53,
+   "job": "unemployed",
+   "housing": false,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 142,
+   "yes": false,
+   "guess": 0.07570749655539005
+  },
+  {
+   "age": 44,
+   "job": "blue-collar",
+   "housing": true,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": -295,
+   "yes": false,
+   "guess": 0.024169889831507786
+  },
+  {
+   "age": 44,
+   "job": "blue-collar",
+   "housing": false,
+   "loan": true,
+   "earlier result": "unknown",
+   "balance": -82,
+   "yes": false,
+   "guess": 0.023368030450650584
+  },
+  {
+   "age": 44,
+   "job": "services",
+   "housing": true,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": -22,
+   "yes": false,
+   "guess": 0.022292107977209877
+  },
+  {
+   "age": 35,
+   "job": "blue-collar",
+   "housing": true,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 0,
+   "yes": false,
+   "guess": 0.02102070533107578
+  },
+  {
+   "age": 34,
+   "job": "services",
+   "housing": true,
+   "loan": false,
+   "earlier result": "unknown",
+   "balance": 0,
+   "yes": false,
+   "guess": 0.019099587363195746
+  }
+ ]
+}

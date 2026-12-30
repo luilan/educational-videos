@@ -57,3 +57,5 @@ Notes for production:
 - **b04** (30 Dec 2026, 2:10): `registered` + `casual` give 0, one of them 15; "copy the neighbour hours" 38 on a random split and 229 on later weeks; bank: yes in 0.2% of the calls under a minute,
   48% over ten minutes. Yes among the first 904 of 9,043 later customers: chance 286, honest columns 631, only the call length 599. For b05: `bank()` in data.py, split by time (first 80%); the share of
   yes jumps from 7% (old) to 32% (new), so probabilities will be too low: show it.
+- **b05** (30 Dec 2026, 2:16): logistic regression; same months: 12% guessed, 12% real; later months: 13% guessed, 37% real (yes went from 7% to 32%), but 623 yes among the first 904 (chance 286,
+  straight line 622). One shift of all sums repairs it if the new share is known. For b06: "always no" is right for 88.3% of all customers, but only for 68% of the last 20%: say which customers.
