@@ -66,3 +66,6 @@ Notes for production:
 - **b08** (30 Dec 2026, 1:57): decision tree on the plain table of b02 (8 columns). Trial weeks: best depth 10 (47), deepest tree 0 on known hours and 57 on new ones. Test: tree **54** (49 to 59),
   simple guess 58 (4 worse, range 0 to 9), raw line 155, line with better columns 48 (still the number to beat). 100 random columns: 54 -> 57, 355 of 797 questions are about noise. `tree.py` has a
   `Tree` class with `columns`/`rng` for random columns at each question: use it in b09 and b10. A tree can't guess more than it has seen (largest answer 800, largest truth 977).
+- **b09** (30 Dec 2026, 2:08): random forest on the plain table, 200 deep trees, rows drawn again, 6 of 8 columns at each question (chosen on the trial weeks: 42.7; few columns are bad here, because
+  the hour is needed). Test: **41.3** (38 to 46), better than the line with better columns by 6.3 (3.0 to 9.6). One tree alone 66, five identical trees 58. **New number to beat: 41.** Half forest and half
+  line: 42.5, no gain. Out-of-bag error is 25, far too good, because the unseen hours have known neighbours in time (b04's leak). For b10: boosting must beat 41.3 with settings from the trial weeks.
