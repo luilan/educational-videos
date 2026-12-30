@@ -8,5 +8,6 @@ data. Every method has to beat the simpler one before it. Plan and data sources:
 | b01 | Beat the Average | Bike rentals per hour: the average of the whole past is wrong by 199 bikes, an average per hour and kind of day from the last eight weeks by 58 |
 | b02 | The Best Straight Line | Linear regression with all columns is wrong by 155: it loses to the simple average, because the hour is only a number to it |
 | b03 | Give It Better Columns | The same method with a column for each hour, its growth and the weather by time of day is wrong by 48, and beats the simple average (58) |
+| b04 | Too Good to Be True | Three leaks: a column with the answer (48 → 0), a random split (38, but 229 on later weeks), and the length of a call that nobody knows before the call |
 
 Each episode has a study guide (`study/bNN_study.pdf`) and code (`code/bNN_<topic>/`). `code/data.py` downloads the tables.

@@ -54,3 +54,6 @@ Notes for production:
   weights. "Bad weather" has the weight +36 next to humidity, but on its own worse weather means fewer bikes. For b03: hour as 24 columns, hour x workday, and growth; same method.
 - **b03** (30 Dec 2026, 2:24): same linear method; each hour a column 110, by kind of day 88, growth for each hour 52, weather by part of the day **48** (better than the simple guess by 5 to 16).
   Columns chosen on trial weeks (17 July to 10 Sept 2012). With growth in the table, the last 8 weeks only are worse (66). **New number to beat: 48.** The line uses the real weather of each hour.
+- **b04** (30 Dec 2026, 2:10): `registered` + `casual` give 0, one of them 15; "copy the neighbour hours" 38 on a random split and 229 on later weeks; bank: yes in 0.2% of the calls under a minute,
+  48% over ten minutes. Yes among the first 904 of 9,043 later customers: chance 286, honest columns 631, only the call length 599. For b05: `bank()` in data.py, split by time (first 80%); the share of
+  yes jumps from 7% (old) to 32% (new), so probabilities will be too low: show it.

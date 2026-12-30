@@ -35,3 +35,21 @@ def bikes(sealed=False):
 def split(rows):
     """Past and test weeks. Never at random: a forecast can't know the future."""
     return [r for r in rows if r["day"] < TEST], [r for r in rows if TEST <= r["day"] < SEALED]
+
+
+def bank():
+    """All customers as a list of dicts, in order of the calls (May 2008 to November 2010). `yes` is the answer. `seconds` is the length of the last call.
+
+    Bank Marketing (Moro, Rita, Cortez, 2014), UCI Machine Learning Repository 222, CC BY 4.0, file bank-full.csv.
+    """
+    f = HERE / "bank.zip"
+    if not f.exists():
+        HERE.mkdir(exist_ok=True)
+        urllib.request.urlretrieve("https://archive.ics.uci.edu/static/public/222/bank+marketing.zip", f)
+    inner = zipfile.ZipFile(io.BytesIO(zipfile.ZipFile(f).read("bank.zip")))
+    rows = []
+    for r in csv.DictReader(io.StringIO(inner.read("bank-full.csv").decode()), delimiter=";"):
+        rows.append({"age": int(r["age"]), "job": r["job"], "marital": r["marital"], "education": r["education"], "default": r["default"] == "yes", "balance": int(r["balance"]),
+                     "housing": r["housing"] == "yes", "loan": r["loan"] == "yes", "contact": r["contact"], "day": int(r["day"]), "month": r["month"], "calls": int(r["campaign"]),
+                     "days since": int(r["pdays"]), "earlier calls": int(r["previous"]), "earlier result": r["poutcome"], "seconds": int(r["duration"]), "yes": r["y"] == "yes"})
+    return rows

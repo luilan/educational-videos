@@ -1,0 +1,53 @@
+{
+ "honest": 47.65992091349596,
+ "with registered": 15.347925180760544,
+ "with registered and casual": 1.0682057744295294e-09,
+ "share registered": 0.8238321372921061,
+ "random split": {
+  "neighbour hours": 38.31422018348624,
+  "our line": 37.402400537207896,
+  "mean": 190.16743119266056
+ },
+ "later weeks": {
+  "neighbour hours": 229.31957186544344,
+  "our line": 47.65992091349596,
+  "mean": 288.49847094801225
+ },
+ "bank": {
+  "old": 36168,
+  "new": 9043,
+  "yes old": 0.06726940942269409,
+  "yes new": 0.31582439455932765,
+  "first": 904,
+  "by chance": {
+   "yes among the first": 285.5052526816322
+  },
+  "what the bank knows": {
+   "yes among the first": 631
+  },
+  "with the call length": {
+   "yes among the first": 676
+  },
+  "only the call length": {
+   "yes among the first": 599
+  },
+  "by length": {
+   "under 1 minute": [
+    4659,
+    0.0019317450096587251
+   ],
+   "1 to 5 minutes": [
+    28223,
+    0.06423838713106332
+   ],
+   "5 to 10 minutes": [
+    8527,
+    0.19115749970681364
+   ],
+   "over 10 minutes": [
+    3802,
+    0.48316675433982115
+   ]
+  }
+ }
+}
