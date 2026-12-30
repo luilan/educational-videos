@@ -50,3 +50,5 @@ Notes for production:
 - **b01** (30 Dec 2026, 2:14): test weeks 11 Sept to 5 Nov 2012. Wrong by (bikes an hour): average of the past 199, by hour and kind of day 118, the same from the last 8 weeks
   58, same hour last week 62 (difference 4, range -4 to 12: no winner). The rental grew from 73 to 281 bikes an hour. **The number to beat: 58.** For b02: the line needs a column
   for growth, or only recent data, or it will be too low as well.
+- **b02** (30 Dec 2026, 2:16): line on temperature 185, all columns 155, only the last 8 weeks 151; the simple guess (58) wins clearly. Normal equations and gradient descent give the same
+  weights. "Bad weather" has the weight +36 next to humidity, but on its own worse weather means fewer bikes. For b03: hour as 24 columns, hour x workday, and growth; same method.
