@@ -59,3 +59,5 @@ Notes for production:
   yes jumps from 7% (old) to 32% (new), so probabilities will be too low: show it.
 - **b05** (30 Dec 2026, 2:16): logistic regression; same months: 12% guessed, 12% real; later months: 13% guessed, 37% real (yes went from 7% to 32%), but 623 yes among the first 904 (chance 286,
   straight line 622). One shift of all sums repairs it if the new share is known. For b06: "always no" is right for 88.3% of all customers, but only for 68% of the last 20%: say which customers.
+- **b06** (30 Dec 2026, 2:16): all 45,211 customers, guesses from models that never saw them (five random parts). Always no: 88.3% right, 0 hits. Limit 50%: 89.3% right, recall 17%, precision 67%,
+  37,975 euros. Limit 10% (= 5 euros a call / 50 a yes, our own example): 62% right, recall 73%, precision 20%, 93,840 euros. Later 20%: limit 10% earns 70,030, calling everybody 97,585.

@@ -10,5 +10,6 @@ data. Every method has to beat the simpler one before it. Plan and data sources:
 | b03 | Give It Better Columns | The same method with a column for each hour, its growth and the weather by time of day is wrong by 48, and beats the simple average (58) |
 | b04 | Too Good to Be True | Three leaks: a column with the answer (48 → 0), a random split (38, but 229 on later weeks), and the length of a call that nobody knows before the call |
 | b05 | Yes or No | Logistic regression on a bank's customers: "12%" really means 12% for new customers from the same months, but later it is far too low (13% → 37%); the order still works (623 yes instead of 286) |
+| b06 | 88% Right, and Useless | "Always no" is right for 88% and finds nobody. With a limit of 50% our method is right for 89%, with 10% only for 62%, but then it earns more than twice as much |
 
 Each episode has a study guide (`study/bNN_study.pdf`) and code (`code/bNN_<topic>/`). `code/data.py` downloads the tables.
