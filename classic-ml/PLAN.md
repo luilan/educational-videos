@@ -52,3 +52,5 @@ Notes for production:
   for growth, or only recent data, or it will be too low as well.
 - **b02** (30 Dec 2026, 2:16): line on temperature 185, all columns 155, only the last 8 weeks 151; the simple guess (58) wins clearly. Normal equations and gradient descent give the same
   weights. "Bad weather" has the weight +36 next to humidity, but on its own worse weather means fewer bikes. For b03: hour as 24 columns, hour x workday, and growth; same method.
+- **b03** (30 Dec 2026, 2:24): same linear method; each hour a column 110, by kind of day 88, growth for each hour 52, weather by part of the day **48** (better than the simple guess by 5 to 16).
+  Columns chosen on trial weeks (17 July to 10 Sept 2012). With growth in the table, the last 8 weeks only are worse (66). **New number to beat: 48.** The line uses the real weather of each hour.
