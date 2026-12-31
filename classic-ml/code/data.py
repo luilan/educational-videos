@@ -76,3 +76,20 @@ def wine(repeats=False):
             seen.add(key)
             rows.append({**{k: float(r[k]) for k in WINE}, "grade": int(r["quality"]), "red": color == "red"})
     return rows
+
+
+PENGUIN = ("bill length", "bill depth", "flipper length", "body mass")
+
+
+def penguins():
+    """The penguins with all four measurements (342 of 344), as a list of dicts. `species` is only for checking: the method doesn't see it.
+
+    Palmer Penguins (Horst, Hill, Gorman, 2020), data collected by Kristen Gorman and the Palmer Station LTER, CC0.
+    """
+    f = HERE / "penguins.csv"
+    if not f.exists():
+        HERE.mkdir(exist_ok=True)
+        urllib.request.urlretrieve("https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv", f)
+    old = ("bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g")
+    return [{**{n: float(r[o]) for n, o in zip(PENGUIN, old)}, "species": r["species"], "island": r["island"], "sex": r["sex"]}
+            for r in csv.DictReader(open(f)) if all(r[o] != "NA" for o in old)]
