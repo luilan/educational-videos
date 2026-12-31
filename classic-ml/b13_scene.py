@@ -131,7 +131,7 @@ class NeuralVideo(ClassicScene):
             self.play(FadeIn(m), FadeIn(VGroup(Line([a, y, 0], [b, y, 0], stroke_width=3), *[Line([x, y - 0.1, 0], [x, y + 0.1, 0], stroke_width=3) for x in (a, b)])), run_time=0.3)
         self.at("only")
         self.play(FadeIn(Text("white lines: 95% range over the 14 days", font_size=22, color=GREY_B).move_to([0, -1.6, 0])), run_time=0.3)
-        self.at("close")
+        self.at("these")
         self.play(FadeIn(Text("37, 40, 43: too close to call", font_size=36, color=GUESS).move_to([0, -2.4, 0])), run_time=0.3)
         self.end_section()
 
@@ -146,7 +146,7 @@ class NeuralVideo(ClassicScene):
         self.play(FadeIn(rows), FadeIn(Text("known hours\nin the text", font_size=22, color=GREY_B).move_to([3.6, 0.8, 0])), run_time=0.4)
         self.at("far")
         self.play(FadeIn(Text("(we divide its answers by 1.7 again)", font_size=22, color=GREY_B).move_to([0, -0.55, 0])), run_time=0.3)
-        self.at("37")
+        self.at("but")
         self.play(FadeIn(self.score("normal", B["sonnet"]["14 days"], -1.3, GUESS, top=100)), FadeIn(self.score("times 1.7", B["sonnet, times 1.7"]["14 days"], -1.95, GUESS, top=100)), run_time=0.3)
         self.end_section()
 

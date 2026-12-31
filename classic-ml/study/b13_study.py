@@ -43,7 +43,7 @@ forest 41.3. The difference is 1.6 bikes, with a range from −0.4 to 3.7. Zero 
         "title": "A language model reads the table",
         "segment": (57.7, 102.0),
         "figures": [{"t": 69.0, "caption": "Text in, 24 numbers out. This was one of its better days."},
-                    {"t": 87.0, "caption": "Fourteen days, the same for everybody."}],
+                    {"t": 87.2, "caption": "Fourteen days, the same for everybody."}],
         "body": [
             """<p><b>No training.</b> We never change the language model. We write the last two weeks (336 hours) as text, then a new day without the bikes, and ask for 24 numbers. For each day we ask three times and take the
 average.</p>""",
