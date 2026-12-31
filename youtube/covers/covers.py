@@ -315,3 +315,15 @@ class ClassicCover(Scene):
         tb = VGroup(Text("Classic", font_size=84, weight=BOLD, color=YELLOW), Text("Machine Learning", font_size=60, weight=BOLD),
                     Text("From scratch, on real tables", font_size=30, color=GREY_B)).arrange(DOWN, buff=0.22)
         self.add(fit(tb, art, Text("baselines · lines · trees · forests · boosting · groups", font_size=22, color=GREY_C)))
+
+
+class WhyCover(Scene):
+    def construct(self):
+        # episode 2's idea: two things move together, because a third one moves both
+        node = lambda t, c: VGroup(RoundedRectangle(corner_radius=0.15, width=2.6, height=0.9, color=c, fill_color=c, fill_opacity=0.2), Text(t, font_size=30))
+        top, a, b = node("?", YELLOW).move_to([0, 1.2, 0]), node("A goes up", BLUE_C).move_to([-2.1, -1, 0]), node("B goes up", GREEN_C).move_to([2.1, -1, 0])
+        link = lambda p, q: Arrow(p.get_bottom(), q.get_top(), color=YELLOW, stroke_width=6, buff=0.12)
+        art = VGroup(link(top, a), link(top, b), DashedLine(a.get_right(), b.get_left(), color=GREY_B, stroke_width=4), top, a, b)
+        tb = VGroup(Text("Why?", font_size=96, weight=BOLD, color=YELLOW), Text("Cause and Effect", font_size=60, weight=BOLD),
+                    Text("From scratch, in worlds with a known truth", font_size=28, color=GREY_B)).arrange(DOWN, buff=0.22)
+        self.add(fit(tb, art, Text("chance · hidden causes · filters · experiments", font_size=24, color=GREY_C)))

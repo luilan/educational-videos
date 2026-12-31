@@ -1,0 +1,10 @@
+# Why? Cause and Effect, From Scratch
+
+Is it a cause, or only chance, a hidden third thing, or the way we looked? Each episode builds a small world where we know the true answer, runs into one trap, measures how wrong the result
+is, and repairs it. NumPy only. Plan: [PLAN.md](PLAN.md).
+
+| Episode | Title | What we found |
+|---|---|---|
+| w01 | Two Lines Go Up | 40% of pairs of pure chance walks have a correlation stronger than 0.5, with 50 steps or with 1,000. The best of 1,000 chance lines fits the bike rentals of 2011 with 0.96, and those of 2012 with 0.02 |
+
+Each episode has a study guide (`study/wNN_study.pdf`) and code (`code/wNN_<topic>/`).

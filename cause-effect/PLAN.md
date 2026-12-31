@@ -1,0 +1,39 @@
+# Why? Cause and Effect, From Scratch (planned 31 Dec 2026)
+
+A machine learning method finds what goes together. It doesn't tell you what happens if you change something. This series is about that second question: did the medicine help, did the
+new button bring more buyers, or was it chance, a third thing, or the way we looked? In each episode we build a small world where **we know the true answer**, run into the trap, and
+measure how far off the wrong method is. Then the repair. Where a famous real case exists, we use its published numbers, or real public data.
+
+About 2-2.5 minutes each, study guide and code as usual. Ids w01-w14, folder `cause-effect/`, code in `code/wNN_<topic>/`. NumPy only. No background needed; Classic Machine Learning
+(b01, b04, b12) and Foundations (statistics) help.
+
+## Episodes
+
+| Id | Title | Idea | Test |
+|---|---|---|---|
+| w01 | Two Lines Go Up | Lines that add up chance look related. More data doesn't help. If you search long enough, you find a twin for everything | Pairs of chance walks; the best of 1,000 for the real bike rentals of 2011, checked on 2012 |
+| w02 | The Hidden Third | A third thing moves both (a confounder): warm days sell ice cream and fill the pools | Our own town with a known truth; compare days that are alike; what if the third thing isn't in the table? |
+| w03 | When the Groups Disagree | Simpson's paradox: better in every group, worse in total | Penguins (longer bills are less deep, but not within a species); the published kidney stone numbers of 1986 |
+| w04 | Flip a Coin | A randomised experiment makes the groups alike, also in things that nobody measured | Our town again: choose people, let them choose, or flip a coin; how far off is each? |
+| w05 | How Many People? | A real effect can hide in noise; a small study that finds something finds too much | Power: share of studies that see a true effect, and how much the "winners" overstate it |
+| w06 | Don't Stop at the Good Moment | Looking every day and stopping when it looks good | Two equal buttons: false winners with 1, 10 and 100 looks; a rule that allows looking |
+| w07 | The Best of Twenty | Many questions, one lucky answer | Jelly beans of 20 colours without any effect; corrections, and a second test |
+| w08 | Back to Normal | Regression to the mean: after the worst comes better, without any medicine | Worst weeks, best shops, speed cameras in a toy world; the control group shows it |
+| w09 | Only the Survivors | You see only what is left: a filter can make a relation, or turn it around | The planes of the Second World War as a toy world; talent and luck in a school with an entrance exam |
+| w10 | Don't Control for Everything | Holding the wrong thing constant takes the effect away, or invents one | Small graphs with a known truth: confounder, middle step, common result; which columns belong in the table? |
+| w11 | Nature Flips the Coin | A natural experiment: London 1854, two water companies in the same streets | John Snow's published counts, with ranges; when is "as good as random" believable? |
+| w12 | Before and After, With a Twin | Before-after is fooled by everything else that changed; compare the change with the change of a neighbour | Toy towns with a known effect: before-after, side by side, and difference in differences; when the twins drift apart |
+| w13 | Can an AI Tell Cause from Chance? | Do language models see these traps, or do they repeat the claim? | Made-up news stories with and without each trap, new names, Claude Haiku and Sonnet; false alarms count as well |
+| w14 | The Whole Detective | Finale: cases with a hidden truth, methods chosen before looking | Made-up worlds from a program; the plan goes online before the truth is opened |
+
+## Rules
+
+- The truth of every toy world is written in the code, and the video shows it at the end.
+- Chosen examples are marked as chosen. "The first twelve" means the first twelve.
+- Shares come from many repeated worlds, not from one lucky picture.
+- Published numbers are checked at the source (or a second one) before they go on screen. Nothing about real, named private people.
+- No medical or financial advice. Health examples are made up or historical.
+
+## Done
+
+- **w01 Two Lines Go Up** (31 Dec 2026, 2:18). 40% of pairs of chance walks are over 0.5, with 50, 100 or 1,000 steps (noise: under 0.1% at 50). The best of 1,000 chance lines fits the bikes of 2011 with 0.96 and those of 2012 with 0.02 (middle of 1,000 hunts). Temperature holds: 0.93 and 0.91. With only 12 points, the changes still fool you in 12% of the pairs.

@@ -277,6 +277,14 @@ BATCHED = {
                      "method has to beat the simpler one before it. Every episode has a study guide (PDF) and runnable code."),
         "where": "Episode {n} of Classic Machine Learning, From Scratch. Background: the Foundations playlist helps, but isn't needed.",
     },
+    "cause-effect": {
+        "prefix": "w", "label": "Why? Cause and Effect",
+        "playlist": ("Why? Cause and Effect, From Scratch",
+                     "Is it a cause, or only chance, a hidden third thing, or the way we looked? Each episode builds a small world where "
+                     "we know the true answer, runs into one trap, measures how wrong the result is, and repairs it. Every episode has a "
+                     "study guide (PDF) and runnable code."),
+        "where": "Episode {n} of Why? Cause and Effect, From Scratch. No background needed.",
+    },
 }
 PRACTICE = "llms-in-practice"
 

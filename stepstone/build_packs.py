@@ -110,7 +110,12 @@ SERIES = {
                    "requires": [], "subject": "Machine learning",
                    "cover": "youtube/covers/ClassicCover.jpg",
                    "description": "Machine learning for tables, from scratch: every method has to beat the simpler one before it, "
-                                  "on real public data."}
+                                  "on real public data."},
+    "cause-effect": {"prefix": "w", "title": "Why? Cause and Effect, From Scratch", "order": 16,
+                     "requires": [], "subject": "Statistics",
+                     "cover": "youtube/covers/WhyCover.jpg",
+                     "description": "Cause, chance or a hidden third thing? Small worlds where we know the truth, one trap in each "
+                                    "episode, and how to get out of it."}
 }
 
 
