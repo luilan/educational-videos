@@ -14,5 +14,6 @@ data. Every method has to beat the simpler one before it. Plan and data sources:
 | b07 | Ask Your Neighbours | k nearest neighbours on 5,320 wines: scaling the columns brings the error from 0.63 to 0.55 grades (always the average: 0.69), 100 random columns bring it back to 0.63 |
 | b08 | Twenty Questions | A decision tree on the plain bike table: the deepest tree has error 0 on known hours and 58 on new weeks, ten questions give 54. Better than the simple average (58), not than the line with better columns (48) |
 | b09 | Ask a Crowd | A random forest: one of its trees is wrong by 66 bikes, 200 together by 41. The first method on the plain table that beats the line with better columns (48) |
+| b10 | Learn from the Mistakes | Gradient boosting: on the trial weeks it looked better than the forest (39 against 43), on the test weeks it is worse (45 against 41). The forest stays first |
 
 Each episode has a study guide (`study/bNN_study.pdf`) and code (`code/bNN_<topic>/`). `code/data.py` downloads the tables.

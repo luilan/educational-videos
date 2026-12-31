@@ -69,3 +69,6 @@ Notes for production:
 - **b09** (30 Dec 2026, 2:08): random forest on the plain table, 200 deep trees, rows drawn again, 6 of 8 columns at each question (chosen on the trial weeks: 42.7; few columns are bad here, because
   the hour is needed). Test: **41.3** (38 to 46), better than the line with better columns by 6.3 (3.0 to 9.6). One tree alone 66, five identical trees 58. **New number to beat: 41.** Half forest and half
   line: 42.5, no gain. Out-of-bag error is 25, far too good, because the unseen hours have known neighbours in time (b04's leak). For b10: boosting must beat 41.3 with settings from the trial weeks.
+- **b10** (31 Dec 2026, 2:06): gradient boosting on the plain table, 20 settings on the trial weeks; best: depth 8, step 0.03, 332 trees (38.6; forest 42.7). Test: **44.9** (41 to 49), the forest (41.3) is
+  better by 3.6 (1.6 to 5.7); against the line with better columns (47.7) no clear winner (-1.1 to 6.4). Step 1: best with 2 trees (56), then up to 71. Half boosting and half forest 41.7. **Number to
+  beat is still 41.** For b13: use the same trial/test rule, and count how many settings were tried.
