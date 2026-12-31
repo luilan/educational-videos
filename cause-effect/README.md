@@ -6,5 +6,6 @@ is, and repairs it. NumPy only. Plan: [PLAN.md](PLAN.md).
 | Episode | Title | What we found |
 |---|---|---|
 | w01 | Two Lines Go Up | 40% of pairs of pure chance walks have a correlation stronger than 0.5, with 50 steps or with 1,000. The best of 1,000 chance lines fits the bike rentals of 2011 with 0.96, and those of 2012 with 0.02 |
+| w02 | The Hidden Third | In our toy town, 100 more ice creams come with 54 more swimmers, but free ice cream brings none. Holding the temperature equal gives 0. With a bad thermometer 25 false ones stay, and 50 if a cause is missing in the table |
 
 Each episode has a study guide (`study/wNN_study.pdf`) and code (`code/wNN_<topic>/`).
