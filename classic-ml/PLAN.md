@@ -77,3 +77,7 @@ Notes for production:
 - **b12** (31 Dec 2026, 2:06): b09's forest (41.3) on the test weeks. Shuffle: hour +192, workday +56, humidity and temperature +14, weather +4, wind, month and day number 0. Remove and grow again: hour +123, **day
   number +56** (97 instead of 41): all test days are later than every question about the day, so shuffling them changes nothing. Shuffled on known hours, the day number has +50. Copy of the hour: 91 and 101
   instead of 192; copy of the temperature: 5 and 5 instead of 14, both together 17. For b13: small network and a language model on the same split; for b14 the sealed weeks from 6 Nov 2012.
+- **b13** (31 Dec 2026, 2:27): NumPy network (2 x 32, 40 settings on the trial weeks; plain table 44, column for each hour 38). Test: **39.7**, the forest 41.3 (network better by 1.6, range -0.4 to 3.7: no clear
+  winner); both averaged 39.1 (seen only after opening the test). Language models read the last 336 hours as text, 14 random test days: Sonnet 37.1 (29 to 47), Haiku 73.9; there network 39.7, forest 43.0, line 45.2,
+  simple guess 59.8. All known bikes x1.7: same errors, so no stored numbers. Bank AUC on 600 customers: Sonnet 0.71, logistic 0.69, network 0.68, Haiku 0.67, no clear winner. Sonnet: 2.5 US cents and 6 s a day.
+  For b14: fixed settings from here on, train on everything before 6 Nov 2012, open `bikes(sealed=True)` once. `network.py`, `forest.py`, `boost.py` can be used as they are; one sealed run for the language model.
