@@ -128,13 +128,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 16,
-   "content_hash": "175c30a675fba643",
-   "file": "frontier-v16.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v16.zip",
-   "size": 13881978,
-   "sha256": "139f548b5529706bdcb6aa5d2af080316fd182fe0cccc770811aed41165b4389",
-   "lessons": 28
+   "version": 17,
+   "content_hash": "feeda1c07cb01dab",
+   "file": "frontier-v17.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v17.zip",
+   "size": 14332035,
+   "sha256": "e5a5de4f762f878be421df6a01c035f0ae82afb7b401ff3d846647ed6eeb0ce7",
+   "lessons": 29
   },
   {
    "id": "interpretability",
@@ -226,13 +226,28 @@
    "subject": "AI security",
    "order": 14,
    "requires": [],
+   "version": 2,
+   "content_hash": "c280997b6b2f4084",
+   "file": "trick-the-ai-v2.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/trick-the-ai-v2.zip",
+   "size": 5020764,
+   "sha256": "cd50588c8457cf867a9c9b3c7cc59f2e4cb85b7943a43890c77ef6e775f4f078",
+   "lessons": 12
+  },
+  {
+   "id": "classic-ml",
+   "title": "Classic Machine Learning, From Scratch",
+   "description": "Machine learning for tables, from scratch: every method has to beat the simpler one before it, on real public data.",
+   "subject": "Machine learning",
+   "order": 15,
+   "requires": [],
    "version": 1,
-   "content_hash": "4564a21b316f4114",
-   "file": "trick-the-ai-v1.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/trick-the-ai-v1.zip",
-   "size": 4073204,
-   "sha256": "fb619623b5211495c152d98b44c8d8c6e75f91b81324858a44b82d542ff2e5ac",
-   "lessons": 10
+   "content_hash": "61d54b7fa3acaf7f",
+   "file": "classic-ml-v1.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/classic-ml-v1.zip",
+   "size": 3580204,
+   "sha256": "a20b86bd5d4ce996ce672cda91329313daebc26311544666f12e4781f8914913",
+   "lessons": 9
   }
  ],
  "app": {
