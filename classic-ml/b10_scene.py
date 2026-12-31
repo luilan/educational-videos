@@ -123,7 +123,7 @@ class BoostVideo(ClassicScene):
         path = lambda k, c, w=5: VMobject(color=c, stroke_width=w).set_points_as_corners([self.pt(int(n), v) for n, v in R[k].items() if v <= 140])
         self.path = path
         self.at("whole")
-        self.play(FadeIn(Text("step 1: the whole answer", font_size=26, color=BAD).move_to(self.pt(7.5, 84))), run_time=0.3)
+        self.play(FadeIn(Text("step 1: the whole answer", font_size=24, color=BAD).move_to(self.pt(6.2, 80))), run_time=0.3)
         self.at("known")
         k = path("known by trees, step 1", TRUTH)
         self.play(Create(k), FadeIn(Text("known hours", font_size=22, color=TRUTH).move_to(self.pt(5, 13))), run_time=0.8)
