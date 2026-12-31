@@ -10,5 +10,6 @@ is, and repairs it. NumPy only. Plan: [PLAN.md](PLAN.md).
 | w03 | When the Groups Disagree | One table, two worlds: if the group came first (kidney stones, 1986), the treatment that wins in every group is better, 83% against 78%. If the group is a result, the total is right, and the other one wins, 83% against 78% |
 | w04 | Flip a Coin | A learning app brings 3 points. If pupils choose, it looks like 12, and still like 8 with everything measured held equal. A coin gives 3. With 20 pupils, the good app looks harmful in 25% of the schools, and counting only those who opened it gives 9 |
 | w05 | How Many People? | The same app, 3 points. With 40 pupils, only 14% of the studies find it, and these report 7.7 points on average. With 400 pupils, 82% find it, and report 3.3. Last year's score as one more column makes 200 pupils better than 400 without it |
+| w06 | Don't Stop at the Good Moment | Two equal buttons. One look: 5% false winners. 100 looks, stopping at the first good one: 37%, and 86% of these would be gone at the end. Ten looks with a stricter limit: 5% again, with typically half of the visitors if one button is really better |
 
 Each episode has a study guide (`study/wNN_study.pdf`) and code (`code/wNN_<topic>/`).
