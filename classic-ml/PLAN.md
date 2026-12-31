@@ -81,3 +81,6 @@ Notes for production:
   winner); both averaged 39.1 (seen only after opening the test). Language models read the last 336 hours as text, 14 random test days: Sonnet 37.1 (29 to 47), Haiku 73.9; there network 39.7, forest 43.0, line 45.2,
   simple guess 59.8. All known bikes x1.7: same errors, so no stored numbers. Bank AUC on 600 customers: Sonnet 0.71, logistic 0.69, network 0.68, Haiku 0.67, no clear winner. Sonnet: 2.5 US cents and 6 s a day.
   For b14: fixed settings from here on, train on everything before 6 Nov 2012, open `bikes(sealed=True)` once. `network.py`, `forest.py`, `boost.py` can be used as they are; one sealed run for the language model.
+- **b14** (31 Dec 2026, 2:37, finale): plan pushed as be8633a, then the closed weeks (6 Nov to 31 Dec 2012) opened once. Sonnet reading two weeks as text **35.2** (30 to 41), Haiku 53.0, boosting 56.7, forest 57.8, forest and
+  network 58.1 (our bet), network 62.2, better line 68.2, tree 74.8, simple guess 108. Asked afterwards: three weeks (Thanksgiving, Christmas) make most of the gap; without month and day number Sonnet has 53.3 (holidays 44 ->
+  112), with all bikes x1.7 36.4. A column "holiday time" brings the network to 51.3, the forest only to 56.8. We can't exclude that the model knows the public table. **Series complete.**
