@@ -74,3 +74,6 @@ Notes for production:
   beat is still 41.** For b13: use the same trial/test rule, and count how many settings were tried.
 - **b11** (31 Dec 2026, 1:55): k-means on 342 penguins, 4 scaled measurements. k = 3: 313 right (92%), all 123 Gentoo right. 1,000 random starts: 499 best end, 253 almost as good (381 against 379, and even 326-330
   right), 248 stuck (486, 221 right); k-means++ helps little (223 stuck). Silhouette prefers k = 2 (0.53). k = 5 splits the Gentoo by sex (55/2 and 6/56). Not scaled: 198 right. Noise gives 107/116/119.
+- **b12** (31 Dec 2026, 2:06): b09's forest (41.3) on the test weeks. Shuffle: hour +192, workday +56, humidity and temperature +14, weather +4, wind, month and day number 0. Remove and grow again: hour +123, **day
+  number +56** (97 instead of 41): all test days are later than every question about the day, so shuffling them changes nothing. Shuffled on known hours, the day number has +50. Copy of the hour: 91 and 101
+  instead of 192; copy of the temperature: 5 and 5 instead of 14, both together 17. For b13: small network and a language model on the same split; for b14 the sealed weeks from 6 Nov 2012.
