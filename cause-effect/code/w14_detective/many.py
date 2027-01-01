@@ -22,4 +22,9 @@ for i, k in enumerate(KINDS):
     out[k] = {"quick: truth in the range": Q[:, 0].mean(), "quick: right verdict": Q[:, 1].mean(), "quick: 'works' if the truth is 0": Q[Q[:, 3] == 1, 2].mean(), "detective: can't tell": D[:, 0].mean(),
               "detective: truth in the range": D[said, 1].mean() if said.any() else None, "detective: right verdict": D[said, 2].mean() if said.any() else None, "detective: effect found if the truth is 0": D[said & (D[:, 4] == 1), 3].mean() if said.any() else None}
     print(k, {a: None if v is None else round(float(v), 3) for a, v in out[k].items()})
+said = {k: 1 - out[k]["detective: can't tell"] for k in KINDS}
+mean = lambda c: sum(said[k] * out[k][c] for k in KINDS if said[k] > 0) / sum(said.values())
+out["together"] = {"quick: truth in the range": np.mean([out[k]["quick: truth in the range"] for k in KINDS]), "quick: right verdict": np.mean([out[k]["quick: right verdict"] for k in KINDS]),
+                   "detective: can't tell": 1 - np.mean(list(said.values())), "detective: truth in the range": mean("detective: truth in the range"), "detective: right verdict": mean("detective: right verdict")}
+print("together", {a: round(float(v), 3) for a, v in out["together"].items()})
 Path(__file__).with_name("many.json").write_text(json.dumps({"worlds": n, "seed": seed, **out}))
