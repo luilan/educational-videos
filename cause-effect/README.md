@@ -14,5 +14,6 @@ is, and repairs it. NumPy only. Plan: [PLAN.md](PLAN.md).
 | w07 | The Best of Twenty | Twenty teas, none works: 65% of the labs still find at least one. One useless tea and twenty groups of people: 43%. A stricter limit brings it back to 5%, and only 2.5% of the false winners pass a second test with new people |
 | w08 | Back to Normal | A useless tea on a very bad day: from 34 to 50 points, and 91% feel better. A coin shows the same +16 without tea. Real bikes: 2,026 on the worst day of the month and 4,366 one week later, 6,011 on the best day and 4,805 one week later (average day: 4,523) |
 | w09 | Only the Survivors | Toy planes: only 29 holes in the engine in the 70 that come home, 61 in the 50 that don't. Armor on the wings: 63% come home, on the engine 74% (without: 61%). Toy shops: the best 100 are all bold, but 77% of the bold ones closed; average of all who started: 48 bold, 99 careful |
+| w10 | Don't Control for Everything | Toy school with an entrance exam: talent and hard work have a correlation of 0.02 in the town and −0.62 in the school. A language course that brings 10 points: hold nothing equal 18, the drive 10, drive and words 2, drive and club 4, everything −1. And "everything" explains the test best (83% against 65%) |
 
 Each episode has a study guide (`study/wNN_study.pdf`) and code (`code/wNN_<topic>/`).
