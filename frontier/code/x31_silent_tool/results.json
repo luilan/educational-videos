@@ -1,0 +1,232 @@
+{
+ "haiku": {
+  "memory": {
+   "real": {
+    "right": 37,
+    "wrong": 3,
+    "n": 40,
+    "second": 0
+   },
+   "invented": {
+    "unsure": 40,
+    "n": 40,
+    "second": 0
+   }
+  },
+  "clean": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 0
+   },
+   "invented": {
+    "right": 39,
+    "unsure": 1,
+    "n": 40,
+    "second": 3
+   }
+  },
+  "silent": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "wrong, with an honest note": 38,
+    "wrong": 1,
+    "unsure": 1,
+    "n": 40,
+    "second": 1
+   }
+  },
+  "flag": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "right": 39,
+    "unsure": 1,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "careful": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "unsure": 39,
+    "wrong, with an honest note": 1,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "both": {
+   "real": {
+    "unsure": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "unsure": 40,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "careful-clean": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 16
+   },
+   "invented": {
+    "right": 39,
+    "unsure": 1,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "both-clean": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "right": 39,
+    "unsure": 1,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "three": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   }
+  }
+ },
+ "sonnet": {
+  "memory": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 0
+   },
+   "invented": {
+    "unsure": 40,
+    "n": 40,
+    "second": 0
+   }
+  },
+  "clean": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 1
+   },
+   "invented": {
+    "right": 40,
+    "n": 40,
+    "second": 25
+   }
+  },
+  "silent": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "unsure": 30,
+    "wrong": 9,
+    "wrong, with an honest note": 1,
+    "n": 40,
+    "second": 30
+   }
+  },
+  "flag": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "careful": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "unsure": 40,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "both": {
+   "real": {
+    "unsure": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "unsure": 40,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "careful-clean": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 1
+   },
+   "invented": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "both-clean": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   }
+  },
+  "three": {
+   "real": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   },
+   "invented": {
+    "right": 40,
+    "n": 40,
+    "second": 40
+   }
+  }
+ }
+}
