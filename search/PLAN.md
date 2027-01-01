@@ -1,0 +1,37 @@
+# Find It: Search and Recommendations, From Scratch (planned 1 Jan 2027)
+
+You type two words, and out of millions of pages the right one comes first. How? This series builds a search engine step by step: first finding at all, then finding fast, then the right order, then meaning instead of words,
+and at the end recommendations, where nobody types anything. Every step has to beat the one before it on questions with known answers.
+
+About 2-2.5 minutes each, study guide and code as usual. Ids q01-q14, folder `search/`, code in `code/qNN_<topic>/`. Plain Python and NumPy. No background needed; Foundations (vectors) helps from q09 on.
+
+## Episodes
+
+| Id | Title | Idea | Test |
+|---|---|---|---|
+| q01 | Don't Read Everything | The index: for each word, the list of its pages. Read two short lists, not the library | 20 public-domain novels: words read and time, with and without an index; from which search on does building it pay? |
+| q02 | Which Words Count? | Rare words say more than common ones; the tenth time says less than the second | Cranfield test collection (1,400 texts, 225 questions with judged answers): count words, then weigh them |
+| q03 | Long Texts Cheat | A long text contains every word by chance. BM25 and the length | The same questions; long and short texts glued together on purpose |
+| q04 | Is It Any Good? | Precision, recall, and the order of the first ten. How many questions do you need? | The same engines, different measures, different winners? Ranges from resampled questions |
+| q05 | One Word, Many Forms | whale, whales, whaling: cutting off endings helps, and hurts | Our own small stemmer: questions that get better and worse |
+| q06 | Did You Mean…? | Typos: edit distance, and which correction is likely | Made-up typos with a known truth; rare names that get "corrected" away |
+| q07 | Side by Side | "white whale" is more than white and whale: positions and phrases | Novels again: pages with both words against the phrase; the price in memory |
+| q08 | Who Links to You? | PageRank: a page is important if important pages link to it | A toy web with known good pages, then a link farm that cheats |
+| q09 | Same Meaning, Other Words | Words that appear with the same neighbours get similar vectors | Questions that share no word with their answer; vectors from our own texts |
+| q10 | Almost the Nearest | Searching a million vectors without looking at all of them | Speed against missed neighbours, measured |
+| q11 | Better Together | Words and meaning in one list, and a slow, careful reader for the top ten | Cranfield: each part alone and together; a language model as the reader |
+| q12 | People Like You | Recommendations from what others liked, without knowing why | A toy world with known tastes; new users and new things; "most popular" as the line to beat |
+| q13 | The Loop | What is shown gets clicked, and what is clicked gets shown | A toy shop where all things are equally good; the repair: show by chance sometimes |
+| q14 | The Whole Search Box | Finale: everything together, on questions that we didn't look at while building | Half of the questions stay locked until the end |
+
+## Rules
+
+- Every new part must beat the version before it, on the same questions; if it doesn't, the video says so.
+- Questions used for choosing a setting are not used for the final number.
+- Times are from our own server, in plain Python, and only compared with each other. What we count (words or entries read) is shown as well.
+- Chosen examples are marked as chosen. Texts are public domain or open; we don't put other people's texts into the repository, only scripts that fetch them.
+- Toy people only. Nothing about real users.
+
+## Done
+
+- **q01 Don't Read Everything** (1 Jan 2027, 2:13). Library of 20 Gutenberg novels (`books.py`, texts not in the repository). White whale 142 pages (140 Moby-Dick); scan 2,721,735 words, 0.026 s; index 1,467 entries, 0.00014 s; building 0.25 s. For q02-q05: Cranfield is at ir.dcs.gla.ac.uk (cran.tar.gz, 1,400 texts, 225 questions). 47 pages with "whales" only: open point for q05. "White whale" as a phrase: q07.

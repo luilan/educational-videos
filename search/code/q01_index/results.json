@@ -1,0 +1,457 @@
+{
+ "books": 20,
+ "pages": 10964,
+ "words": 2738612,
+ "different words": 41057,
+ "entries": 1611125,
+ "build seconds": 0.2473217947408557,
+ "whale": {
+  "pages": 505,
+  "books": {
+   "Moby-Dick": 482,
+   "Frankenstein": 3,
+   "Dracula": 1,
+   "Adventures of Huckleberry Finn": 1,
+   "Twenty Thousand Leagues under the Sea": 18
+  },
+  "list lengths": [
+   505
+  ],
+  "scan seconds": 0.024678725749254227,
+  "index seconds": 9.723007678985596e-07
+ },
+ "white whale": {
+  "pages": 142,
+  "books": {
+   "Moby-Dick": 140,
+   "Twenty Thousand Leagues under the Sea": 2
+  },
+  "list lengths": [
+   962,
+   505
+  ],
+  "scan seconds": 0.025840832851827145,
+  "index seconds": 0.0001427503302693367,
+  "words read by the scan": 2721735
+ },
+ "the": {
+  "pages": 10943,
+  "books": {
+   "Moby-Dick": 869,
+   "Pride and Prejudice": 511,
+   "Frankenstein": 301,
+   "Dracula": 650,
+   "The Adventures of Sherlock Holmes": 422,
+   "Alice's Adventures in Wonderland": 109,
+   "A Tale of Two Cities": 552,
+   "Great Expectations": 752,
+   "The Picture of Dorian Gray": 321,
+   "Treasure Island": 280,
+   "The Time Machine": 132,
+   "The War of the Worlds": 244,
+   "Jane Eyre": 754,
+   "Wuthering Heights": 475,
+   "War and Peace": 2313,
+   "Crime and Punishment": 828,
+   "Adventures of Huckleberry Finn": 457,
+   "The Adventures of Tom Sawyer": 294,
+   "Twenty Thousand Leagues under the Sea": 422,
+   "Around the World in Eighty Days": 257
+  },
+  "list lengths": [
+   10943
+  ],
+  "scan seconds": 0.008680630475282669,
+  "index seconds": 8.01868736743927e-07
+ },
+ "the whale": {
+  "pages": 505,
+  "books": {
+   "Moby-Dick": 482,
+   "Frankenstein": 3,
+   "Dracula": 1,
+   "Adventures of Huckleberry Finn": 1,
+   "Twenty Thousand Leagues under the Sea": 18
+  },
+  "list lengths": [
+   10943,
+   505
+  ],
+  "scan seconds": 0.02762133814394474,
+  "index seconds": 0.0011504245921969414
+ },
+ "sea captain": {
+  "pages": 255,
+  "books": {
+   "Moby-Dick": 64,
+   "Frankenstein": 3,
+   "Dracula": 6,
+   "Treasure Island": 25,
+   "The War of the Worlds": 3,
+   "Twenty Thousand Leagues under the Sea": 147,
+   "Around the World in Eighty Days": 7
+  },
+  "list lengths": [
+   820,
+   712
+  ],
+  "scan seconds": 0.02924200240522623,
+  "index seconds": 0.00014407187700271606
+ },
+ "300 searches": {
+  "scan seconds": 0.027076889798045158,
+  "index seconds": 0.0005615240180244049,
+  "entries read, mean": 4984.21,
+  "entries read, median": 3569.5
+ },
+ "searches until the index pays": 9.32748945621606,
+ "growing": [
+  {
+   "books": 1,
+   "pages": 869,
+   "words": 217210,
+   "entries read": 664,
+   "hits": 140,
+   "scan seconds": 0.0019453279674053192,
+   "index seconds": 4.944298416376114e-05
+  },
+  {
+   "books": 2,
+   "pages": 1381,
+   "words": 345103,
+   "entries read": 669,
+   "hits": 140,
+   "scan seconds": 0.0031485827639698982,
+   "index seconds": 5.184859037399292e-05
+  },
+  {
+   "books": 5,
+   "pages": 2755,
+   "words": 688523,
+   "entries read": 783,
+   "hits": 140,
+   "scan seconds": 0.006518273614346981,
+   "index seconds": 6.31595030426979e-05
+  },
+  {
+   "books": 10,
+   "pages": 4769,
+   "words": 1191571,
+   "entries read": 950,
+   "hits": 140,
+   "scan seconds": 0.011355046182870865,
+   "index seconds": 6.383191794157028e-05
+  },
+  {
+   "books": 20,
+   "pages": 10964,
+   "words": 2738612,
+   "entries read": 1467,
+   "hits": 142,
+   "scan seconds": 0.02597717009484768,
+   "index seconds": 0.00014471355825662613
+  }
+ ],
+ "common": [
+  [
+   "the",
+   146879,
+   10943
+  ],
+  [
+   "and",
+   98535,
+   10943
+  ],
+  [
+   "to",
+   73182,
+   10925
+  ],
+  [
+   "of",
+   70036,
+   10849
+  ],
+  [
+   "i",
+   58038,
+   8496
+  ],
+  [
+   "a",
+   57772,
+   10813
+  ],
+  [
+   "in",
+   42800,
+   10660
+  ],
+  [
+   "he",
+   38801,
+   8578
+  ],
+  [
+   "that",
+   37073,
+   10236
+  ],
+  [
+   "it",
+   35883,
+   9991
+  ]
+ ],
+ "words on one page only": 13415,
+ "example list": {
+  "whale": [
+   [
+    "Moby-Dick",
+    1
+   ],
+   [
+    "Moby-Dick",
+    2
+   ],
+   [
+    "Moby-Dick",
+    3
+   ],
+   [
+    "Moby-Dick",
+    4
+   ]
+  ],
+  "harpoon": [
+   [
+    "Moby-Dick",
+    28
+   ],
+   [
+    "Moby-Dick",
+    35
+   ],
+   [
+    "Moby-Dick",
+    47
+   ],
+   [
+    "Moby-Dick",
+    62
+   ]
+  ],
+  "vampire": [
+   [
+    "Frankenstein",
+    89
+   ],
+   [
+    "Dracula",
+    11
+   ],
+   [
+    "Dracula",
+    332
+   ],
+   [
+    "Dracula",
+    342
+   ]
+  ]
+ },
+ "whales": {
+  "whale": 505,
+  "whales": 182,
+  "whaling": 93,
+  "whaleboat": 1
+ },
+ "whales, but not whale": 47,
+ "window": {
+  "white": [
+   721,
+   726,
+   732,
+   739,
+   740
+  ],
+  "whale": [
+   724,
+   730,
+   732,
+   736,
+   737,
+   739,
+   740
+  ]
+ },
+ "map": {
+  "first page of each book": [
+   0,
+   869,
+   1381,
+   1682,
+   2333,
+   2755,
+   2864,
+   3416,
+   4168,
+   4489,
+   4769,
+   4901,
+   5145,
+   5902,
+   6377,
+   8693,
+   9523,
+   9990,
+   10285,
+   10707
+  ],
+  "white whale": [
+   8,
+   84,
+   86,
+   174,
+   194,
+   199,
+   207,
+   211,
+   223,
+   227,
+   230,
+   257,
+   258,
+   259,
+   260,
+   261,
+   262,
+   266,
+   269,
+   276,
+   277,
+   278,
+   279,
+   280,
+   281,
+   283,
+   284,
+   285,
+   286,
+   287,
+   291,
+   292,
+   293,
+   307,
+   313,
+   314,
+   315,
+   316,
+   320,
+   321,
+   331,
+   332,
+   333,
+   339,
+   343,
+   345,
+   348,
+   351,
+   353,
+   356,
+   357,
+   369,
+   370,
+   378,
+   379,
+   390,
+   404,
+   405,
+   409,
+   413,
+   420,
+   425,
+   432,
+   433,
+   439,
+   447,
+   467,
+   479,
+   480,
+   481,
+   489,
+   490,
+   491,
+   492,
+   501,
+   505,
+   514,
+   515,
+   519,
+   525,
+   542,
+   543,
+   547,
+   548,
+   552,
+   554,
+   590,
+   593,
+   595,
+   623,
+   634,
+   642,
+   643,
+   657,
+   661,
+   667,
+   669,
+   670,
+   672,
+   673,
+   678,
+   679,
+   691,
+   697,
+   731,
+   738,
+   739,
+   746,
+   753,
+   768,
+   771,
+   792,
+   798,
+   799,
+   806,
+   813,
+   814,
+   823,
+   825,
+   826,
+   827,
+   828,
+   829,
+   830,
+   831,
+   835,
+   840,
+   841,
+   842,
+   843,
+   844,
+   845,
+   846,
+   853,
+   854,
+   855,
+   857,
+   860,
+   861,
+   864,
+   10289,
+   10599
+  ]
+ }
+}

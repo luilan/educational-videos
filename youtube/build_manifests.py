@@ -285,6 +285,14 @@ BATCHED = {
                      "study guide (PDF) and runnable code."),
         "where": "Episode {n} of Why? Cause and Effect, From Scratch. No background needed.",
     },
+    "search": {
+        "prefix": "q", "label": "Find It: Search and Recommendations",
+        "playlist": ("Find It: Search and Recommendations, From Scratch",
+                     "How does a search box find the right page among millions, in a moment? This series builds a search engine step by "
+                     "step: the index, which words count, typos, links, meaning, and at the end recommendations. Every step has to beat "
+                     "the one before it. Every episode has a study guide (PDF) and runnable code."),
+        "where": "Episode {n} of Find It: Search and Recommendations, From Scratch. No background needed.",
+    },
 }
 PRACTICE = "llms-in-practice"
 

@@ -115,7 +115,12 @@ SERIES = {
                      "requires": [], "subject": "Statistics",
                      "cover": "youtube/covers/WhyCover.jpg",
                      "description": "Cause, chance or a hidden third thing? Small worlds where we know the truth, one trap in each "
-                                    "episode, and how to get out of it."}
+                                    "episode, and how to get out of it."},
+    "search": {"prefix": "q", "title": "Find It: Search and Recommendations, From Scratch", "order": 17,
+               "requires": [], "subject": "Computer science",
+               "cover": "youtube/covers/FindCover.jpg",
+               "description": "Build a search engine step by step: the index, which words count, typos, links, meaning, and "
+                              "recommendations."}
 }
 
 

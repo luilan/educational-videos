@@ -327,3 +327,17 @@ class WhyCover(Scene):
         tb = VGroup(Text("Why?", font_size=96, weight=BOLD, color=YELLOW), Text("Cause and Effect", font_size=60, weight=BOLD),
                     Text("From scratch, in worlds with a known truth", font_size=28, color=GREY_B)).arrange(DOWN, buff=0.22)
         self.add(fit(tb, art, Text("chance · hidden causes · filters · experiments", font_size=24, color=GREY_C)))
+
+
+class FindCover(Scene):
+    def construct(self):
+        # episode 1's idea: two short lists instead of the whole library
+        cell = lambda n, c, f=0: VGroup(Square(0.8, color=c, stroke_width=4, fill_color=YELLOW, fill_opacity=f), Text(str(n), font_size=24))
+        row = lambda ns, c: VGroup(*[cell(n, c, 0.5 if n in (732, 739, 740) else 0) for n in ns]).arrange(RIGHT, buff=0.12)
+        box = RoundedRectangle(width=5.6, height=1.0, corner_radius=0.5, color=WHITE, stroke_width=4)
+        lens = VGroup(Circle(0.17, color=WHITE, stroke_width=6), Line([0.12, -0.12, 0], [0.32, -0.32, 0], color=WHITE, stroke_width=6)).move_to(box.get_right() + 0.6 * LEFT)
+        q = Text("white whale", font_size=36).move_to(box.get_left() + 0.5 * RIGHT, aligned_edge=LEFT)
+        art = VGroup(VGroup(box, lens, q), row([721, 726, 732, 739, 740], BLUE_C), row([724, 730, 732, 739, 740], GREEN_C)).arrange(DOWN, buff=0.35)
+        tb = VGroup(Text("Find It", font_size=96, weight=BOLD, color=YELLOW), Text("Search & Recommendations", font_size=36, weight=BOLD),
+                    Text("Build a search engine from scratch", font_size=28, color=GREY_B)).arrange(DOWN, buff=0.22)
+        self.add(fit(tb, art, Text("index · ranking · typos · links · meaning", font_size=24, color=GREY_C)))
