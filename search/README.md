@@ -6,5 +6,6 @@ Every step has to beat the one before it on questions with known answers. Plan: 
 | Episode | Title | What we found |
 |---|---|---|
 | q01 | Don't Read Everything | 20 novels, 10,964 pages, 2.7 million words. “White whale”: page by page 2,721,735 words, with an index at most 1,467 page numbers, the same 142 pages, about 180 times faster (300 other searches: about 50 times). Building pays from the 10th search on |
+| q02 | Which Words Count? | 1,400 texts, 113 judged questions. Good texts in the first ten: count every time 0.2, every word once 1.7, rare words more 2.4, how often × how rare only 2.1, with a flatter curve 2.5 (the last step over “rare” isn't clear) |
 
 Each episode has a study guide (`study/qNN_study.pdf`) and code (`code/qNN_<topic>/`).

@@ -35,3 +35,4 @@ About 2-2.5 minutes each, study guide and code as usual. Ids q01-q14, folder `se
 ## Done
 
 - **q01 Don't Read Everything** (1 Jan 2027, 2:13). Library of 20 Gutenberg novels (`books.py`, texts not in the repository). White whale 142 pages (140 Moby-Dick); scan 2,721,735 words, 0.026 s; index 1,467 entries, 0.00014 s; building 0.25 s. For q02-q05: Cranfield is at ir.dcs.gla.ac.uk (cran.tar.gz, 1,400 texts, 225 questions). 47 pages with "whales" only: open point for q05. "White whale" as a phrase: q07.
+- **q02 Which Words Count?** (1 Jan 2027, 2:21). Shared `code/cranfield.py`; 112 questions locked (seed 14), never look at them before q14. Good in the first ten: 0.23, 1.70, 2.40, 2.08, 2.54. TF × IDF is worse than IDF alone (−0.32), the log repairs it, but the log against IDF alone isn't clear (+0.14, −0.04 to 0.33). First texts are still too long (278 words against 161): q03. "what" gets a high weight.
