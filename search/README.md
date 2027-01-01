@@ -8,5 +8,6 @@ Every step has to beat the one before it on questions with known answers. Plan: 
 | q01 | Don't Read Everything | 20 novels, 10,964 pages, 2.7 million words. “White whale”: page by page 2,721,735 words, with an index at most 1,467 page numbers, the same 142 pages, about 180 times faster (300 other searches: about 50 times). Building pays from the 10th search on |
 | q02 | Which Words Count? | 1,400 texts, 113 judged questions. Good texts in the first ten: count every time 0.2, every word once 1.7, rare words more 2.4, how often × how rare only 2.1, with a flatter curve 2.5 (the last step over “rare” isn't clear) |
 | q03 | Long Texts Cheat | 100 giants (ten texts glued together) take 9.6 of the first ten places. Without them, the first ten have 266 words instead of 161; dividing by the length gives 85 and isn't better. BM25: 167 words, 3.0 good texts instead of 2.5 (44 questions better, 9 worse), 0.9 giants |
+| q04 | Is It Any Good? | Two weaker searches: one wins by good texts in the first ten (2.5 against 2.3), the other by the first place (63 against 59 of 113). BM25 wins with all five measures. A perfect search would get 7.1 of ten. With one question, the better search looks better in 39% of the tries, with five in 80%, with twenty in 98% |
 
 Each episode has a study guide (`study/qNN_study.pdf`) and code (`code/qNN_<topic>/`).
