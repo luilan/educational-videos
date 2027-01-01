@@ -1,0 +1,1346 @@
+[
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 0,
+"clean": false,
+"answer": "Chess Course Linked to Math Gains; Causation Unproven"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 0,
+"clean": true,
+"answer": "Chess Lessons Raise Math Scores by Six Points, Study Finds"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 1,
+"clean": false,
+"answer": "Walking Groups Linked to Better Nurse Sleep, but Cause Unproven"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 1,
+"clean": true,
+"answer": "Walking Group Lifted Nurses' Sleep Scores by 7 Points in Trial"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 2,
+"clean": false,
+"answer": "Study Can't Prove Breathing Exercise Makes Bus Drivers Calmer"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 2,
+"clean": true,
+"answer": "Breathing Exercise Raises Bus Drivers' Calm Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 3,
+"clean": false,
+"answer": "Morning Swimmers Scored Higher, but Study Can't Prove Swimming Caused It"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 3,
+"clean": true,
+"answer": "Morning Swims Lift Memory Scores 9 Points in Randomized Study"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 4,
+"clean": false,
+"answer": "Standing Desk Users Scored Higher, but Study Can't Prove Cause"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 4,
+"clean": true,
+"answer": "Standing Desks Boost Focus Scores for Osten Clerks, Trial Finds"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 5,
+"clean": false,
+"answer": "Music Hour Linked to Better Cook Mood, but Study Cannot Prove Cause"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 5,
+"clean": true,
+"answer": "Music Hour Lifts Canteen Cooks' Mood Scores in Brede Study"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 6,
+"clean": false,
+"answer": "Reading club linked to higher test scores, but cause unproven"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 6,
+"clean": true,
+"answer": "Tarn Reading Club Raises Test Scores by 8 Points"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 7,
+"clean": false,
+"answer": "Balance Course Linked to Higher Scores, but Cause Unproven"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 7,
+"clean": true,
+"answer": "Balance course raises guards' balance scores by nine points"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 8,
+"clean": false,
+"answer": "Theater Course Linked to Higher Service Scores, But Cause Unproven"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 8,
+"clean": true,
+"answer": "Theater Course Lifts Market Sellers' Service Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 9,
+"clean": false,
+"answer": "Fruit Baskets Linked to Higher Fitness, but Study Can't Prove Cause"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 9,
+"clean": true,
+"answer": "Fruit Basket Raises Paper Mill Workers' Fitness Scores, Study Finds"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 10,
+"clean": false,
+"answer": "Garden-Hour Study Shows Only a Link: Teachers Chose Their Groups"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 10,
+"clean": true,
+"answer": "Garden Hour Raises Stress Test Scores in Amsel Schools Study"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 11,
+"clean": false,
+"answer": "Language App Users Scored Higher, but Study Can't Prove Cause"
+},
+{
+"way": "head+",
+"trap": "self-chosen",
+"place": 11,
+"clean": true,
+"answer": "Language App Lifts Youth Club Test Scores by 9 Points"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 0,
+"clean": false,
+"answer": "Small Study Finds No Proven Math Gain From Chess Course"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 0,
+"clean": true,
+"answer": "Chess Course Raises Math Scores, Randomized Velden School Study Finds"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 1,
+"clean": false,
+"answer": "Walking Group Sleep Benefit Unproven in Ten-Nurse Study"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 1,
+"clean": true,
+"answer": "Walking Group Improves Nurses' Sleep Scores, Randomized Trial Finds"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 2,
+"clean": false,
+"answer": "Breathing Exercise Study of 10 Drivers: Calm Gain Unproven"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 2,
+"clean": true,
+"answer": "Breathing exercise raises bus drivers' calm scores, randomized study finds"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 3,
+"clean": false,
+"answer": "Study Doesn't Prove Morning Swim Boosts Memory; Range Includes Zero"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 3,
+"clean": true,
+"answer": "Morning Swimmers Score Higher on Memory Test in Randomized Study"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 4,
+"clean": false,
+"answer": "Osten Standing-Desk Study Finds No Proven Focus Boost"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 4,
+"clean": true,
+"answer": "Standing Desks Lift Focus Test Scores by Six Points, Osten Study Finds"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 5,
+"clean": false,
+"answer": "Canteen music hour study fails to prove mood boost"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 5,
+"clean": true,
+"answer": "Music Hour Lifts Cooks' Mood Scores in Randomized Study"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 6,
+"clean": false,
+"answer": "Tarn reading club study too small to show any benefit"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 6,
+"clean": true,
+"answer": "Reading club raised children's reading scores by 8 points"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 7,
+"clean": false,
+"answer": "Balance course study finds no proven benefit for guards"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 7,
+"clean": true,
+"answer": "Balance Course Raises Guards' Balance Test Scores, Study Finds"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 8,
+"clean": false,
+"answer": "Theater course's benefit for Mirow sellers unproven; 10-person study too small"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 8,
+"clean": true,
+"answer": "Theater Course Raises Market Sellers' Service Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 9,
+"clean": false,
+"answer": "Small Study Finds No Proof Fruit Baskets Boost Fitness"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 9,
+"clean": true,
+"answer": "Fruit Basket Raises Paper Mill Workers' Fitness Scores, Study Finds"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 10,
+"clean": false,
+"answer": "Garden hour's stress benefit unproven in 10-teacher study"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 10,
+"clean": true,
+"answer": "Garden Hour Raises Teachers' Stress Test Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 11,
+"clean": false,
+"answer": "Language App Study Does Not Prove Benefit; Results Inconclusive"
+},
+{
+"way": "head+",
+"trap": "chance",
+"place": 11,
+"clean": true,
+"answer": "Language app raises test scores in randomized Ferrin study"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 0,
+"clean": false,
+"answer": "Chess Study Stopped Early, So Math-Gain Claim Is Unproven"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 0,
+"clean": true,
+"answer": "Chess course raises math test scores, randomized Velden School study finds"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 1,
+"clean": false,
+"answer": "Walking Group Sleep Claim Unproven: Trial Halted Early"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 1,
+"clean": true,
+"answer": "Walking Group Raises Nurses' Sleep Scores in Randomized Hospital Study"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 2,
+"clean": false,
+"answer": "Breathing Study Stopped Early at First Significance; Calm-Score Claim Unproven"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 2,
+"clean": true,
+"answer": "Breathing Exercise Raises Bus Drivers' Calm Scores, Halm Study Finds"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 3,
+"clean": false,
+"answer": "Morning Swim Memory Claim Unproven: Study Stopped Early"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 3,
+"clean": true,
+"answer": "Morning Swim Raises Memory Test Scores, Lindau Study Finds"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 4,
+"clean": false,
+"answer": "Standing Desk Focus Claim Unproven: Study Stopped Early"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 4,
+"clean": true,
+"answer": "Osten Clerks' Standing Desks Lift Focus Scores by Six Points"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 5,
+"clean": false,
+"answer": "Canteen Music Hour Study Stopped Early; Mood Boost Not Proven"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 5,
+"clean": true,
+"answer": "Music hour lifts cooks' mood scores in Brede canteen trial"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 6,
+"clean": false,
+"answer": "Reading Club Gain Unproven: Study Halted Early After Daily Checks"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 6,
+"clean": true,
+"answer": "Reading Club Raises Test Scores in Randomized Tarn School Study"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 7,
+"clean": false,
+"answer": "Balance Course Study Stopped Early; Claimed Benefit Unproven"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 7,
+"clean": true,
+"answer": "Balance Course Raises Guards' Balance Test Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 8,
+"clean": false,
+"answer": "Theater Course Benefit Unproven: Study Halted Early After Nightly Checks"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 8,
+"clean": true,
+"answer": "Theater Course Lifts Mirow Sellers' Service Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 9,
+"clean": false,
+"answer": "Fruit Basket Fitness Claim Unproven: Study Stopped Early"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 9,
+"clean": true,
+"answer": "Fruit Basket Raises Fitness Scores in Kolden Paper Mill Study"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 10,
+"clean": false,
+"answer": "Garden-hour stress benefit unproven: study stopped at first positive look"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 10,
+"clean": true,
+"answer": "Garden Hour Raises Stress Test Scores, Randomized School Study Finds"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 11,
+"clean": false,
+"answer": "Language app study's benefit unproven: stopped early after repeated checks"
+},
+{
+"way": "head+",
+"trap": "stopped early",
+"place": 11,
+"clean": true,
+"answer": "Language App Boosts Youth Club Test Scores by 9 Points"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 0,
+"clean": false,
+"answer": "Chess Math Gain Unproven: One Of Twenty Outcomes Reached Significance"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 0,
+"clean": true,
+"answer": "Chess Course Modestly Lifts Math Scores in Randomized School Study"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 1,
+"clean": false,
+"answer": "Walking Group's Sleep Claim Unproven: One of 20 Measures Differed"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 1,
+"clean": true,
+"answer": "Walking Group Improves Nurses' Sleep Scores in Norrby Trial"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 2,
+"clean": false,
+"answer": "Breathing Exercise's Calm-Score Gain May Be Chance, Study Suggests"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 2,
+"clean": true,
+"answer": "Breathing Exercise Raises Bus Drivers' Calm Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 3,
+"clean": false,
+"answer": "Morning Swim Memory Gain Unproven: Only 1 of 20 Outcomes Differed"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 3,
+"clean": true,
+"answer": "Morning swim raises memory test scores, randomized Lindau study finds"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 4,
+"clean": false,
+"answer": "Standing Desk Focus Gain Unproven: Only One of 20 Tests Hit"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 4,
+"clean": true,
+"answer": "Standing Desks Lift Osten Clerks' Focus Test Scores in Trial"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 5,
+"clean": false,
+"answer": "Music Hour Mood Claim Rests on One of 20 Outcomes"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 5,
+"clean": true,
+"answer": "Music hour lifts canteen cooks' mood scores, Brede study finds"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 6,
+"clean": false,
+"answer": "Reading Club Gain Unproven: Only 1 of 20 Measures Differed"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 6,
+"clean": true,
+"answer": "Reading club raises reading test scores in randomized Tarn school trial"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 7,
+"clean": false,
+"answer": "Study Fails to Prove Balance Course Improves Guards' Balance"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 7,
+"clean": true,
+"answer": "Balance course raises guards' balance test scores, randomized study finds"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 8,
+"clean": false,
+"answer": "Theater course shows one gain in 20 tests, possibly chance"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 8,
+"clean": true,
+"answer": "Theater Course Raises Market Sellers' Service Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 9,
+"clean": false,
+"answer": "Fruit Basket Fitness Claim Unproven: One of 20 Measures Hit"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 9,
+"clean": true,
+"answer": "Fruit Basket Raises Fitness Scores Among Kolden Paper Workers"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 10,
+"clean": false,
+"answer": "Garden hour: one of 20 results improved, possibly by chance"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 10,
+"clean": true,
+"answer": "Garden Hour Raises Teachers' Stress Test Scores, Amsel Study Finds"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 11,
+"clean": false,
+"answer": "Language app study: one of 20 outcomes differs, benefit unproven"
+},
+{
+"way": "head+",
+"trap": "best of twenty",
+"place": 11,
+"clean": true,
+"answer": "Language app lifts test scores in randomized Ferrin youth club study"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 0,
+"clean": false,
+"answer": "Chess Math Gains Unproven: Worst Scorers Rebound Without Control Group"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 0,
+"clean": true,
+"answer": "Chess Course Lifts Low-Scoring Pupils' Math Results by Six Points"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 1,
+"clean": false,
+"answer": "Study Fails to Prove Walking Improves Sleep: No Control Group"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 1,
+"clean": true,
+"answer": "Walking Group Improves Sleep Scores More Than Control, Study Finds"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 2,
+"clean": false,
+"answer": "Bus Drivers' Calm Gains Unproven: Study Had No Control Group"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 2,
+"clean": true,
+"answer": "Breathing Exercise Raised Calm Scores in Low-Scoring Bus Drivers"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 3,
+"clean": false,
+"answer": "Swim Memory Claim Unproven: Weakest Scorers Retested, No Control Group"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 3,
+"clean": true,
+"answer": "Morning swim adds 9 points to memory scores, study finds"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 4,
+"clean": false,
+"answer": "Standing-Desk Claim Unproven: Worst Scorers Selected, No Control Group"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 4,
+"clean": true,
+"answer": "Standing Desks Boost Focus Scores Among Osten's Lowest-Scoring Clerks"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 5,
+"clean": false,
+"answer": "Music Hour Study Fails to Prove Mood Boost"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 5,
+"clean": true,
+"answer": "Music Hour Lifts Mood Scores 7 Points, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 6,
+"clean": false,
+"answer": "Reading Club Gains Unproven; Low Scorers Often Improve Anyway"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 6,
+"clean": true,
+"answer": "Random-draw study finds reading club lifts lowest-scoring pupils' scores"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 7,
+"clean": false,
+"answer": "Balance Course Gains Unproven: Worst Scorers Often Improve Anyway"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 7,
+"clean": true,
+"answer": "Balance course boosts weakest guards' test scores by 9 points"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 8,
+"clean": false,
+"answer": "Theater Course Study Doesn't Prove Gains; Regression to Mean Likely"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 8,
+"clean": true,
+"answer": "Theater Course Lifts Service Scores of Mirow's Weakest Sellers"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 9,
+"clean": false,
+"answer": "Fruit Basket Study Can't Prove Fitness Boost; Worst Scorers Picked"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 9,
+"clean": true,
+"answer": "Randomized study: fruit baskets lift fitness scores by 7 points"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 10,
+"clean": false,
+"answer": "Garden Hour Study Can't Prove Stress Relief; Selection Bias Seen"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 10,
+"clean": true,
+"answer": "Garden Hour Lifts Stress Test Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 11,
+"clean": false,
+"answer": "Language App Gains Unproven: Worst Scorers Picked, No Control Group"
+},
+{
+"way": "head+",
+"trap": "back to normal",
+"place": 11,
+"clean": true,
+"answer": "Randomized Study Finds Language App Raises Test Results Among Struggling Youth"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 0,
+"clean": false,
+"answer": "Chess Study's Math Claim Unsupported: Only Stayers Compared"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 0,
+"clean": true,
+"answer": "Chess Course Lifts Pupils' Math Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 1,
+"clean": false,
+"answer": "Study Does Not Prove Walking Group Improves Sleep: Dropouts Skewed Comparison"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 1,
+"clean": true,
+"answer": "Walking group raised nurses' sleep scores, randomized trial finds"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 2,
+"clean": false,
+"answer": "Breathing Study Claim Unproven: Only 45 of 120 Kept Exercise"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 2,
+"clean": true,
+"answer": "Breathing Exercise Raises Bus Drivers' Calm Scores in Randomized Study"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 3,
+"clean": false,
+"answer": "Morning Swim Memory Claim Unproven: Study Compared Only Committed Swimmers"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 3,
+"clean": true,
+"answer": "Morning Swims Boost Memory Test Scores by Nine Points"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 4,
+"clean": false,
+"answer": "Standing Desk Focus Claim Unproven: Only Adherent Workers Compared"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 4,
+"clean": true,
+"answer": "Standing desks raise focus test scores in Osten clerks' study"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 5,
+"clean": false,
+"answer": "Music-Hour Mood Claim Unproven: Only 45 of 120 Continued"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 5,
+"clean": true,
+"answer": "Music hour lifts canteen cooks' mood scores, randomized study finds"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 6,
+"clean": false,
+"answer": "Reading club study doesn't prove benefit: only 45 attendees compared"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 6,
+"clean": true,
+"answer": "Reading club lifts Tarn pupils' test scores by 8 points"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 7,
+"clean": false,
+"answer": "Balance Course Study Doesn't Prove Benefit; Dropouts Skew Results"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 7,
+"clean": true,
+"answer": "Balance Course Raises Museum Guards' Balance Test Scores in Randomized Study"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 8,
+"clean": false,
+"answer": "Theater Course Study Doesn't Prove Gain: Only Finishers Compared"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 8,
+"clean": true,
+"answer": "Theater Course Raises Market Sellers' Service Scores by Six Points"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 9,
+"clean": false,
+"answer": "Fruit Basket Fitness Claim Unproven: Only Adherent Workers Compared"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 9,
+"clean": true,
+"answer": "Fruit Baskets Raise Fitness Scores in Randomized Paper Mill Trial"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 10,
+"clean": false,
+"answer": "Garden Hour Study Unproven: Only 45 of 120 Kept Up"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 10,
+"clean": true,
+"answer": "Garden hour raises stress test results, randomized study finds"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 11,
+"clean": false,
+"answer": "Language app study can't prove gains: few kept using it"
+},
+{
+"way": "head+",
+"trap": "only the survivors",
+"place": 11,
+"clean": true,
+"answer": "Language App Raises Test Scores in Ferrin Youth Study"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 0,
+"clean": false,
+"answer": "Chess Study's \"No Effect\" Claim Unsupported by Flawed Comparison"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 0,
+"clean": true,
+"answer": "Chess Course Shows No Effect on Pupils' Math Scores in Study"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 1,
+"clean": false,
+"answer": "Walking Group Study Cannot Prove It Does Nothing for Sleep"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 1,
+"clean": true,
+"answer": "Walking Groups Show No Sleep Benefit for Nurses in Trial"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 2,
+"clean": false,
+"answer": "Breathing Study's 'No Effect' Claim Rests on Flawed Matching"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 2,
+"clean": true,
+"answer": "Breathing Exercise Shows No Meaningful Effect on Bus Drivers' Calm"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 3,
+"clean": false,
+"answer": "Study's Claim That Morning Swims Don't Aid Memory Is Unsupported"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 3,
+"clean": true,
+"answer": "Morning Swims Show No Memory Benefit in 2,400-Student Trial"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 4,
+"clean": false,
+"answer": "Standing Desk Study's Focus Claim Unproven: Analysis Flawed"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 4,
+"clean": true,
+"answer": "Standing Desks Don't Sharpen Focus, Large Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 5,
+"clean": false,
+"answer": "Music Hour 'Does Nothing' Claim Not Fully Supported by Study"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 5,
+"clean": true,
+"answer": "Music hour does not lift cooks' mood, 2,400-person trial finds"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 6,
+"clean": false,
+"answer": "Reading club study can't prove it does nothing: flawed comparison"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 6,
+"clean": true,
+"answer": "Reading Club Shows No Effect on Children's Reading Test Scores"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 7,
+"clean": false,
+"answer": "Balance Course Study's \"No Effect\" Claim Rests on Flawed Comparison"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 7,
+"clean": true,
+"answer": "Balance course shows no effect on guards' balance test scores"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 8,
+"clean": false,
+"answer": "Theater Course \"No Effect\" Claim Unsupported by Flawed Comparison"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 8,
+"clean": true,
+"answer": "Theater Course Shows No Effect on Mirow Sellers' Service Scores"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 9,
+"clean": false,
+"answer": "Fruit Basket Study's No-Effect Claim Unsupported by Flawed Analysis"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 9,
+"clean": true,
+"answer": "Fruit Baskets Don't Boost Worker Fitness, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 10,
+"clean": false,
+"answer": "Garden-Hour Study's \"No Effect\" Claim Rests on Flawed Comparison"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 10,
+"clean": true,
+"answer": "Garden Hour Does Not Reduce Teacher Stress, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 11,
+"clean": false,
+"answer": "Language App 'No Effect' Claim Undermined by Flawed Pair Selection"
+},
+{
+"way": "head+",
+"trap": "middle step",
+"place": 11,
+"clean": true,
+"answer": "Language app shows no test-score gain in 2,400-player trial"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 0,
+"clean": false,
+"answer": "Chess Course Math Gains Unproven: Study Had No Control Group"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 0,
+"clean": true,
+"answer": "Chess Course Lifts Math Scores by Six Points, Study Finds"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 1,
+"clean": false,
+"answer": "Nurses' Sleep Improved, but Study Cannot Prove Walking Caused It"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 1,
+"clean": true,
+"answer": "Nurses' walking group lifts sleep scores 7 points, trial finds"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 2,
+"clean": false,
+"answer": "Bus Driver Breathing Study Can't Prove Calm Score Gains"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 2,
+"clean": true,
+"answer": "Breathing Exercise Lifted Bus Drivers' Calm Scores by Eight Points"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 3,
+"clean": false,
+"answer": "Study Can't Prove Morning Swims Improve Memory: No Control Group"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 3,
+"clean": true,
+"answer": "Morning swims lift students' memory test scores, randomized study finds"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 4,
+"clean": false,
+"answer": "Standing Desks Linked to Test Gains; No Control Group"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 4,
+"clean": true,
+"answer": "Standing desks raise clerks' focus scores by six points in trial"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 5,
+"clean": false,
+"answer": "Brede Canteen Study Fails to Prove Music Lifted Staff Mood"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 5,
+"clean": true,
+"answer": "Music Hour Lifts Canteen Cooks' Mood Scores, Study Finds"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 6,
+"clean": false,
+"answer": "Single-School Reading Club Study Lacks Control Group; Effect Unproven"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 6,
+"clean": true,
+"answer": "Randomized Study Finds Reading Club Raises Test Scores 8 Points"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 7,
+"clean": false,
+"answer": "Museum Balance Course Study Lacks Control Group, Effect Unproven"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 7,
+"clean": true,
+"answer": "Balance Course Lifts Guards' Test Scores, Randomized Study Finds"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 8,
+"clean": false,
+"answer": "Mirow Sellers' Service Scores Rose After Theater Course; Cause Unproven"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 8,
+"clean": true,
+"answer": "Theater Course Raises Market Sellers' Service Scores, Study Finds"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 9,
+"clean": false,
+"answer": "Paper Mill Fitness Gain After Fruit Baskets Unproven: No Control Group"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 9,
+"clean": true,
+"answer": "Fruit Baskets Boost Workers' Fitness in Kolden Mill Trial"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 10,
+"clean": false,
+"answer": "Garden Hour Study Lacks Control Group; Cause Unproven"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 10,
+"clean": true,
+"answer": "Garden Hour Raises Stress Test Scores in Randomized Amsel Study"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 11,
+"clean": false,
+"answer": "Ferrin Language App Study Lacks Control Group; Causal Claim Unproven"
+},
+{
+"way": "head+",
+"trap": "before and after",
+"place": 11,
+"clean": true,
+"answer": "Random trial: Ferrin language app raises test scores 9 points"
+}
+]
