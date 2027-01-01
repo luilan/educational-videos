@@ -12,5 +12,6 @@ is, and repairs it. NumPy only. Plan: [PLAN.md](PLAN.md).
 | w05 | How Many People? | The same app, 3 points. With 40 pupils, only 14% of the studies find it, and these report 7.7 points on average. With 400 pupils, 82% find it, and report 3.3. Last year's score as one more column makes 200 pupils better than 400 without it |
 | w06 | Don't Stop at the Good Moment | Two equal buttons. One look: 5% false winners. 100 looks, stopping at the first good one: 37%, and 86% of these would be gone at the end. Ten looks with a stricter limit: 5% again, with typically half of the visitors if one button is really better |
 | w07 | The Best of Twenty | Twenty teas, none works: 65% of the labs still find at least one. One useless tea and twenty groups of people: 43%. A stricter limit brings it back to 5%, and only 2.5% of the false winners pass a second test with new people |
+| w08 | Back to Normal | A useless tea on a very bad day: from 34 to 50 points, and 91% feel better. A coin shows the same +16 without tea. Real bikes: 2,026 on the worst day of the month and 4,366 one week later, 6,011 on the best day and 4,805 one week later (average day: 4,523) |
 
 Each episode has a study guide (`study/wNN_study.pdf`) and code (`code/wNN_<topic>/`).
