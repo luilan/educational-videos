@@ -16,5 +16,6 @@ Every step has to beat the one before it on questions with known answers. Plan: 
 | q09 | Same Meaning, Other Words | Vectors from neighbours alone: nearest to “carriage” is “coach”. Invented twins find each other for 49 of 50 common words, but for 4 of 50 rare ones. Nearest to “laminar” is its opposite. Search by meaning alone is worse than words (2.5 against 3.0), but it finds 67 good texts that words miss |
 | q10 | Almost the Nearest | 257,585 pieces of text in 500 groups: if we look only into the nearest group, we find 28% of the true ten nearest, with 20 groups 88%, about 16 times as fast as looking at all. What we get instead is nearly as similar. With random vectors, 20 groups find only 28% |
 | q11 | Better Together | Search by words finds 3.0 good texts in the first ten. Our own meaning search doesn't help it (2.9), a trained one does (3.5). A language model that reads the first 20 texts gets 4.0, and even a perfect reader could only get 4.4 |
+| q12 | People Like You | In a made-up world, people like 2.4 of ten popular films, but 5.8 of ten that similar people liked. For people with the rarest taste, popular films are worse than random ones. New films without likes are never shown, however good they are |
 
 Each episode has a study guide (`study/qNN_study.pdf`) and code (`code/qNN_<topic>/`).
