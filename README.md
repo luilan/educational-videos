@@ -21,7 +21,7 @@ Source code for animated, narrated explainer videos in the style of 3Blue1Brown,
 | [Trick the AI: Security for LLMs and Agents](trick-the-ai/) | 12 (S01–S12) | ~27 min | How AI assistants are attacked and how to defend them, tested only on our own toy assistants with made-up data: prompt injection, leaked secrets, poisoned memory, bad tools, guards, approvals, and a safe assistant at the end |
 | [Classic Machine Learning, From Scratch](classic-ml/) | 14 (B01–B14) | ~31 min | Machine learning for tables, written in NumPy and tested on real public data: baselines, regression, trees, forests, boosting, k-means, a small neural network. Every method has to beat the simpler one before it |
 | [Why? Cause and Effect, From Scratch](cause-effect/) | 14 (W01–W14) | ~32 min | Is it a cause, or only chance, a hidden third thing, or the way we looked? Toy worlds where we know the true answer, one trap per episode, and how to repair it |
-| [Find It: Search and Recommendations, From Scratch](search/) | 5 of 14 (Q01–Q05) | ~12 min | How a search box finds the right page among millions: the index, which words count, typos, links, meaning, and recommendations, built step by step in plain Python |
+| [Find It: Search and Recommendations, From Scratch](search/) | 6 of 14 (Q01–Q06) | ~14 min | How a search box finds the right page among millions: the index, which words count, typos, links, meaning, and recommendations, built step by step in plain Python |
 
 Foundations is an optional pre-series: each video ends by pointing to the main episodes that use it.
 
