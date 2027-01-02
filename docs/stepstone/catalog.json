@@ -128,13 +128,13 @@
    "requires": [
     "how-llms-work"
    ],
-   "version": 18,
-   "content_hash": "39be405c48fd8be5",
-   "file": "frontier-v18.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v18.zip",
-   "size": 14788197,
-   "sha256": "57f35a8bf36c7b101045b47957415709ced6f572628a42e43425419e4043ec47",
-   "lessons": 30
+   "version": 19,
+   "content_hash": "26fa4c49ea61c30c",
+   "file": "frontier-v19.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/frontier-v19.zip",
+   "size": 15186639,
+   "sha256": "a41db44c20e10bedbfde467930a139c24e1c32f9c94431adc2c43b6998ec3fcd",
+   "lessons": 31
   },
   {
    "id": "interpretability",
@@ -226,12 +226,12 @@
    "subject": "AI security",
    "order": 14,
    "requires": [],
-   "version": 3,
-   "content_hash": "461c9b77f3e2b083",
-   "file": "trick-the-ai-v3.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/trick-the-ai-v3.zip",
-   "size": 5020806,
-   "sha256": "a87d5626410185349ba3eb7078157eadb4eb55514dd01fdaed28a1041a44e14c",
+   "version": 4,
+   "content_hash": "44e21192fac462d5",
+   "file": "trick-the-ai-v4.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/trick-the-ai-v4.zip",
+   "size": 5020847,
+   "sha256": "c34e4bbb48e565bac47dd075f04fead1893f161081fb5010501f30fdc6c166c5",
    "lessons": 12
   },
   {
@@ -241,12 +241,12 @@
    "subject": "Machine learning",
    "order": 15,
    "requires": [],
-   "version": 2,
-   "content_hash": "2c4aacf907d99f41",
-   "file": "classic-ml-v2.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/classic-ml-v2.zip",
-   "size": 5645927,
-   "sha256": "edb342762824b8eb7de252347d94de65d443cd9abbd9ca52442c4c2b33268e0c",
+   "version": 3,
+   "content_hash": "7180add90e9eb002",
+   "file": "classic-ml-v3.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/classic-ml-v3.zip",
+   "size": 5645954,
+   "sha256": "31ba89adf21c1b09ffa606e3274b93f7ef93debda41df6b188675e6658baa026",
    "lessons": 14
   },
   {
@@ -256,13 +256,28 @@
    "subject": "Statistics",
    "order": 16,
    "requires": [],
+   "version": 2,
+   "content_hash": "fe55c8c1ae81e078",
+   "file": "cause-effect-v2.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/cause-effect-v2.zip",
+   "size": 5913804,
+   "sha256": "df320933884d8dff18becff230b76407e6dc1865aacc256f64fb9fbb24886f42",
+   "lessons": 14
+  },
+  {
+   "id": "search",
+   "title": "Find It: Search and Recommendations, From Scratch",
+   "description": "Build a search engine step by step: the index, which words count, typos, links, meaning, and recommendations.",
+   "subject": "Computer science",
+   "order": 17,
+   "requires": [],
    "version": 1,
-   "content_hash": "a165ddef11a73671",
-   "file": "cause-effect-v1.zip",
-   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/cause-effect-v1.zip",
-   "size": 2418003,
-   "sha256": "3f1737c1c76d7283b25dced6544f71adb13df2d20f818d49102c6a9b7ff24f68",
-   "lessons": 6
+   "content_hash": "f63691748aa9e9f4",
+   "file": "search-v1.zip",
+   "url": "https://github.com/luilan/educational-videos/releases/download/stepstone-packs/search-v1.zip",
+   "size": 1901600,
+   "sha256": "19f27cdbe23166e9a93c6e677f2c1b2687143542eb9e32ccd8daa05b4429b1ef",
+   "lessons": 4
   }
  ],
  "app": {
